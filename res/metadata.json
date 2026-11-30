@@ -23,7 +23,7 @@
     "Id": "hyprkite",
     "Version": "$VER",
     "License": "MIT",
-    "Website": "https://codeberg.org/anametologin/Krohnkite#readme"
+    "Website": "https://github.com/mmerchin/hyprkite#readme"
   },
   "X-Plasma-API": "declarativescript",
   "X-Plasma-API-Minimum-Version": "6.0",
