@@ -195,6 +195,10 @@ class WindowClass implements IWindowClass {
   public surfaceArrangeToken: number;
   public relocationTargetOutput: Output | null;
   public isDragging: boolean;
+  /* The layout placed this tile partly or fully outside its output on
+   * purpose (scrolling tape); `preventProtrusion` must not pull it back.
+   * Reset before every layout pass. */
+  public allowProtrusion: boolean;
   public previousState: ToggleableState;
 
   private internalState: WindowState;
@@ -215,6 +219,7 @@ class WindowClass implements IWindowClass {
     this.surfaceArrangeToken = 0;
     this.relocationTargetOutput = null;
     this.isDragging = false;
+    this.allowProtrusion = false;
     this.internalState = WindowState.Unmanaged;
     this.previousState = WindowState.Tiled;
     this.shouldCommitFloat = this.shouldFloat;
@@ -272,6 +277,7 @@ class WindowClass implements IWindowClass {
           this.geometry,
           CONFIG.noTileBorder || Boolean(noBorders),
           CONFIG.tiledWindowsLayer,
+          this.allowProtrusion,
         );
         break;
 

@@ -25,6 +25,7 @@ const LayoutShortcutIds: Partial<Record<HyprkiteAction, string>> = {
   ["SetSpiralLayout"]: "SpiralLayout",
   ["SetBinaryTreeLayout"]: "BinaryTreeLayout",
   ["SetCascadeLayout"]: "CascadeLayout",
+  ["SetScrollingLayout"]: "ScrollingLayout",
 };
 
 interface DragAction {
@@ -458,7 +459,10 @@ class TilingController {
     /* A focus that came with a raise brings the window to the front of the
      * spread; a focus change that left it behind other tiles (focus follows
      * mouse) does not. The engine checks which case applies. */
-    if (window.isTiled) this.engine.restackSpreadOnFocus(ctx, window);
+    if (window.isTiled) {
+      this.engine.restackSpreadOnFocus(ctx, window);
+      this.engine.revealScrolledWindow(ctx, window);
+    }
   }
 
   public onDesktopsChanged(ctx: IDriverContext, window: WindowClass) {
@@ -549,7 +553,21 @@ class TilingController {
       case HyprkiteAction.SetSpiralLayout:
       case HyprkiteAction.SetBinaryTreeLayout:
       case HyprkiteAction.SetCascadeLayout:
+      case HyprkiteAction.SetScrollingLayout:
         this.engine.setLayout(ctx, LayoutShortcutIds[action]!);
+        break;
+
+      /* Scrolling-only actions do nothing in the other layouts. */
+      case HyprkiteAction.ScrollingSwapColumnLeft:
+      case HyprkiteAction.ScrollingSwapColumnRight:
+      case HyprkiteAction.ScrollingFitActive:
+      case HyprkiteAction.ScrollingFitVisible:
+      case HyprkiteAction.ScrollingFitAll:
+      case HyprkiteAction.ScrollingPromote:
+      case HyprkiteAction.ScrollingConsumeOrExpelLeft:
+      case HyprkiteAction.ScrollingConsumeOrExpelRight:
+      case HyprkiteAction.ScrollingCenterColumn:
+        isArrangeNeeded = false;
         break;
 
       case HyprkiteAction.ToggleDock:

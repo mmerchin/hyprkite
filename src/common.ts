@@ -41,6 +41,12 @@ interface IConfig {
   columnsLimitColumns: boolean;
   stairReverse: boolean;
   spreadLayoutSpace: number;
+  scrollingColumnWidth: number;
+  scrollingFullscreenOnOneColumn: boolean;
+  scrollingFocusFitMethod: number;
+  scrollingExplicitColumnWidths: number[];
+  scrollingWrapFocus: boolean;
+  scrollingWrapSwapColumn: boolean;
   layoutOrder: string[];
   layoutFactories: { [key: string]: () => ILayout };
 
@@ -189,6 +195,7 @@ interface IDriverWindow {
     geometry?: Rect,
     noBorder?: boolean,
     windowLayer?: WindowLayer,
+    allowProtrusion?: boolean,
   ): void;
   forgetRequestedGeometry(): void;
   updateSrfTime(srfId: string): void;
@@ -228,6 +235,7 @@ interface IWindowClass {
   floatInPlace(): void;
   isSendingToOutput: boolean;
   isDragging: boolean;
+  allowProtrusion: boolean;
   previousState: ToggleableState;
 
   setTransientState(state: WindowState): void;
@@ -274,6 +282,9 @@ interface IDriverContext {
 
   /* Raise a window in the stacking order without activating it. */
   raiseWindow(window: WindowClass): void;
+  /* Where a window scrolled (partly) out of view may go without showing up
+   * on, or moving to, another output; null if nowhere is safe. */
+  placeOutsideView(srf: ISurface, rect: Rect): Rect | null;
 
   getNeighborOutput(direction: Direction, source: Output): Output | null;
   getNeighborVDesktop(

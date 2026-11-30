@@ -27,6 +27,7 @@ const LayoutOSDNames: { [id: string]: { name: string; icon: string } } = {
   StairLayout: { name: "Stair", icon: "stair" },
   BinaryTreeLayout: { name: "Binary Tree", icon: "binarytree" },
   CascadeLayout: { name: "Cascade", icon: "cascade" },
+  ScrollingLayout: { name: "Scrolling", icon: "scrolling" },
 };
 
 type RunningShortcutSeq = {
@@ -112,6 +113,13 @@ class KWinDriver implements IDriverContext {
   public raiseWindow(window: WindowClass): void {
     if (!window.isAlive()) return;
     this.workspace.raiseWindow((window.window as DriverWindow).window);
+  }
+  public placeOutsideView(srf: ISurface, rect: Rect): Rect | null {
+    const own = srf.output;
+    const others = this.workspace.screens
+      .filter((output) => outputIsAlive(output) && output.name !== own.name)
+      .map((output) => toRect(output.geometry));
+    return placeScrolledRect(rect, toRect(own.geometry), others);
   }
   public get currentSurfaces(): ISurface[] {
     const currentSurfaces: ISurface[] = [];

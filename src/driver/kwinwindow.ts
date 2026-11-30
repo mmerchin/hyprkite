@@ -218,6 +218,7 @@ class DriverWindow implements IDriverWindow {
     geometry?: Rect,
     noBorder?: boolean,
     windowLayer?: WindowLayer,
+    allowProtrusion?: boolean,
   ) {
     if (!this.window || this.window.deleted) return;
     LOG?.send(
@@ -259,7 +260,7 @@ class DriverWindow implements IDriverWindow {
 
     if (geometry !== undefined) {
       geometry = this.adjustGeometry(geometry);
-      if (KWINCONFIG.preventProtrusion) {
+      if (KWINCONFIG.preventProtrusion && !allowProtrusion) {
         /* Resolve to a live output first: on the hotplug/resume path the
          * window can still point at a destroyed output, and handing that
          * to workspace.clientArea()/getNeighborOutput() can crash KWin --

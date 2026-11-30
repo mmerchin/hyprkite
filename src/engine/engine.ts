@@ -942,6 +942,7 @@ class TilingEngine {
     if (tileablesLen > 0) {
       let engineCtx = new EngineContext(ctx, this);
       function layoutApply() {
+        screenData.tileables.forEach((tile) => (tile.allowProtrusion = false));
         screenData.layout.apply(
           engineCtx,
           screenData.tileables,
@@ -1107,6 +1108,17 @@ class TilingEngine {
     if (top !== window) return;
 
     layout.restack(new EngineContext(ctx, this), tiles, window);
+  }
+
+  /**
+   * Scroll a scrolling layout to a window focused from outside Hyprkite (a
+   * click, Alt+Tab, the task manager) when its column is not fully in view.
+   */
+  public revealScrolledWindow(ctx: IDriverContext, window: WindowClass): void {
+    const layout = this.layouts.getCurrentLayout(window.surface);
+    if (!(layout instanceof ScrollingLayout)) return;
+    if (!layout.needsScrollTo(window.id)) return;
+    this.arrange(ctx, "windowActivatedCB", getMethodName());
   }
 
   private restackAfterFocus(ctx: IDriverContext): void {

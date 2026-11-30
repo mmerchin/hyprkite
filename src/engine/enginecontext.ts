@@ -29,6 +29,15 @@ class EngineContext {
     this.drvctx.raiseWindow(window);
   }
 
+  /**
+   * Where to put a window whose tape position `rect` is not fully in view:
+   * `rect` itself when no other output would show or claim it, otherwise a
+   * parking spot outside every output, or null when there is none.
+   */
+  public placeOutsideView(window: WindowClass, rect: Rect): Rect | null {
+    return this.drvctx.placeOutsideView(window.surface, rect);
+  }
+
   public get cursorPos(): QPoint | null {
     return this.drvctx.cursorPosition;
   }
