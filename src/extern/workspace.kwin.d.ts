@@ -126,4 +126,6 @@ interface Workspace {
   getClient(windowId: number): KwinWindow;
   windowAt(pos: QPoint, count: number): KwinWindow[];
   isEffectActive(pluginId: string): boolean;
+  constrain(below: KwinWindow, above: KwinWindow): void;
+  unconstrain(below: KwinWindow, above: KwinWindow): void;
 }

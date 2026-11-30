@@ -303,6 +303,8 @@ test('moving the pointer to the screen center is not chained to the focused wind
     getDBusMoveMouseToCenter: () => dbusCallStub(log, 'center'),
     getDBusMoveMouseToScreenCenter: () => dbusCallStub(log, 'screenCenter'),
     getDBusVirtualKeyboardVisible: () => dbusCallStub(log, 'vk'),
+    getDBusClipEffectLoaded: () => dbusCallStub(log, 'clipLoaded'),
+    getDBusClip: () => dbusCallStub(log, 'clip'),
   };
   const manager = vm.runInContext('new DBusManager(__qml)', context);
 

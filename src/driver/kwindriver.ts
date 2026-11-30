@@ -252,6 +252,21 @@ class KWinDriver implements IDriverContext {
       this.addWindow(clients[i], false);
     }
     this.control.onSurfaceUpdate(this, "forcedArrangeScreen");
+    this.checkClipEffect(true);
+  }
+  /* KWin may load the clip effect after this script starts, so look once
+   * more a little later before giving up. */
+  private checkClipEffect(retry: boolean): void {
+    if (!CONFIG.clipOversizedWindows) return;
+    DBUS.checkClipEffect((loaded) => {
+      if (this._disposed) return;
+      if (loaded && !CLIP_EFFECT_LOADED) {
+        CLIP_EFFECT_LOADED = true;
+        info("Hyprkite Clip effect found");
+        this.control.onSurfaceUpdate(this, "forcedArrangeScreen");
+      } else if (!loaded && retry)
+        this.setTimeout(() => this.checkClipEffect(false), 3000);
+    });
   }
   public dispose(): void {
     if (this._disposed) return;

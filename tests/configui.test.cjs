@@ -134,6 +134,7 @@ const BTREE_OPTIONS = [
   { key: 'binaryTreeForceSplit', type: 'Int', def: '0', widget: 'QComboBox' },
   { key: 'binaryTreeSmartSplit', type: 'Bool', def: 'false', widget: 'QCheckBox' },
   { key: 'learnRefusedMinSize', type: 'Bool', def: 'true', widget: 'QCheckBox' },
+  { key: 'clipOversizedWindows', type: 'Bool', def: 'true', widget: 'QCheckBox' },
   { key: 'binaryTreeSplitUnderPointer', type: 'Bool', def: 'false', widget: 'QCheckBox' },
   { key: 'binaryTreePreserveSplit', type: 'Bool', def: 'false', widget: 'QCheckBox' },
   { key: 'binaryTreeSmartResizing', type: 'Bool', def: 'false', widget: 'QCheckBox' },

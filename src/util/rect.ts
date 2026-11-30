@@ -202,6 +202,10 @@ class Rect {
     }
   }
 
+  public intersects(other: Rect): boolean {
+    return this.intersection(other, "x") > 0 && this.intersection(other, "y") > 0;
+  }
+
   public distance(other: Rect): number {
     return Math.sqrt(
       (this.center.x - other.center.x) ** 2 +

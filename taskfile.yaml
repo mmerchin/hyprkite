@@ -168,3 +168,31 @@ tasks:
     desc: Regenerate the translation template and compile the .mo files
     cmds:
       - bash tools/update-translations.sh
+
+  effect:
+    desc: Build the Hyprkite Clip KWin effect (effect/)
+    dir: effect
+    cmds:
+      - cmake -B build -DCMAKE_BUILD_TYPE=Release
+      - cmake --build build
+    sources:
+      - main.cpp
+      - metadata.json
+      - CMakeLists.txt
+    generates:
+      - build/bin/kwin/effects/plugins/hyprkiteclip.so
+
+  effect-install:
+    desc: Install the Hyprkite Clip effect for KWin (sudo) and load it
+    deps: [effect]
+    cmds:
+      - sudo install -Dm644 effect/build/bin/kwin/effects/plugins/hyprkiteclip.so /usr/lib/qt6/plugins/kwin/effects/plugins/hyprkiteclip.so
+      - sed "s|@SOURCE_DIR@|$PWD/effect|g; s|@USER@|$USER|g" effect/hyprkiteclip.hook | sudo install -Dm644 /dev/stdin /etc/pacman.d/hooks/hyprkiteclip.hook
+      - qdbus6 org.kde.KWin /Effects unloadEffect hyprkiteclip || true
+      - qdbus6 org.kde.KWin /Effects loadEffect hyprkiteclip
+
+  effect-uninstall:
+    desc: Unload and remove the Hyprkite Clip effect
+    cmds:
+      - qdbus6 org.kde.KWin /Effects unloadEffect hyprkiteclip || true
+      - sudo rm -f /usr/lib/qt6/plugins/kwin/effects/plugins/hyprkiteclip.so /etc/pacman.d/hooks/hyprkiteclip.hook

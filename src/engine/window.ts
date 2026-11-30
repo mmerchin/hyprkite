@@ -65,6 +65,10 @@ class WindowClass implements IWindowClass {
     return RectDelta.fromRects(this.geometry, this.actualGeometry);
   }
   public get minSize(): ISize {
+    /* A clipped window is simply cut to whatever tile it gets, so tiled
+     * layouts ignore its minimum size, as Hyprland does by default. */
+    if (this.window.canClip && this.state === WindowState.Tiled)
+      return { width: 0, height: 0 };
     const reported = this.window.minSize;
     const learned = this.learnedMinSize;
     if (learned === null) return reported;
@@ -274,6 +278,9 @@ class WindowClass implements IWindowClass {
       `id: ${this.id}, state: ${state}, floatGeometry: ${
         this.floatGeometry
       }, commitGeometry: ${this.geometry}, noBorders: ${noBorders}`,
+    );
+    this.window.setClip?.(
+      state === WindowState.Tiled ? this.geometry : null,
     );
     switch (state) {
       case WindowState.NativeMaximized:
