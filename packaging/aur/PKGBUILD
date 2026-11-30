@@ -1,26 +1,40 @@
 # Maintainer: Mustafa Erçin <mmerchin@gmail.com>
 #
-# Hyprkite in one package: the tiling script and the Hyprkite Clip effect.
-# The effect is built against the installed KWin and turns itself off under
+# Hyprkite in one package: the tiling script, the Hyprkite Clip effect and
+# the Klassy window decoration (third_party/klassy, a pinned git submodule of
+# https://github.com/paulmcauley/klassy, built unchanged). The effect is built against the installed KWin and turns itself off under
 # any other KWin version, so rebuild this package after a KWin update.
 
 pkgname=hyprkite-git
 pkgver=0.9.11.1.r0.g0000000
 pkgrel=1
-pkgdesc="Hyprland-style dynamic tiling for KWin, with a window clipping effect"
+pkgdesc="Hyprland-style dynamic tiling for KWin, with a window clipping effect and the Klassy decoration"
 arch=('x86_64' 'aarch64')
 url="https://github.com/mmerchin/hyprkite"
-license=('MIT')
-depends=('kwin' 'qt6-base' 'qt6-declarative' 'kcoreaddons' 'kconfig' 'kwindowsystem' 'python')
+license=('MIT' 'GPL-2.0-only AND GPL-3.0-only AND GPL-2.0-or-later AND LGPL-2.1-or-later')
+depends=('kwin' 'qt6-base' 'qt6-declarative' 'qt6-svg' 'kcoreaddons' 'kconfig'
+         'kwindowsystem' 'python'
+         # Klassy
+         'kdecoration' 'kcmutils' 'kcolorscheme' 'kguiaddons' 'ki18n' 'kiconthemes'
+         'kwidgetsaddons' 'frameworkintegration' 'breeze-icons' 'hicolor-icon-theme'
+         'xdg-utils')
 makedepends=('git' 'npm' 'cmake' 'extra-cmake-modules')
-provides=('hyprkite')
-conflicts=('hyprkite')
-source=("$pkgname::git+$url.git")
-sha256sums=('SKIP')
+provides=('hyprkite' 'klassy')
+conflicts=('hyprkite' 'klassy')
+source=("$pkgname::git+$url.git"
+        "klassy::git+https://github.com/paulmcauley/klassy.git")
+sha256sums=('SKIP' 'SKIP')
 
 pkgver() {
     cd "$pkgname"
     git describe --long --tags --abbrev=7 | sed 's/^v//;s/\([^-]*-g\)/r\1/;s/-/./g'
+}
+
+prepare() {
+    cd "$pkgname"
+    git submodule init third_party/klassy
+    git config submodule.third_party/klassy.url "$srcdir/klassy"
+    git -c protocol.file.allow=always submodule update third_party/klassy
 }
 
 build() {
@@ -34,6 +48,13 @@ build() {
         -DCMAKE_BUILD_TYPE=Release \
         -DCMAKE_INSTALL_PREFIX=/usr
     cmake --build build/effect
+
+    cmake -B build/klassy -S third_party/klassy \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_INSTALL_PREFIX=/usr \
+        -DBUILD_TESTING=OFF \
+        -DBUILD_QT5=OFF
+    cmake --build build/klassy
 }
 
 package() {
@@ -41,5 +62,7 @@ package() {
     install -dm755 "$pkgdir/usr/share/kwin/scripts"
     cp -r build/kwinscript "$pkgdir/usr/share/kwin/scripts/hyprkite"
     DESTDIR="$pkgdir" cmake --install build/effect
+    DESTDIR="$pkgdir" cmake --install build/klassy
     install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+    cp -r third_party/klassy/LICENSES "$pkgdir/usr/share/licenses/$pkgname/klassy"
 }
