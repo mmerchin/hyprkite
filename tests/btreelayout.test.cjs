@@ -59,6 +59,7 @@ function buildScene() {
       binaryTreeSplitWidthMultiplier: 1,
       binaryTreeForceSplit: 'position',
       binaryTreeSmartSplit: false,
+      binaryTreeSplitUnderPointer: false,
       binaryTreePreserveSplit: false,
       binaryTreeSmartResizing: false,
       binaryTreePermanentDirectionOverride: false,
@@ -1212,6 +1213,38 @@ test('binaryTreeSmartSplit picks the direction and side from the pointer', () =>
 
   assert.deepEqual(geometryOf(a), [0, 0, 1600, 445]);
   assert.deepEqual(geometryOf(b), [0, 455, 1600, 445]);
+});
+
+test('binaryTreeSplitUnderPointer splits the window under the pointer', () => {
+  const scene = buildScene();
+  scene.api.CONFIG.binaryTreeSplitUnderPointer = true;
+  const a = addWindow(scene, 'a', { focusTime: 3 });
+  const b = addWindow(scene, 'b', { focusTime: 1 });
+  const c = addWindow(scene, 'c');
+  applyLayout(scene, ['a', 'b']);
+
+  /* a is focused, but the pointer is over b: b's tile is split. */
+  scene.ctx.cursorPos = { x: 1200, y: 450 };
+  applyLayout(scene, ['a', 'b', 'c']);
+  assert.deepEqual(geometryOf(a), [0, 0, 795, 900]);
+  assert.deepEqual(geometryOf(b), [805, 0, 795, 445]);
+  assert.deepEqual(geometryOf(c), [805, 455, 795, 445]);
+});
+
+test('binaryTreeSplitUnderPointer falls back to the focused window', () => {
+  const scene = buildScene();
+  scene.api.CONFIG.binaryTreeSplitUnderPointer = true;
+  const a = addWindow(scene, 'a', { focusTime: 1 });
+  const b = addWindow(scene, 'b', { focusTime: 3 });
+  const c = addWindow(scene, 'c');
+  applyLayout(scene, ['a', 'b']);
+
+  scene.ctx.cursorPos = null;
+  applyLayout(scene, ['a', 'b', 'c']);
+  /* b was focused, so b's tile is the one split. */
+  assert.equal(geometryOf(a)[3], 900);
+  assert.equal(geometryOf(b)[0], geometryOf(c)[0]);
+  assert.equal(geometryOf(c)[3], 445);
 });
 
 test('binaryTreePreserveSplit keeps split directions when the area changes', () => {

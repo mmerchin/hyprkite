@@ -12,8 +12,9 @@
  * new window takes the second (right/bottom) half, or the first one when
  * `newWindowPosition` is "first" or "before_focus". `binaryTreeForceSplit`
  * can override that side for this layout (pointer side, always first, always
- * second), `binaryTreeSmartSplit` lets the pointer pick the side and the
- * direction, and a preselected direction (`PreselectLeft` ...) beats both.
+ * second), `binaryTreeSplitUnderPointer` splits the window under the
+ * pointer instead of the focused one, `binaryTreeSmartSplit` lets the pointer
+ * pick the side and the direction, and a preselected direction (`PreselectLeft` ...) beats both.
  * Split directions follow the longer edge of the area unless a split was
  * flipped manually (`RotatePart`, `Rotate`) or `binaryTreePreserveSplit` is on.
  *
@@ -290,8 +291,10 @@ class BinaryTreeLayout implements ILayout {
       const metrics = this.metrics(tileables);
       let anchorId = lastInserted;
       if (anchorId === null || !metrics.has(anchorId)) {
-        const anchor = this.pickAnchor(tileables, metrics);
-        anchorId = anchor !== null ? anchor.id : null;
+        anchorId =
+          this.anchorUnderPointer(ctx, area, gap, metrics) ??
+          this.pickAnchor(tileables, metrics)?.id ??
+          null;
       }
 
       if (anchorId === null) {
@@ -490,6 +493,25 @@ class BinaryTreeLayout implements ILayout {
    * already present in the tree. `metrics === null` means the tree is empty,
    * so any tiled window qualifies.
    */
+  /**
+   * With `binaryTreeSplitUnderPointer` (Hyprland's
+   * `use_active_for_splits = false`), the tiled window under the pointer.
+   */
+  private anchorUnderPointer(
+    ctx: EngineContext,
+    area: Rect,
+    gap: number,
+    metrics: DwindleMetrics,
+  ): string | null {
+    if (!CONFIG.binaryTreeSplitUnderPointer) return null;
+    const pointer = this.pointer(ctx);
+    if (pointer === null) return null;
+    for (const [id, rect] of this.tree.geometry(area, gap, metrics)) {
+      if (rect.includesPoint(pointer)) return id;
+    }
+    return null;
+  }
+
   private pickAnchor(
     tileables: WindowClass[],
     metrics: DwindleMetrics | null,

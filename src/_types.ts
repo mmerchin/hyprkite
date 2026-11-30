@@ -82,6 +82,7 @@ const ConfigVariables = {
   binaryTreeSplitWidthMultiplier: "binaryTreeSplitWidthMultiplier",
   binaryTreeForceSplit: "binaryTreeForceSplit",
   binaryTreeSmartSplit: "binaryTreeSmartSplit",
+  binaryTreeSplitUnderPointer: "binaryTreeSplitUnderPointer",
   binaryTreePreserveSplit: "binaryTreePreserveSplit",
   binaryTreeSmartResizing: "binaryTreeSmartResizing",
   binaryTreePermanentDirectionOverride: "binaryTreePermanentDirectionOverride",

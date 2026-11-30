@@ -51,6 +51,7 @@ interface IConfig {
   binaryTreeSplitWidthMultiplier: number;
   binaryTreeForceSplit: "position" | "pointer" | "first" | "second";
   binaryTreeSmartSplit: boolean;
+  binaryTreeSplitUnderPointer: boolean;
   binaryTreePreserveSplit: boolean;
   binaryTreeSmartResizing: boolean;
   binaryTreePermanentDirectionOverride: boolean;
