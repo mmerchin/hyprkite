@@ -32,6 +32,16 @@ const ACTIONS = [
   'Rotate',
   'RotatePart',
   'SetMaster',
+  'IncreaseSplitRatio',
+  'DecreaseSplitRatio',
+  'PreselectLeft',
+  'PreselectRight',
+  'PreselectUp',
+  'PreselectDown',
+  'PreselectClear',
+  'SwapSplit',
+  'MoveToRoot',
+  'TogglePseudotile',
 ];
 
 function buildScene() {
@@ -43,7 +53,16 @@ function buildScene() {
     var HyprkiteAction = {
       ${ACTIONS.map((action) => `${action}: '${action}'`).join(',\n      ')}
     };
-    var CONFIG = { newWindowPosition: 'last' };
+    var CONFIG = {
+      newWindowPosition: 'last',
+      binaryTreeDefaultSplitRatio: 0.5,
+      binaryTreeSplitWidthMultiplier: 1,
+      binaryTreeForceSplit: 'position',
+      binaryTreeSmartSplit: false,
+      binaryTreePreserveSplit: false,
+      binaryTreeSmartResizing: false,
+      binaryTreePermanentDirectionOverride: false,
+    };
     `,
     context,
   );
@@ -796,4 +815,479 @@ test('moving an outer tile back enters the adjacent group', () => {
   assert.deepEqual(geometryOf(w2), [805, 0, 795, 445]);
   assert.deepEqual(geometryOf(w4), [805, 455, 392, 445]);
   assert.deepEqual(geometryOf(w3), [1207, 455, 393, 445]);
+});
+
+/* ---------------------------------------------------------------------------
+ * Hyprland dwindle features: split ratio, preselect, swapsplit, movetoroot,
+ * pseudotile and the dwindle options.
+ * ------------------------------------------------------------------------- */
+
+test('IncreaseSplitRatio grows the first side of the parent split', () => {
+  const scene = buildScene();
+  const a = addWindow(scene, 'a');
+  const b = addWindow(scene, 'b');
+  applyLayout(scene, ['a', 'b']);
+
+  assert.equal(
+    shortcut(scene, b, scene.api.HyprkiteAction.IncreaseSplitRatio),
+    true,
+  );
+  applyLayout(scene, ['a', 'b']);
+
+  /* 0.5 + 0.05 of the 1590 px left after the gap. */
+  assert.deepEqual(geometryOf(a), [0, 0, 874, 900]);
+  assert.deepEqual(geometryOf(b), [884, 0, 716, 900]);
+});
+
+test('DecreaseSplitRatio changes the split right above the window', () => {
+  const scene = buildScene();
+  const a = addWindow(scene, 'a');
+  const b = addWindow(scene, 'b');
+  const c = addWindow(scene, 'c');
+  applyLayout(scene, ['a', 'b', 'c']);
+
+  assert.equal(
+    shortcut(scene, b, scene.api.HyprkiteAction.DecreaseSplitRatio),
+    true,
+  );
+  applyLayout(scene, ['a', 'b', 'c']);
+
+  assert.deepEqual(geometryOf(a), [0, 0, 795, 900]);
+  assert.deepEqual(geometryOf(b), [805, 0, 795, 400]);
+  assert.deepEqual(geometryOf(c), [805, 410, 795, 490]);
+});
+
+test('the split ratio is clamped to 0.05..0.95', () => {
+  const scene = buildScene();
+  const a = addWindow(scene, 'a');
+  addWindow(scene, 'b');
+  applyLayout(scene, ['a', 'b']);
+
+  for (let i = 0; i < 9; i++)
+    assert.equal(
+      shortcut(scene, a, scene.api.HyprkiteAction.IncreaseSplitRatio),
+      true,
+    );
+  /* Already at the limit: nothing changes, nothing to arrange. */
+  assert.equal(
+    shortcut(scene, a, scene.api.HyprkiteAction.IncreaseSplitRatio),
+    false,
+  );
+  applyLayout(scene, ['a', 'b']);
+
+  assert.deepEqual(geometryOf(a), [0, 0, 1510, 900]);
+});
+
+test('the split ratio shortcut skips a split collapsed around a floating window', () => {
+  const scene = buildScene();
+  const a = addWindow(scene, 'a');
+  const b = addWindow(scene, 'b');
+  addWindow(scene, 'c');
+  applyLayout(scene, ['a', 'b', 'c']);
+  /* c floats: the b/c split collapses and b fills the right half. */
+  applyLayout(scene, ['a', 'b']);
+
+  assert.equal(
+    shortcut(scene, b, scene.api.HyprkiteAction.DecreaseSplitRatio),
+    true,
+  );
+  applyLayout(scene, ['a', 'b']);
+
+  assert.deepEqual(geometryOf(a), [0, 0, 715, 900]);
+  assert.deepEqual(geometryOf(b), [725, 0, 875, 900]);
+});
+
+test('PreselectLeft opens the next window left of the focused one, once', () => {
+  const scene = buildScene();
+  const a = addWindow(scene, 'a', { focusTime: 3 });
+  const b = addWindow(scene, 'b', { focusTime: 1 });
+  const c = addWindow(scene, 'c', { focusTime: 2 });
+  applyLayout(scene, ['a']);
+
+  assert.equal(shortcut(scene, a, scene.api.HyprkiteAction.PreselectLeft), true);
+  applyLayout(scene, ['a', 'b']);
+
+  assert.deepEqual(geometryOf(b), [0, 0, 795, 900]);
+  assert.deepEqual(geometryOf(a), [805, 0, 795, 900]);
+
+  /* The preselection is used up: c splits a the usual way. */
+  applyLayout(scene, ['a', 'b', 'c']);
+  assert.deepEqual(geometryOf(a), [805, 0, 795, 445]);
+  assert.deepEqual(geometryOf(c), [805, 455, 795, 445]);
+});
+
+test('PreselectUp forces a stacked split that stays when the area changes', () => {
+  const scene = buildScene();
+  const a = addWindow(scene, 'a', { focusTime: 1 });
+  const b = addWindow(scene, 'b');
+  applyLayout(scene, ['a']);
+
+  assert.equal(shortcut(scene, a, scene.api.HyprkiteAction.PreselectUp), true);
+  applyLayout(scene, ['a', 'b']);
+
+  assert.deepEqual(geometryOf(b), [0, 0, 1600, 445]);
+  assert.deepEqual(geometryOf(a), [0, 455, 1600, 445]);
+
+  applyLayout(scene, ['a', 'b'], new scene.api.Rect(0, 0, 2400, 900));
+  assert.deepEqual(geometryOf(b), [0, 0, 2400, 445]);
+  assert.deepEqual(geometryOf(a), [0, 455, 2400, 445]);
+});
+
+test('PreselectClear drops the preselected direction', () => {
+  const scene = buildScene();
+  const a = addWindow(scene, 'a', { focusTime: 1 });
+  const b = addWindow(scene, 'b');
+  applyLayout(scene, ['a']);
+
+  shortcut(scene, a, scene.api.HyprkiteAction.PreselectLeft);
+  assert.equal(
+    shortcut(scene, a, scene.api.HyprkiteAction.PreselectClear),
+    true,
+  );
+  applyLayout(scene, ['a', 'b']);
+
+  assert.deepEqual(geometryOf(a), [0, 0, 795, 900]);
+  assert.deepEqual(geometryOf(b), [805, 0, 795, 900]);
+});
+
+test('a preselection does not need a focused tiled window', () => {
+  const scene = buildScene();
+  scene.ctx.currentWindow = null;
+  assert.equal(
+    scene.layout.handleShortcut(
+      scene.ctx,
+      scene.api.HyprkiteAction.PreselectRight,
+    ),
+    true,
+  );
+});
+
+test('a permanent direction override keeps the preselection', () => {
+  const scene = buildScene();
+  scene.api.CONFIG.binaryTreePermanentDirectionOverride = true;
+  const a = addWindow(scene, 'a', { focusTime: 1 });
+  const b = addWindow(scene, 'b', { focusTime: 2 });
+  const c = addWindow(scene, 'c');
+  applyLayout(scene, ['a']);
+
+  shortcut(scene, a, scene.api.HyprkiteAction.PreselectRight);
+  applyLayout(scene, ['a', 'b']);
+  applyLayout(scene, ['a', 'b', 'c']);
+
+  /* c split b (the focused window) to the right, not top/bottom. */
+  assert.deepEqual(geometryOf(a), [0, 0, 795, 900]);
+  assert.deepEqual(geometryOf(b), [805, 0, 392, 900]);
+  assert.deepEqual(geometryOf(c), [1207, 0, 393, 900]);
+});
+
+test('SwapSplit swaps the two sides and keeps the ratio', () => {
+  const scene = buildScene();
+  const a = addWindow(scene, 'a');
+  const b = addWindow(scene, 'b');
+  applyLayout(scene, ['a', 'b']);
+  shortcut(scene, a, scene.api.HyprkiteAction.IncreaseSplitRatio);
+
+  assert.equal(shortcut(scene, a, scene.api.HyprkiteAction.SwapSplit), true);
+  applyLayout(scene, ['a', 'b']);
+
+  assert.deepEqual(geometryOf(b), [0, 0, 874, 900]);
+  assert.deepEqual(geometryOf(a), [884, 0, 716, 900]);
+});
+
+test('SwapSplit swaps whole subtrees', () => {
+  const scene = buildScene();
+  const a = addWindow(scene, 'a');
+  const b = addWindow(scene, 'b');
+  const c = addWindow(scene, 'c');
+  applyLayout(scene, ['a', 'b', 'c']);
+
+  /* a's parent is the root: the b/c column moves to the left. */
+  assert.equal(shortcut(scene, a, scene.api.HyprkiteAction.SwapSplit), true);
+  applyLayout(scene, ['a', 'b', 'c']);
+
+  assert.deepEqual(geometryOf(b), [0, 0, 795, 445]);
+  assert.deepEqual(geometryOf(c), [0, 455, 795, 445]);
+  assert.deepEqual(geometryOf(a), [805, 0, 795, 900]);
+});
+
+test('MoveToRoot makes the window a root child on the same side', () => {
+  const scene = buildScene();
+  const a = addWindow(scene, 'a');
+  const b = addWindow(scene, 'b');
+  const c = addWindow(scene, 'c');
+  applyLayout(scene, ['a', 'b', 'c']);
+
+  assert.equal(shortcut(scene, c, scene.api.HyprkiteAction.MoveToRoot), true);
+  applyLayout(scene, ['a', 'b', 'c']);
+
+  /* c owns the right half; a took c's old slot next to b. */
+  assert.deepEqual(geometryOf(c), [805, 0, 795, 900]);
+  assert.deepEqual(geometryOf(b), [0, 0, 795, 445]);
+  assert.deepEqual(geometryOf(a), [0, 455, 795, 445]);
+});
+
+test('MoveToRoot does nothing for a child of the root', () => {
+  const scene = buildScene();
+  const a = addWindow(scene, 'a');
+  addWindow(scene, 'b');
+  addWindow(scene, 'c');
+  applyLayout(scene, ['a', 'b', 'c']);
+
+  assert.equal(shortcut(scene, a, scene.api.HyprkiteAction.MoveToRoot), false);
+});
+
+test('a pseudotiled window keeps its size centred in its tile', () => {
+  const scene = buildScene();
+  const a = addWindow(scene, 'a');
+  const b = addWindow(scene, 'b');
+  applyLayout(scene, ['a', 'b']);
+  /* The size the window has when pseudotiling is turned on. */
+  a.geometry = new scene.api.Rect(0, 0, 600, 400);
+
+  assert.equal(
+    shortcut(scene, a, scene.api.HyprkiteAction.TogglePseudotile),
+    true,
+  );
+  applyLayout(scene, ['a', 'b']);
+
+  assert.deepEqual(geometryOf(a), [97, 250, 600, 400]);
+  assert.deepEqual(geometryOf(b), [805, 0, 795, 900]);
+});
+
+test('a pseudotiled window is scaled down keeping its aspect ratio', () => {
+  const scene = buildScene();
+  const a = addWindow(scene, 'a');
+  addWindow(scene, 'b');
+  applyLayout(scene, ['a', 'b']);
+  a.geometry = new scene.api.Rect(0, 0, 600, 400);
+  shortcut(scene, a, scene.api.HyprkiteAction.TogglePseudotile);
+
+  /* The tile is 495 px wide now: 600x400 scales to 495x330. */
+  applyLayout(scene, ['a', 'b'], new scene.api.Rect(0, 0, 1000, 900));
+  assert.deepEqual(geometryOf(a), [0, 285, 495, 330]);
+
+  /* Turning it off fills the tile again. */
+  shortcut(scene, a, scene.api.HyprkiteAction.TogglePseudotile);
+  applyLayout(scene, ['a', 'b'], new scene.api.Rect(0, 0, 1000, 900));
+  assert.deepEqual(geometryOf(a), [0, 0, 495, 900]);
+});
+
+test('resizing a pseudotiled window changes its own size, not the tiles', () => {
+  const scene = buildScene();
+  const a = addWindow(scene, 'a');
+  const b = addWindow(scene, 'b');
+  applyLayout(scene, ['a', 'b']);
+  a.geometry = new scene.api.Rect(0, 0, 600, 400);
+  shortcut(scene, a, scene.api.HyprkiteAction.TogglePseudotile);
+  applyLayout(scene, ['a', 'b']);
+
+  scene.layout.adjust(
+    scene.area,
+    [a, b],
+    a,
+    new scene.api.RectDelta(100, 0, 0, 0),
+    scene.gap,
+  );
+  applyLayout(scene, ['a', 'b']);
+  assert.deepEqual(geometryOf(a), [47, 250, 700, 400]);
+  assert.deepEqual(geometryOf(b), [805, 0, 795, 900]);
+
+  /* Never larger than the tile. */
+  scene.layout.adjust(
+    scene.area,
+    [a, b],
+    a,
+    new scene.api.RectDelta(500, 0, 0, 0),
+    scene.gap,
+  );
+  applyLayout(scene, ['a', 'b']);
+  assert.deepEqual(geometryOf(a), [0, 250, 795, 400]);
+});
+
+test('a closed pseudotiled window does not come back pseudotiled', () => {
+  const scene = buildScene();
+  const a = addWindow(scene, 'a');
+  addWindow(scene, 'b');
+  applyLayout(scene, ['a', 'b']);
+  a.geometry = new scene.api.Rect(0, 0, 600, 400);
+  shortcut(scene, a, scene.api.HyprkiteAction.TogglePseudotile);
+
+  scene.windows.delete('a');
+  applyLayout(scene, ['b']);
+  const reopened = addWindow(scene, 'a');
+  applyLayout(scene, ['b', 'a']);
+
+  assert.deepEqual(geometryOf(reopened), [805, 0, 795, 900]);
+});
+
+test('binaryTreeDefaultSplitRatio sets the ratio of new splits', () => {
+  const scene = buildScene();
+  scene.api.CONFIG.binaryTreeDefaultSplitRatio = 0.6;
+  const a = addWindow(scene, 'a');
+  const b = addWindow(scene, 'b');
+  applyLayout(scene, ['a', 'b']);
+
+  const first = Math.floor(1590 * 0.6);
+  assert.deepEqual(geometryOf(a), [0, 0, first, 900]);
+  assert.deepEqual(geometryOf(b), [first + 10, 0, 1590 - first, 900]);
+});
+
+test('binaryTreeSplitWidthMultiplier biases the split direction', () => {
+  const scene = buildScene();
+  scene.api.CONFIG.binaryTreeSplitWidthMultiplier = 2;
+  const a = addWindow(scene, 'a');
+  const b = addWindow(scene, 'b');
+  applyLayout(scene, ['a', 'b']);
+
+  /* 1600 < 900 * 2: the landscape area is stacked. */
+  assert.deepEqual(geometryOf(a), [0, 0, 1600, 445]);
+  assert.deepEqual(geometryOf(b), [0, 455, 1600, 445]);
+
+  /* The automatic re-orientation uses the same rule. */
+  applyLayout(scene, ['a', 'b'], new scene.api.Rect(0, 0, 2000, 900));
+  assert.deepEqual(geometryOf(a), [0, 0, 995, 900]);
+});
+
+test('binaryTreeForceSplit "first" and "second" override newWindowPosition', () => {
+  const first = buildScene();
+  first.api.CONFIG.binaryTreeForceSplit = 'first';
+  const a1 = addWindow(first, 'a');
+  const b1 = addWindow(first, 'b');
+  applyLayout(first, ['a', 'b']);
+  assert.deepEqual(geometryOf(b1), [0, 0, 795, 900]);
+  assert.deepEqual(geometryOf(a1), [805, 0, 795, 900]);
+
+  const second = buildScene();
+  second.api.CONFIG.newWindowPosition = 'first';
+  second.api.CONFIG.binaryTreeForceSplit = 'second';
+  const a2 = addWindow(second, 'a');
+  const b2 = addWindow(second, 'b');
+  applyLayout(second, ['a', 'b']);
+  assert.deepEqual(geometryOf(a2), [0, 0, 795, 900]);
+  assert.deepEqual(geometryOf(b2), [805, 0, 795, 900]);
+});
+
+test('binaryTreeForceSplit "pointer" puts the new window on the pointer side', () => {
+  const scene = buildScene();
+  scene.api.CONFIG.binaryTreeForceSplit = 'pointer';
+  const a = addWindow(scene, 'a', { focusTime: 2 });
+  const b = addWindow(scene, 'b', { focusTime: 1 });
+  const c = addWindow(scene, 'c');
+  applyLayout(scene, ['a']);
+
+  scene.ctx.cursorPos = { x: 100, y: 450 };
+  applyLayout(scene, ['a', 'b']);
+  assert.deepEqual(geometryOf(b), [0, 0, 795, 900]);
+  assert.deepEqual(geometryOf(a), [805, 0, 795, 900]);
+
+  /* a's tile is portrait: the pointer in its lower half puts c below. */
+  scene.ctx.cursorPos = { x: 1000, y: 800 };
+  applyLayout(scene, ['a', 'b', 'c']);
+  assert.deepEqual(geometryOf(a), [805, 0, 795, 445]);
+  assert.deepEqual(geometryOf(c), [805, 455, 795, 445]);
+});
+
+test('binaryTreeForceSplit "pointer" falls back without a pointer position', () => {
+  const scene = buildScene();
+  scene.api.CONFIG.binaryTreeForceSplit = 'pointer';
+  scene.ctx.cursorPos = null;
+  const a = addWindow(scene, 'a');
+  const b = addWindow(scene, 'b');
+  applyLayout(scene, ['a', 'b']);
+
+  assert.deepEqual(geometryOf(a), [0, 0, 795, 900]);
+  assert.deepEqual(geometryOf(b), [805, 0, 795, 900]);
+});
+
+test('binaryTreeSmartSplit picks the direction and side from the pointer', () => {
+  const scene = buildScene();
+  scene.api.CONFIG.binaryTreeSmartSplit = true;
+  const a = addWindow(scene, 'a');
+  const b = addWindow(scene, 'b');
+  applyLayout(scene, ['a']);
+
+  /* Near the bottom edge of the landscape tile: stack, new window below. */
+  scene.ctx.cursorPos = { x: 800, y: 850 };
+  applyLayout(scene, ['a', 'b']);
+
+  assert.deepEqual(geometryOf(a), [0, 0, 1600, 445]);
+  assert.deepEqual(geometryOf(b), [0, 455, 1600, 445]);
+});
+
+test('binaryTreePreserveSplit keeps split directions when the area changes', () => {
+  const scene = buildScene();
+  scene.api.CONFIG.binaryTreePreserveSplit = true;
+  const a = addWindow(scene, 'a');
+  const b = addWindow(scene, 'b');
+  applyLayout(scene, ['a', 'b']);
+
+  applyLayout(scene, ['a', 'b'], new scene.api.Rect(0, 0, 800, 1200));
+
+  assert.deepEqual(geometryOf(a), [0, 0, 395, 1200]);
+  assert.deepEqual(geometryOf(b), [405, 0, 395, 1200]);
+});
+
+test('smart resizing moves the outer divider when its edge is grabbed', () => {
+  const scene = buildScene();
+  scene.api.CONFIG.binaryTreeSmartResizing = true;
+  const area = new scene.api.Rect(0, 0, 3000, 900);
+  const a = addWindow(scene, 'a');
+  const b = addWindow(scene, 'b');
+  const c = addWindow(scene, 'c');
+  applyLayout(scene, ['a', 'b', 'c'], area);
+  assert.deepEqual(geometryOf(b), [1505, 0, 742, 900]);
+
+  /* Drag b's west edge (the root divider) 100 px to the left. */
+  scene.layout.adjust(
+    area,
+    [a, b, c],
+    b,
+    new scene.api.RectDelta(0, 100, 0, 0),
+    scene.gap,
+  );
+  applyLayout(scene, ['a', 'b', 'c'], area);
+
+  /* Only the grabbed edge moved: b's east edge and c stay put. */
+  assert.deepEqual(geometryOf(a), [0, 0, 1395, 900]);
+  assert.deepEqual(geometryOf(b), [1405, 0, 842, 900]);
+  assert.deepEqual(geometryOf(c), [2257, 0, 743, 900]);
+});
+
+test('smart resizing moves the parent divider for an inner edge', () => {
+  const scene = buildScene();
+  scene.api.CONFIG.binaryTreeSmartResizing = true;
+  const a = addWindow(scene, 'a');
+  const b = addWindow(scene, 'b');
+  applyLayout(scene, ['a', 'b']);
+
+  scene.layout.adjust(
+    scene.area,
+    [a, b],
+    a,
+    new scene.api.RectDelta(100, 0, 0, 0),
+    scene.gap,
+  );
+  applyLayout(scene, ['a', 'b']);
+
+  assert.deepEqual(geometryOf(a), [0, 0, 895, 900]);
+  assert.deepEqual(geometryOf(b), [905, 0, 695, 900]);
+});
+
+test('smart resizing cannot squeeze a neighbor below its minimum', () => {
+  const scene = buildScene();
+  scene.api.CONFIG.binaryTreeSmartResizing = true;
+  const a = addWindow(scene, 'a');
+  const b = addWindow(scene, 'b', { minWidth: 700 });
+  applyLayout(scene, ['a', 'b']);
+
+  scene.layout.adjust(
+    scene.area,
+    [a, b],
+    a,
+    new scene.api.RectDelta(1000, 0, 0, 0),
+    scene.gap,
+  );
+  applyLayout(scene, ['a', 'b']);
+
+  assert.deepEqual(geometryOf(b), [900, 0, 700, 900]);
 });
