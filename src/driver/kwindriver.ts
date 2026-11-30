@@ -185,6 +185,8 @@ class KWinDriver implements IDriverContext {
    * onWindowSizeCommitted). The timestamp bounds how long a window stays
    * fresh even when no further layout pass settles. */
   private _freshWindows: Map<string, number>;
+  /* New windows still waiting for their tiled geometry, by add time. */
+  private _landingWindows: Map<string, number>;
   /* Set while a window list change (a window was added or removed) retiles the
    * surface. Those size changes are the new or closed window's doing, so none
    * of them is a resize; the dedicated option decides whether to move. */
@@ -224,6 +226,7 @@ class KWinDriver implements IDriverContext {
     this._lastInteractiveMoveResize = 0;
     this._pointerRequest = null;
     this._freshWindows = new Map();
+    this._landingWindows = new Map();
     this._arrangingWindowListChange = false;
     this._pointerCenterPending = false;
     this._layoutPassActive = false;
@@ -286,6 +289,7 @@ class KWinDriver implements IDriverContext {
     this.engine.windows.list = [];
     this.windowMap.clear();
     this._freshWindows.clear();
+    this._landingWindows.clear();
     this._arrangingWindowListChange = false;
     this.hideDragPreview();
     this._shortcutSequences.clear();
@@ -315,8 +319,10 @@ class KWinDriver implements IDriverContext {
       const window = this.windowMap.add(client);
       /* The first arrange of this window is its initial tiling, not a resize;
        * see onWindowSizeCommitted. */
-      if (arrange)
+      if (arrange) {
         this._freshWindows.set(DriverWindow.generateID(client), getTime());
+        this._landingWindows.set(DriverWindow.generateID(client), getTime());
+      }
       /* Hide before the first arrange: KWin has already mapped the window at
        * its placement position, and the tiled position is applied only after
        * the client acknowledges the configure. */
@@ -1807,6 +1813,7 @@ class KWinDriver implements IDriverContext {
         return;
       }
       this._freshWindows.delete(DriverWindow.generateID(client));
+      this._landingWindows.delete(DriverWindow.generateID(client));
       /* A destroyed wrapper reads its properties as undefined or throws, so
        * mapping it back to its window can fail. The next arrange drops such a
        * window instead (TilingEngine#pruneDeadWindows). */
@@ -1864,6 +1871,7 @@ class KWinDriver implements IDriverContext {
   /* Upper bound for a new window to become visible when its show depends on
    * the client acknowledging the configure; see _revealIfGeometryApplied(). */
   private static readonly NEW_WINDOW_REVEAL_TIMEOUT_MS = 500;
+  private static readonly NEW_WINDOW_LANDING_TIMEOUT_MS = 3000;
   /* Delay between the settled layout and the move. The move goes through DBus
    * and runs after the layout pass has returned either way; the delay only
    * covers the window server applying the new geometry. */
@@ -2019,6 +2027,9 @@ class KWinDriver implements IDriverContext {
       if (pos === null) return;
       const active = this.workspace.activeWindow;
       if (active && toRect(active.frameGeometry).includesPoint(pos)) return;
+      /* A window that has just opened keeps the focus KWin gave it. */
+      if (active && this._landingWindows.has(DriverWindow.generateID(active)))
+        return;
       for (const srf of this.currentSurfaces) {
         const target = this.engine.windows
           .getVisibleTiles(srf)
@@ -2028,6 +2039,34 @@ class KWinDriver implements IDriverContext {
         return;
       }
     }, 0);
+  }
+  /* With focus following the mouse, a pointer motion while a new window still
+   * sits at its placement position focuses the tile under the pointer then.
+   * The pointer does not move when the new window lands beneath it, so KWin
+   * keeps that focus; give it to the new window instead. */
+  private _focusLandedWindowUnderPointer(
+    window: WindowClass,
+    client: KwinWindow,
+  ): void {
+    const id = DriverWindow.generateID(client);
+    const addedAt = this._landingWindows.get(id);
+    if (addedAt === undefined || !window.window.isGeometryApplied()) return;
+    this._landingWindows.delete(id);
+    if (getTime() - addedAt > KWinDriver.NEW_WINDOW_LANDING_TIMEOUT_MS) return;
+    if (this._kwinOptions === null || this._kwinOptions.focusPolicy === 0)
+      return;
+    if (client.active) return;
+    const pos = this.cursorPosition;
+    if (pos === null || !toRect(client.frameGeometry).includesPoint(pos))
+      return;
+    /* Only take the focus back from another tile; a dialog, popup or floating
+     * window that has it keeps it. */
+    const active = this.workspace.activeWindow;
+    if (active) {
+      const other = this.windowMap.get(active);
+      if (other === null || !other.isTiled) return;
+    }
+    this.currentWindow = window;
   }
   public requestPointerOnWindowClosed(): void {
     if (!this._windowListPointerAllowed()) return;
@@ -2106,6 +2145,10 @@ class KWinDriver implements IDriverContext {
         `window: caption:${client.caption} internalID:${client.internalId}`,
       );
       window.window.reveal();
+    });
+    this._connect(client.frameGeometryChanged, () => {
+      if (!client || client.deleted) return;
+      this._focusLandedWindowUnderPointer(window, client);
     });
     this._connect(client.bufferGeometryChanged, () => {
       if (!client || client.deleted) return;
