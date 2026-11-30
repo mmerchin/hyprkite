@@ -21,6 +21,8 @@ interface Api {
 }
 /* The subset of KWin's Options object the script reads. */
 interface KWinOptions {
+  /* 0 is click to focus; the others follow the mouse in some way. */
+  focusPolicy: number;
   nextFocusPrefersMouse: boolean;
 }
 declare var KWINCONFIG: KWinConfig;
