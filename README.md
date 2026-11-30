@@ -4,10 +4,11 @@ Hyprkite is a fork of [Krohnkite](https://codeberg.org/anametologin/Krohnkite), 
 
 ## Installing Hyprkite
 
-Hyprkite ships as one package with two parts:
+Hyprkite ships as one package with three parts:
 
 - **The KWin script** (`/usr/share/kwin/scripts/hyprkite`): all layouts, shortcuts and settings. Written in TypeScript and compiled to JavaScript, so it works on any KWin 6.
 - **The Hyprkite Clip effect** (`/usr/lib/qt6/plugins/kwin/effects/plugins/hyprkiteclip.so`): a small native KWin effect that crops tiled windows larger than their tile, the way Hyprland does. It is optional. Without it, or when it was built for a different KWin version, the script falls back to Krohnkite's behaviour and leaves such windows at their minimum size.
+- **The Klassy window decoration** ([paulmcauley/klassy](https://github.com/paulmcauley/klassy), GPL): built unchanged from the release pinned by the `third_party/klassy` submodule. The package replaces a separately installed `klassy` package; your Klassy settings are kept. The clip effect works with any decoration, Klassy is just the one we ship.
 
 ### Arch Linux (AUR)
 
@@ -15,7 +16,7 @@ Hyprkite ships as one package with two parts:
 yay -S hyprkite-git
 ```
 
-Then enable **Hyprkite** in _System Settings_ > _Window Management_ > _KWin Scripts_ and log out and back in once so KWin loads the effect.
+Then enable **Hyprkite** in _System Settings_ > _Window Management_ > _KWin Scripts_, pick **Klassy** under _Window Decorations_ if you want it, and log out and back in once so KWin loads the effect.
 
 The effect links against KWin's internal API, so it has to match the installed KWin exactly. After a KWin upgrade, rebuild the package (`yay -S hyprkite-git` again). Until then the effect stays disabled and the script keeps working.
 
@@ -26,6 +27,7 @@ The AUR recipe is [packaging/aur/PKGBUILD](packaging/aur/PKGBUILD). It shows eve
 1. `npm ci && npm run tsc` compiles the script.
 2. [tools/build-kwinscript.sh](tools/build-kwinscript.sh) assembles the KWin script directory.
 3. CMake builds the effect in [effect/](effect/) against the installed KWin headers.
+4. CMake builds Klassy from its release archive, the same tag as the `third_party/klassy` submodule.
 
 To build and install it from a checkout on Arch:
 
@@ -34,7 +36,7 @@ cd packaging/aur
 makepkg -si
 ```
 
-Build dependencies: `git npm cmake extra-cmake-modules` plus `kwin` and its development headers (part of the `kwin` package on Arch). On other distributions follow the same three steps; the effect also needs your distribution's KWin development package.
+Build dependencies: `git npm cmake extra-cmake-modules` plus `kwin` and its development headers (part of the `kwin` package on Arch). On other distributions follow the same steps; the effect also needs your distribution's KWin development package.
 
 ### Script only
 
