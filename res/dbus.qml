@@ -72,11 +72,13 @@ Item {
     DBusCall {
         id: clipEffectLoadedCall;
 
+        /* A harmless call to the effect's own object: it fails when the
+         * effect is not loaded, under whatever plugin id it was loaded. */
         service: "org.kde.KWin";
-        path: "/Effects";
-        dbusInterface: "org.kde.kwin.Effects";
-        method: "isEffectLoaded";
-        arguments: ["hyprkiteclip",];
+        path: "/HyprkiteClip";
+        dbusInterface: "org.hyprkite.Clip";
+        method: "clearClip";
+        arguments: ["",];
     }
 
     /* The method and arguments are set for each call. */

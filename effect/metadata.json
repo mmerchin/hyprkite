@@ -10,7 +10,6 @@
         "Description": "Clips tiled windows that refuse to shrink to the tile Hyprkite gave them",
         "Description[tr]": "Küçülmeyi reddeden döşeli pencereleri Hyprkite'ın verdiği alana göre keser",
         "EnabledByDefault": true,
-        "Id": "hyprkiteclip",
         "License": "MIT",
         "Name": "Hyprkite Clip",
         "Name[tr]": "Hyprkite Kesme",

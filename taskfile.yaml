@@ -190,6 +190,9 @@ tasks:
       - sed "s|@SOURCE_DIR@|$PWD/effect|g; s|@USER@|$USER|g" effect/hyprkiteclip.hook | sudo install -Dm644 /dev/stdin /etc/pacman.d/hooks/hyprkiteclip.hook
       - qdbus6 org.kde.KWin /Effects unloadEffect hyprkiteclip || true
       - qdbus6 org.kde.KWin /Effects loadEffect hyprkiteclip
+      # KWin never unloads a plugin library, so a rebuilt effect only takes
+      # over at the next login.
+      - echo "If KWin had loaded Hyprkite Clip before, log out and in to use the new build."
 
   effect-uninstall:
     desc: Unload and remove the Hyprkite Clip effect
