@@ -17,3 +17,5 @@ hyprkite-diagnostics-*.txt
 config.py*
 pnpm-lock.yaml
 /effect/build/
+packaging/aur/*
+!packaging/aur/PKGBUILD
