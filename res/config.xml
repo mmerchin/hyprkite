@@ -695,6 +695,10 @@
     </entry>
 
 
+    <entry name="learnRefusedMinSize" type="Bool">
+      <label>Treat the size a tiled window keeps when it refuses a smaller tile as its minimum size</label>
+        <default>true</default>
+    </entry>
     <entry name="unfitGreater" type="Bool">
       <label>(Experimental)If enable make all windows floating if they minimum size to large for tile</label>
         <default>false</default>

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Hyprkite\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 23:49+0300\n"
+"POT-Creation-Date: 2026-12-01 00:48+0300\n"
 "PO-Revision-Date: 2026-11-03 14:10+0300\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -1597,157 +1597,165 @@ msgid "make floating if  max. size of window less than Tile size "
 msgstr "делать плавающими, если макс. размер окна меньше размера плитки "
 
 #: HyprkiteConfigForm%23397
+msgid "Some applications stay larger than the size they report as their minimum. Hyprkite then uses the size the window keeps as its minimum, so it no longer overlaps its neighbours."
+msgstr ""
+
+#: HyprkiteConfigForm%23398
+msgid "Learn the real minimum size of windows that refuse to shrink"
+msgstr ""
+
+#: HyprkiteConfigForm%23399
 msgid "If enable make all windows floating if they minimum size to large for tile"
 msgstr "Если включено, делать все окна плавающими, если их минимальный размер больше размера плитки."
 
-#: HyprkiteConfigForm%23398
+#: HyprkiteConfigForm%23400
 msgid "(Experimental)make floating if  min. size of window greater than Tile size "
 msgstr "(Экспериментально) делать плавающими, если мин. размер окна больше размера плитки "
 
-#: HyprkiteConfigForm%23399
+#: HyprkiteConfigForm%23401
 msgid "Notifications"
 msgstr "Оповещения"
 
-#: HyprkiteConfigForm%23400
+#: HyprkiteConfigForm%23402
 msgid "<html><head/><body><p>Set the time (in milliseconds) for how long a pop-up notification will remain visible before it automatically disappears. A value of 0 will disable notifications.</p></body></html>"
 msgstr "<html><head/><body><p>Время (в миллисекундах), в течение которого всплывающее уведомление остаётся видимым до автоматического исчезновения. Значение 0 отключает уведомления.</p></body></html>"
 
-#: HyprkiteConfigForm%23401
+#: HyprkiteConfigForm%23403
 msgid " ms"
 msgstr " мс"
 
-#: HyprkiteConfigForm%23402
+#: HyprkiteConfigForm%23404
 msgid "Duration  "
 msgstr "Длительность "
 
-#: HyprkiteConfigForm%23403
+#: HyprkiteConfigForm%23405
 msgid "All tiled windows will have no borders. Borders will be added back if window become float."
 msgstr "Все тайлинговые окна будут без рамок. Рамки вернутся, если окно станет плавающим."
 
-#: HyprkiteConfigForm%23404
+#: HyprkiteConfigForm%23406
 msgid "Use separate layouts and window split ratios for each Activity"
 msgstr "Использовать отдельные схемы и пропорции разделения окон для каждой активности"
 
-#: HyprkiteConfigForm%23405
+#: HyprkiteConfigForm%23407
 msgid "Use separate layouts and window split ratios for each Desktop"
 msgstr "Использовать отдельные схемы и пропорции разделения окон для каждого виртуального рабочего стола"
 
-#: HyprkiteConfigForm%23406
+#: HyprkiteConfigForm%23408
 msgid "Remove borders of tiled windows"
 msgstr "Удалять рамки у тайлинговых окон"
 
-#: HyprkiteConfigForm%23407
+#: HyprkiteConfigForm%23409
 msgid "Virtual Keyboard support"
 msgstr "Поддержка виртуальной клавиатуры"
 
-#: HyprkiteConfigForm%23408
+#: HyprkiteConfigForm%23410
 msgid "Always preserve the tiling status of a window upon dragging"
 msgstr "Сохранять окно тайлинговым во время перетаскивания"
 
-#: HyprkiteConfigForm%23409
+#: HyprkiteConfigForm%23411
 msgid "Keep a newly opened window invisible until the compositor has applied its tiled position. Prevents a window from being shown at the default position first, which is noticeable on slower systems."
 msgstr ""
 
-#: HyprkiteConfigForm%23410
+#: HyprkiteConfigForm%23412
 msgid "Hide new windows until Hyprkite has placed them"
 msgstr ""
 
-#: HyprkiteConfigForm%23411
+#: HyprkiteConfigForm%23413
 msgid "Draw a translucent rectangle at the dock slot a dragged window will occupy when the drag is over."
 msgstr "Рисовать полупрозрачный прямоугольник в слоте дока, который займёт перетаскиваемое окно после отпускания."
 
-#: HyprkiteConfigForm%23412
+#: HyprkiteConfigForm%23414
 msgid "Show a preview rectangle when dragging a window over a dock slot"
 msgstr "Показывать прямоугольник-предпросмотр при перетаскивании окна над слотом дока"
 
-#: HyprkiteConfigForm%23413
+#: HyprkiteConfigForm%23415
 msgid "Prevent windows from minimizing (experimental)"
 msgstr "Предотвращать сворачивание окон (экспериментально)"
 
-#: HyprkiteConfigForm%23414
+#: HyprkiteConfigForm%23416
 msgid "Prevent window from protruding from its screen"
 msgstr "Предотвращать выход окна за границы экрана"
 
-#: HyprkiteConfigForm%23415
+#: HyprkiteConfigForm%23417
 msgid "<html><head/><body><p>If enabled, all windows with property skipPager=true become floating. You can create KDE Window Rule and force  skipPager=true.</p></body></html>"
 msgstr "<html><head/><body><p>Если включено, все окна со свойством skipPager=true становятся плавающими. Можно создать правило окна KDE и принудительно задать skipPager=true.</p></body></html>"
 
-#: HyprkiteConfigForm%23416
+#: HyprkiteConfigForm%23418
 msgid "Make the window float if its property: skipPager=true (HACK)"
 msgstr "Делать окно плавающим, если его свойство: skipPager=true (HACK)"
 
-#: HyprkiteConfigForm%23417
+#: HyprkiteConfigForm%23419
 msgid "Log"
 msgstr "Лог"
 
-#: HyprkiteConfigForm%23418
+#: HyprkiteConfigForm%23420
 msgid "Use this option to debug the script or submit detailed bug report."
 msgstr "Используйте эту опцию для отладки скрипта или отправки подробного отчёта об ошибке."
 
-#: HyprkiteConfigForm%23419
+#: HyprkiteConfigForm%23421
 msgid "Logging"
 msgstr "Логирование"
 
-#: HyprkiteConfigForm%23420
+#: HyprkiteConfigForm%23422
 msgid "<html><head/><body><p><span style=\" font-size:12pt;\">logs all windows that Hyprkite indexes and manages</span></p></body></html>"
 msgstr "<html><head/><body><p><span style=\" font-size:12pt;\">Логировать все окна, которые Hyprkite индексирует и которыми управляет</span></p></body></html>"
 
-#: HyprkiteConfigForm%23421
+#: HyprkiteConfigForm%23423
 msgid "Added new windows"
 msgstr "Добавленные новые окна"
 
-#: HyprkiteConfigForm%23422
+#: HyprkiteConfigForm%23424
 msgid "<html><head/><body><p><span style=\" font-size:12pt;\">logs all windows that Hyprkite does not manage for many reasons: service, dialog, etc.</span></p></body></html>"
 msgstr "<html><head/><body><p><span style=\" font-size:12pt;\">Логировать все окна, которыми Hyprkite не управляет по разным причинам: service, dialog и т.д.</span></p></body></html>"
 
-#: HyprkiteConfigForm%23423
+#: HyprkiteConfigForm%23425
 msgid "Filtered new windows"
 msgstr "Отфильтрованные новые окна"
 
-#: HyprkiteConfigForm%23424
+#: HyprkiteConfigForm%23426
 msgid "<html><head/><body><p><span style=\" font-size:12pt;\">logs all windows that Krohkite could manage if not for the filters in the configuration</span></p></body></html>"
 msgstr "<html><head/><body><p><span style=\" font-size:12pt;\">Логировать все окна, которыми Hyprkite мог бы управлять, если бы они не были отфильтрованы конфигурацией.</span></p></body></html>"
 
-#: HyprkiteConfigForm%23425
+#: HyprkiteConfigForm%23427
 msgid "Unmanaged new windows"
 msgstr "Неуправляемые новые окна"
 
-#: HyprkiteConfigForm%23426
+#: HyprkiteConfigForm%23428
 msgid "<html><head/><body><h4 style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:medium; font-weight:700;\">Filtering log modules</span></h4><p>the group of the log modules checkbox enables the entire group of log modules at once and in order to include only certain modules there is a line-edit nearby. Examples:</p><ul style=\"margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;\"><li style=\" margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-family:'Hack';\">1,4-</span> - enable only the first and from the fourth to the last module</li><li style=\" margin-top:0px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-family:'Hack';\">!1,4-6</span> - the exclamation mark at the beginning turns on the exclude mode, so this line will enable all modules except 1 and from 4 to 6. <span style=\" font-family:'Hack';\">!</span> - the exclamation mark you can use only once in the beginning, to enable the exclude mode.</li></ul></body></html>"
 msgstr "<html><head/><body><h4 style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:medium; font-weight:700;\">Фильтрация лог-модулей</span></h4><p>Флажок группы лог-модулей включает всю группу сразу; чтобы включить только определённые модули, используйте поле ввода рядом. Примеры:</p><ul style=\"margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;\"><li style=\" margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-family:'Hack';\">1,4-</span> — включить только первый модуль и все модули с четвёртого до последнего</li><li style=\" margin-top:0px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-family:'Hack';\">!1,4-6</span> — восклицательный знак в начале включает режим исключения: эта строка включит все модули, кроме 1 и с 4 по 6. <span style=\" font-family:'Hack';\">!</span> — восклицательный знак можно использовать только один раз, в начале, чтобы включить режим исключения.</li></ul></body></html>"
 
-#: HyprkiteConfigForm%23427
+#: HyprkiteConfigForm%23429
 msgid "filter log modules popup tooltip <<<hover me>>>"
 msgstr "Подсказка фильтра лог-модулей <<<наведи на меня>>>"
 
-#: HyprkiteConfigForm%23428
+#: HyprkiteConfigForm%23430
 msgid "<html><head/><body><h5 style=\" margin-top:12px; margin-bottom:4px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:11pt; font-weight:700;\">Workspace signals log modules</span></h5><p><span style=\" font-size:11pt;\">1. screensChanged</span></p><p><span style=\" font-size:11pt;\">2. virtualScreenGeometryChanged</span></p><p><span style=\" font-size:11pt;\">3. currentActivityChanged</span></p><p><span style=\" font-size:11pt;\">4. currentDesktopChanged</span></p><p><span style=\" font-size:11pt;\">5. windowAdded</span></p><p><span style=\" font-size:11pt;\">6. windowActivated</span></p><p><span style=\" font-size:11pt;\">7. windowRemoved</span></p><p><span style=\" font-size:11pt;\">8. surfaceChanged</span></p><p><br/></p></body></html>"
 msgstr "<html><head/><body><h5 style=\" margin-top:12px; margin-bottom:4px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:11pt; font-weight:700;\">Лог-модули сигналов рабочего пространства</span></h5><p><span style=\" font-size:11pt;\">1. screensChanged</span></p><p><span style=\" font-size:11pt;\">2. virtualScreenGeometryChanged</span></p><p><span style=\" font-size:11pt;\">3. currentActivityChanged</span></p><p><span style=\" font-size:11pt;\">4. currentDesktopChanged</span></p><p><span style=\" font-size:11pt;\">5. windowAdded</span></p><p><span style=\" font-size:11pt;\">6. windowActivated</span></p><p><span style=\" font-size:11pt;\">7. windowRemoved</span></p><p><span style=\" font-size:11pt;\">8. surfaceChanged</span></p><p><br/></p></body></html>"
 
-#: HyprkiteConfigForm%23429
+#: HyprkiteConfigForm%23431
 msgid "<html><head/><body><p><span style=\" font-size:11pt; font-weight:700;\">All other log modules</span></p><p><span style=\" font-size:11pt;\">1. shortcut</span></p><p><span style=\" font-size:11pt;\">2. arrangeScreen</span></p><p><span style=\" font-size:11pt;\">3. printConfig</span></p><p><span style=\" font-size:11pt;\">4. setTimeout</span></p><p><span style=\" font-size:11pt;\">5. window</span></p><p><span style=\" font-size:11pt;\">6. dbus</span></p></body></html>"
 msgstr "<html><head/><body><p><span style=\" font-size:11pt; font-weight:700;\">Все прочие лог-модули</span></p><p><span style=\" font-size:11pt;\">1. shortcut</span></p><p><span style=\" font-size:11pt;\">2. arrangeScreen</span></p><p><span style=\" font-size:11pt;\">3. printConfig</span></p><p><span style=\" font-size:11pt;\">4. setTimeout</span></p><p><span style=\" font-size:11pt;\">5. window</span></p><p><span style=\" font-size:11pt;\">6. dbus</span></p></body></html>"
 
-#: HyprkiteConfigForm%23430
+#: HyprkiteConfigForm%23432
 msgid "Workspace signals"
 msgstr "Сигналы рабочего пространства"
 
-#: HyprkiteConfigForm%23431
+#: HyprkiteConfigForm%23433
 msgid "Window signals     "
 msgstr "Сигналы окна"
 
-#: HyprkiteConfigForm%23432
+#: HyprkiteConfigForm%23434
 msgid "<html><head/><body><h5 style=\" margin-top:12px; margin-bottom:4px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:11pt; font-weight:700;\">Window signals log modules</span></h5><p><span style=\" font-size:11pt;\">1. activitiesChanged</span></p><p><span style=\" font-size:11pt;\">2. bufferGeometryChanged</span></p><p><span style=\" font-size:11pt;\">3. desktopsChanged</span></p><p><span style=\" font-size:11pt;\">4. fullScreenChanged</span></p><p><span style=\" font-size:11pt;\">5. interactiveMoveResizeStepped</span></p><p><span style=\" font-size:11pt;\">6. maximizedAboutToChange</span></p><p><span style=\" font-size:11pt;\">7. minimizedChanged</span></p><p><span style=\" font-size:11pt;\">8. moveResizedChanged</span></p><p><span style=\" font-size:11pt;\">9. outputChanged</span></p><p><span style=\" font-size:11pt;\">10. stackingOrderChanged</span></p></body></html>"
 msgstr "<html><head/><body><h5 style=\" margin-top:12px; margin-bottom:4px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:11pt; font-weight:700;\">Лог-модули сигналов окна</span></h5><p><span style=\" font-size:11pt;\">1. activitiesChanged</span></p><p><span style=\" font-size:11pt;\">2. bufferGeometryChanged</span></p><p><span style=\" font-size:11pt;\">3. desktopsChanged</span></p><p><span style=\" font-size:11pt;\">4. fullScreenChanged</span></p><p><span style=\" font-size:11pt;\">5. interactiveMoveResizeStepped</span></p><p><span style=\" font-size:11pt;\">6. maximizedAboutToChange</span></p><p><span style=\" font-size:11pt;\">7. minimizedChanged</span></p><p><span style=\" font-size:11pt;\">8. moveResizedChanged</span></p><p><span style=\" font-size:11pt;\">9. outputChanged</span></p><p><span style=\" font-size:11pt;\">10. stackingOrderChanged</span></p></body></html>"
 
-#: HyprkiteConfigForm%23433
+#: HyprkiteConfigForm%23435
 msgid "Other                       "
 msgstr "Другие                       "
 
-#: HyprkiteConfigForm%23434
+#: HyprkiteConfigForm%23436
 msgid "<html><head/><body><p><span style=\" font-size:11pt;\">Also, in addition to the fact that you can include only the modules you need, you can enable </span><span style=\" font-family:'Hack'; font-size:11pt;\">Filter</span><span style=\" font-size:11pt;\"> checkbox and use other filters in filter line edit:</span></p><p><span style=\" font-size:11pt;\">- </span><span style=\" font-size:11pt; font-weight:700;\">winclass</span></p><p><span style=\" font-size:11pt;\">Examples:</span></p><p><span style=\" font-family:'Hack'; font-size:11pt;\">- </span><span style=\" font-family:'Hack'; font-size:11pt; font-weight:700;\">winclass=[konsole]</span><span style=\" font-size:11pt; font-weight:700;\"/><span style=\" font-size:11pt;\">- some modules may be filtered by a window class, so this logs modules will show only windows with class that contains </span><span style=\" font-family:'Hack'; font-size:11pt;\">konsole</span><span style=\" font-size:11pt;\"> word.</span></p><p><span style=\" font-family:'Hack'; font-size:11pt;\">- </span><span style=\" font-family:'Hack'; font-size:11pt; font-weight:700;\">!winclass=org.kde.elisa:org.kde.ruler</span><span style=\" font-size:11pt;\"> -Exclude Elisa and Kruler from log output</span></p></body></html>"
 msgstr "<html><head/><body><p><span style=\" font-size:11pt;\">Помимо выбора только нужных модулей, можно включить </span><span style=\" font-family:'Hack'; font-size:11pt;\">Фильтр</span><span style=\" font-size:11pt;\"> и использовать дополнительные фильтры в строке фильтра:</span></p><p><span style=\" font-size:11pt;\">- </span><span style=\" font-size:11pt; font-weight:700;\">winclass</span></p><p><span style=\" font-size:11pt;\">Примеры:</span></p><p><span style=\" font-family:'Hack'; font-size:11pt;\">- </span><span style=\" font-family:'Hack'; font-size:11pt; font-weight:700;\">winclass=[konsole]</span><span style=\" font-size:11pt; font-weight:700;\"/><span style=\" font-size:11pt;\"> — некоторые модули можно отфильтровать по классу окна; тогда лог-модули будут показывать только окна, класс которых содержит слово </span><span style=\" font-family:'Hack'; font-size:11pt;\">konsole</span><span style=\" font-size:11pt;\">.</span></p><p><span style=\" font-family:'Hack'; font-size:11pt;\">- </span><span style=\" font-family:'Hack'; font-size:11pt; font-weight:700;\">!winclass=org.kde.elisa:org.kde.ruler</span><span style=\" font-size:11pt;\"> — исключить Elisa и Kruler из вывода лога</span></p></body></html>"
 
-#: HyprkiteConfigForm%23435
+#: HyprkiteConfigForm%23437
 msgid "Filter"
 msgstr "Фильтр"

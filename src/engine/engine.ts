@@ -1156,7 +1156,51 @@ class TilingEngine {
         )
           window.commit(ctx);
       }, 10);
+      if (CONFIG.learnRefusedMinSize) this.watchRefusedSize(ctx, window);
     }
+  }
+
+  /**
+   * Some clients refuse a tile smaller than they want without reporting that
+   * as their minimum size (an Electron app with two panels open, say), so
+   * they overflow onto their neighbours. When a tiled window still keeps a
+   * larger frame than its tile after a while, use that frame as its minimum
+   * and lay the surface out again. The delay lets a client that is only slow
+   * to acknowledge the new size catch up first.
+   */
+  private watchRefusedSize(ctx: IDriverContext, window: WindowClass) {
+    const tile = window.geometry;
+    const srfId = window.surface.id;
+    const refused = () => {
+      const frame = window.actualGeometry;
+      return (
+        frame.width > tile.width + 2 || frame.height > tile.height + 2
+      );
+    };
+    if (!refused()) return;
+    ctx.setTimeout(() => {
+      if (
+        !window.isAlive() ||
+        !window.isTiled ||
+        window.isRelocationPending ||
+        window.isSendingToOutput ||
+        window.surface.id !== srfId ||
+        !window.geometry.equals(tile) ||
+        !refused()
+      )
+        return;
+      const frame = window.actualGeometry;
+      const grew = window.learnMinSize({
+        width: frame.width > tile.width + 2 ? frame.width : 0,
+        height: frame.height > tile.height + 2 ? frame.height : 0,
+      });
+      LOG?.send(
+        LogModules.bufferGeometryChanged,
+        "learnMinSize",
+        `Window: id:${window.id} tile:${tile} frame:${frame} grew:${grew}`,
+      );
+      if (grew) this.arrange(ctx, "windowRefusedSizeCB", "learnMinSize");
+    }, 400);
   }
 
   /**

@@ -7660,6 +7660,19 @@
            </widget>
           </item>
           <item>
+           <widget class="QCheckBox" name="kcfg_learnRefusedMinSize">
+            <property name="toolTip">
+             <string>Some applications stay larger than the size they report as their minimum. Hyprkite then uses the size the window keeps as its minimum, so it no longer overlaps its neighbours.</string>
+            </property>
+            <property name="text">
+             <string>Learn the real minimum size of windows that refuse to shrink</string>
+            </property>
+            <property name="checked">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
            <widget class="QCheckBox" name="kcfg_unfitGreater">
             <property name="toolTip">
              <string>If enable make all windows floating if they minimum size to large for tile</string>

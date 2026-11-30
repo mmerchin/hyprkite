@@ -59,3 +59,22 @@ test('maximum size follows changes reported by the driver', () => {
   assert.equal(window.maxSize.width, 1600);
   assert.equal(window.maxSize.height, 900);
 });
+
+test('a learned minimum size raises the reported one on each axis', () => {
+  const { window, hints } = createWindow();
+  assert.equal(window.learnMinSize({ width: 1150, height: 0 }), true);
+  assert.equal(window.minSize.width, 1150);
+  assert.equal(window.minSize.height, 492);
+
+  /* A smaller refusal does not lower it again. */
+  assert.equal(window.learnMinSize({ width: 900, height: 0 }), false);
+  assert.equal(window.minSize.width, 1150);
+
+  /* The reported minimum still wins when it is larger. */
+  hints.minSize = { width: 1300, height: 500 };
+  assert.equal(window.minSize.width, 1300);
+
+  window.forgetLearnedMinSize();
+  hints.minSize = { width: 637, height: 492 };
+  assert.equal(window.minSize.width, 637);
+});

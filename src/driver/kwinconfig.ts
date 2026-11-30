@@ -272,6 +272,7 @@ class KWinConfig implements IConfig {
 
   public unfitLess: boolean;
   public unfitGreater: boolean;
+  public learnRefusedMinSize: boolean;
 
   public notificationDuration: number;
 
@@ -770,6 +771,7 @@ class KWinConfig implements IConfig {
 
     this.unfitLess = readConfig("unfitLess", true);
     this.unfitGreater = readConfig("unfitGreater", false);
+    this.learnRefusedMinSize = readConfig("learnRefusedMinSize", true);
 
     this.notificationDuration = readConfig("notificationDuration", 1000);
 
