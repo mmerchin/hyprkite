@@ -171,6 +171,7 @@ class KWinDriver implements IDriverContext {
    * onWindowSizeCommitted. */
   private _lastInteractiveMoveResize: number;
   /* Pending pointer move; see onLayoutSettled. */
+  private _kwinOptions: KWinOptions | null;
   private _pointerRequest: {
     target: PointerTarget;
     reason: "focus" | "resize" | "newWindow" | "windowClosed";
@@ -200,6 +201,7 @@ class KWinDriver implements IDriverContext {
     CONFIG = KWINCONFIG = config ?? new KWinConfig();
     LOG = KWINCONFIG.createLogger();
     this.workspace = api.workspace;
+    this._kwinOptions = api.options ?? null;
     this._shortcuts = new Map(
       api.shortcuts.map((entry) => [entry.name, new Shortcut(entry)]),
     );
@@ -1827,6 +1829,7 @@ class KWinDriver implements IDriverContext {
           this._arrangingWindowListChange = false;
         }
         this.requestPointerOnWindowClosed();
+        this._focusWindowUnderPointerAfterClose();
       }
     });
     this._connect(this.workspace.activityRemoved, (id: string) => {
@@ -2002,6 +2005,30 @@ class KWinDriver implements IDriverContext {
 
   /* A window closed and the surface was retiled. The move lands on whatever
    * window KWin focuses next, which is the center MoveMouseToFocus uses. */
+  /* KWin picks the window under the pointer at the moment of a close, before
+   * the retile moves a window into the freed area, so it falls back to the
+   * most recently used one. Honour "focus the window under the pointer" once
+   * the layout has filled that area. */
+  private _focusWindowUnderPointerAfterClose(): void {
+    if (this._kwinOptions === null || !this._kwinOptions.nextFocusPrefersMouse)
+      return;
+    /* The pointer follows focus instead; nothing to pick under it. */
+    if (this._windowListPointerAllowed()) return;
+    this.setTimeout(() => {
+      const pos = this.cursorPosition;
+      if (pos === null) return;
+      const active = this.workspace.activeWindow;
+      if (active && toRect(active.frameGeometry).includesPoint(pos)) return;
+      for (const srf of this.currentSurfaces) {
+        const target = this.engine.windows
+          .getVisibleTiles(srf)
+          .find((tile) => tile.geometry.includesPoint(pos));
+        if (target === undefined) continue;
+        if (this.currentWindow !== target) this.currentWindow = target;
+        return;
+      }
+    }, 0);
+  }
   public requestPointerOnWindowClosed(): void {
     if (!this._windowListPointerAllowed()) return;
     this._pointerRequest = {
