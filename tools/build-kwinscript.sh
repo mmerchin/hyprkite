@@ -1,8 +1,8 @@
 #!/bin/sh
-# SPDX-FileCopyrightText: 2026 Hyprkite contributors
+# SPDX-FileCopyrightText: 2026 Plasmyr contributors
 # SPDX-License-Identifier: MIT
 #
-# Assemble the KWin script package from the compiled hyprkite.js.
+# Assemble the KWin script package from the compiled plasmyr.js.
 # Usage: tools/build-kwinscript.sh <output dir> <version> <revision>
 set -eu
 
@@ -18,7 +18,7 @@ for file in main.qml config.ui popup.qml layoutchooser.qml iconinstaller.qml \
 done
 cp -r res/layouts res/appicon "$out/contents/ui/"
 cp tools/install-icons.py tools/collect-diagnostics.py "$out/contents/code/"
-cp hyprkite.js "$out/contents/code/script.js"
+cp plasmyr.js "$out/contents/code/script.js"
 cp res/main.js "$out/contents/code/main.js"
 cp res/config.xml "$out/contents/config/main.xml"
 cp -r translations/locale "$out/contents/"

@@ -12,7 +12,7 @@
  * In short, this class is just a bunch of event handling methods.
  */
 
-const LayoutShortcutIds: Partial<Record<HyprkiteAction, string>> = {
+const LayoutShortcutIds: Partial<Record<PlasmyrAction, string>> = {
   ["SetTileLayout"]: "TileLayout",
   ["SetMonocleLayout"]: "MonocleLayout",
   ["SetThreeColumnLayout"]: "ThreeColumnLayout",
@@ -472,7 +472,7 @@ class TilingController {
 
   public onShortcut(
     ctx: IDriverContext,
-    action: HyprkiteAction | null,
+    action: PlasmyrAction | null,
     reason: keyof typeof ArrangeReason,
   ) {
     if (action === null) return;
@@ -492,106 +492,106 @@ class TilingController {
       return;
     }
     switch (action) {
-      case HyprkiteAction.AlterRegister:
-      case HyprkiteAction.ToggleRegister:
+      case PlasmyrAction.AlterRegister:
+      case PlasmyrAction.ToggleRegister:
         ctx.alterRegisterHdl(action);
         isArrangeNeeded = false;
         break;
-      case HyprkiteAction.FocusNext:
+      case PlasmyrAction.FocusNext:
         this.engine.focusOrder(ctx, +1);
         isArrangeNeeded = false;
         break;
-      case HyprkiteAction.FocusPrev:
+      case PlasmyrAction.FocusPrev:
         this.engine.focusOrder(ctx, -1);
         isArrangeNeeded = false;
         break;
 
-      case HyprkiteAction.FocusUp:
+      case PlasmyrAction.FocusUp:
         isArrangeNeeded = this.engine.focusDir(ctx, "up");
         break;
-      case HyprkiteAction.FocusDown:
+      case PlasmyrAction.FocusDown:
         isArrangeNeeded = this.engine.focusDir(ctx, "down");
         break;
-      case HyprkiteAction.DWMLeft:
-      case HyprkiteAction.FocusLeft:
+      case PlasmyrAction.DWMLeft:
+      case PlasmyrAction.FocusLeft:
         isArrangeNeeded = this.engine.focusDir(ctx, "left");
         break;
-      case HyprkiteAction.DWMRight:
-      case HyprkiteAction.FocusRight:
+      case PlasmyrAction.DWMRight:
+      case PlasmyrAction.FocusRight:
         isArrangeNeeded = this.engine.focusDir(ctx, "right");
         break;
 
-      case HyprkiteAction.SetMaster:
+      case PlasmyrAction.SetMaster:
         if (window) this.engine.setMaster(ctx, window);
         break;
-      case HyprkiteAction.ToggleFloat:
+      case PlasmyrAction.ToggleFloat:
         if (window) this.engine.toggleFloat(window);
         break;
-      case HyprkiteAction.ToggleFloatAll:
+      case PlasmyrAction.ToggleFloatAll:
         this.engine.floatAll(ctx, ctx.currentSurface);
         break;
 
-      case HyprkiteAction.NextLayout:
+      case PlasmyrAction.NextLayout:
         this.engine.cycleLayout(ctx, 1);
         break;
-      case HyprkiteAction.PreviousLayout:
+      case PlasmyrAction.PreviousLayout:
         this.engine.cycleLayout(ctx, -1);
         break;
-      case HyprkiteAction.LayoutChooser:
+      case PlasmyrAction.LayoutChooser:
         ctx.showLayoutChooser();
         isArrangeNeeded = false;
         break;
-      case HyprkiteAction.SetTileLayout:
-      case HyprkiteAction.SetMonocleLayout:
-      case HyprkiteAction.SetThreeColumnLayout:
-      case HyprkiteAction.SetSpreadLayout:
-      case HyprkiteAction.SetStairLayout:
-      case HyprkiteAction.SetFloatingLayout:
-      case HyprkiteAction.SetQuarterLayout:
-      case HyprkiteAction.SetStackedLayout:
-      case HyprkiteAction.SetColumnsLayout:
-      case HyprkiteAction.SetSpiralLayout:
-      case HyprkiteAction.SetBinaryTreeLayout:
-      case HyprkiteAction.SetCascadeLayout:
-      case HyprkiteAction.SetScrollingLayout:
+      case PlasmyrAction.SetTileLayout:
+      case PlasmyrAction.SetMonocleLayout:
+      case PlasmyrAction.SetThreeColumnLayout:
+      case PlasmyrAction.SetSpreadLayout:
+      case PlasmyrAction.SetStairLayout:
+      case PlasmyrAction.SetFloatingLayout:
+      case PlasmyrAction.SetQuarterLayout:
+      case PlasmyrAction.SetStackedLayout:
+      case PlasmyrAction.SetColumnsLayout:
+      case PlasmyrAction.SetSpiralLayout:
+      case PlasmyrAction.SetBinaryTreeLayout:
+      case PlasmyrAction.SetCascadeLayout:
+      case PlasmyrAction.SetScrollingLayout:
         this.engine.setLayout(ctx, LayoutShortcutIds[action]!);
         break;
 
       /* Scrolling-only actions do nothing in the other layouts. */
-      case HyprkiteAction.ScrollingSwapColumnLeft:
-      case HyprkiteAction.ScrollingSwapColumnRight:
-      case HyprkiteAction.ScrollingFitActive:
-      case HyprkiteAction.ScrollingFitVisible:
-      case HyprkiteAction.ScrollingFitAll:
-      case HyprkiteAction.ScrollingPromote:
-      case HyprkiteAction.ScrollingConsumeOrExpelLeft:
-      case HyprkiteAction.ScrollingConsumeOrExpelRight:
-      case HyprkiteAction.ScrollingCenterColumn:
+      case PlasmyrAction.ScrollingSwapColumnLeft:
+      case PlasmyrAction.ScrollingSwapColumnRight:
+      case PlasmyrAction.ScrollingFitActive:
+      case PlasmyrAction.ScrollingFitVisible:
+      case PlasmyrAction.ScrollingFitAll:
+      case PlasmyrAction.ScrollingPromote:
+      case PlasmyrAction.ScrollingConsumeOrExpelLeft:
+      case PlasmyrAction.ScrollingConsumeOrExpelRight:
+      case PlasmyrAction.ScrollingCenterColumn:
         isArrangeNeeded = false;
         break;
 
-      case HyprkiteAction.ToggleDock:
+      case PlasmyrAction.ToggleDock:
         if (window) this.engine.toggleDock(window);
         break;
 
-      case HyprkiteAction.RaiseSurfaceCapacity:
+      case PlasmyrAction.RaiseSurfaceCapacity:
         currentCapacity = this.engine.raiseSurfaceCapacity(ctx);
         ctx.showNotification(
           `Surface capacity: ${currentCapacity !== null ? currentCapacity : "unlimited"}`,
         );
         break;
-      case HyprkiteAction.LowerSurfaceCapacity:
+      case PlasmyrAction.LowerSurfaceCapacity:
         currentCapacity = this.engine.lowerSurfaceCapacity(ctx);
         ctx.showNotification(`Surface capacity: ${currentCapacity}`);
         break;
-      case HyprkiteAction.ResetSurfaceCapacity:
+      case PlasmyrAction.ResetSurfaceCapacity:
         currentCapacity = this.engine.ResetSurfaceCapacity(ctx);
         ctx.showNotification(
           `Surface capacity: ${currentCapacity !== null ? currentCapacity : "unlimited"}`,
         );
         isArrangeNeeded = false;
         break;
-      case HyprkiteAction.ShowCurrentCapacity:
+      case PlasmyrAction.ShowCurrentCapacity:
         currentCapacity = this.engine.getCurrentSurfaceCapacity(ctx);
         ctx.showNotification(
           `Surface capacity: ${currentCapacity !== null ? currentCapacity : "unlimited"}`,

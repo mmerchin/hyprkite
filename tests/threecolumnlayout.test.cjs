@@ -43,7 +43,7 @@ function buildScene(ids) {
     `
     var RectParts = { Top: 0, Bottom: 1, Left: 2, Right: 3, Whole: 4 };
     var WindowState = { Tiled: 'Tiled' };
-    var HyprkiteAction = {
+    var PlasmyrAction = {
       Increase: 'Increase',
       Decrease: 'Decrease',
       DWMLeft: 'DWMLeft',

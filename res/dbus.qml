@@ -75,8 +75,8 @@ Item {
         /* A harmless call to the effect's own object: it fails when the
          * effect is not loaded, under whatever plugin id it was loaded. */
         service: "org.kde.KWin";
-        path: "/HyprkiteClip";
-        dbusInterface: "org.hyprkite.Clip";
+        path: "/PlasmyrClip";
+        dbusInterface: "org.plasmyr.Clip";
         method: "clearClip";
         arguments: ["",];
     }
@@ -89,8 +89,8 @@ Item {
         id: clipCall;
 
         service: "org.kde.KWin";
-        path: "/HyprkiteClip";
-        dbusInterface: "org.hyprkite.Clip";
+        path: "/PlasmyrClip";
+        dbusInterface: "org.plasmyr.Clip";
         method: "clearClip";
     }
 

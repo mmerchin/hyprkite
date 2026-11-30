@@ -14,7 +14,7 @@ const test = require('node:test');
 const ROOT = path.resolve(__dirname, '..');
 const INSTALLER = path.join(ROOT, 'tools/install-icons.py');
 const PYTHON = process.env.PYTHON || 'python3';
-const APP_ICON = 'hyprkite';
+const APP_ICON = 'plasmyr';
 const APP_ICON_SOURCE = path.join(ROOT, 'res/appicon', `${APP_ICON}.svg`);
 const LAYOUTS = [
   'tile', 'monocle', 'threecolumn', 'spiral', 'quarter', 'stacked',
@@ -36,14 +36,14 @@ const LAYOUT_LABELS = {
   cascade: 'Cascade',
   scrolling: 'Scrolling',
 };
-const MARKER = 'icons/hicolor/.hyprkite-icons.pending';
-const LEGACY_MARKER = 'icons/hicolor/.hyprkite-layout-icons.pending';
+const MARKER = 'icons/hicolor/.plasmyr-icons.pending';
+const LEGACY_MARKER = 'icons/hicolor/.plasmyr-layout-icons.pending';
 const REFRESH_ARGS = ['forceupdate', '--mode', 'user', '--theme', 'hicolor'];
 const WORKING_REFRESH_STUB = `#!/usr/bin/env node\nrequire('node:fs').appendFileSync(process.env.ICON_REFRESH_LOG, JSON.stringify(process.argv.slice(2)) + '\\n');\n`;
 const FAILING_REFRESH_STUB = '#!/usr/bin/env node\nprocess.exit(1);\n';
 
 function withSandbox(run) {
-  const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'hyprkite-icons-'));
+  const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'plasmyr-icons-'));
   const dataHome = path.join(directory, 'data');
   const bin = path.join(directory, 'bin');
   const refreshLog = path.join(directory, 'refresh.log');
@@ -110,7 +110,7 @@ test('installs original SVG bytes under every theme name', () => {
     const result = invoke();
     assert.equal(result.status, 0, result.stderr);
     for (const name of LAYOUTS) {
-      const installed = path.join(iconDirectory(dataHome), `hyprkite-layout-${name}.svg`);
+      const installed = path.join(iconDirectory(dataHome), `plasmyr-layout-${name}.svg`);
       assert.deepEqual(fs.readFileSync(installed), fs.readFileSync(path.join(ROOT, 'res/layouts', `${name}.svg`)));
     }
     assert.deepEqual(
@@ -129,14 +129,14 @@ test('installs original SVG bytes under every theme name', () => {
 test('unchanged installation preserves files and does not refresh icons', () => {
   withSandbox(({ dataHome, refreshLog, invoke }) => {
     assert.equal(invoke().status, 0);
-    const installed = path.join(iconDirectory(dataHome), 'hyprkite-layout-tile.svg');
+    const installed = path.join(iconDirectory(dataHome), 'plasmyr-layout-tile.svg');
     const originalContent = fs.readFileSync(installed);
     const before = fs.statSync(installed);
     const refreshCount = refreshes(refreshLog).length;
     const result = invoke();
     const after = fs.statSync(installed);
     assert.equal(result.status, 0, result.stderr);
-    assert.equal(result.stdout.trim(), 'Hyprkite SVG theme icons: 0 updated');
+    assert.equal(result.stdout.trim(), 'Plasmyr SVG theme icons: 0 updated');
     assert.equal(after.mtimeMs, before.mtimeMs);
     assert.equal(after.ino, before.ino);
     assert.deepEqual(fs.readFileSync(installed), originalContent);
@@ -147,7 +147,7 @@ test('unchanged installation preserves files and does not refresh icons', () => 
 test('repairs a corrupted installed icon and refreshes once', () => {
   withSandbox(({ dataHome, refreshLog, invoke }) => {
     assert.equal(invoke().status, 0);
-    const installed = path.join(iconDirectory(dataHome), 'hyprkite-layout-tile.svg');
+    const installed = path.join(iconDirectory(dataHome), 'plasmyr-layout-tile.svg');
     fs.writeFileSync(installed, '<svg>corrupted</svg>');
     const refreshCount = refreshes(refreshLog).length;
     const result = invoke();
@@ -201,20 +201,20 @@ test('retries a failed cache refresh on uninstall', () => {
   });
 });
 
-test('uninstall removes only Hyprkite icons and is idempotent', () => {
+test('uninstall removes only Plasmyr icons and is idempotent', () => {
   withSandbox(({ dataHome, invoke }) => {
     assert.equal(invoke().status, 0);
     const unrelated = path.join(iconDirectory(dataHome), 'other-application.svg');
     const unrelatedApp = path.join(appIconDirectory(dataHome), 'other-application.svg');
     const metadata = path.join(dataHome, 'icons/hicolor/index.theme');
-    const obsolete = path.join(iconDirectory(dataHome), 'hyprkite-layout-obsolete.svg');
+    const obsolete = path.join(iconDirectory(dataHome), 'plasmyr-layout-obsolete.svg');
     fs.writeFileSync(unrelated, 'keep icon');
     fs.writeFileSync(unrelatedApp, 'keep icon');
     fs.writeFileSync(metadata, 'keep theme metadata');
     fs.writeFileSync(obsolete, 'obsolete icon');
     const removed = invoke('--uninstall');
     assert.equal(removed.status, 0, removed.stderr);
-    assert.equal(removed.stdout.trim(), 'Hyprkite SVG theme icons: 15 removed');
+    assert.equal(removed.stdout.trim(), 'Plasmyr SVG theme icons: 15 removed');
     assert.equal(fs.readFileSync(unrelated, 'utf8'), 'keep icon');
     assert.equal(fs.readFileSync(unrelatedApp, 'utf8'), 'keep icon');
     assert.equal(fs.readFileSync(metadata, 'utf8'), 'keep theme metadata');
@@ -222,7 +222,7 @@ test('uninstall removes only Hyprkite icons and is idempotent', () => {
     assert.equal(fs.existsSync(path.join(appIconDirectory(dataHome), `${APP_ICON}.svg`)), false);
     const second = invoke('--uninstall');
     assert.equal(second.status, 0, second.stderr);
-    assert.equal(second.stdout.trim(), 'Hyprkite SVG theme icons: 0 removed');
+    assert.equal(second.stdout.trim(), 'Plasmyr SVG theme icons: 0 removed');
   });
 });
 
@@ -269,7 +269,7 @@ test('installs from the packaged contents/ui sources', () => {
     assert.equal(result.status, 0, result.stderr);
     for (const name of LAYOUTS) {
       assert.deepEqual(
-        fs.readFileSync(path.join(iconDirectory(dataHome), `hyprkite-layout-${name}.svg`)),
+        fs.readFileSync(path.join(iconDirectory(dataHome), `plasmyr-layout-${name}.svg`)),
         fs.readFileSync(path.join(ROOT, 'res/layouts', `${name}.svg`)),
       );
     }
@@ -316,7 +316,7 @@ test('settings use SVG theme references for every layout pictogram', () => {
     const widget = source.match(new RegExp(`<widget\\b(?=[^>]*\\bname="${name}LayoutPictogram")[^>]*>([\\s\\S]*?)<\\/widget>`));
     assert.ok(widget, `${name} pictogram widget missing`);
     assert.match(widget[0], /class="QToolButton"/);
-    assert.match(widget[1], new RegExp(`<iconset\\b[^>]*\\btheme="hyprkite-layout-${name}"`));
+    assert.match(widget[1], new RegExp(`<iconset\\b[^>]*\\btheme="plasmyr-layout-${name}"`));
     assert.match(widget[1], /<property name="focusPolicy"><enum>Qt::FocusPolicy::NoFocus<\/enum><\/property>/);
 
     const accessibleName = widget[1].match(/<property name="accessibleName"><string>([^<]+)<\/string><\/property>/);
@@ -370,9 +370,9 @@ os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
 app = QApplication.instance() or QApplication([])
 QIcon.setThemeSearchPaths([os.path.join(data_home, "icons")] + QIcon.themeSearchPaths())
 QIcon.setThemeName("hicolor")
-app_icon = QIcon.fromTheme("hyprkite")
+app_icon = QIcon.fromTheme("plasmyr")
 assert not app_icon.isNull(), "app icon is not resolved from the theme"
-assert app_icon.pixmap(64, 64).toImage() == QIcon(os.path.join(root, "res/appicon/hyprkite.svg")).pixmap(64, 64).toImage(), "app icon render mismatch"
+assert app_icon.pixmap(64, 64).toImage() == QIcon(os.path.join(root, "res/appicon/plasmyr.svg")).pixmap(64, 64).toImage(), "app icon render mismatch"
 loader = QUiLoader()
 ui_file = QFile(os.path.join(root, "res/config.ui"))
 assert ui_file.open(QIODevice.OpenModeFlag.ReadOnly), "could not open settings UI"

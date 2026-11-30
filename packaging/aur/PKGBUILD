@@ -1,6 +1,6 @@
 # Maintainer: Mustafa Erçin <mmerchin@gmail.com>
 #
-# Hyprkite in one package: the tiling script, the Hyprkite Clip effect and
+# Plasmyr in one package: the tiling script, the Plasmyr Clip effect and
 # the Klassy window decoration (https://github.com/paulmcauley/klassy, built
 # unchanged). The repository pins Klassy as the third_party/klassy submodule;
 # here the same tag is fetched as a release archive, which is far smaller than
@@ -9,7 +9,7 @@
 # The effect is built against the installed KWin and turns itself off under any
 # other KWin version, so rebuild this package after a KWin update.
 
-pkgname=hyprkite-git
+pkgname=plasmyr-git
 _klassyver=6.7.3
 pkgver=0.9.11.1.r0.g0000000
 pkgrel=1
@@ -24,8 +24,8 @@ depends=('kwin' 'qt6-base' 'qt6-declarative' 'qt6-svg' 'kcoreaddons' 'kconfig'
          'kwidgetsaddons' 'frameworkintegration' 'breeze-icons' 'hicolor-icon-theme'
          'xdg-utils')
 makedepends=('git' 'npm' 'cmake' 'extra-cmake-modules')
-provides=('hyprkite' 'klassy')
-conflicts=('hyprkite' 'klassy')
+provides=('plasmyr' 'klassy')
+conflicts=('plasmyr' 'klassy')
 source=("$pkgname::git+$url.git"
         "klassy-$_klassyver.tar.gz::https://github.com/paulmcauley/klassy/archive/refs/tags/v$_klassyver.tar.gz")
 sha256sums=('SKIP'
@@ -59,7 +59,7 @@ build() {
 package() {
     cd "$pkgname"
     install -dm755 "$pkgdir/usr/share/kwin/scripts"
-    cp -r build/kwinscript "$pkgdir/usr/share/kwin/scripts/hyprkite"
+    cp -r build/kwinscript "$pkgdir/usr/share/kwin/scripts/plasmyr"
     DESTDIR="$pkgdir" cmake --install build/effect
     DESTDIR="$pkgdir" cmake --install build/klassy
     install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"

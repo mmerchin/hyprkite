@@ -39,7 +39,7 @@ function buildScene(config = {}) {
       NativeFullscreen: 'NativeFullscreen',
       NativeMaximized: 'NativeMaximized',
     },
-    HyprkiteAction: new Proxy(
+    PlasmyrAction: new Proxy(
       {},
       { get: (_target, property) => String(property) },
     ),

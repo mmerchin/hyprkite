@@ -4,7 +4,7 @@
 
     SPDX-License-Identifier: MIT
 */
-/* Whether KWin has loaded the Hyprkite Clip effect (effect/), which cuts a
+/* Whether KWin has loaded the Plasmyr Clip effect (effect/), which cuts a
  * tiled window down to its tile; the driver checks this when it starts. */
 let CLIP_EFFECT_LOADED = false;
 
@@ -151,7 +151,7 @@ class DriverWindow implements IDriverWindow {
   private _floatGeometry: Rect | null;
   private _nativeFloatGeometry: Rect;
   /* A runtime reload replaces DriverWindow instances but keeps the native
-   * KWin windows alive. Remember properties Hyprkite overrides so dispose()
+   * KWin windows alive. Remember properties Plasmyr overrides so dispose()
    * can remove this runtime's effects before the replacement snapshots them. */
   private noBorderManaged: boolean;
   private noBorderOriginal: boolean;

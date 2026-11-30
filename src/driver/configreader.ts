@@ -5,7 +5,7 @@
 */
 
 /**
- * Single entry point for reading Hyprkite settings from KWin's KConfig cache.
+ * Single entry point for reading Plasmyr settings from KWin's KConfig cache.
  *
  * Keeping every read behind this function lets the live configuration channel
  * substitute values without editing the call sites in `kwinconfig.ts`. The

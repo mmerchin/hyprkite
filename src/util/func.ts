@@ -16,10 +16,10 @@ class Err {
   }
 }
 function warning(s: string) {
-  print(`Hyprkite.WARNING: ${s}`);
+  print(`Plasmyr.WARNING: ${s}`);
 }
 function info(s: string) {
-  print(`Hyprkite: ${s}`);
+  print(`Plasmyr: ${s}`);
 }
 
 function clip(value: number, min: number, max: number): number {

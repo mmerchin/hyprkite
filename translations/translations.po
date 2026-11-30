@@ -12,139 +12,139 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: Translate Toolkit 3.20.0\n"
 
-#: HyprkiteConfigForm%231
+#: PlasmyrConfigForm%231
 msgid "Form"
 msgstr ""
 
-#: HyprkiteConfigForm%232
+#: PlasmyrConfigForm%232
 msgid "Layouts"
 msgstr ""
 
-#: HyprkiteConfigForm%233
+#: PlasmyrConfigForm%233
 msgid "Tile Layout"
 msgstr ""
 
-#: HyprkiteConfigForm%234
+#: PlasmyrConfigForm%234
 msgid "Tile Layout preview"
 msgstr ""
 
-#: HyprkiteConfigForm%235
+#: PlasmyrConfigForm%235
 msgid "Capacity"
 msgstr ""
 
-#: HyprkiteConfigForm%236
+#: PlasmyrConfigForm%236
 msgid "Order in layout rotation"
 msgstr ""
 
-#: HyprkiteConfigForm%237
+#: PlasmyrConfigForm%237
 msgid "Order:"
 msgstr ""
 
-#: HyprkiteConfigForm%238
+#: PlasmyrConfigForm%238
 msgid "<html><head/><body><p>0 - to disable</p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%239
+#: PlasmyrConfigForm%239
 msgid "0"
 msgstr ""
 
-#: HyprkiteConfigForm%2310
+#: PlasmyrConfigForm%2310
 msgid "90"
 msgstr ""
 
-#: HyprkiteConfigForm%2311
+#: PlasmyrConfigForm%2311
 msgid "180"
 msgstr ""
 
-#: HyprkiteConfigForm%2312
+#: PlasmyrConfigForm%2312
 msgid "270"
 msgstr ""
 
-#: HyprkiteConfigForm%2313
+#: PlasmyrConfigForm%2313
 msgid "Initial rotation angle"
 msgstr ""
 
-#: HyprkiteConfigForm%2314
+#: PlasmyrConfigForm%2314
 msgid "Monocle Layout"
 msgstr ""
 
-#: HyprkiteConfigForm%2315
+#: PlasmyrConfigForm%2315
 msgid "Monocle Layout preview"
 msgstr ""
 
-#: HyprkiteConfigForm%2316
+#: PlasmyrConfigForm%2316
 msgid "All windows will be maximized in Monocle layout"
 msgstr ""
 
-#: HyprkiteConfigForm%2317
+#: PlasmyrConfigForm%2317
 msgid "Fully maximize windows (no borders, no gaps)"
 msgstr ""
 
-#: HyprkiteConfigForm%2318
+#: PlasmyrConfigForm%2318
 msgid "Minimize unfocused windows (WIP)"
 msgstr ""
 
-#: HyprkiteConfigForm%2319
+#: PlasmyrConfigForm%2319
 msgid "Three Column Layout"
 msgstr ""
 
-#: HyprkiteConfigForm%2320
+#: PlasmyrConfigForm%2320
 msgid "Three Column Layout preview"
 msgstr ""
 
-#: HyprkiteConfigForm%2321
+#: PlasmyrConfigForm%2321
 msgid "Spiral Layout"
 msgstr ""
 
-#: HyprkiteConfigForm%2322
+#: PlasmyrConfigForm%2322
 msgid "Spiral Layout preview"
 msgstr ""
 
-#: HyprkiteConfigForm%2323
+#: PlasmyrConfigForm%2323
 msgid "Quarter Layout"
 msgstr ""
 
-#: HyprkiteConfigForm%2324
+#: PlasmyrConfigForm%2324
 msgid "Quarter Layout preview"
 msgstr ""
 
-#: HyprkiteConfigForm%2325
+#: PlasmyrConfigForm%2325
 msgid "Reset Quarter layout after closing a window"
 msgstr ""
 
-#: HyprkiteConfigForm%2326
+#: PlasmyrConfigForm%2326
 msgid "Stacked Layout"
 msgstr ""
 
-#: HyprkiteConfigForm%2327
+#: PlasmyrConfigForm%2327
 msgid "Stacked Layout preview"
 msgstr ""
 
-#: HyprkiteConfigForm%2328
+#: PlasmyrConfigForm%2328
 msgid "Columns Layout"
 msgstr ""
 
-#: HyprkiteConfigForm%2329
+#: PlasmyrConfigForm%2329
 msgid "Columns Layout preview"
 msgstr ""
 
-#: HyprkiteConfigForm%2330
+#: PlasmyrConfigForm%2330
 msgid "Creating a new window in the shortest column"
 msgstr ""
 
-#: HyprkiteConfigForm%2331
+#: PlasmyrConfigForm%2331
 msgid "Balanced"
 msgstr ""
 
-#: HyprkiteConfigForm%2332
+#: PlasmyrConfigForm%2332
 msgid "Config"
 msgstr ""
 
-#: HyprkiteConfigForm%2333
+#: PlasmyrConfigForm%2333
 msgid ""
 "<html><head/><body><p>Comma-separated list "
 "OutputName:VirtualDesktopName:ActivityId:ColumnWeight:ColumnWeight:... "
-"OutputName value you will see if run KSystemLog and type hyprkite in filter "
+"OutputName value you will see if run KSystemLog and type plasmyr in filter "
 "string. The data will right under Krohenkite start string.If all weights are "
 "equal they will not be taken into account </p><p>Example: Any monitors 3 "
 "columns without weights:</p><p>:::1:1:1</p><p>Example with desktop name and "
@@ -153,293 +153,293 @@ msgid ""
 "html>"
 msgstr ""
 
-#: HyprkiteConfigForm%2334
+#: PlasmyrConfigForm%2334
 msgid "Apply the \"Config\" to newly added columns."
 msgstr ""
 
-#: HyprkiteConfigForm%2335
+#: PlasmyrConfigForm%2335
 msgid "Use config for new columns"
 msgstr ""
 
-#: HyprkiteConfigForm%2336
+#: PlasmyrConfigForm%2336
 msgid ""
 "Limit the maximum number of columns in the columns layout according to the "
 "\"Config\"."
 msgstr ""
 
-#: HyprkiteConfigForm%2337
+#: PlasmyrConfigForm%2337
 msgid "Limit columns"
 msgstr ""
 
-#: HyprkiteConfigForm%2338
+#: PlasmyrConfigForm%2338
 msgid "Spread Layout"
 msgstr ""
 
-#: HyprkiteConfigForm%2339
+#: PlasmyrConfigForm%2339
 msgid "Spread Layout preview"
 msgstr ""
 
-#: HyprkiteConfigForm%2340
+#: PlasmyrConfigForm%2340
 msgid "%"
 msgstr ""
 
-#: HyprkiteConfigForm%2341
+#: PlasmyrConfigForm%2341
 msgid "Space"
 msgstr ""
 
-#: HyprkiteConfigForm%2342
+#: PlasmyrConfigForm%2342
 msgid "Floating Layout"
 msgstr ""
 
-#: HyprkiteConfigForm%2343
+#: PlasmyrConfigForm%2343
 msgid "Floating Layout preview"
 msgstr ""
 
-#: HyprkiteConfigForm%2344
+#: PlasmyrConfigForm%2344
 msgid "Stair Layout"
 msgstr ""
 
-#: HyprkiteConfigForm%2345
+#: PlasmyrConfigForm%2345
 msgid "Stair Layout preview"
 msgstr ""
 
-#: HyprkiteConfigForm%2346
+#: PlasmyrConfigForm%2346
 msgid "Reverse the stair layout's direction"
 msgstr ""
 
-#: HyprkiteConfigForm%2347
+#: PlasmyrConfigForm%2347
 msgid "Binary Tree Layout"
 msgstr ""
 
-#: HyprkiteConfigForm%2348
+#: PlasmyrConfigForm%2348
 msgid "Binary Tree Layout preview"
 msgstr ""
 
-#: HyprkiteConfigForm%2349
+#: PlasmyrConfigForm%2349
 msgid "Default split ratio"
 msgstr ""
 
-#: HyprkiteConfigForm%2350
+#: PlasmyrConfigForm%2350
 msgid "Share of the first (left/top) window in a new split. 0.5 splits evenly."
 msgstr ""
 
-#: HyprkiteConfigForm%2351
+#: PlasmyrConfigForm%2351
 msgid "Split width multiplier"
 msgstr ""
 
-#: HyprkiteConfigForm%2352
+#: PlasmyrConfigForm%2352
 msgid ""
 "An area is split side by side when its width is at least its height times "
 "this value. Larger values prefer stacking."
 msgstr ""
 
-#: HyprkiteConfigForm%2353
+#: PlasmyrConfigForm%2353
 msgid "New window side"
 msgstr ""
 
-#: HyprkiteConfigForm%2354
+#: PlasmyrConfigForm%2354
 msgid ""
 "Which half of the split window a new window takes. \"New window position\" "
 "follows the Behavior option of that name."
 msgstr ""
 
-#: HyprkiteConfigForm%2355
+#: PlasmyrConfigForm%2355
 msgid "New window position"
 msgstr ""
 
-#: HyprkiteConfigForm%2356
+#: PlasmyrConfigForm%2356
 msgid "Pointer side"
 msgstr ""
 
-#: HyprkiteConfigForm%2357
+#: PlasmyrConfigForm%2357
 msgid "First (left/top)"
 msgstr ""
 
-#: HyprkiteConfigForm%2358
+#: PlasmyrConfigForm%2358
 msgid "Second (right/bottom)"
 msgstr ""
 
-#: HyprkiteConfigForm%2359
+#: PlasmyrConfigForm%2359
 msgid ""
 "The pointer position inside the split window chooses both the direction and "
 "the side of the new window."
 msgstr ""
 
-#: HyprkiteConfigForm%2360
+#: PlasmyrConfigForm%2360
 msgid "Split by pointer position"
 msgstr ""
 
-#: HyprkiteConfigForm%2361
+#: PlasmyrConfigForm%2361
 msgid ""
 "A new window splits the window under the pointer instead of the focused "
 "window."
 msgstr ""
 
-#: HyprkiteConfigForm%2362
+#: PlasmyrConfigForm%2362
 msgid "Split the window under the pointer"
 msgstr ""
 
-#: HyprkiteConfigForm%2363
+#: PlasmyrConfigForm%2363
 msgid ""
 "Splits keep the direction they were created with when their area changes "
 "shape."
 msgstr ""
 
-#: HyprkiteConfigForm%2364
+#: PlasmyrConfigForm%2364
 msgid "Preserve split direction"
 msgstr ""
 
-#: HyprkiteConfigForm%2365
+#: PlasmyrConfigForm%2365
 msgid "Resizing moves only the grabbed edge of the window."
 msgstr ""
 
-#: HyprkiteConfigForm%2366
+#: PlasmyrConfigForm%2366
 msgid "Smart resizing"
 msgstr ""
 
-#: HyprkiteConfigForm%2367
+#: PlasmyrConfigForm%2367
 msgid ""
 "A preselected direction applies to every new window until it is cleared."
 msgstr ""
 
-#: HyprkiteConfigForm%2368
+#: PlasmyrConfigForm%2368
 msgid "Keep preselected direction"
 msgstr ""
 
-#: HyprkiteConfigForm%2369
+#: PlasmyrConfigForm%2369
 msgid "Cascade Layout"
 msgstr ""
 
-#: HyprkiteConfigForm%2370
+#: PlasmyrConfigForm%2370
 msgid "Cascade Layout preview"
 msgstr ""
 
-#: HyprkiteConfigForm%2371
+#: PlasmyrConfigForm%2371
 msgid "Scrolling Layout"
 msgstr ""
 
-#: HyprkiteConfigForm%2372
+#: PlasmyrConfigForm%2372
 msgid "Scrolling Layout preview"
 msgstr ""
 
-#: HyprkiteConfigForm%2373
+#: PlasmyrConfigForm%2373
 msgid "New column width"
 msgstr ""
 
-#: HyprkiteConfigForm%2374
+#: PlasmyrConfigForm%2374
 msgid "Width of a new column as a fraction of the screen"
 msgstr ""
 
-#: HyprkiteConfigForm%2375
+#: PlasmyrConfigForm%2375
 msgid "Follow focus"
 msgstr ""
 
-#: HyprkiteConfigForm%2376
+#: PlasmyrConfigForm%2376
 msgid ""
 "<html><head/><body><p>Center: center the focused column.</p><p>Fit (default)"
 ": scroll just enough to show the whole column.</p><p>Clamped center: center, "
 "but do not scroll past either end of the tape.</p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%2377
+#: PlasmyrConfigForm%2377
 msgid "Center"
 msgstr ""
 
-#: HyprkiteConfigForm%2378
+#: PlasmyrConfigForm%2378
 msgid "Fit"
 msgstr ""
 
-#: HyprkiteConfigForm%2379
+#: PlasmyrConfigForm%2379
 msgid "Clamped center"
 msgstr ""
 
-#: HyprkiteConfigForm%2380
+#: PlasmyrConfigForm%2380
 msgid "Width presets"
 msgstr ""
 
-#: HyprkiteConfigForm%2381
+#: PlasmyrConfigForm%2381
 msgid ""
 "<html><head/><body><p>Comma-separated column widths (0.05 - 1) that Increase "
 "and Decrease cycle through.</p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%2382
+#: PlasmyrConfigForm%2382
 msgid "0.333, 0.5, 0.667, 1.0"
 msgstr ""
 
-#: HyprkiteConfigForm%2383
+#: PlasmyrConfigForm%2383
 msgid "A lone column fills the screen"
 msgstr ""
 
-#: HyprkiteConfigForm%2384
+#: PlasmyrConfigForm%2384
 msgid "Column focus wraps around the ends"
 msgstr ""
 
-#: HyprkiteConfigForm%2385
+#: PlasmyrConfigForm%2385
 msgid "Column swaps wrap around the ends"
 msgstr ""
 
-#: HyprkiteConfigForm%2386
+#: PlasmyrConfigForm%2386
 msgid "Surfaces"
 msgstr ""
 
-#: HyprkiteConfigForm%2387
+#: PlasmyrConfigForm%2387
 msgid "Overcapacity windows configuration"
 msgstr ""
 
-#: HyprkiteConfigForm%2388
+#: PlasmyrConfigForm%2388
 msgid "move overcapacity windows to Screens"
 msgstr ""
 
-#: HyprkiteConfigForm%2389
+#: PlasmyrConfigForm%2389
 msgid "<html><head/><body><p>hv - short name</p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%2390
+#: PlasmyrConfigForm%2390
 msgid "Off"
 msgstr ""
 
-#: HyprkiteConfigForm%2391
+#: PlasmyrConfigForm%2391
 msgid "First"
 msgstr ""
 
-#: HyprkiteConfigForm%2392
+#: PlasmyrConfigForm%2392
 msgid "Second"
 msgstr ""
 
-#: HyprkiteConfigForm%2393
+#: PlasmyrConfigForm%2393
 msgid "Third"
 msgstr ""
 
-#: HyprkiteConfigForm%2394
+#: PlasmyrConfigForm%2394
 msgid "Fourth"
 msgstr ""
 
-#: HyprkiteConfigForm%2395
+#: PlasmyrConfigForm%2395
 msgid "Top"
 msgstr ""
 
-#: HyprkiteConfigForm%2396
+#: PlasmyrConfigForm%2396
 msgid "Bottom"
 msgstr ""
 
-#: HyprkiteConfigForm%2397
+#: PlasmyrConfigForm%2397
 msgid "Right"
 msgstr ""
 
-#: HyprkiteConfigForm%2398
+#: PlasmyrConfigForm%2398
 msgid "Left"
 msgstr ""
 
-#: HyprkiteConfigForm%2399
+#: PlasmyrConfigForm%2399
 msgid "move overcapacity windows to Virtual Desktops"
 msgstr ""
 
-#: HyprkiteConfigForm%23100
+#: PlasmyrConfigForm%23100
 msgid "Overcapacity windows handling"
 msgstr ""
 
-#: HyprkiteConfigForm%23101
+#: PlasmyrConfigForm%23101
 msgid ""
 "<html><head/><body><p>Float: overcapacity windows<br/>become floating "
 "windows.</p><p>Minimize (default): hide the selected<br/>window and restore "
@@ -447,19 +447,19 @@ msgid ""
 "still runs first.</p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23102
+#: PlasmyrConfigForm%23102
 msgid "Float"
 msgstr ""
 
-#: HyprkiteConfigForm%23103
+#: PlasmyrConfigForm%23103
 msgid "Minimize"
 msgstr ""
 
-#: HyprkiteConfigForm%23104
+#: PlasmyrConfigForm%23104
 msgid "Evict windows by"
 msgstr ""
 
-#: HyprkiteConfigForm%23105
+#: PlasmyrConfigForm%23105
 msgid ""
 "<html><head/><body><p>last focused: evict the window that<br/>received focus "
 "most recently.</p><p>oldest windows (default): evict the<br/>window that "
@@ -467,27 +467,27 @@ msgid ""
 "p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23106
+#: PlasmyrConfigForm%23106
 msgid "last focused"
 msgstr ""
 
-#: HyprkiteConfigForm%23107
+#: PlasmyrConfigForm%23107
 msgid "oldest windows"
 msgstr ""
 
-#: HyprkiteConfigForm%23108
+#: PlasmyrConfigForm%23108
 msgid "The moved window stays; the overcapacity policy evicts another window."
 msgstr ""
 
-#: HyprkiteConfigForm%23109
+#: PlasmyrConfigForm%23109
 msgid "allow shortcut moves to a full surface"
 msgstr ""
 
-#: HyprkiteConfigForm%23110
+#: PlasmyrConfigForm%23110
 msgid "Defining Surfaces"
 msgstr ""
 
-#: HyprkiteConfigForm%23111
+#: PlasmyrConfigForm%23111
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">Surface is "
 "combination of three parameters: Screen(Output) name and optional "
@@ -506,7 +506,7 @@ msgid ""
 "style=\" font-size:12pt;\">to make label for all monitors or</span><span "
 "style=\" font-size:12pt; font-weight:700;\"> mainScreen=HDMI-A-1,DP-"
 "2:Desktop 1 </span><span style=\" font-size:12pt;\">in another parts of "
-"Hyprkite config you can use </span><span style=\" font-size:12pt; font-"
+"Plasmyr config you can use </span><span style=\" font-size:12pt; font-"
 "weight:700;\">mainMonitor</span><span style=\" font-size:12pt;\"> as surface "
 "name(</span><span style=\" font-size:12pt; font-weight:700;\">All Case "
 "Sensitive)</span><span style=\" font-size:12pt;\">.Please note that there "
@@ -517,11 +517,11 @@ msgid ""
 "and you want the monitor to have this config. </span></p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23112
+#: PlasmyrConfigForm%23112
 msgid "Surfaces Configuration"
 msgstr ""
 
-#: HyprkiteConfigForm%23113
+#: PlasmyrConfigForm%23113
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">Overriding default "
 "parameters for every surface. Format: </span><span style=\" font-size:12pt; "
@@ -537,27 +537,27 @@ msgid ""
 "disable overcapacity windows movement on them.</span></p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23114
+#: PlasmyrConfigForm%23114
 msgid "Geometry"
 msgstr ""
 
-#: HyprkiteConfigForm%23115
+#: PlasmyrConfigForm%23115
 msgid "Default Gaps"
 msgstr ""
 
-#: HyprkiteConfigForm%23116
+#: PlasmyrConfigForm%23116
 msgid "px"
 msgstr ""
 
-#: HyprkiteConfigForm%23117
+#: PlasmyrConfigForm%23117
 msgid "Between tiles"
 msgstr ""
 
-#: HyprkiteConfigForm%23118
+#: PlasmyrConfigForm%23118
 msgid "Override default gaps for a screen"
 msgstr ""
 
-#: HyprkiteConfigForm%23119
+#: PlasmyrConfigForm%23119
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">Overriding default "
 "gaps parameters for defined SurfaceLabel(see Surfaces tab). Format:</span></"
@@ -576,37 +576,37 @@ msgid ""
 "</p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23120
+#: PlasmyrConfigForm%23120
 msgid "SurfaceLabel:<left,right,top,bottom,between>=number,...<Enter>"
 msgstr ""
 
-#: HyprkiteConfigForm%23121
+#: PlasmyrConfigForm%23121
 msgid "Maximum Tile Width"
 msgstr ""
 
-#: HyprkiteConfigForm%23122
+#: PlasmyrConfigForm%23122
 msgid "Ratio of the max width to screen height "
 msgstr ""
 
-#: HyprkiteConfigForm%23123
+#: PlasmyrConfigForm%23123
 msgid ""
 "<html><head/><body><p>value 1.6 means the width of the tile can be 60% "
 "greater than  the height</p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23124
+#: PlasmyrConfigForm%23124
 msgid "Limit the width of tiled windows"
 msgstr ""
 
-#: HyprkiteConfigForm%23125
+#: PlasmyrConfigForm%23125
 msgid "Shortcuts"
 msgstr ""
 
-#: HyprkiteConfigForm%23126
+#: PlasmyrConfigForm%23126
 msgid "Alter Register"
 msgstr ""
 
-#: HyprkiteConfigForm%23127
+#: PlasmyrConfigForm%23127
 msgid ""
 "<html><head/><body><p>Double push AlterRegisterSC to toggle on/off  the "
 "Register.</p><p>add shortcut sequence:</p><p><span style=\" font-"
@@ -615,572 +615,572 @@ msgid ""
 "p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23128
+#: PlasmyrConfigForm%23128
 msgid "Duration: "
 msgstr ""
 
-#: HyprkiteConfigForm%23129
+#: PlasmyrConfigForm%23129
 msgid ""
 "<html><head/><body><p>Push twice AlterRegisterSC shortcut to toggle Register "
 "Mode</p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23130
+#: PlasmyrConfigForm%23130
 msgid "Push twice  to toggle"
 msgstr ""
 
-#: HyprkiteConfigForm%23131
+#: PlasmyrConfigForm%23131
 msgid ""
 "<html><head/><body><p>After this time the register state will return to its "
 "original state. Any shortcut will refresh this timer.</p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23132
+#: PlasmyrConfigForm%23132
 msgid "ms"
 msgstr ""
 
-#: HyprkiteConfigForm%23133
+#: PlasmyrConfigForm%23133
 msgid ""
 "<html><head/><body><p>Alter Register shortcut will toggle register. Switch "
 "on/off without timeout.</p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23134
+#: PlasmyrConfigForm%23134
 msgid "Push to toggle"
 msgstr ""
 
-#: HyprkiteConfigForm%23135
+#: PlasmyrConfigForm%23135
 msgid "Possible shortcuts and actions (for information only)"
 msgstr ""
 
-#: HyprkiteConfigForm%23136
+#: PlasmyrConfigForm%23136
 msgid "AlterRegister"
 msgstr ""
 
-#: HyprkiteConfigForm%23137
+#: PlasmyrConfigForm%23137
 msgid "Decrease"
 msgstr ""
 
-#: HyprkiteConfigForm%23138
+#: PlasmyrConfigForm%23138
 msgid "DWMLeft"
 msgstr ""
 
-#: HyprkiteConfigForm%23139
+#: PlasmyrConfigForm%23139
 msgid "DWMRight"
 msgstr ""
 
-#: HyprkiteConfigForm%23140
+#: PlasmyrConfigForm%23140
 msgid "FocusDown"
 msgstr ""
 
-#: HyprkiteConfigForm%23141
+#: PlasmyrConfigForm%23141
 msgid "FocusLeft"
 msgstr ""
 
-#: HyprkiteConfigForm%23142
+#: PlasmyrConfigForm%23142
 msgid "FocusNext"
 msgstr ""
 
-#: HyprkiteConfigForm%23143
+#: PlasmyrConfigForm%23143
 msgid "FocusPrev"
 msgstr ""
 
-#: HyprkiteConfigForm%23144
+#: PlasmyrConfigForm%23144
 msgid "FocusRight"
 msgstr ""
 
-#: HyprkiteConfigForm%23145
+#: PlasmyrConfigForm%23145
 msgid "FocusUp"
 msgstr ""
 
-#: HyprkiteConfigForm%23146
+#: PlasmyrConfigForm%23146
 msgid "GrowHeight"
 msgstr ""
 
-#: HyprkiteConfigForm%23147
+#: PlasmyrConfigForm%23147
 msgid "GrowWidth"
 msgstr ""
 
-#: HyprkiteConfigForm%23148
+#: PlasmyrConfigForm%23148
 msgid "Increase"
 msgstr ""
 
-#: HyprkiteConfigForm%23149
+#: PlasmyrConfigForm%23149
 msgid "LayoutChooser"
 msgstr ""
 
-#: HyprkiteConfigForm%23150
+#: PlasmyrConfigForm%23150
 msgid "LowerSurfaceCapacity"
 msgstr ""
 
-#: HyprkiteConfigForm%23151
+#: PlasmyrConfigForm%23151
 msgid "NextLayout"
 msgstr ""
 
-#: HyprkiteConfigForm%23152
+#: PlasmyrConfigForm%23152
 msgid "PreviousLayout"
 msgstr ""
 
-#: HyprkiteConfigForm%23153
+#: PlasmyrConfigForm%23153
 msgid "RaiseSurfaceCapacity"
 msgstr ""
 
-#: HyprkiteConfigForm%23154
+#: PlasmyrConfigForm%23154
 msgid "ResetSurfaceCapacity"
 msgstr ""
 
-#: HyprkiteConfigForm%23155
+#: PlasmyrConfigForm%23155
 msgid "Rotate"
 msgstr ""
 
-#: HyprkiteConfigForm%23156
+#: PlasmyrConfigForm%23156
 msgid "RotatePart"
 msgstr ""
 
-#: HyprkiteConfigForm%23157
+#: PlasmyrConfigForm%23157
 msgid "ScrollingCenterColumn"
 msgstr ""
 
-#: HyprkiteConfigForm%23158
+#: PlasmyrConfigForm%23158
 msgid "IncreaseSplitRatio"
 msgstr ""
 
-#: HyprkiteConfigForm%23159
+#: PlasmyrConfigForm%23159
 msgid "ScrollingConsumeOrExpelLeft"
 msgstr ""
 
-#: HyprkiteConfigForm%23160
+#: PlasmyrConfigForm%23160
 msgid "DecreaseSplitRatio"
 msgstr ""
 
-#: HyprkiteConfigForm%23161
+#: PlasmyrConfigForm%23161
 msgid "ScrollingConsumeOrExpelRight"
 msgstr ""
 
-#: HyprkiteConfigForm%23162
+#: PlasmyrConfigForm%23162
 msgid "PreselectLeft"
 msgstr ""
 
-#: HyprkiteConfigForm%23163
+#: PlasmyrConfigForm%23163
 msgid "ScrollingFitActive"
 msgstr ""
 
-#: HyprkiteConfigForm%23164
+#: PlasmyrConfigForm%23164
 msgid "PreselectRight"
 msgstr ""
 
-#: HyprkiteConfigForm%23165
+#: PlasmyrConfigForm%23165
 msgid "ScrollingFitAll"
 msgstr ""
 
-#: HyprkiteConfigForm%23166
+#: PlasmyrConfigForm%23166
 msgid "PreselectUp"
 msgstr ""
 
-#: HyprkiteConfigForm%23167
+#: PlasmyrConfigForm%23167
 msgid "ScrollingFitVisible"
 msgstr ""
 
-#: HyprkiteConfigForm%23168
+#: PlasmyrConfigForm%23168
 msgid "PreselectDown"
 msgstr ""
 
-#: HyprkiteConfigForm%23169
+#: PlasmyrConfigForm%23169
 msgid "ScrollingPromote"
 msgstr ""
 
-#: HyprkiteConfigForm%23170
+#: PlasmyrConfigForm%23170
 msgid "PreselectClear"
 msgstr ""
 
-#: HyprkiteConfigForm%23171
+#: PlasmyrConfigForm%23171
 msgid "ScrollingSwapColumnLeft"
 msgstr ""
 
-#: HyprkiteConfigForm%23172
+#: PlasmyrConfigForm%23172
 msgid "SwapSplit"
 msgstr ""
 
-#: HyprkiteConfigForm%23173
+#: PlasmyrConfigForm%23173
 msgid "ScrollingSwapColumnRight"
 msgstr ""
 
-#: HyprkiteConfigForm%23174
+#: PlasmyrConfigForm%23174
 msgid "MoveToRoot"
 msgstr ""
 
-#: HyprkiteConfigForm%23175
+#: PlasmyrConfigForm%23175
 msgid "TogglePseudotile"
 msgstr ""
 
-#: HyprkiteConfigForm%23176
+#: PlasmyrConfigForm%23176
 msgid "SetBinaryTreeLayout"
 msgstr ""
 
-#: HyprkiteConfigForm%23177
+#: PlasmyrConfigForm%23177
 msgid "SetCascadeLayout"
 msgstr ""
 
-#: HyprkiteConfigForm%23178
+#: PlasmyrConfigForm%23178
 msgid "SetColumnsLayout"
 msgstr ""
 
-#: HyprkiteConfigForm%23179
+#: PlasmyrConfigForm%23179
 msgid "SetFloatingLayout"
 msgstr ""
 
-#: HyprkiteConfigForm%23180
+#: PlasmyrConfigForm%23180
 msgid "SetMaster"
 msgstr ""
 
-#: HyprkiteConfigForm%23181
+#: PlasmyrConfigForm%23181
 msgid "SetMonocleLayout"
 msgstr ""
 
-#: HyprkiteConfigForm%23182
+#: PlasmyrConfigForm%23182
 msgid "SetQuarterLayout"
 msgstr ""
 
-#: HyprkiteConfigForm%23183
+#: PlasmyrConfigForm%23183
 msgid "SetScrollingLayout"
 msgstr ""
 
-#: HyprkiteConfigForm%23184
+#: PlasmyrConfigForm%23184
 msgid "SetSpiralLayout"
 msgstr ""
 
-#: HyprkiteConfigForm%23185
+#: PlasmyrConfigForm%23185
 msgid "SetSpreadLayout"
 msgstr ""
 
-#: HyprkiteConfigForm%23186
+#: PlasmyrConfigForm%23186
 msgid "SetStackedLayout"
 msgstr ""
 
-#: HyprkiteConfigForm%23187
+#: PlasmyrConfigForm%23187
 msgid "SetStairLayout"
 msgstr ""
 
-#: HyprkiteConfigForm%23188
+#: PlasmyrConfigForm%23188
 msgid "SetThreeColumnLayout"
 msgstr ""
 
-#: HyprkiteConfigForm%23189
+#: PlasmyrConfigForm%23189
 msgid "SetTileLayout"
 msgstr ""
 
-#: HyprkiteConfigForm%23190
+#: PlasmyrConfigForm%23190
 msgid "ShowCurrentCapacity"
 msgstr ""
 
-#: HyprkiteConfigForm%23191
+#: PlasmyrConfigForm%23191
 msgid "MoveDown"
 msgstr ""
 
-#: HyprkiteConfigForm%23192
+#: PlasmyrConfigForm%23192
 msgid "MoveLeft"
 msgstr ""
 
-#: HyprkiteConfigForm%23193
+#: PlasmyrConfigForm%23193
 msgid "MoveRight"
 msgstr ""
 
-#: HyprkiteConfigForm%23194
+#: PlasmyrConfigForm%23194
 msgid "MoveUp"
 msgstr ""
 
-#: HyprkiteConfigForm%23195
+#: PlasmyrConfigForm%23195
 msgid "ShrinkHeight"
 msgstr ""
 
-#: HyprkiteConfigForm%23196
+#: PlasmyrConfigForm%23196
 msgid "ShrinkWidth"
 msgstr ""
 
-#: HyprkiteConfigForm%23197
+#: PlasmyrConfigForm%23197
 msgid "SwapDown"
 msgstr ""
 
-#: HyprkiteConfigForm%23198
+#: PlasmyrConfigForm%23198
 msgid "SwapUp"
 msgstr ""
 
-#: HyprkiteConfigForm%23199
+#: PlasmyrConfigForm%23199
 msgid "ToggleDock"
 msgstr ""
 
-#: HyprkiteConfigForm%23200
+#: PlasmyrConfigForm%23200
 msgid "ToggleFloat"
 msgstr ""
 
-#: HyprkiteConfigForm%23201
+#: PlasmyrConfigForm%23201
 msgid "ToggleFloatAll"
 msgstr ""
 
-#: HyprkiteConfigForm%23202
+#: PlasmyrConfigForm%23202
 msgid "ToggleRegister"
 msgstr ""
 
-#: HyprkiteConfigForm%23203
+#: PlasmyrConfigForm%23203
 msgid "AlterRegisterSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23204
+#: PlasmyrConfigForm%23204
 msgid "DecreaseSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23205
+#: PlasmyrConfigForm%23205
 msgid "FocusDownSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23206
+#: PlasmyrConfigForm%23206
 msgid "FocusLeftSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23207
+#: PlasmyrConfigForm%23207
 msgid "FocusNextSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23208
+#: PlasmyrConfigForm%23208
 msgid "FocusPrevSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23209
+#: PlasmyrConfigForm%23209
 msgid "FocusRightSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23210
+#: PlasmyrConfigForm%23210
 msgid "FocusUpSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23211
+#: PlasmyrConfigForm%23211
 msgid "GrowHeightSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23212
+#: PlasmyrConfigForm%23212
 msgid "GrowWidthSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23213
+#: PlasmyrConfigForm%23213
 msgid "IncreaseSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23214
+#: PlasmyrConfigForm%23214
 msgid "LayoutChooserSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23215
+#: PlasmyrConfigForm%23215
 msgid "LowerSurfaceCapacitySC"
 msgstr ""
 
-#: HyprkiteConfigForm%23216
+#: PlasmyrConfigForm%23216
 msgid "NextLayoutSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23217
+#: PlasmyrConfigForm%23217
 msgid "PreviousLayoutSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23218
+#: PlasmyrConfigForm%23218
 msgid "RaiseSurfaceCapacitySC"
 msgstr ""
 
-#: HyprkiteConfigForm%23219
+#: PlasmyrConfigForm%23219
 msgid "RotateSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23220
+#: PlasmyrConfigForm%23220
 msgid "RotatePartSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23221
+#: PlasmyrConfigForm%23221
 msgid "ScrollingCenterColumnSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23222
+#: PlasmyrConfigForm%23222
 msgid "IncreaseSplitRatioSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23223
+#: PlasmyrConfigForm%23223
 msgid "ScrollingConsumeOrExpelLeftSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23224
+#: PlasmyrConfigForm%23224
 msgid "DecreaseSplitRatioSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23225
+#: PlasmyrConfigForm%23225
 msgid "ScrollingConsumeOrExpelRightSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23226
+#: PlasmyrConfigForm%23226
 msgid "PreselectLeftSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23227
+#: PlasmyrConfigForm%23227
 msgid "ScrollingFitActiveSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23228
+#: PlasmyrConfigForm%23228
 msgid "PreselectRightSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23229
+#: PlasmyrConfigForm%23229
 msgid "ScrollingFitAllSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23230
+#: PlasmyrConfigForm%23230
 msgid "PreselectUpSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23231
+#: PlasmyrConfigForm%23231
 msgid "ScrollingFitVisibleSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23232
+#: PlasmyrConfigForm%23232
 msgid "PreselectDownSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23233
+#: PlasmyrConfigForm%23233
 msgid "ScrollingPromoteSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23234
+#: PlasmyrConfigForm%23234
 msgid "PreselectClearSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23235
+#: PlasmyrConfigForm%23235
 msgid "ScrollingSwapColumnLeftSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23236
+#: PlasmyrConfigForm%23236
 msgid "SwapSplitSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23237
+#: PlasmyrConfigForm%23237
 msgid "ScrollingSwapColumnRightSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23238
+#: PlasmyrConfigForm%23238
 msgid "MoveToRootSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23239
+#: PlasmyrConfigForm%23239
 msgid "TogglePseudotileSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23240
+#: PlasmyrConfigForm%23240
 msgid "SetBinaryTreeLayoutSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23241
+#: PlasmyrConfigForm%23241
 msgid "SetCascadeLayoutSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23242
+#: PlasmyrConfigForm%23242
 msgid "SetColumnsLayoutSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23243
+#: PlasmyrConfigForm%23243
 msgid "SetFloatingLayoutSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23244
+#: PlasmyrConfigForm%23244
 msgid "SetMasterSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23245
+#: PlasmyrConfigForm%23245
 msgid "SetMonocleLayoutSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23246
+#: PlasmyrConfigForm%23246
 msgid "SetQuarterLayoutSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23247
+#: PlasmyrConfigForm%23247
 msgid "SetScrollingLayoutSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23248
+#: PlasmyrConfigForm%23248
 msgid "SetSpiralLayoutSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23249
+#: PlasmyrConfigForm%23249
 msgid "SetSpreadLayoutSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23250
+#: PlasmyrConfigForm%23250
 msgid "SetStackedLayoutSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23251
+#: PlasmyrConfigForm%23251
 msgid "SetStairLayoutSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23252
+#: PlasmyrConfigForm%23252
 msgid "SetThreeColumnLayoutSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23253
+#: PlasmyrConfigForm%23253
 msgid "SetTileLayoutSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23254
+#: PlasmyrConfigForm%23254
 msgid "MoveDownSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23255
+#: PlasmyrConfigForm%23255
 msgid "MoveLeftSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23256
+#: PlasmyrConfigForm%23256
 msgid "MoveRightSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23257
+#: PlasmyrConfigForm%23257
 msgid "MoveUpSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23258
+#: PlasmyrConfigForm%23258
 msgid "ShrinkHeightSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23259
+#: PlasmyrConfigForm%23259
 msgid "ShrinkWidthSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23260
+#: PlasmyrConfigForm%23260
 msgid "ToggleDockSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23261
+#: PlasmyrConfigForm%23261
 msgid "ToggleFloatSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23262
+#: PlasmyrConfigForm%23262
 msgid "ToggleFloatAllSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23263
+#: PlasmyrConfigForm%23263
 msgid "Actions"
 msgstr ""
 
-#: HyprkiteConfigForm%23264
+#: PlasmyrConfigForm%23264
 msgid "Default shortcuts override"
 msgstr ""
 
-#: HyprkiteConfigForm%23265
+#: PlasmyrConfigForm%23265
 msgid ""
 "<html><head/><body><p>Max waiting time the sequence of shortcuts. By default "
 "no sequences configured, but you can configure them by yourself below text "
 "field.</p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23266
+#: PlasmyrConfigForm%23266
 msgid "Sequence time"
 msgstr ""
 
-#: HyprkiteConfigForm%23267
+#: PlasmyrConfigForm%23267
 msgid ""
 "<html><head/><body><p><span style=\" font-size:10pt;\">One rule per line. "
 "Case insensitive. Format:</span></p><p><span style=\" font-size:10pt; font-"
@@ -1192,10 +1192,10 @@ msgid ""
 "actions&quot;.</span></p><p><span style=\" font-size:10pt;\">Flags (at least "
 "one action flag is required):</span></p><p><span style=\" font-size:10pt; "
 "font-weight:700;\">mainaction|ma</span><span style=\" font-size:10pt;\"> — "
-"the action to perform (HyprkiteAction).</span></p><p><span style=\" font-"
+"the action to perform (PlasmyrAction).</span></p><p><span style=\" font-"
 "size:10pt; font-weight:700;\">registeraction|ra</span><span style=\" font-"
 "size:10pt;\"> — the action to perform while the register (meta) mode is "
-"active (HyprkiteAction). Use null to clear it.</span></p><p><span style=\" "
+"active (PlasmyrAction). Use null to clear it.</span></p><p><span style=\" "
 "font-size:10pt; font-weight:700;\">null</span><span style=\" font-"
 "size:10pt;\"> — clears an action: ma=null disables the normal action, "
 "ra=null makes register mode fall back to the main action.</span></p><p><span "
@@ -1215,209 +1215,209 @@ msgid ""
 "body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23268
+#: PlasmyrConfigForm%23268
 msgid "?"
 msgstr ""
 
-#: HyprkiteConfigForm%23269
+#: PlasmyrConfigForm%23269
 msgid "Behavior"
 msgstr ""
 
-#: HyprkiteConfigForm%23270
+#: PlasmyrConfigForm%23270
 msgid "Layout Adjustment"
 msgstr ""
 
-#: HyprkiteConfigForm%23271
+#: PlasmyrConfigForm%23271
 msgid ""
 "Resizing window will cause layout to be adjusted. The actual behaviour might "
 "differ based on layout in use."
 msgstr ""
 
-#: HyprkiteConfigForm%23272
+#: PlasmyrConfigForm%23272
 msgid "Adjust layout by resizing windows"
 msgstr ""
 
-#: HyprkiteConfigForm%23273
+#: PlasmyrConfigForm%23273
 msgid ""
 "If enabled, resizing window will immediately adjust layout. If disabled, "
 "layout will be adjusted *after* window resizing is over."
 msgstr ""
 
-#: HyprkiteConfigForm%23274
+#: PlasmyrConfigForm%23274
 msgid "Adjust layout in realtime as window is being resized"
 msgstr ""
 
-#: HyprkiteConfigForm%23275
+#: PlasmyrConfigForm%23275
 msgid "Focus/Move Keys"
 msgstr ""
 
-#: HyprkiteConfigForm%23276
+#: PlasmyrConfigForm%23276
 msgid "focusing/moving across Vdesktops"
 msgstr ""
 
-#: HyprkiteConfigForm%23277
+#: PlasmyrConfigForm%23277
 msgid "Register"
 msgstr ""
 
-#: HyprkiteConfigForm%23278
+#: PlasmyrConfigForm%23278
 msgid "focusing/moving across screens"
 msgstr ""
 
-#: HyprkiteConfigForm%23279
+#: PlasmyrConfigForm%23279
 msgid "Normal"
 msgstr ""
 
-#: HyprkiteConfigForm%23280
+#: PlasmyrConfigForm%23280
 msgid ""
 "<html><head/><body><p>What types of window can be focused/moved using "
-"Hyprkite's focus/move keys. </p><p><span style=\" font-weight:700;\">Special "
+"Plasmyr's focus/move keys. </p><p><span style=\" font-weight:700;\">Special "
 ": focus up - </span>walk on screens. <span style=\" font-weight:700;\">focus "
 "down - </span>walk on all the windows, even those that are not managed and "
-"registered by Hyprkite. <span style=\" font-weight:700;\">focus left/right - "
+"registered by Plasmyr. <span style=\" font-weight:700;\">focus left/right - "
 "</span>walk on Virtual Desktops.</p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23281
+#: PlasmyrConfigForm%23281
 msgid "Tiled+Docked+Float"
 msgstr ""
 
-#: HyprkiteConfigForm%23282
+#: PlasmyrConfigForm%23282
 msgid "Tiled"
 msgstr ""
 
-#: HyprkiteConfigForm%23283
+#: PlasmyrConfigForm%23283
 msgid "Docked"
 msgstr ""
 
-#: HyprkiteConfigForm%23284
+#: PlasmyrConfigForm%23284
 msgid "Tiled+Float"
 msgstr ""
 
-#: HyprkiteConfigForm%23285
+#: PlasmyrConfigForm%23285
 msgid "Tiled+Docked"
 msgstr ""
 
-#: HyprkiteConfigForm%23286
+#: PlasmyrConfigForm%23286
 msgid "Float+Docked"
 msgstr ""
 
-#: HyprkiteConfigForm%23287
+#: PlasmyrConfigForm%23287
 msgid "Special"
 msgstr ""
 
-#: HyprkiteConfigForm%23288
+#: PlasmyrConfigForm%23288
 msgid ""
 "<html><head/><body><p>What types of window can be focused/moved using "
-"Hyprkite's focus/move keys in meta Mode. </p><p>Meta shortcuts: <span "
+"Plasmyr's focus/move keys in meta Mode. </p><p>Meta shortcuts: <span "
 "style=\" font-weight:700;\">MetaFocusLeft</span>, <span style=\" font-"
 "weight:700;\">MetaFocusRight</span>, <span style=\" font-weight:700;\">"
 "MetaFocusUp</span>, <span style=\" font-weight:700;\">MetaFocusDown</span></"
 "p><p>These Meta Shortcuts have configured on the same Focus keys. Can be "
-"overridden in Hyprkite Meta Mode configuration settings (see wiki).</p><p>"
+"overridden in Plasmyr Meta Mode configuration settings (see wiki).</p><p>"
 "<span style=\" font-weight:700;\">Special : focus up - </span>walk on "
 "screens. <span style=\" font-weight:700;\">focus down - </span>walk on all "
-"the windows, even those that are not managed and registered by Hyprkite. "
+"the windows, even those that are not managed and registered by Plasmyr. "
 "<span style=\" font-weight:700;\">focus left/right - </span>walk on Virtual "
 "Desktops.</p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23289
+#: PlasmyrConfigForm%23289
 msgid ""
 "Move mouse cursor to the center of a window/screen when it becomes focused"
 msgstr ""
 
-#: HyprkiteConfigForm%23290
+#: PlasmyrConfigForm%23290
 msgid "Move pointer to window/screen center on focus"
 msgstr ""
 
-#: HyprkiteConfigForm%23291
+#: PlasmyrConfigForm%23291
 msgid ""
-"Move the pointer only when focus changes through a Hyprkite shortcut, never "
+"Move the pointer only when focus changes through a Plasmyr shortcut, never "
 "when a new window takes focus on its own"
 msgstr ""
 
-#: HyprkiteConfigForm%23292
-msgid "Only on Hyprkite shortcuts"
+#: PlasmyrConfigForm%23292
+msgid "Only on Plasmyr shortcuts"
 msgstr ""
 
-#: HyprkiteConfigForm%23293
+#: PlasmyrConfigForm%23293
 msgid ""
 "Move mouse cursor to the center of the focused window whenever its size "
 "changes (tiling, shortcuts). Moving or resizing a window with the mouse "
 "never moves the pointer."
 msgstr ""
 
-#: HyprkiteConfigForm%23294
+#: PlasmyrConfigForm%23294
 msgid "Also when the focused window is resized"
 msgstr ""
 
-#: HyprkiteConfigForm%23295
+#: PlasmyrConfigForm%23295
 msgid ""
 "Move mouse cursor to the center of a window that opens, or of the newly "
-"focused window when one closes. Only matters while \"Only on Hyprkite "
+"focused window when one closes. Only matters while \"Only on Plasmyr "
 "shortcuts\" is checked."
 msgstr ""
 
-#: HyprkiteConfigForm%23296
+#: PlasmyrConfigForm%23296
 msgid "Also when a window opens or closes"
 msgstr ""
 
-#: HyprkiteConfigForm%23297
+#: PlasmyrConfigForm%23297
 msgid "Position of the New Window"
 msgstr ""
 
-#: HyprkiteConfigForm%23298
+#: PlasmyrConfigForm%23298
 msgid "Last"
 msgstr ""
 
-#: HyprkiteConfigForm%23299
+#: PlasmyrConfigForm%23299
 msgid "Before Focus"
 msgstr ""
 
-#: HyprkiteConfigForm%23300
+#: PlasmyrConfigForm%23300
 msgid "After Focus"
 msgstr ""
 
-#: HyprkiteConfigForm%23301
+#: PlasmyrConfigForm%23301
 msgid "Rules"
 msgstr ""
 
-#: HyprkiteConfigForm%23302
+#: PlasmyrConfigForm%23302
 msgid "Ignore Windows"
 msgstr ""
 
-#: HyprkiteConfigForm%23303
+#: PlasmyrConfigForm%23303
 msgid "By Title"
 msgstr ""
 
-#: HyprkiteConfigForm%23304
+#: PlasmyrConfigForm%23304
 msgid "By Class"
 msgstr ""
 
-#: HyprkiteConfigForm%23305
+#: PlasmyrConfigForm%23305
 msgid ""
 "Comma-separated list of window classes. Matching windows will not be tiled. "
 "These classes are always ignored: krunner, yakuake, spectacle, kded5, "
 "xwaylandvideobridge, plasmashell, ksplashqml, org.kde.plasmashell, "
 "org.kde.polkit-kde-authentication-agent-1, org.kde.kruler, kruler, "
-"kwin_wayland, ksmserver-logout-greeter, org.hyprkite.configurator"
+"kwin_wayland, ksmserver-logout-greeter, org.plasmyr.configurator"
 msgstr ""
 
-#: HyprkiteConfigForm%23306
+#: PlasmyrConfigForm%23306
 msgid ""
 "Comma-separated list of keywords(or substrings). Any windows with matching "
 "title will not be tiled."
 msgstr ""
 
-#: HyprkiteConfigForm%23307
+#: PlasmyrConfigForm%23307
 msgid "By Role"
 msgstr ""
 
-#: HyprkiteConfigForm%23308
+#: PlasmyrConfigForm%23308
 msgid "Also match resource name"
 msgstr ""
 
-#: HyprkiteConfigForm%23309
+#: PlasmyrConfigForm%23309
 msgid ""
 "Also match the resource name in class rules, both for ignoring and for "
 "floating windows: the WM_CLASS instance name on X11, or the executable file "
@@ -1426,56 +1426,56 @@ msgid ""
 "even when its class (app id) is changed with --class."
 msgstr ""
 
-#: HyprkiteConfigForm%23310
+#: PlasmyrConfigForm%23310
 msgid "Disable Tiling"
 msgstr ""
 
-#: HyprkiteConfigForm%23311
+#: PlasmyrConfigForm%23311
 msgid ""
 "<html><head/><body><p>Comma-separated list of activity IDs. See Readme or "
 "Issue #125 to know IDs. Windows in corresponding activities will not be "
 "tiled.</p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23312
+#: PlasmyrConfigForm%23312
 msgid "On Activity (activityId)"
 msgstr ""
 
-#: HyprkiteConfigForm%23313
+#: PlasmyrConfigForm%23313
 msgid "On Screen (name)"
 msgstr ""
 
-#: HyprkiteConfigForm%23314
+#: PlasmyrConfigForm%23314
 msgid ""
 "Comma-separated list of screen names. Windows in corresponding screens will "
 "not be tiled."
 msgstr ""
 
-#: HyprkiteConfigForm%23315
+#: PlasmyrConfigForm%23315
 msgid "On Virtual Desktop"
 msgstr ""
 
-#: HyprkiteConfigForm%23316
+#: PlasmyrConfigForm%23316
 msgid ""
 "Comma-separated list of Virtual Desktops names. Windows corresponding to "
 "these will not be tiled."
 msgstr ""
 
-#: HyprkiteConfigForm%23317
+#: PlasmyrConfigForm%23317
 msgid "Always, except by class"
 msgstr ""
 
-#: HyprkiteConfigForm%23318
+#: PlasmyrConfigForm%23318
 msgid ""
 "Comma-separated list of window classes. Matching windows will become tiled "
 "automatically."
 msgstr ""
 
-#: HyprkiteConfigForm%23319
+#: PlasmyrConfigForm%23319
 msgid "Screen default layout"
 msgstr ""
 
-#: HyprkiteConfigForm%23320
+#: PlasmyrConfigForm%23320
 msgid ""
 "<html><head/><body><p>Comma-separated list OutputName:LayoutName. 'Layout' "
 "word can be omit. </p><p>2 monitors example: HDMI-A-1:spread,DP-2:tile</p><p>"
@@ -1483,93 +1483,93 @@ msgid ""
 "p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23321
+#: PlasmyrConfigForm%23321
 msgid "OutputName:LayoutName,..."
 msgstr ""
 
-#: HyprkiteConfigForm%23322
+#: PlasmyrConfigForm%23322
 msgid "Default floating windows settings"
 msgstr ""
 
-#: HyprkiteConfigForm%23323
+#: PlasmyrConfigForm%23323
 msgid "Height"
 msgstr ""
 
-#: HyprkiteConfigForm%23324
+#: PlasmyrConfigForm%23324
 msgid ""
 "<html><head/><body><p>Percentage of the range from the top of the screen to "
 "the window placed in the center of the screen.Determines the randomization "
 "spread.</p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23325
+#: PlasmyrConfigForm%23325
 msgid "Width "
 msgstr ""
 
-#: HyprkiteConfigForm%23326
+#: PlasmyrConfigForm%23326
 msgid ""
 "<html><head/><body><p>The initial width of a floating window in percent of "
 "the screen width.</p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23327
+#: PlasmyrConfigForm%23327
 msgid "Randomize initial position "
 msgstr ""
 
-#: HyprkiteConfigForm%23328
+#: PlasmyrConfigForm%23328
 msgid ""
 "<html><head/><body><p>The initial height of a floating window in percent of "
 "the screen height.</p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23329
+#: PlasmyrConfigForm%23329
 msgid "Override native float size"
 msgstr ""
 
-#: HyprkiteConfigForm%23330
+#: PlasmyrConfigForm%23330
 msgid "Float window resize step"
 msgstr ""
 
-#: HyprkiteConfigForm%23331
+#: PlasmyrConfigForm%23331
 msgid ""
 "<html><head/><body><p>Percentage of the range from the left border of the "
 "screen to the window placed in the center of the screen.Determines the "
 "randomization spread.</p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23332
+#: PlasmyrConfigForm%23332
 msgid ""
 "<html><head/><body><p>What percentage of the screen width will the floating "
 "window expand or contract by each time the keyboard shortcut is pressed?</p>"
 "</body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23333
+#: PlasmyrConfigForm%23333
 msgid ""
 "<html><head/><body><p>What percentage of the screen height will the floating "
 "window expand or contract by each time the keyboard shortcut is pressed?</p>"
 "</body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23334
+#: PlasmyrConfigForm%23334
 msgid ""
 "This is mainly for debugging purpose, but can also be used to meet some "
 "specific requirements."
 msgstr ""
 
-#: HyprkiteConfigForm%23335
+#: PlasmyrConfigForm%23335
 msgid "by default all new windows become floating"
 msgstr ""
 
-#: HyprkiteConfigForm%23336
+#: PlasmyrConfigForm%23336
 msgid "Float utility windows(applies to window type Dialog, Splash, Utility)"
 msgstr ""
 
-#: HyprkiteConfigForm%23337
+#: PlasmyrConfigForm%23337
 msgid "Override default floating window settings"
 msgstr ""
 
-#: HyprkiteConfigForm%23338
+#: PlasmyrConfigForm%23338
 msgid ""
 "<html><head/><body><p><span style=\" font-size:10pt;\">One rule per line. "
 "Format:</span></p><p><span style=\" font-size:10pt; font-weight:700;\">"
@@ -1581,7 +1581,7 @@ msgid ""
 "match the window class (app id on Wayland). Resource names are matched only "
 "when <i>Also match resource name</i> is enabled in the Rules tab.<br/></span>"
 "</p><p><span style=\" font-size:10pt;\">Examples:</span></p><p><span "
-"style=\" font-size:10pt;\">Make Hyprkite settings float:</span></p><p><span "
+"style=\" font-size:10pt;\">Make Plasmyr settings float:</span></p><p><span "
 "style=\" font-size:10pt; font-weight:700;\">systemsettings:Configure — "
 "System Settings:auto=1</span></p><p><span style=\" font-size:10pt;\">Windows "
 "with windowClass </span><span style=\" font-size:10pt; font-weight:700;\">"
@@ -1617,163 +1617,163 @@ msgid ""
 "global)</span></p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23339
+#: PlasmyrConfigForm%23339
 msgid "Dock"
 msgstr ""
 
-#: HyprkiteConfigForm%23340
+#: PlasmyrConfigForm%23340
 msgid "Order of docked windows"
 msgstr ""
 
-#: HyprkiteConfigForm%23341
+#: PlasmyrConfigForm%23341
 msgid "Surfaces configuration"
 msgstr ""
 
-#: HyprkiteConfigForm%23342
+#: PlasmyrConfigForm%23342
 msgid "Default settings for a docked window"
 msgstr ""
 
-#: HyprkiteConfigForm%23343
+#: PlasmyrConfigForm%23343
 msgid "Up/Bottom Dock"
 msgstr ""
 
-#: HyprkiteConfigForm%23344
+#: PlasmyrConfigForm%23344
 msgid "Horizontal Spacer 'horizontalSpacer_5', 40 x 20"
 msgstr ""
 
-#: HyprkiteConfigForm%23345
+#: PlasmyrConfigForm%23345
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">short name:</span>"
 "<span style=\" font-weight:700;\">hh</span></p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23346
+#: PlasmyrConfigForm%23346
 msgid " %"
 msgstr ""
 
-#: HyprkiteConfigForm%23347
+#: PlasmyrConfigForm%23347
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">short name: </span>"
 "<span style=\" font-weight:700;\">hw</span></p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23348
+#: PlasmyrConfigForm%23348
 msgid "<html><head/><body><p>vw - short name</p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23349
+#: PlasmyrConfigForm%23349
 msgid "Wide"
 msgstr ""
 
-#: HyprkiteConfigForm%23350
+#: PlasmyrConfigForm%23350
 msgid "Gaps"
 msgstr ""
 
-#: HyprkiteConfigForm%23351
+#: PlasmyrConfigForm%23351
 msgid "Horizontal "
 msgstr ""
 
-#: HyprkiteConfigForm%23352
+#: PlasmyrConfigForm%23352
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">short name: </span>"
 "<span style=\" font-weight:700;\">hgv</span></p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23353
+#: PlasmyrConfigForm%23353
 msgid " px"
 msgstr ""
 
-#: HyprkiteConfigForm%23354
+#: PlasmyrConfigForm%23354
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">short name:</span>"
 "<span style=\" font-weight:700;\">hgh</span></p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23355
+#: PlasmyrConfigForm%23355
 msgid "Vertical"
 msgstr ""
 
-#: HyprkiteConfigForm%23356
+#: PlasmyrConfigForm%23356
 msgid "Alignment"
 msgstr ""
 
-#: HyprkiteConfigForm%23357
+#: PlasmyrConfigForm%23357
 msgid "Horizontal"
 msgstr ""
 
-#: HyprkiteConfigForm%23358
+#: PlasmyrConfigForm%23358
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">short name: </span>"
 "<span style=\" font-weight:700;\">he</span></p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23359
+#: PlasmyrConfigForm%23359
 msgid "Outside"
 msgstr ""
 
-#: HyprkiteConfigForm%23360
+#: PlasmyrConfigForm%23360
 msgid "Middle"
 msgstr ""
 
-#: HyprkiteConfigForm%23361
+#: PlasmyrConfigForm%23361
 msgid "Inside"
 msgstr ""
 
-#: HyprkiteConfigForm%23362
+#: PlasmyrConfigForm%23362
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">short name:</span>"
 "<span style=\" font-weight:700;\">ha</span></p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23363
+#: PlasmyrConfigForm%23363
 msgid "Left/Right Dock"
 msgstr ""
 
-#: HyprkiteConfigForm%23364
+#: PlasmyrConfigForm%23364
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">short name: </span>"
 "<span style=\" font-weight:700;\">vh</span></p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23365
+#: PlasmyrConfigForm%23365
 msgid "Horizontal Spacer 'horizontalSpacer_4', 40 x 20"
 msgstr ""
 
-#: HyprkiteConfigForm%23366
+#: PlasmyrConfigForm%23366
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">short name: </span>"
 "<span style=\" font-weight:700;\">vw</span></p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23367
+#: PlasmyrConfigForm%23367
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">short name:</span>"
 "<span style=\" font-weight:700;\">vgh</span></p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23368
+#: PlasmyrConfigForm%23368
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">short name:</span>"
 "<span style=\" font-weight:700;\">vgv</span></p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23369
+#: PlasmyrConfigForm%23369
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">short name: </span>"
 "<span style=\" font-weight:700;\">va</span></p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23370
+#: PlasmyrConfigForm%23370
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">short name: </span>"
 "<span style=\" font-weight:700;\">ve</span></p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23371
+#: PlasmyrConfigForm%23371
 msgid "Window class configuration"
 msgstr ""
 
-#: HyprkiteConfigForm%23372
+#: PlasmyrConfigForm%23372
 msgid ""
 "<html><head/><body><p>Overriding default parameters for the specified "
 "WindowClass. Format:</p><p><span style=\" font-weight:700;\">WindowClass</"
@@ -1792,7 +1792,7 @@ msgid ""
 "will displace another if their positions are equal.</p><p><span style=\" "
 "font-weight:700;\">left,right,top,bottom</span> - you can use one them to "
 "explicitly set the initial position.</p><p><span style=\" font-weight:700;\">"
-"auto</span> - automatically makes a window docked. Hyprkite version "
+"auto</span> - automatically makes a window docked. Plasmyr version "
 "&gt;=0.9.9.1</p><p>You can only write down the parameters you want to "
 "change. You can see the short name of the parameter if you hover over any "
 "default parameter above.</p><p>Examples:</p><p>1. if Elisa switches to dock "
@@ -1812,7 +1812,7 @@ msgid ""
 "body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23373
+#: PlasmyrConfigForm%23373
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">Overriding default "
 "parameters for every surface. Format: </span><span style=\" font-size:12pt; "
@@ -1830,15 +1830,15 @@ msgid ""
 "2a543f13fa54:Desktop 1:vg=5,va=2</span></p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23374
+#: PlasmyrConfigForm%23374
 msgid "Dragging settings"
 msgstr ""
 
-#: HyprkiteConfigForm%23375
+#: PlasmyrConfigForm%23375
 msgid "Border"
 msgstr ""
 
-#: HyprkiteConfigForm%23376
+#: PlasmyrConfigForm%23376
 msgid ""
 "<html><head/><body><p>Fill color of the rectangle shown while dragging a "
 "window over a dock slot. <span style=\" font-weight:700; text-decoration: "
@@ -1848,43 +1848,43 @@ msgid ""
 "weight:700;\">77</span></p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23377
+#: PlasmyrConfigForm%23377
 msgid ""
 "<html><head/><body><p>Thickness in pixels of the bottom screen edge that "
 "docks a dragged window. Set to 0 to disable docking to the bottom edge.</p></"
 "body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23378
+#: PlasmyrConfigForm%23378
 msgid "Top "
 msgstr ""
 
-#: HyprkiteConfigForm%23379
+#: PlasmyrConfigForm%23379
 msgid ""
 "<html><head/><body><p>Thickness in pixels of the right screen edge that "
 "docks a dragged window. Set to 0 to disable docking to the right edge.</p></"
 "body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23380
+#: PlasmyrConfigForm%23380
 msgid ""
 "<html><head/><body><p>Thickness in pixels of the top screen edge that docks "
 "a dragged window. Set to 0 to disable docking to the top edge.</p></body></"
 "html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23381
+#: PlasmyrConfigForm%23381
 msgid ""
 "<html><head/><body><p>Thickness in pixels of the left screen edge that docks "
 "a dragged window. Set to 0 to disable docking to the left edge.</p></body></"
 "html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23382
+#: PlasmyrConfigForm%23382
 msgid "Frame"
 msgstr ""
 
-#: HyprkiteConfigForm%23383
+#: PlasmyrConfigForm%23383
 msgid ""
 "<html><head/><body><p>Border color of the rectangle shown while dragging a "
 "window over a dock slot. <span style=\" font-weight:700; text-decoration: "
@@ -1894,39 +1894,39 @@ msgid ""
 "weight:700;\">230</span></p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23384
+#: PlasmyrConfigForm%23384
 msgid "Options"
 msgstr ""
 
-#: HyprkiteConfigForm%23385
+#: PlasmyrConfigForm%23385
 msgid "Window Layer"
 msgstr ""
 
-#: HyprkiteConfigForm%23386
+#: PlasmyrConfigForm%23386
 msgid "Above"
 msgstr ""
 
-#: HyprkiteConfigForm%23387
+#: PlasmyrConfigForm%23387
 msgid "Float  "
 msgstr ""
 
-#: HyprkiteConfigForm%23388
+#: PlasmyrConfigForm%23388
 msgid "The Sole Window properties"
 msgstr ""
 
-#: HyprkiteConfigForm%23389
+#: PlasmyrConfigForm%23389
 msgid "No Borders"
 msgstr ""
 
-#: HyprkiteConfigForm%23390
+#: PlasmyrConfigForm%23390
 msgid "No Gaps"
 msgstr ""
 
-#: HyprkiteConfigForm%23391
+#: PlasmyrConfigForm%23391
 msgid "Output Override"
 msgstr ""
 
-#: HyprkiteConfigForm%23392
+#: PlasmyrConfigForm%23392
 msgid ""
 "<html><head/><body><p>Comma-separated list to override the default Sole "
 "Window properties parameters: OutputName:Width:Height:NoBorders:NoGaps. "
@@ -1940,185 +1940,185 @@ msgid ""
 "Borders nor Gaps, on DP-2: 80% Width and 70% Height</p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23393
+#: PlasmyrConfigForm%23393
 msgid "OutputName:Width:Height,NoBorders,NoGaps,..."
 msgstr ""
 
-#: HyprkiteConfigForm%23394
+#: PlasmyrConfigForm%23394
 msgid "Unfitted Windows"
 msgstr ""
 
-#: HyprkiteConfigForm%23395
+#: PlasmyrConfigForm%23395
 msgid ""
 "If enable make all windows floating if the maximum size to small for tile"
 msgstr ""
 
-#: HyprkiteConfigForm%23396
+#: PlasmyrConfigForm%23396
 msgid "make floating if  max. size of window less than Tile size "
 msgstr ""
 
-#: HyprkiteConfigForm%23397
+#: PlasmyrConfigForm%23397
 msgid ""
 "Some applications stay larger than the size they report as their minimum. "
-"Hyprkite then uses the size the window keeps as its minimum, so it no longer "
+"Plasmyr then uses the size the window keeps as its minimum, so it no longer "
 "overlaps its neighbours."
 msgstr ""
 
-#: HyprkiteConfigForm%23398
+#: PlasmyrConfigForm%23398
 msgid "Learn the real minimum size of windows that refuse to shrink"
 msgstr ""
 
-#: HyprkiteConfigForm%23399
+#: PlasmyrConfigForm%23399
 msgid ""
 "Tiles ignore the minimum size of windows, and the part of a window that "
-"stays larger than its tile is cut off, as in Hyprland. Needs the Hyprkite "
+"stays larger than its tile is cut off, as in Hyprland. Needs the Plasmyr "
 "Clip desktop effect; without it the window keeps its minimum size."
 msgstr ""
 
-#: HyprkiteConfigForm%23400
+#: PlasmyrConfigForm%23400
 msgid "Cut off windows that do not fit their tile (Hyprland style)"
 msgstr ""
 
-#: HyprkiteConfigForm%23401
+#: PlasmyrConfigForm%23401
 msgid ""
 "If enable make all windows floating if they minimum size to large for tile"
 msgstr ""
 
-#: HyprkiteConfigForm%23402
+#: PlasmyrConfigForm%23402
 msgid ""
 "(Experimental)make floating if  min. size of window greater than Tile size "
 msgstr ""
 
-#: HyprkiteConfigForm%23403
+#: PlasmyrConfigForm%23403
 msgid "Notifications"
 msgstr ""
 
-#: HyprkiteConfigForm%23404
+#: PlasmyrConfigForm%23404
 msgid ""
 "<html><head/><body><p>Set the time (in milliseconds) for how long a pop-up "
 "notification will remain visible before it automatically disappears. A value "
 "of 0 will disable notifications.</p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23405
+#: PlasmyrConfigForm%23405
 msgid " ms"
 msgstr ""
 
-#: HyprkiteConfigForm%23406
+#: PlasmyrConfigForm%23406
 msgid "Duration  "
 msgstr ""
 
-#: HyprkiteConfigForm%23407
+#: PlasmyrConfigForm%23407
 msgid ""
 "All tiled windows will have no borders. Borders will be added back if window "
 "become float."
 msgstr ""
 
-#: HyprkiteConfigForm%23408
+#: PlasmyrConfigForm%23408
 msgid "Use separate layouts and window split ratios for each Activity"
 msgstr ""
 
-#: HyprkiteConfigForm%23409
+#: PlasmyrConfigForm%23409
 msgid "Use separate layouts and window split ratios for each Desktop"
 msgstr ""
 
-#: HyprkiteConfigForm%23410
+#: PlasmyrConfigForm%23410
 msgid "Remove borders of tiled windows"
 msgstr ""
 
-#: HyprkiteConfigForm%23411
+#: PlasmyrConfigForm%23411
 msgid "Virtual Keyboard support"
 msgstr ""
 
-#: HyprkiteConfigForm%23412
+#: PlasmyrConfigForm%23412
 msgid "Always preserve the tiling status of a window upon dragging"
 msgstr ""
 
-#: HyprkiteConfigForm%23413
+#: PlasmyrConfigForm%23413
 msgid ""
 "Keep a newly opened window invisible until the compositor has applied its "
 "tiled position. Prevents a window from being shown at the default position "
 "first, which is noticeable on slower systems."
 msgstr ""
 
-#: HyprkiteConfigForm%23414
-msgid "Hide new windows until Hyprkite has placed them"
+#: PlasmyrConfigForm%23414
+msgid "Hide new windows until Plasmyr has placed them"
 msgstr ""
 
-#: HyprkiteConfigForm%23415
+#: PlasmyrConfigForm%23415
 msgid ""
 "Draw a translucent rectangle at the dock slot a dragged window will occupy "
 "when the drag is over."
 msgstr ""
 
-#: HyprkiteConfigForm%23416
+#: PlasmyrConfigForm%23416
 msgid "Show a preview rectangle when dragging a window over a dock slot"
 msgstr ""
 
-#: HyprkiteConfigForm%23417
+#: PlasmyrConfigForm%23417
 msgid "Prevent windows from minimizing (experimental)"
 msgstr ""
 
-#: HyprkiteConfigForm%23418
+#: PlasmyrConfigForm%23418
 msgid "Prevent window from protruding from its screen"
 msgstr ""
 
-#: HyprkiteConfigForm%23419
+#: PlasmyrConfigForm%23419
 msgid ""
 "<html><head/><body><p>If enabled, all windows with property skipPager=true "
 "become floating. You can create KDE Window Rule and force  skipPager=true.</"
 "p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23420
+#: PlasmyrConfigForm%23420
 msgid "Make the window float if its property: skipPager=true (HACK)"
 msgstr ""
 
-#: HyprkiteConfigForm%23421
+#: PlasmyrConfigForm%23421
 msgid "Log"
 msgstr ""
 
-#: HyprkiteConfigForm%23422
+#: PlasmyrConfigForm%23422
 msgid "Use this option to debug the script or submit detailed bug report."
 msgstr ""
 
-#: HyprkiteConfigForm%23423
+#: PlasmyrConfigForm%23423
 msgid "Logging"
 msgstr ""
 
-#: HyprkiteConfigForm%23424
+#: PlasmyrConfigForm%23424
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">logs all windows that "
-"Hyprkite indexes and manages</span></p></body></html>"
+"Plasmyr indexes and manages</span></p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23425
+#: PlasmyrConfigForm%23425
 msgid "Added new windows"
 msgstr ""
 
-#: HyprkiteConfigForm%23426
+#: PlasmyrConfigForm%23426
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">logs all windows that "
-"Hyprkite does not manage for many reasons: service, dialog, etc.</span></p></"
+"Plasmyr does not manage for many reasons: service, dialog, etc.</span></p></"
 "body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23427
+#: PlasmyrConfigForm%23427
 msgid "Filtered new windows"
 msgstr ""
 
-#: HyprkiteConfigForm%23428
+#: PlasmyrConfigForm%23428
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">logs all windows that "
 "Krohkite could manage if not for the filters in the configuration</span></p>"
 "</body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23429
+#: PlasmyrConfigForm%23429
 msgid "Unmanaged new windows"
 msgstr ""
 
-#: HyprkiteConfigForm%23430
+#: PlasmyrConfigForm%23430
 msgid ""
 "<html><head/><body><h4 style=\" margin-top:12px; margin-bottom:12px; margin-"
 "left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span "
@@ -2139,11 +2139,11 @@ msgid ""
 "</body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23431
+#: PlasmyrConfigForm%23431
 msgid "filter log modules popup tooltip <<<hover me>>>"
 msgstr ""
 
-#: HyprkiteConfigForm%23432
+#: PlasmyrConfigForm%23432
 msgid ""
 "<html><head/><body><h5 style=\" margin-top:12px; margin-bottom:4px; margin-"
 "left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span "
@@ -2158,7 +2158,7 @@ msgid ""
 "8. surfaceChanged</span></p><p><br/></p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23433
+#: PlasmyrConfigForm%23433
 msgid ""
 "<html><head/><body><p><span style=\" font-size:11pt; font-weight:700;\">All "
 "other log modules</span></p><p><span style=\" font-size:11pt;\">1. shortcut</"
@@ -2169,15 +2169,15 @@ msgid ""
 "dbus</span></p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23434
+#: PlasmyrConfigForm%23434
 msgid "Workspace signals"
 msgstr ""
 
-#: HyprkiteConfigForm%23435
+#: PlasmyrConfigForm%23435
 msgid "Window signals     "
 msgstr ""
 
-#: HyprkiteConfigForm%23436
+#: PlasmyrConfigForm%23436
 msgid ""
 "<html><head/><body><h5 style=\" margin-top:12px; margin-bottom:4px; margin-"
 "left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span "
@@ -2194,11 +2194,11 @@ msgid ""
 "10. stackingOrderChanged</span></p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23437
+#: PlasmyrConfigForm%23437
 msgid "Other                       "
 msgstr ""
 
-#: HyprkiteConfigForm%23438
+#: PlasmyrConfigForm%23438
 msgid ""
 "<html><head/><body><p><span style=\" font-size:11pt;\">Also, in addition to "
 "the fact that you can include only the modules you need, you can enable </"
@@ -2220,6 +2220,6 @@ msgid ""
 "html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23439
+#: PlasmyrConfigForm%23439
 msgid "Filter"
 msgstr ""

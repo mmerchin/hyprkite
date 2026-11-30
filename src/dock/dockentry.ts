@@ -278,7 +278,7 @@ class DockEntry implements IDockEntry {
 
   public handleShortcut(
     window: WindowClass,
-    shortcut: HyprkiteAction,
+    shortcut: PlasmyrAction,
   ): boolean {
     const found = this.findWindow(window);
     if (found === null) return false;
@@ -289,22 +289,22 @@ class DockEntry implements IDockEntry {
 
     if (isVertical) {
       switch (shortcut) {
-        case HyprkiteAction.MoveUp:
-        case HyprkiteAction.MoveDown: {
-          const delta = shortcut === HyprkiteAction.MoveUp ? -1 : 1;
+        case PlasmyrAction.MoveUp:
+        case PlasmyrAction.MoveDown: {
+          const delta = shortcut === PlasmyrAction.MoveUp ? -1 : 1;
           if (this.moveWithinSlot(slot, index, delta)) return true;
           return this.moveToSide(
             window,
             slot,
-            shortcut === HyprkiteAction.MoveUp
+            shortcut === PlasmyrAction.MoveUp
               ? DockPosition.top
               : DockPosition.bottom,
           );
         }
-        case HyprkiteAction.MoveLeft:
+        case PlasmyrAction.MoveLeft:
           if (slot.position === DockPosition.left) return false;
           return this.moveToSide(window, slot, DockPosition.left);
-        case HyprkiteAction.MoveRight:
+        case PlasmyrAction.MoveRight:
           if (slot.position === DockPosition.right) return false;
           return this.moveToSide(window, slot, DockPosition.right);
         default:
@@ -313,22 +313,22 @@ class DockEntry implements IDockEntry {
     }
 
     switch (shortcut) {
-      case HyprkiteAction.MoveLeft:
-      case HyprkiteAction.MoveRight: {
-        const delta = shortcut === HyprkiteAction.MoveLeft ? -1 : 1;
+      case PlasmyrAction.MoveLeft:
+      case PlasmyrAction.MoveRight: {
+        const delta = shortcut === PlasmyrAction.MoveLeft ? -1 : 1;
         if (this.moveWithinSlot(slot, index, delta)) return true;
         return this.moveToSide(
           window,
           slot,
-          shortcut === HyprkiteAction.MoveLeft
+          shortcut === PlasmyrAction.MoveLeft
             ? DockPosition.left
             : DockPosition.right,
         );
       }
-      case HyprkiteAction.MoveUp:
+      case PlasmyrAction.MoveUp:
         if (slot.position === DockPosition.top) return false;
         return this.moveToSide(window, slot, DockPosition.top);
-      case HyprkiteAction.MoveDown:
+      case PlasmyrAction.MoveDown:
         if (slot.position === DockPosition.bottom) return false;
         return this.moveToSide(window, slot, DockPosition.bottom);
       default:

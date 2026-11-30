@@ -1,4 +1,4 @@
-# Releasing Hyprkite
+# Releasing Plasmyr
 
 A release is a commit on `master` and an annotated tag on that same commit.
 There are no release branches: `master` is what was shipped plus the fixes
@@ -32,7 +32,7 @@ git push origin master
 
 The tree on `master` is therefore what users get from `git clone` and from the
 system install, so every fix is expected to be installable on its own. Builds
-from such a commit are `hyprkite-<last tag>-git_<rev>.kwinscript`, see
+from such a commit are `plasmyr-<last tag>-git_<rev>.kwinscript`, see
 [Package names](#package-names). Port the fix into `dev` as well, otherwise the
 next release line does not contain it: `git switch dev && git cherry-pick <fix>`.
 
@@ -64,7 +64,7 @@ next release line does not contain it: `git switch dev && git cherry-pick <fix>`
    ```sh
    git add docs/releases/X.Y.Z.W.md docs/kde-store.md
    git commit -m "chore(release): prepare X.Y.Z.W"
-   git tag -a X.Y.Z.W -m "Hyprkite X.Y.Z.W"
+   git tag -a X.Y.Z.W -m "Plasmyr X.Y.Z.W"
    ```
 
    Tags have no `v` prefix here: `git describe` feeds the package version and
@@ -77,7 +77,7 @@ next release line does not contain it: `git switch dev && git cherry-pick <fix>`
    ```
 
    Because `HEAD` is the tagged commit, the file is
-   `builds/hyprkite-X.Y.Z.W.kwinscript`. The same name is what users see on
+   `builds/plasmyr-X.Y.Z.W.kwinscript`. The same name is what users see on
    Codeberg and the KDE Store.
 
 6. Publish `master` first, then the tag, so the tag never points at a commit
@@ -88,7 +88,7 @@ next release line does not contain it: `git switch dev && git cherry-pick <fix>`
    git push origin X.Y.Z.W
    ```
 
-7. Create the Codeberg release titled `Hyprkite X.Y.Z.W` with the body from
+7. Create the Codeberg release titled `Plasmyr X.Y.Z.W` with the body from
    `docs/releases/X.Y.Z.W.md` and attach the built package, then update the
    changelog block of the listing on the KDE Store.
 
@@ -106,16 +106,16 @@ next release line does not contain it: `git switch dev && git cherry-pick <fix>`
 
 | Commit | Package |
 | --- | --- |
-| The commit a tag points at | `hyprkite-<tag>.kwinscript` |
-| Any other commit on `master` or `main` | `hyprkite-<last tag>-git_<rev>.kwinscript` |
-| Any other commit on another branch | `hyprkite-<last tag>-<branch>_<rev>.kwinscript` |
+| The commit a tag points at | `plasmyr-<tag>.kwinscript` |
+| Any other commit on `master` or `main` | `plasmyr-<last tag>-git_<rev>.kwinscript` |
+| Any other commit on another branch | `plasmyr-<last tag>-<branch>_<rev>.kwinscript` |
 
 Only the first row is a release package. Builds from a fix commit on `master`
 are the packages fixes are distributed as, see [Fixes](#fixes). Builds from any
 other branch are development builds and must not be uploaded as releases.
 
 `metadata.json` in the package records the package version and the build
-commit, which KWin shows as `Hyprkite (<rev>)` in System Settings. The version
+commit, which KWin shows as `Plasmyr (<rev>)` in System Settings. The version
 is taken from `git describe`, so it follows the tag without a separate bump.
 
 ## Version numbers
@@ -141,8 +141,8 @@ stay where it is, so the fix needs a new commit on top of it.
 git switch -c support/0.9.11 0.9.11.1     # branch from the tag, not from master
 # apply the fix
 git commit -m "fix(scope): ..."
-git tag -a 0.9.11.2 -m "Hyprkite 0.9.11.2"
-go-task package                            # hyprkite-0.9.11.2.kwinscript
+git tag -a 0.9.11.2 -m "Plasmyr 0.9.11.2"
+go-task package                            # plasmyr-0.9.11.2.kwinscript
 git push origin support/0.9.11
 git push origin 0.9.11.2
 ```

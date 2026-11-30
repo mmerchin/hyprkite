@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Reload a complete Hyprkite bundle without restarting KWin or logging out.
+"""Reload a complete Plasmyr bundle without restarting KWin or logging out.
 
 The package can be a build directory (pkg) or a .kwinscript archive.
 """
@@ -17,7 +17,7 @@ import zipfile
 
 SERVICE = "org.kde.KWin"
 INTERFACE = "org.kde.kwin.Scripting"
-PLUGIN = "hyprkite"
+PLUGIN = "plasmyr"
 RELOAD_ERRORS = (ValueError, RuntimeError, OSError, subprocess.CalledProcessError)
 REQUIRED_FILES = ("contents/ui/main.qml", "contents/code/script.js", "metadata.json")
 # A daemon asks for a reload of every build it installs, but a script that KWin
@@ -153,7 +153,7 @@ def reload_script(main_qml, last_good_file=None, plugin=PLUGIN, was_loaded=None)
         was_loaded = invoke("isScriptLoaded", plugin) == "true"
     previous_main_qml = read_last_good(last_good_file) if was_loaded else None
     if was_loaded and invoke("unloadScript", plugin) != "true":
-        raise RuntimeError("KWin refused to unload Hyprkite; no replacement loaded.")
+        raise RuntimeError("KWin refused to unload Plasmyr; no replacement loaded.")
     try:
         load_and_run(main_qml, plugin)
     except RELOAD_ERRORS as primary_error:
@@ -181,7 +181,7 @@ def reload_package(source, cache, plugin=PLUGIN, only_if_loaded=False):
 
     With only_if_loaded, a script that is not loaded is left alone and False is
     returned. KWin starts such a script with the installed files on the next
-    login, so staging a bundle and loading it now would change when Hyprkite
+    login, so staging a bundle and loading it now would change when Plasmyr
     starts, not just which files it uses.
     """
     if only_if_loaded and invoke("isScriptLoaded", plugin) != "true":
@@ -201,7 +201,7 @@ def reload_package(source, cache, plugin=PLUGIN, only_if_loaded=False):
         raise
     prune_bundles(cache, main_qml, read_last_good(last_good_file))
     # Keep the loaded bundle: QML and images can be loaded lazily while the script runs.
-    print(f"Hyprkite reloaded without logout: {main_qml}")
+    print(f"Plasmyr reloaded without logout: {main_qml}")
     return True
 
 
@@ -230,7 +230,7 @@ def main():
     args = parser.parse_args()
     package = args.package.resolve()
     validate_source(package)
-    cache = Path(os.environ.get("XDG_CACHE_HOME", str(Path.home() / ".cache"))) / "hyprkite"
+    cache = Path(os.environ.get("XDG_CACHE_HOME", str(Path.home() / ".cache"))) / "plasmyr"
     if args.dry_run:
         for path, interface, method, values in [
             ("/Scripting", INTERFACE, "isScriptLoaded", [PLUGIN]),
@@ -250,7 +250,7 @@ def main():
             package, cache, only_if_loaded=args.only_if_loaded
         )
     if not reloaded:
-        print("Skipped: Hyprkite is not loaded.")
+        print("Skipped: Plasmyr is not loaded.")
         return SKIPPED_EXIT_CODE
     return 0
 

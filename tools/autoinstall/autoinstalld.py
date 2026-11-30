@@ -317,7 +317,7 @@ def run_daemon() -> None:
 
     event_handler = FileEventHandler(
         patterns=[
-            "hyprkite*.kwinscript",
+            "plasmyr*.kwinscript",
         ],
         ignore_directories=True,
     )

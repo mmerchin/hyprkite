@@ -593,43 +593,43 @@ class ColumnsLayout implements ILayout {
     ctx.showNotification(notification);
   }
 
-  public handleShortcut(ctx: EngineContext, input: HyprkiteAction) {
+  public handleShortcut(ctx: EngineContext, input: PlasmyrAction) {
     let isApply: boolean = false;
     switch (input) {
-      case HyprkiteAction.MoveLeft:
+      case PlasmyrAction.MoveLeft:
         if (this.direction.north || this.direction.south) {
           isApply = this.toUpOrLeft(ctx);
         } else if (this.direction.east) {
           isApply = this.toColumnWithBiggerIndex(ctx);
         } else isApply = this.toColumnWithSmallerIndex(ctx);
         break;
-      case HyprkiteAction.MoveRight:
+      case PlasmyrAction.MoveRight:
         if (this.direction.north || this.direction.south) {
           isApply = this.toBottomOrRight(ctx);
         } else if (this.direction.east) {
           isApply = this.toColumnWithSmallerIndex(ctx);
         } else isApply = this.toColumnWithBiggerIndex(ctx);
         break;
-      case HyprkiteAction.MoveUp:
+      case PlasmyrAction.MoveUp:
         if (this.direction.north) {
           isApply = this.toColumnWithSmallerIndex(ctx);
         } else if (this.direction.south) {
           isApply = this.toColumnWithBiggerIndex(ctx);
         } else isApply = this.toUpOrLeft(ctx);
         break;
-      case HyprkiteAction.MoveDown:
+      case PlasmyrAction.MoveDown:
         if (this.direction.north) {
           isApply = this.toColumnWithBiggerIndex(ctx);
         } else if (this.direction.south) {
           isApply = this.toColumnWithSmallerIndex(ctx);
         } else isApply = this.toBottomOrRight(ctx);
         break;
-      case HyprkiteAction.Rotate:
+      case PlasmyrAction.Rotate:
         this.direction.cwRotation();
         this.showDirection(ctx);
         isApply = true;
         break;
-      case HyprkiteAction.RotatePart:
+      case PlasmyrAction.RotatePart:
         this.direction.ccwRotation();
         this.showDirection(ctx);
         isApply = true;

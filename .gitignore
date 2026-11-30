@@ -7,12 +7,12 @@
 /bin/
 
 /TODO.md
-/hyprkite.js
+/plasmyr.js
 
 /*.qml
 *.kwinscript
 *.bak
-hyprkite-diagnostics-*.txt
+plasmyr-diagnostics-*.txt
 
 config.py*
 pnpm-lock.yaml

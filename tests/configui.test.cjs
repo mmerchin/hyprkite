@@ -228,7 +228,7 @@ test('the dwindle shortcuts are registered without a default key', () => {
     assert.match(
       shortcutMap,
       new RegExp(
-        `${action}SC: \\{\\s*defaultAction: HyprkiteAction\\.${action},\\s*` +
+        `${action}SC: \\{\\s*defaultAction: PlasmyrAction\\.${action},\\s*` +
           `defaultRegisterAction: null,\\s*\\}`,
       ),
       action,
@@ -236,7 +236,7 @@ test('the dwindle shortcuts are registered without a default key', () => {
     assert.match(
       qml,
       new RegExp(
-        `id: ${handler};\\s*name: "Hyprkite${action}";\\s*` +
+        `id: ${handler};\\s*name: "Plasmyr${action}";\\s*` +
           `text: "[^"]+";\\s*sequence: "";`,
       ),
       `${action} must have no default key`,

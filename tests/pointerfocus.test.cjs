@@ -179,7 +179,7 @@ test('shortcuts-only drops the automatic window-list warp', () => {
   external.env.flush();
   assert.equal(external.env.toScreen + external.env.toWindow, 0);
 
-  /* A Hyprkite shortcut still moves the pointer. */
+  /* A Plasmyr shortcut still moves the pointer. */
   const shortcut = setup(shortcuts);
   shortcut.driver.requestPointerOnFocus("screen");
   shortcut.env.flush();

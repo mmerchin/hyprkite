@@ -1,11 +1,11 @@
 {
   "KPackageStructure": "KWin/Script",
   "KPlugin": {
-    "Name": "Hyprkite",
+    "Name": "Plasmyr",
     "Description": "A dynamic tiling script for KWin, fork of Krohnkite ($REV)",
-    "Name[tr]": "Hyprkite",
+    "Name[tr]": "Plasmyr",
     "Description[tr]": "KWin için dinamik döşeme (tiling) betiği, Krohnkite fork'u ($REV)",
-    "Icon": "hyprkite",
+    "Icon": "plasmyr",
 
     "Authors": [
       {
@@ -20,7 +20,7 @@
         "Name": "Mustafa Erçin"
       }
     ],
-    "Id": "hyprkite",
+    "Id": "plasmyr",
     "Version": "$VER",
     "License": "MIT",
     "Website": "https://github.com/mmerchin/hyprkite#readme"
@@ -29,5 +29,5 @@
   "X-Plasma-API-Minimum-Version": "6.0",
   "X-Plasma-MainScript": "ui/main.qml",
   "X-KDE-ConfigModule": "kwin/effects/configs/kcm_kwin4_genericscripted",
-  "X-KWin-Config-TranslationDomain": "hyprkite"
+  "X-KWin-Config-TranslationDomain": "plasmyr"
 }

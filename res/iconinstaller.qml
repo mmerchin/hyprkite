@@ -16,9 +16,9 @@ Item {
         onNewData: function(sourceName, data) {
             disconnectSource(sourceName);
             if (data["exit code"] !== 0)
-                console.warn("HYPRKITE: SVG icon installation failed: " + data.stderr);
+                console.warn("PLASMYR: SVG icon installation failed: " + data.stderr);
             else if (data.stderr)
-                console.warn("HYPRKITE: SVG icon installation warning: " + data.stderr);
+                console.warn("PLASMYR: SVG icon installation warning: " + data.stderr);
         }
 
         function install() {

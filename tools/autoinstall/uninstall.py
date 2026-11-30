@@ -132,7 +132,7 @@ def check_service_status(service_name: str) -> bool:
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(
         prog="uninstall",
-        description="Uninstall hyprkite autoinstall service",
+        description="Uninstall plasmyr autoinstall service",
         usage="%(prog)s [options]"
     )
     parser.add_argument(
@@ -163,7 +163,7 @@ if __name__ == "__main__":
             sys.exit(0)
 
     # Configuration
-    SERVICE_NAME = "hyprkite_autoinstall.service"
+    SERVICE_NAME = "plasmyr_autoinstall.service"
     SYSTEMD_SERVICE_FOLDER = Path.home().joinpath(".config/systemd/user")
     VENV_PATH = current_dir.joinpath(".venv")
     CONFIG_FILE = current_dir.joinpath("config.py")

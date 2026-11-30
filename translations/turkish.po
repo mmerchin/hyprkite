@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Hyprkite\n"
+"Project-Id-Version: Plasmyr\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-01 01:08+0300\n"
 "Language: tr\n"
@@ -8,1761 +8,1761 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: HyprkiteConfigForm%231
+#: PlasmyrConfigForm%231
 msgid "Form"
 msgstr ""
 
 # Sekme İsimleri ve Ana Başlıklar
-#: HyprkiteConfigForm%232
+#: PlasmyrConfigForm%232
 msgid "Layouts"
 msgstr "Düzenler"
 
 # Düzen Tipleri (Videonun başındaki kısımlar)
-#: HyprkiteConfigForm%233
+#: PlasmyrConfigForm%233
 msgid "Tile Layout"
 msgstr "Döşeme Düzeni"
 
-#: HyprkiteConfigForm%234
+#: PlasmyrConfigForm%234
 msgid "Tile Layout preview"
 msgstr "Döşeme Düzeni önizlemesi"
 
-#: HyprkiteConfigForm%235
+#: PlasmyrConfigForm%235
 msgid "Capacity"
 msgstr "Kapasite"
 
-#: HyprkiteConfigForm%236
+#: PlasmyrConfigForm%236
 msgid "Order in layout rotation"
 msgstr "Düzen döngüsündeki sıra"
 
-#: HyprkiteConfigForm%237
+#: PlasmyrConfigForm%237
 msgid "Order:"
 msgstr "Sıra:"
 
-#: HyprkiteConfigForm%238
+#: PlasmyrConfigForm%238
 msgid "<html><head/><body><p>0 - to disable</p></body></html>"
 msgstr "<html><head/><body><p>0 - devre dışı bırakır</p></body></html>"
 
-#: HyprkiteConfigForm%239
+#: PlasmyrConfigForm%239
 msgid "0"
 msgstr ""
 
-#: HyprkiteConfigForm%2310
+#: PlasmyrConfigForm%2310
 msgid "90"
 msgstr ""
 
-#: HyprkiteConfigForm%2311
+#: PlasmyrConfigForm%2311
 msgid "180"
 msgstr ""
 
-#: HyprkiteConfigForm%2312
+#: PlasmyrConfigForm%2312
 msgid "270"
 msgstr ""
 
-#: HyprkiteConfigForm%2313
+#: PlasmyrConfigForm%2313
 msgid "Initial rotation angle"
 msgstr "Başlangıç döndürme açısı"
 
-#: HyprkiteConfigForm%2314
+#: PlasmyrConfigForm%2314
 msgid "Monocle Layout"
 msgstr "Tek Pencere (Monocle) Düzeni"
 
-#: HyprkiteConfigForm%2315
+#: PlasmyrConfigForm%2315
 msgid "Monocle Layout preview"
 msgstr "Tek Pencere Düzeni önizlemesi"
 
-#: HyprkiteConfigForm%2316
+#: PlasmyrConfigForm%2316
 msgid "All windows will be maximized in Monocle layout"
 msgstr "Tek Pencere düzeninde tüm pencereler büyütülür"
 
-#: HyprkiteConfigForm%2317
+#: PlasmyrConfigForm%2317
 msgid "Fully maximize windows (no borders, no gaps)"
 msgstr "Pencereleri tamamen büyüt (kenarlık ve boşluk olmadan)"
 
-#: HyprkiteConfigForm%2318
+#: PlasmyrConfigForm%2318
 msgid "Minimize unfocused windows (WIP)"
 msgstr "Odakta olmayan pencereleri simge durumuna küçült (deneysel)"
 
-#: HyprkiteConfigForm%2319
+#: PlasmyrConfigForm%2319
 msgid "Three Column Layout"
 msgstr "Üç Sütunlu Düzen"
 
-#: HyprkiteConfigForm%2320
+#: PlasmyrConfigForm%2320
 msgid "Three Column Layout preview"
 msgstr "Üç Sütunlu Düzen önizlemesi"
 
-#: HyprkiteConfigForm%2321
+#: PlasmyrConfigForm%2321
 msgid "Spiral Layout"
 msgstr "Sarmal Düzen"
 
-#: HyprkiteConfigForm%2322
+#: PlasmyrConfigForm%2322
 msgid "Spiral Layout preview"
 msgstr "Sarmal Düzen önizlemesi"
 
-#: HyprkiteConfigForm%2323
+#: PlasmyrConfigForm%2323
 msgid "Quarter Layout"
 msgstr "Çeyrek Düzen"
 
-#: HyprkiteConfigForm%2324
+#: PlasmyrConfigForm%2324
 msgid "Quarter Layout preview"
 msgstr "Çeyrek Düzen önizlemesi"
 
-#: HyprkiteConfigForm%2325
+#: PlasmyrConfigForm%2325
 msgid "Reset Quarter layout after closing a window"
 msgstr "Bir pencere kapatıldıktan sonra Çeyrek düzeni sıfırla"
 
-#: HyprkiteConfigForm%2326
+#: PlasmyrConfigForm%2326
 msgid "Stacked Layout"
 msgstr "Yığın Düzeni"
 
-#: HyprkiteConfigForm%2327
+#: PlasmyrConfigForm%2327
 msgid "Stacked Layout preview"
 msgstr "Yığın Düzeni önizlemesi"
 
-#: HyprkiteConfigForm%2328
+#: PlasmyrConfigForm%2328
 msgid "Columns Layout"
 msgstr "Sütun Düzeni"
 
-#: HyprkiteConfigForm%2329
+#: PlasmyrConfigForm%2329
 msgid "Columns Layout preview"
 msgstr "Sütun Düzeni önizlemesi"
 
-#: HyprkiteConfigForm%2330
+#: PlasmyrConfigForm%2330
 msgid "Creating a new window in the shortest column"
 msgstr "Yeni pencereyi en kısa sütunda oluştur"
 
-#: HyprkiteConfigForm%2331
+#: PlasmyrConfigForm%2331
 msgid "Balanced"
 msgstr "Dengeli"
 
-#: HyprkiteConfigForm%2332
+#: PlasmyrConfigForm%2332
 msgid "Config"
 msgstr "Yapılandırma"
 
-#: HyprkiteConfigForm%2333
-msgid "<html><head/><body><p>Comma-separated list OutputName:VirtualDesktopName:ActivityId:ColumnWeight:ColumnWeight:... OutputName value you will see if run KSystemLog and type hyprkite in filter string. The data will right under Krohenkite start string.If all weights are equal they will not be taken into account </p><p>Example: Any monitors 3 columns without weights:</p><p>:::1:1:1</p><p>Example with desktop name and activity id 3 columns the third one is twice as big as the first two:</p><p>HDMI-A-1:Desktop 1:99e10d31-e8f3-44aa-bbed-2a543f13fa54:1:1:2</p></body></html>"
-msgstr "<html><head/><body><p>Virgülle ayrılmış liste: OutputName:VirtualDesktopName:ActivityId:ColumnWeight:ColumnWeight:... OutputName değerini KSystemLog'u çalıştırıp süzgece hyprkite yazarak görebilirsiniz. Veri, Krohenkite başlangıç satırının hemen altındadır. Tüm ağırlıklar eşitse dikkate alınmaz. </p><p>Örnek: Tüm monitörlerde ağırlıksız 3 sütun:</p><p>:::1:1:1</p><p>Masaüstü adı ve etkinlik kimliğiyle 3 sütun örneği; üçüncüsü ilk ikisinin iki katı genişliktedir:</p><p>HDMI-A-1:Desktop 1:99e10d31-e8f3-44aa-bbed-2a543f13fa54:1:1:2</p></body></html>"
+#: PlasmyrConfigForm%2333
+msgid "<html><head/><body><p>Comma-separated list OutputName:VirtualDesktopName:ActivityId:ColumnWeight:ColumnWeight:... OutputName value you will see if run KSystemLog and type plasmyr in filter string. The data will right under Krohenkite start string.If all weights are equal they will not be taken into account </p><p>Example: Any monitors 3 columns without weights:</p><p>:::1:1:1</p><p>Example with desktop name and activity id 3 columns the third one is twice as big as the first two:</p><p>HDMI-A-1:Desktop 1:99e10d31-e8f3-44aa-bbed-2a543f13fa54:1:1:2</p></body></html>"
+msgstr "<html><head/><body><p>Virgülle ayrılmış liste: OutputName:VirtualDesktopName:ActivityId:ColumnWeight:ColumnWeight:... OutputName değerini KSystemLog'u çalıştırıp süzgece plasmyr yazarak görebilirsiniz. Veri, Krohenkite başlangıç satırının hemen altındadır. Tüm ağırlıklar eşitse dikkate alınmaz. </p><p>Örnek: Tüm monitörlerde ağırlıksız 3 sütun:</p><p>:::1:1:1</p><p>Masaüstü adı ve etkinlik kimliğiyle 3 sütun örneği; üçüncüsü ilk ikisinin iki katı genişliktedir:</p><p>HDMI-A-1:Desktop 1:99e10d31-e8f3-44aa-bbed-2a543f13fa54:1:1:2</p></body></html>"
 
-#: HyprkiteConfigForm%2334
+#: PlasmyrConfigForm%2334
 msgid "Apply the \"Config\" to newly added columns."
 msgstr "\"Yapılandırma\" ayarını yeni eklenen sütunlara uygula."
 
-#: HyprkiteConfigForm%2335
+#: PlasmyrConfigForm%2335
 msgid "Use config for new columns"
 msgstr "Yeni sütunlar için yapılandırmayı kullan"
 
-#: HyprkiteConfigForm%2336
+#: PlasmyrConfigForm%2336
 msgid "Limit the maximum number of columns in the columns layout according to the \"Config\"."
 msgstr "Sütun düzenindeki en fazla sütun sayısını \"Yapılandırma\" ayarına göre sınırla."
 
-#: HyprkiteConfigForm%2337
+#: PlasmyrConfigForm%2337
 msgid "Limit columns"
 msgstr "Sütunları sınırla"
 
-#: HyprkiteConfigForm%2338
+#: PlasmyrConfigForm%2338
 msgid "Spread Layout"
 msgstr "Yayılmış Düzen"
 
-#: HyprkiteConfigForm%2339
+#: PlasmyrConfigForm%2339
 msgid "Spread Layout preview"
 msgstr "Yayılmış Düzen önizlemesi"
 
-#: HyprkiteConfigForm%2340
+#: PlasmyrConfigForm%2340
 msgid "%"
 msgstr ""
 
-#: HyprkiteConfigForm%2341
+#: PlasmyrConfigForm%2341
 msgid "Space"
 msgstr "Aralık"
 
-#: HyprkiteConfigForm%2342
+#: PlasmyrConfigForm%2342
 msgid "Floating Layout"
 msgstr "Yüzen Düzen"
 
-#: HyprkiteConfigForm%2343
+#: PlasmyrConfigForm%2343
 msgid "Floating Layout preview"
 msgstr "Yüzen Düzen önizlemesi"
 
-#: HyprkiteConfigForm%2344
+#: PlasmyrConfigForm%2344
 msgid "Stair Layout"
 msgstr "Merdiven Düzeni"
 
-#: HyprkiteConfigForm%2345
+#: PlasmyrConfigForm%2345
 msgid "Stair Layout preview"
 msgstr "Merdiven Düzeni önizlemesi"
 
-#: HyprkiteConfigForm%2346
+#: PlasmyrConfigForm%2346
 msgid "Reverse the stair layout's direction"
 msgstr "Merdiven düzeninin yönünü ters çevir"
 
-#: HyprkiteConfigForm%2347
+#: PlasmyrConfigForm%2347
 msgid "Binary Tree Layout"
 msgstr "İkili Ağaç (BTree) Düzeni"
 
-#: HyprkiteConfigForm%2348
+#: PlasmyrConfigForm%2348
 msgid "Binary Tree Layout preview"
 msgstr "İkili Ağaç Düzeni önizlemesi"
 
-#: HyprkiteConfigForm%2349
+#: PlasmyrConfigForm%2349
 msgid "Default split ratio"
 msgstr "Varsayılan bölme oranı"
 
-#: HyprkiteConfigForm%2350
+#: PlasmyrConfigForm%2350
 msgid "Share of the first (left/top) window in a new split. 0.5 splits evenly."
 msgstr "Yeni bölmede ilk (sol/üst) pencerenin payı. 0,5 eşit böler."
 
-#: HyprkiteConfigForm%2351
+#: PlasmyrConfigForm%2351
 msgid "Split width multiplier"
 msgstr "Bölme genişliği çarpanı"
 
-#: HyprkiteConfigForm%2352
+#: PlasmyrConfigForm%2352
 msgid "An area is split side by side when its width is at least its height times this value. Larger values prefer stacking."
 msgstr "Bir alanın genişliği, yüksekliğinin bu değerle çarpımına eşit ya da büyükse alan yan yana bölünür. Daha büyük değerler üst üste yığmayı tercih eder."
 
-#: HyprkiteConfigForm%2353
+#: PlasmyrConfigForm%2353
 msgid "New window side"
 msgstr "Yeni pencere tarafı"
 
-#: HyprkiteConfigForm%2354
+#: PlasmyrConfigForm%2354
 msgid "Which half of the split window a new window takes. \"New window position\" follows the Behavior option of that name."
 msgstr "Yeni pencerenin bölünen pencerenin hangi yarısını alacağı. \"Yeni pencere konumu\", Davranış sekmesindeki aynı adlı seçeneği izler."
 
-#: HyprkiteConfigForm%2355
+#: PlasmyrConfigForm%2355
 msgid "New window position"
 msgstr "Yeni pencere konumu"
 
-#: HyprkiteConfigForm%2356
+#: PlasmyrConfigForm%2356
 msgid "Pointer side"
 msgstr "Fare imleci tarafı"
 
-#: HyprkiteConfigForm%2357
+#: PlasmyrConfigForm%2357
 msgid "First (left/top)"
 msgstr "İlk (sol/üst)"
 
-#: HyprkiteConfigForm%2358
+#: PlasmyrConfigForm%2358
 msgid "Second (right/bottom)"
 msgstr "İkinci (sağ/alt)"
 
-#: HyprkiteConfigForm%2359
+#: PlasmyrConfigForm%2359
 msgid "The pointer position inside the split window chooses both the direction and the side of the new window."
 msgstr "Fare imlecinin bölünen pencere içindeki konumu, yeni pencerenin hem yönünü hem de tarafını belirler."
 
-#: HyprkiteConfigForm%2360
+#: PlasmyrConfigForm%2360
 msgid "Split by pointer position"
 msgstr "Fare imleci konumuna göre böl"
 
-#: HyprkiteConfigForm%2361
+#: PlasmyrConfigForm%2361
 msgid "A new window splits the window under the pointer instead of the focused window."
 msgstr "Yeni pencere, odaktaki pencere yerine fare imlecinin altındaki pencereyi böler."
 
-#: HyprkiteConfigForm%2362
+#: PlasmyrConfigForm%2362
 msgid "Split the window under the pointer"
 msgstr "Fare imlecinin altındaki pencereyi böl"
 
-#: HyprkiteConfigForm%2363
+#: PlasmyrConfigForm%2363
 msgid "Splits keep the direction they were created with when their area changes shape."
 msgstr "Alanlarının biçimi değiştiğinde bölmeler oluşturuldukları yönü korur."
 
-#: HyprkiteConfigForm%2364
+#: PlasmyrConfigForm%2364
 msgid "Preserve split direction"
 msgstr "Bölme yönünü koru"
 
-#: HyprkiteConfigForm%2365
+#: PlasmyrConfigForm%2365
 msgid "Resizing moves only the grabbed edge of the window."
 msgstr "Yeniden boyutlandırma yalnızca pencerenin tutulan kenarını taşır."
 
-#: HyprkiteConfigForm%2366
+#: PlasmyrConfigForm%2366
 msgid "Smart resizing"
 msgstr "Akıllı yeniden boyutlandırma"
 
-#: HyprkiteConfigForm%2367
+#: PlasmyrConfigForm%2367
 msgid "A preselected direction applies to every new window until it is cleared."
 msgstr "Ön seçilen yön, temizlenene kadar her yeni pencereye uygulanır."
 
-#: HyprkiteConfigForm%2368
+#: PlasmyrConfigForm%2368
 msgid "Keep preselected direction"
 msgstr "Ön seçilen yönü koru"
 
-#: HyprkiteConfigForm%2369
+#: PlasmyrConfigForm%2369
 msgid "Cascade Layout"
 msgstr "Basamaklı (Cascade) Düzen"
 
-#: HyprkiteConfigForm%2370
+#: PlasmyrConfigForm%2370
 msgid "Cascade Layout preview"
 msgstr "Basamaklı Düzen önizlemesi"
 
-#: HyprkiteConfigForm%2371
+#: PlasmyrConfigForm%2371
 msgid "Scrolling Layout"
 msgstr "Kaydırmalı (Scrolling) Düzen"
 
-#: HyprkiteConfigForm%2372
+#: PlasmyrConfigForm%2372
 msgid "Scrolling Layout preview"
 msgstr "Kaydırmalı Düzen önizlemesi"
 
-#: HyprkiteConfigForm%2373
+#: PlasmyrConfigForm%2373
 msgid "New column width"
 msgstr "Yeni sütun genişliği"
 
-#: HyprkiteConfigForm%2374
+#: PlasmyrConfigForm%2374
 msgid "Width of a new column as a fraction of the screen"
 msgstr "Yeni sütunun ekran genişliğine oranı"
 
-#: HyprkiteConfigForm%2375
+#: PlasmyrConfigForm%2375
 msgid "Follow focus"
 msgstr "Odağı izle"
 
-#: HyprkiteConfigForm%2376
+#: PlasmyrConfigForm%2376
 msgid "<html><head/><body><p>Center: center the focused column.</p><p>Fit (default): scroll just enough to show the whole column.</p><p>Clamped center: center, but do not scroll past either end of the tape.</p></body></html>"
 msgstr "<html><head/><body><p>Ortala: odaktaki sütunu ortalar.</p><p>Sığdır (varsayılan): sütunun tamamını gösterecek kadar kaydırır.</p><p>Sınırlı ortala: ortalar, ancak şeridin iki ucundan öteye kaydırmaz.</p></body></html>"
 
-#: HyprkiteConfigForm%2377
+#: PlasmyrConfigForm%2377
 msgid "Center"
 msgstr "Ortala"
 
-#: HyprkiteConfigForm%2378
+#: PlasmyrConfigForm%2378
 msgid "Fit"
 msgstr "Sığdır"
 
-#: HyprkiteConfigForm%2379
+#: PlasmyrConfigForm%2379
 msgid "Clamped center"
 msgstr "Sınırlı ortala"
 
-#: HyprkiteConfigForm%2380
+#: PlasmyrConfigForm%2380
 msgid "Width presets"
 msgstr "Genişlik ön ayarları"
 
-#: HyprkiteConfigForm%2381
+#: PlasmyrConfigForm%2381
 msgid "<html><head/><body><p>Comma-separated column widths (0.05 - 1) that Increase and Decrease cycle through.</p></body></html>"
 msgstr "<html><head/><body><p>Artır ve Azalt eylemlerinin sırayla geçtiği, virgülle ayrılmış sütun genişlikleri (0,05 - 1).</p></body></html>"
 
-#: HyprkiteConfigForm%2382
+#: PlasmyrConfigForm%2382
 msgid "0.333, 0.5, 0.667, 1.0"
 msgstr ""
 
-#: HyprkiteConfigForm%2383
+#: PlasmyrConfigForm%2383
 msgid "A lone column fills the screen"
 msgstr "Tek sütun ekranı doldurur"
 
-#: HyprkiteConfigForm%2384
+#: PlasmyrConfigForm%2384
 msgid "Column focus wraps around the ends"
 msgstr "Sütun odağı uçlarda başa döner"
 
-#: HyprkiteConfigForm%2385
+#: PlasmyrConfigForm%2385
 msgid "Column swaps wrap around the ends"
 msgstr "Sütun yer değiştirmeleri uçlarda başa döner"
 
-#: HyprkiteConfigForm%2386
+#: PlasmyrConfigForm%2386
 msgid "Surfaces"
 msgstr "Yüzeyler"
 
-#: HyprkiteConfigForm%2387
+#: PlasmyrConfigForm%2387
 msgid "Overcapacity windows configuration"
 msgstr "Kapasite aşımı pencereleri yapılandırması"
 
-#: HyprkiteConfigForm%2388
+#: PlasmyrConfigForm%2388
 msgid "move overcapacity windows to Screens"
 msgstr "kapasiteyi aşan pencereleri ekranlara taşı"
 
-#: HyprkiteConfigForm%2389
+#: PlasmyrConfigForm%2389
 msgid "<html><head/><body><p>hv - short name</p></body></html>"
 msgstr "<html><head/><body><p>hv - kısa ad</p></body></html>"
 
-#: HyprkiteConfigForm%2390
+#: PlasmyrConfigForm%2390
 msgid "Off"
 msgstr "Kapalı"
 
-#: HyprkiteConfigForm%2391
+#: PlasmyrConfigForm%2391
 msgid "First"
 msgstr "Birinci"
 
-#: HyprkiteConfigForm%2392
+#: PlasmyrConfigForm%2392
 msgid "Second"
 msgstr "İkinci"
 
-#: HyprkiteConfigForm%2393
+#: PlasmyrConfigForm%2393
 msgid "Third"
 msgstr "Üçüncü"
 
-#: HyprkiteConfigForm%2394
+#: PlasmyrConfigForm%2394
 msgid "Fourth"
 msgstr "Dördüncü"
 
-#: HyprkiteConfigForm%2395
+#: PlasmyrConfigForm%2395
 msgid "Top"
 msgstr "Üst"
 
-#: HyprkiteConfigForm%2396
+#: PlasmyrConfigForm%2396
 msgid "Bottom"
 msgstr "Alt"
 
-#: HyprkiteConfigForm%2397
+#: PlasmyrConfigForm%2397
 msgid "Right"
 msgstr "Sağ"
 
-#: HyprkiteConfigForm%2398
+#: PlasmyrConfigForm%2398
 msgid "Left"
 msgstr "Sol"
 
-#: HyprkiteConfigForm%2399
+#: PlasmyrConfigForm%2399
 msgid "move overcapacity windows to Virtual Desktops"
 msgstr "kapasiteyi aşan pencereleri sanal masaüstlerine taşı"
 
-#: HyprkiteConfigForm%23100
+#: PlasmyrConfigForm%23100
 msgid "Overcapacity windows handling"
 msgstr "Kapasiteyi aşan pencerelerin işlenmesi"
 
-#: HyprkiteConfigForm%23101
+#: PlasmyrConfigForm%23101
 msgid "<html><head/><body><p>Float: overcapacity windows<br/>become floating windows.</p><p>Minimize (default): hide the selected<br/>window and restore it when a slot is free.</p><p>Relocation to other screens or<br/>desktops still runs first.</p></body></html>"
 msgstr "<html><head/><body><p>Yüzdür: kapasiteyi aşan pencereler<br/>yüzen pencereye dönüşür.</p><p>Küçült (varsayılan): seçilen pencereyi gizler<br/>ve bir yer boşalınca geri getirir.</p><p>Başka ekranlara ya da<br/>masaüstlerine taşıma yine önce uygulanır.</p></body></html>"
 
-#: HyprkiteConfigForm%23102
+#: PlasmyrConfigForm%23102
 msgid "Float"
 msgstr "Yüzdür"
 
-#: HyprkiteConfigForm%23103
+#: PlasmyrConfigForm%23103
 msgid "Minimize"
 msgstr "Küçült"
 
-#: HyprkiteConfigForm%23104
+#: PlasmyrConfigForm%23104
 msgid "Evict windows by"
 msgstr "Pencereleri şuna göre çıkar"
 
-#: HyprkiteConfigForm%23105
+#: PlasmyrConfigForm%23105
 msgid "<html><head/><body><p>last focused: evict the window that<br/>received focus most recently.</p><p>oldest windows (default): evict the<br/>window that appeared on the surface first.</p><p>Used in both Float and Minimize modes.</p></body></html>"
 msgstr "<html><head/><body><p>son odaklanan: en son odak alan<br/>pencereyi çıkarır.</p><p>en eski pencereler (varsayılan): yüzeyde<br/>ilk görünen pencereyi çıkarır.</p><p>Hem Yüzdür hem Küçült kiplerinde kullanılır.</p></body></html>"
 
-#: HyprkiteConfigForm%23106
+#: PlasmyrConfigForm%23106
 msgid "last focused"
 msgstr "son odaklanan"
 
-#: HyprkiteConfigForm%23107
+#: PlasmyrConfigForm%23107
 msgid "oldest windows"
 msgstr "en eski pencereler"
 
-#: HyprkiteConfigForm%23108
+#: PlasmyrConfigForm%23108
 msgid "The moved window stays; the overcapacity policy evicts another window."
 msgstr "Taşınan pencere kalır; kapasite aşımı ilkesi başka bir pencereyi çıkarır."
 
-#: HyprkiteConfigForm%23109
+#: PlasmyrConfigForm%23109
 msgid "allow shortcut moves to a full surface"
 msgstr "kısayolla dolu bir yüzeye taşımaya izin ver"
 
-#: HyprkiteConfigForm%23110
+#: PlasmyrConfigForm%23110
 msgid "Defining Surfaces"
 msgstr "Yüzeyleri Tanımlama"
 
-#: HyprkiteConfigForm%23111
-msgid "<html><head/><body><p><span style=\" font-size:12pt;\">Surface is combination of three parameters: Screen(Output) name and optional VirtualDesktops and ActivityId. For example:</span></p><p><span style=\" font-size:12pt; font-weight:700;\">HDMI-A-1:Desktop 1:99e10d31-e8f3-44aa-bbed-2a543f13fa54- </span><span style=\" font-size:12pt;\">this uniquely defines one surface, another example defines group of surfaces: </span><span style=\" font-size:12pt; font-weight:700;\">DP-2 </span><span style=\" font-size:12pt;\">- this include all surfaces with any activities and virtual desktops on monitor DP-2. To define a surface for further use in program configuration use the next format: </span></p><p><span style=\" font-size:12pt; font-weight:700;\">label=&lt;outputName&gt;,&lt;outputName&gt;...[:&lt;virtualDesktop&gt;,&lt;virtualDesktop&gt;...[:&lt;activityId&gt;]] </span></p><p><span style=\" font-size:12pt;\">For example:</span><span style=\" font-size:12pt; font-weight:700;\"> allMonitors=: </span><span style=\" font-size:12pt;\">to make label for all monitors or</span><span style=\" font-size:12pt; font-weight:700;\"> mainScreen=HDMI-A-1,DP-2:Desktop 1 </span><span style=\" font-size:12pt;\">in another parts of Hyprkite config you can use </span><span style=\" font-size:12pt; font-weight:700;\">mainMonitor</span><span style=\" font-size:12pt;\"> as surface name(</span><span style=\" font-size:12pt; font-weight:700;\">All Case Sensitive)</span><span style=\" font-size:12pt;\">.Please note that there may be multiple monitor names, separated by commas as in the example, or there may be none. The first one has higher priority and if this monitor works in this moment the surface in example will belong ONLY him NOT BOTH.This can be useful if you apply monitor to your notebook for example and you want the monitor to have this config. </span></p></body></html>"
-msgstr "<html><head/><body><p><span style=\" font-size:12pt;\">Yüzey üç parametrenin birleşimidir: Ekran (Çıkış) adı ile isteğe bağlı Sanal Masaüstleri ve Etkinlik Kimliği. Örneğin:</span></p><p><span style=\" font-size:12pt; font-weight:700;\">HDMI-A-1:Desktop 1:99e10d31-e8f3-44aa-bbed-2a543f13fa54- </span><span style=\" font-size:12pt;\">bu tek bir yüzeyi benzersiz biçimde tanımlar; şu örnek ise bir yüzey grubunu tanımlar: </span><span style=\" font-size:12pt; font-weight:700;\">DP-2 </span><span style=\" font-size:12pt;\">- bu, DP-2 monitöründeki tüm etkinlik ve sanal masaüstlerine ait tüm yüzeyleri kapsar. Program yapılandırmasında daha sonra kullanmak üzere bir yüzey tanımlamak için şu biçimi kullanın: </span></p><p><span style=\" font-size:12pt; font-weight:700;\">label=&lt;outputName&gt;,&lt;outputName&gt;...[:&lt;virtualDesktop&gt;,&lt;virtualDesktop&gt;...[:&lt;activityId&gt;]] </span></p><p><span style=\" font-size:12pt;\">Örneğin:</span><span style=\" font-size:12pt; font-weight:700;\"> allMonitors=: </span><span style=\" font-size:12pt;\">tüm monitörler için etiket oluşturur ya da</span><span style=\" font-size:12pt; font-weight:700;\"> mainScreen=HDMI-A-1,DP-2:Desktop 1 </span><span style=\" font-size:12pt;\">ile Hyprkite yapılandırmasının diğer bölümlerinde yüzey adı olarak </span><span style=\" font-size:12pt; font-weight:700;\">mainMonitor</span><span style=\" font-size:12pt;\"> kullanabilirsiniz (</span><span style=\" font-size:12pt; font-weight:700;\">Tümü büyük/küçük harfe duyarlıdır)</span><span style=\" font-size:12pt;\">. Örnekteki gibi virgülle ayrılmış birden çok monitör adı olabileceğini ya da hiç olmayabileceğini unutmayın. İlk ad daha yüksek önceliklidir; o monitör o anda çalışıyorsa örnekteki yüzey HER İKİSİNE DEĞİL YALNIZCA ona ait olur. Bu, örneğin dizüstü bilgisayarınıza bir monitör bağladığınızda bu yapılandırmanın o monitörde geçerli olmasını istiyorsanız işe yarar. </span></p></body></html>"
+#: PlasmyrConfigForm%23111
+msgid "<html><head/><body><p><span style=\" font-size:12pt;\">Surface is combination of three parameters: Screen(Output) name and optional VirtualDesktops and ActivityId. For example:</span></p><p><span style=\" font-size:12pt; font-weight:700;\">HDMI-A-1:Desktop 1:99e10d31-e8f3-44aa-bbed-2a543f13fa54- </span><span style=\" font-size:12pt;\">this uniquely defines one surface, another example defines group of surfaces: </span><span style=\" font-size:12pt; font-weight:700;\">DP-2 </span><span style=\" font-size:12pt;\">- this include all surfaces with any activities and virtual desktops on monitor DP-2. To define a surface for further use in program configuration use the next format: </span></p><p><span style=\" font-size:12pt; font-weight:700;\">label=&lt;outputName&gt;,&lt;outputName&gt;...[:&lt;virtualDesktop&gt;,&lt;virtualDesktop&gt;...[:&lt;activityId&gt;]] </span></p><p><span style=\" font-size:12pt;\">For example:</span><span style=\" font-size:12pt; font-weight:700;\"> allMonitors=: </span><span style=\" font-size:12pt;\">to make label for all monitors or</span><span style=\" font-size:12pt; font-weight:700;\"> mainScreen=HDMI-A-1,DP-2:Desktop 1 </span><span style=\" font-size:12pt;\">in another parts of Plasmyr config you can use </span><span style=\" font-size:12pt; font-weight:700;\">mainMonitor</span><span style=\" font-size:12pt;\"> as surface name(</span><span style=\" font-size:12pt; font-weight:700;\">All Case Sensitive)</span><span style=\" font-size:12pt;\">.Please note that there may be multiple monitor names, separated by commas as in the example, or there may be none. The first one has higher priority and if this monitor works in this moment the surface in example will belong ONLY him NOT BOTH.This can be useful if you apply monitor to your notebook for example and you want the monitor to have this config. </span></p></body></html>"
+msgstr "<html><head/><body><p><span style=\" font-size:12pt;\">Yüzey üç parametrenin birleşimidir: Ekran (Çıkış) adı ile isteğe bağlı Sanal Masaüstleri ve Etkinlik Kimliği. Örneğin:</span></p><p><span style=\" font-size:12pt; font-weight:700;\">HDMI-A-1:Desktop 1:99e10d31-e8f3-44aa-bbed-2a543f13fa54- </span><span style=\" font-size:12pt;\">bu tek bir yüzeyi benzersiz biçimde tanımlar; şu örnek ise bir yüzey grubunu tanımlar: </span><span style=\" font-size:12pt; font-weight:700;\">DP-2 </span><span style=\" font-size:12pt;\">- bu, DP-2 monitöründeki tüm etkinlik ve sanal masaüstlerine ait tüm yüzeyleri kapsar. Program yapılandırmasında daha sonra kullanmak üzere bir yüzey tanımlamak için şu biçimi kullanın: </span></p><p><span style=\" font-size:12pt; font-weight:700;\">label=&lt;outputName&gt;,&lt;outputName&gt;...[:&lt;virtualDesktop&gt;,&lt;virtualDesktop&gt;...[:&lt;activityId&gt;]] </span></p><p><span style=\" font-size:12pt;\">Örneğin:</span><span style=\" font-size:12pt; font-weight:700;\"> allMonitors=: </span><span style=\" font-size:12pt;\">tüm monitörler için etiket oluşturur ya da</span><span style=\" font-size:12pt; font-weight:700;\"> mainScreen=HDMI-A-1,DP-2:Desktop 1 </span><span style=\" font-size:12pt;\">ile Plasmyr yapılandırmasının diğer bölümlerinde yüzey adı olarak </span><span style=\" font-size:12pt; font-weight:700;\">mainMonitor</span><span style=\" font-size:12pt;\"> kullanabilirsiniz (</span><span style=\" font-size:12pt; font-weight:700;\">Tümü büyük/küçük harfe duyarlıdır)</span><span style=\" font-size:12pt;\">. Örnekteki gibi virgülle ayrılmış birden çok monitör adı olabileceğini ya da hiç olmayabileceğini unutmayın. İlk ad daha yüksek önceliklidir; o monitör o anda çalışıyorsa örnekteki yüzey HER İKİSİNE DEĞİL YALNIZCA ona ait olur. Bu, örneğin dizüstü bilgisayarınıza bir monitör bağladığınızda bu yapılandırmanın o monitörde geçerli olmasını istiyorsanız işe yarar. </span></p></body></html>"
 
-#: HyprkiteConfigForm%23112
+#: PlasmyrConfigForm%23112
 msgid "Surfaces Configuration"
 msgstr "Yüzey Yapılandırması"
 
-#: HyprkiteConfigForm%23113
+#: PlasmyrConfigForm%23113
 msgid "<html><head/><body><p><span style=\" font-size:12pt;\">Overriding default parameters for every surface. Format: </span><span style=\" font-size:12pt; font-weight:700;\">SrfLabel:param=value,param=value... &lt;Enter&gt;</span></p><p><span style=\" font-size:12pt;\">Possible parameters(case insensetive): </span><span style=\" font-size:12pt; font-weight:700;\">capacity</span><span style=\" font-size:12pt;\"> or </span><span style=\" font-size:12pt; font-weight:700;\">cp; overcapacity </span><span style=\" font-size:12pt;\">or</span><span style=\" font-size:12pt; font-weight:700;\"> oc </span></p><p>For example: </p><p><span style=\" font-size:12pt; font-weight:700;\">primaryScreen:cp=6,oc=false</span></p><p><span style=\" font-size:12pt;\">Next example set capacity on surface(s)  with Label = primaryScreen  and disable overcapacity windows movement on them.</span></p></body></html>"
 msgstr "<html><head/><body><p><span style=\" font-size:12pt;\">Her yüzey için varsayılan parametreleri geçersiz kılar. Biçim: </span><span style=\" font-size:12pt; font-weight:700;\">SrfLabel:param=value,param=value... &lt;Enter&gt;</span></p><p><span style=\" font-size:12pt;\">Olası parametreler (büyük/küçük harfe duyarsız): </span><span style=\" font-size:12pt; font-weight:700;\">capacity</span><span style=\" font-size:12pt;\"> ya da </span><span style=\" font-size:12pt; font-weight:700;\">cp; overcapacity </span><span style=\" font-size:12pt;\">ya da</span><span style=\" font-size:12pt; font-weight:700;\"> oc </span></p><p>Örneğin: </p><p><span style=\" font-size:12pt; font-weight:700;\">primaryScreen:cp=6,oc=false</span></p><p><span style=\" font-size:12pt;\">Bu örnek, Label = primaryScreen olan yüzey(ler)de kapasiteyi ayarlar ve bunlarda kapasiteyi aşan pencerelerin taşınmasını devre dışı bırakır.</span></p></body></html>"
 
-#: HyprkiteConfigForm%23114
+#: PlasmyrConfigForm%23114
 msgid "Geometry"
 msgstr "Geometri"
 
-#: HyprkiteConfigForm%23115
+#: PlasmyrConfigForm%23115
 msgid "Default Gaps"
 msgstr "Varsayılan Boşluklar"
 
-#: HyprkiteConfigForm%23116
+#: PlasmyrConfigForm%23116
 msgid "px"
 msgstr ""
 
-#: HyprkiteConfigForm%23117
+#: PlasmyrConfigForm%23117
 msgid "Between tiles"
 msgstr "Pencereler arası"
 
-#: HyprkiteConfigForm%23118
+#: PlasmyrConfigForm%23118
 msgid "Override default gaps for a screen"
 msgstr "Bir ekran için varsayılan boşlukları geçersiz kıl"
 
-#: HyprkiteConfigForm%23119
+#: PlasmyrConfigForm%23119
 msgid "<html><head/><body><p><span style=\" font-size:12pt;\">Overriding default gaps parameters for defined SurfaceLabel(see Surfaces tab). Format:</span></p><p><span style=\" font-size:12pt; font-weight:700;\">SurfaceLabel:&lt;left,right,top,bottom,between&gt;=number,...&lt;Enter&gt;</span></p><p><span style=\" font-size:12pt; font-weight:700;\">left,right,top,bottom,between</span><span style=\" font-size:12pt;\"> or you can use shortname</span><span style=\" font-size:12pt; font-weight:700;\"> l,r,t,b,e </span></p><p><span style=\" font-size:12pt;\">You can only write down the parameters you want to change. Examples:</span></p><p><span style=\" font-size:12pt;\">on your defined surface(see surfaces tab) with name: </span><span style=\" font-size:12pt; font-weight:700;\">myFirstMonitor</span><span style=\" font-size:12pt;\"> will override right gap to 10, left gap to 20 and between gap to 10</span></p><p><span style=\" font-size:12pt; font-weight:700;\">MyFirstMonitor:r=10,l=20,between=10</span></p></body></html>"
 msgstr "<html><head/><body><p><span style=\" font-size:12pt;\">Tanımlı SurfaceLabel için varsayılan boşluk parametrelerini geçersiz kılar (Yüzeyler sekmesine bakın). Biçim:</span></p><p><span style=\" font-size:12pt; font-weight:700;\">SurfaceLabel:&lt;left,right,top,bottom,between&gt;=number,...&lt;Enter&gt;</span></p><p><span style=\" font-size:12pt; font-weight:700;\">left,right,top,bottom,between</span><span style=\" font-size:12pt;\"> ya da kısa adları</span><span style=\" font-size:12pt; font-weight:700;\"> l,r,t,b,e </span></p><p><span style=\" font-size:12pt;\">Yalnızca değiştirmek istediğiniz parametreleri yazabilirsiniz. Örnekler:</span></p><p><span style=\" font-size:12pt;\">tanımladığınız (Yüzeyler sekmesine bakın) </span><span style=\" font-size:12pt; font-weight:700;\">myFirstMonitor</span><span style=\" font-size:12pt;\"> adlı yüzeyde sağ boşluğu 10, sol boşluğu 20 ve aradaki boşluğu 10 yapar</span></p><p><span style=\" font-size:12pt; font-weight:700;\">MyFirstMonitor:r=10,l=20,between=10</span></p></body></html>"
 
-#: HyprkiteConfigForm%23120
+#: PlasmyrConfigForm%23120
 msgid "SurfaceLabel:<left,right,top,bottom,between>=number,...<Enter>"
 msgstr ""
 
-#: HyprkiteConfigForm%23121
+#: PlasmyrConfigForm%23121
 msgid "Maximum Tile Width"
 msgstr "En Fazla Döşeme Genişliği"
 
-#: HyprkiteConfigForm%23122
+#: PlasmyrConfigForm%23122
 msgid "Ratio of the max width to screen height "
 msgstr "En fazla genişliğin ekran yüksekliğine oranı "
 
-#: HyprkiteConfigForm%23123
+#: PlasmyrConfigForm%23123
 msgid "<html><head/><body><p>value 1.6 means the width of the tile can be 60% greater than  the height</p></body></html>"
 msgstr "<html><head/><body><p>1,6 değeri, döşemenin genişliğinin yüksekliğinden %60 fazla olabileceği anlamına gelir</p></body></html>"
 
-#: HyprkiteConfigForm%23124
+#: PlasmyrConfigForm%23124
 msgid "Limit the width of tiled windows"
 msgstr "Döşenen pencerelerin genişliğini sınırla"
 
-#: HyprkiteConfigForm%23125
+#: PlasmyrConfigForm%23125
 msgid "Shortcuts"
 msgstr "Kısayollar"
 
-#: HyprkiteConfigForm%23126
+#: PlasmyrConfigForm%23126
 msgid "Alter Register"
 msgstr "İkincil Kip (Register)"
 
-#: HyprkiteConfigForm%23127
+#: PlasmyrConfigForm%23127
 msgid "<html><head/><body><p>Double push AlterRegisterSC to toggle on/off  the Register.</p><p>add shortcut sequence:</p><p><span style=\" font-weight:700;\">AlterRegisterSC,AlterRegisterSC:ma=ToggleRegister,ra=ToggleRegister</span></p></body></html>"
 msgstr "<html><head/><body><p>İkincil kipi açıp kapatmak için AlterRegisterSC'ye iki kez basın.</p><p>kısayol dizisi ekleyin:</p><p><span style=\" font-weight:700;\">AlterRegisterSC,AlterRegisterSC:ma=ToggleRegister,ra=ToggleRegister</span></p></body></html>"
 
-#: HyprkiteConfigForm%23128
+#: PlasmyrConfigForm%23128
 msgid "Duration: "
 msgstr "Süre: "
 
-#: HyprkiteConfigForm%23129
+#: PlasmyrConfigForm%23129
 msgid "<html><head/><body><p>Push twice AlterRegisterSC shortcut to toggle Register Mode</p></body></html>"
 msgstr "<html><head/><body><p>İkincil kipi açıp kapatmak için AlterRegisterSC kısayoluna iki kez basın</p></body></html>"
 
-#: HyprkiteConfigForm%23130
+#: PlasmyrConfigForm%23130
 msgid "Push twice  to toggle"
 msgstr "Açıp kapatmak için iki kez bas"
 
-#: HyprkiteConfigForm%23131
+#: PlasmyrConfigForm%23131
 msgid "<html><head/><body><p>After this time the register state will return to its original state. Any shortcut will refresh this timer.</p></body></html>"
 msgstr "<html><head/><body><p>Bu süreden sonra ikincil kip ilk durumuna döner. Herhangi bir kısayol bu zamanlayıcıyı yeniler.</p></body></html>"
 
-#: HyprkiteConfigForm%23132
+#: PlasmyrConfigForm%23132
 msgid "ms"
 msgstr ""
 
-#: HyprkiteConfigForm%23133
+#: PlasmyrConfigForm%23133
 msgid "<html><head/><body><p>Alter Register shortcut will toggle register. Switch on/off without timeout.</p></body></html>"
 msgstr "<html><head/><body><p>Alter Register kısayolu ikincil kipi açıp kapatır. Zaman aşımı olmadan açar/kapatır.</p></body></html>"
 
-#: HyprkiteConfigForm%23134
+#: PlasmyrConfigForm%23134
 msgid "Push to toggle"
 msgstr "Açıp kapatmak için bas"
 
-#: HyprkiteConfigForm%23135
+#: PlasmyrConfigForm%23135
 msgid "Possible shortcuts and actions (for information only)"
 msgstr "Olası kısayollar ve eylemler (yalnızca bilgi amaçlı)"
 
-#: HyprkiteConfigForm%23136
+#: PlasmyrConfigForm%23136
 msgid "AlterRegister"
 msgstr ""
 
-#: HyprkiteConfigForm%23137
+#: PlasmyrConfigForm%23137
 msgid "Decrease"
 msgstr ""
 
-#: HyprkiteConfigForm%23138
+#: PlasmyrConfigForm%23138
 msgid "DWMLeft"
 msgstr ""
 
-#: HyprkiteConfigForm%23139
+#: PlasmyrConfigForm%23139
 msgid "DWMRight"
 msgstr ""
 
-#: HyprkiteConfigForm%23140
+#: PlasmyrConfigForm%23140
 msgid "FocusDown"
 msgstr ""
 
-#: HyprkiteConfigForm%23141
+#: PlasmyrConfigForm%23141
 msgid "FocusLeft"
 msgstr ""
 
-#: HyprkiteConfigForm%23142
+#: PlasmyrConfigForm%23142
 msgid "FocusNext"
 msgstr ""
 
-#: HyprkiteConfigForm%23143
+#: PlasmyrConfigForm%23143
 msgid "FocusPrev"
 msgstr ""
 
-#: HyprkiteConfigForm%23144
+#: PlasmyrConfigForm%23144
 msgid "FocusRight"
 msgstr ""
 
-#: HyprkiteConfigForm%23145
+#: PlasmyrConfigForm%23145
 msgid "FocusUp"
 msgstr ""
 
-#: HyprkiteConfigForm%23146
+#: PlasmyrConfigForm%23146
 msgid "GrowHeight"
 msgstr ""
 
-#: HyprkiteConfigForm%23147
+#: PlasmyrConfigForm%23147
 msgid "GrowWidth"
 msgstr ""
 
-#: HyprkiteConfigForm%23148
+#: PlasmyrConfigForm%23148
 msgid "Increase"
 msgstr ""
 
-#: HyprkiteConfigForm%23149
+#: PlasmyrConfigForm%23149
 msgid "LayoutChooser"
 msgstr ""
 
-#: HyprkiteConfigForm%23150
+#: PlasmyrConfigForm%23150
 msgid "LowerSurfaceCapacity"
 msgstr ""
 
-#: HyprkiteConfigForm%23151
+#: PlasmyrConfigForm%23151
 msgid "NextLayout"
 msgstr ""
 
-#: HyprkiteConfigForm%23152
+#: PlasmyrConfigForm%23152
 msgid "PreviousLayout"
 msgstr ""
 
-#: HyprkiteConfigForm%23153
+#: PlasmyrConfigForm%23153
 msgid "RaiseSurfaceCapacity"
 msgstr ""
 
-#: HyprkiteConfigForm%23154
+#: PlasmyrConfigForm%23154
 msgid "ResetSurfaceCapacity"
 msgstr ""
 
-#: HyprkiteConfigForm%23155
+#: PlasmyrConfigForm%23155
 msgid "Rotate"
 msgstr ""
 
-#: HyprkiteConfigForm%23156
+#: PlasmyrConfigForm%23156
 msgid "RotatePart"
 msgstr ""
 
-#: HyprkiteConfigForm%23157
+#: PlasmyrConfigForm%23157
 msgid "ScrollingCenterColumn"
 msgstr ""
 
-#: HyprkiteConfigForm%23158
+#: PlasmyrConfigForm%23158
 msgid "IncreaseSplitRatio"
 msgstr ""
 
-#: HyprkiteConfigForm%23159
+#: PlasmyrConfigForm%23159
 msgid "ScrollingConsumeOrExpelLeft"
 msgstr ""
 
-#: HyprkiteConfigForm%23160
+#: PlasmyrConfigForm%23160
 msgid "DecreaseSplitRatio"
 msgstr ""
 
-#: HyprkiteConfigForm%23161
+#: PlasmyrConfigForm%23161
 msgid "ScrollingConsumeOrExpelRight"
 msgstr ""
 
-#: HyprkiteConfigForm%23162
+#: PlasmyrConfigForm%23162
 msgid "PreselectLeft"
 msgstr ""
 
-#: HyprkiteConfigForm%23163
+#: PlasmyrConfigForm%23163
 msgid "ScrollingFitActive"
 msgstr ""
 
-#: HyprkiteConfigForm%23164
+#: PlasmyrConfigForm%23164
 msgid "PreselectRight"
 msgstr ""
 
-#: HyprkiteConfigForm%23165
+#: PlasmyrConfigForm%23165
 msgid "ScrollingFitAll"
 msgstr ""
 
-#: HyprkiteConfigForm%23166
+#: PlasmyrConfigForm%23166
 msgid "PreselectUp"
 msgstr ""
 
-#: HyprkiteConfigForm%23167
+#: PlasmyrConfigForm%23167
 msgid "ScrollingFitVisible"
 msgstr ""
 
-#: HyprkiteConfigForm%23168
+#: PlasmyrConfigForm%23168
 msgid "PreselectDown"
 msgstr ""
 
-#: HyprkiteConfigForm%23169
+#: PlasmyrConfigForm%23169
 msgid "ScrollingPromote"
 msgstr ""
 
-#: HyprkiteConfigForm%23170
+#: PlasmyrConfigForm%23170
 msgid "PreselectClear"
 msgstr ""
 
-#: HyprkiteConfigForm%23171
+#: PlasmyrConfigForm%23171
 msgid "ScrollingSwapColumnLeft"
 msgstr ""
 
-#: HyprkiteConfigForm%23172
+#: PlasmyrConfigForm%23172
 msgid "SwapSplit"
 msgstr ""
 
-#: HyprkiteConfigForm%23173
+#: PlasmyrConfigForm%23173
 msgid "ScrollingSwapColumnRight"
 msgstr ""
 
-#: HyprkiteConfigForm%23174
+#: PlasmyrConfigForm%23174
 msgid "MoveToRoot"
 msgstr ""
 
-#: HyprkiteConfigForm%23175
+#: PlasmyrConfigForm%23175
 msgid "TogglePseudotile"
 msgstr ""
 
-#: HyprkiteConfigForm%23176
+#: PlasmyrConfigForm%23176
 msgid "SetBinaryTreeLayout"
 msgstr ""
 
-#: HyprkiteConfigForm%23177
+#: PlasmyrConfigForm%23177
 msgid "SetCascadeLayout"
 msgstr ""
 
-#: HyprkiteConfigForm%23178
+#: PlasmyrConfigForm%23178
 msgid "SetColumnsLayout"
 msgstr ""
 
-#: HyprkiteConfigForm%23179
+#: PlasmyrConfigForm%23179
 msgid "SetFloatingLayout"
 msgstr ""
 
-#: HyprkiteConfigForm%23180
+#: PlasmyrConfigForm%23180
 msgid "SetMaster"
 msgstr ""
 
-#: HyprkiteConfigForm%23181
+#: PlasmyrConfigForm%23181
 msgid "SetMonocleLayout"
 msgstr ""
 
-#: HyprkiteConfigForm%23182
+#: PlasmyrConfigForm%23182
 msgid "SetQuarterLayout"
 msgstr ""
 
-#: HyprkiteConfigForm%23183
+#: PlasmyrConfigForm%23183
 msgid "SetScrollingLayout"
 msgstr ""
 
-#: HyprkiteConfigForm%23184
+#: PlasmyrConfigForm%23184
 msgid "SetSpiralLayout"
 msgstr ""
 
-#: HyprkiteConfigForm%23185
+#: PlasmyrConfigForm%23185
 msgid "SetSpreadLayout"
 msgstr ""
 
-#: HyprkiteConfigForm%23186
+#: PlasmyrConfigForm%23186
 msgid "SetStackedLayout"
 msgstr ""
 
-#: HyprkiteConfigForm%23187
+#: PlasmyrConfigForm%23187
 msgid "SetStairLayout"
 msgstr ""
 
-#: HyprkiteConfigForm%23188
+#: PlasmyrConfigForm%23188
 msgid "SetThreeColumnLayout"
 msgstr ""
 
-#: HyprkiteConfigForm%23189
+#: PlasmyrConfigForm%23189
 msgid "SetTileLayout"
 msgstr ""
 
-#: HyprkiteConfigForm%23190
+#: PlasmyrConfigForm%23190
 msgid "ShowCurrentCapacity"
 msgstr ""
 
-#: HyprkiteConfigForm%23191
+#: PlasmyrConfigForm%23191
 msgid "MoveDown"
 msgstr ""
 
-#: HyprkiteConfigForm%23192
+#: PlasmyrConfigForm%23192
 msgid "MoveLeft"
 msgstr ""
 
-#: HyprkiteConfigForm%23193
+#: PlasmyrConfigForm%23193
 msgid "MoveRight"
 msgstr ""
 
-#: HyprkiteConfigForm%23194
+#: PlasmyrConfigForm%23194
 msgid "MoveUp"
 msgstr ""
 
-#: HyprkiteConfigForm%23195
+#: PlasmyrConfigForm%23195
 msgid "ShrinkHeight"
 msgstr ""
 
-#: HyprkiteConfigForm%23196
+#: PlasmyrConfigForm%23196
 msgid "ShrinkWidth"
 msgstr ""
 
-#: HyprkiteConfigForm%23197
+#: PlasmyrConfigForm%23197
 msgid "SwapDown"
 msgstr ""
 
-#: HyprkiteConfigForm%23198
+#: PlasmyrConfigForm%23198
 msgid "SwapUp"
 msgstr ""
 
-#: HyprkiteConfigForm%23199
+#: PlasmyrConfigForm%23199
 msgid "ToggleDock"
 msgstr ""
 
-#: HyprkiteConfigForm%23200
+#: PlasmyrConfigForm%23200
 msgid "ToggleFloat"
 msgstr ""
 
-#: HyprkiteConfigForm%23201
+#: PlasmyrConfigForm%23201
 msgid "ToggleFloatAll"
 msgstr ""
 
-#: HyprkiteConfigForm%23202
+#: PlasmyrConfigForm%23202
 msgid "ToggleRegister"
 msgstr ""
 
-#: HyprkiteConfigForm%23203
+#: PlasmyrConfigForm%23203
 msgid "AlterRegisterSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23204
+#: PlasmyrConfigForm%23204
 msgid "DecreaseSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23205
+#: PlasmyrConfigForm%23205
 msgid "FocusDownSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23206
+#: PlasmyrConfigForm%23206
 msgid "FocusLeftSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23207
+#: PlasmyrConfigForm%23207
 msgid "FocusNextSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23208
+#: PlasmyrConfigForm%23208
 msgid "FocusPrevSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23209
+#: PlasmyrConfigForm%23209
 msgid "FocusRightSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23210
+#: PlasmyrConfigForm%23210
 msgid "FocusUpSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23211
+#: PlasmyrConfigForm%23211
 msgid "GrowHeightSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23212
+#: PlasmyrConfigForm%23212
 msgid "GrowWidthSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23213
+#: PlasmyrConfigForm%23213
 msgid "IncreaseSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23214
+#: PlasmyrConfigForm%23214
 msgid "LayoutChooserSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23215
+#: PlasmyrConfigForm%23215
 msgid "LowerSurfaceCapacitySC"
 msgstr ""
 
-#: HyprkiteConfigForm%23216
+#: PlasmyrConfigForm%23216
 msgid "NextLayoutSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23217
+#: PlasmyrConfigForm%23217
 msgid "PreviousLayoutSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23218
+#: PlasmyrConfigForm%23218
 msgid "RaiseSurfaceCapacitySC"
 msgstr ""
 
-#: HyprkiteConfigForm%23219
+#: PlasmyrConfigForm%23219
 msgid "RotateSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23220
+#: PlasmyrConfigForm%23220
 msgid "RotatePartSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23221
+#: PlasmyrConfigForm%23221
 msgid "ScrollingCenterColumnSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23222
+#: PlasmyrConfigForm%23222
 msgid "IncreaseSplitRatioSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23223
+#: PlasmyrConfigForm%23223
 msgid "ScrollingConsumeOrExpelLeftSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23224
+#: PlasmyrConfigForm%23224
 msgid "DecreaseSplitRatioSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23225
+#: PlasmyrConfigForm%23225
 msgid "ScrollingConsumeOrExpelRightSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23226
+#: PlasmyrConfigForm%23226
 msgid "PreselectLeftSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23227
+#: PlasmyrConfigForm%23227
 msgid "ScrollingFitActiveSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23228
+#: PlasmyrConfigForm%23228
 msgid "PreselectRightSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23229
+#: PlasmyrConfigForm%23229
 msgid "ScrollingFitAllSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23230
+#: PlasmyrConfigForm%23230
 msgid "PreselectUpSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23231
+#: PlasmyrConfigForm%23231
 msgid "ScrollingFitVisibleSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23232
+#: PlasmyrConfigForm%23232
 msgid "PreselectDownSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23233
+#: PlasmyrConfigForm%23233
 msgid "ScrollingPromoteSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23234
+#: PlasmyrConfigForm%23234
 msgid "PreselectClearSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23235
+#: PlasmyrConfigForm%23235
 msgid "ScrollingSwapColumnLeftSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23236
+#: PlasmyrConfigForm%23236
 msgid "SwapSplitSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23237
+#: PlasmyrConfigForm%23237
 msgid "ScrollingSwapColumnRightSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23238
+#: PlasmyrConfigForm%23238
 msgid "MoveToRootSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23239
+#: PlasmyrConfigForm%23239
 msgid "TogglePseudotileSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23240
+#: PlasmyrConfigForm%23240
 msgid "SetBinaryTreeLayoutSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23241
+#: PlasmyrConfigForm%23241
 msgid "SetCascadeLayoutSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23242
+#: PlasmyrConfigForm%23242
 msgid "SetColumnsLayoutSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23243
+#: PlasmyrConfigForm%23243
 msgid "SetFloatingLayoutSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23244
+#: PlasmyrConfigForm%23244
 msgid "SetMasterSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23245
+#: PlasmyrConfigForm%23245
 msgid "SetMonocleLayoutSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23246
+#: PlasmyrConfigForm%23246
 msgid "SetQuarterLayoutSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23247
+#: PlasmyrConfigForm%23247
 msgid "SetScrollingLayoutSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23248
+#: PlasmyrConfigForm%23248
 msgid "SetSpiralLayoutSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23249
+#: PlasmyrConfigForm%23249
 msgid "SetSpreadLayoutSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23250
+#: PlasmyrConfigForm%23250
 msgid "SetStackedLayoutSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23251
+#: PlasmyrConfigForm%23251
 msgid "SetStairLayoutSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23252
+#: PlasmyrConfigForm%23252
 msgid "SetThreeColumnLayoutSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23253
+#: PlasmyrConfigForm%23253
 msgid "SetTileLayoutSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23254
+#: PlasmyrConfigForm%23254
 msgid "MoveDownSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23255
+#: PlasmyrConfigForm%23255
 msgid "MoveLeftSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23256
+#: PlasmyrConfigForm%23256
 msgid "MoveRightSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23257
+#: PlasmyrConfigForm%23257
 msgid "MoveUpSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23258
+#: PlasmyrConfigForm%23258
 msgid "ShrinkHeightSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23259
+#: PlasmyrConfigForm%23259
 msgid "ShrinkWidthSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23260
+#: PlasmyrConfigForm%23260
 msgid "ToggleDockSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23261
+#: PlasmyrConfigForm%23261
 msgid "ToggleFloatSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23262
+#: PlasmyrConfigForm%23262
 msgid "ToggleFloatAllSC"
 msgstr ""
 
-#: HyprkiteConfigForm%23263
+#: PlasmyrConfigForm%23263
 msgid "Actions"
 msgstr "Eylemler"
 
-#: HyprkiteConfigForm%23264
+#: PlasmyrConfigForm%23264
 msgid "Default shortcuts override"
 msgstr "Varsayılan kısayolları geçersiz kıl"
 
-#: HyprkiteConfigForm%23265
+#: PlasmyrConfigForm%23265
 msgid "<html><head/><body><p>Max waiting time the sequence of shortcuts. By default no sequences configured, but you can configure them by yourself below text field.</p></body></html>"
 msgstr "<html><head/><body><p>Kısayol dizisi için en fazla bekleme süresi. Varsayılan olarak hiçbir dizi yapılandırılmamıştır; ancak bunları aşağıdaki metin alanında kendiniz yapılandırabilirsiniz.</p></body></html>"
 
-#: HyprkiteConfigForm%23266
+#: PlasmyrConfigForm%23266
 msgid "Sequence time"
 msgstr "Dizi süresi"
 
-#: HyprkiteConfigForm%23267
-msgid "<html><head/><body><p><span style=\" font-size:10pt;\">One rule per line. Case insensitive. Format:</span></p><p><span style=\" font-size:10pt; font-weight:700;\">&lt;Shortcut&gt;[,&lt;Shortcut&gt;...]:&lt;flag&gt;=&lt;value&gt;[,&lt;flag&gt;=&lt;value&gt;...]</span></p><p><span style=\" font-size:10pt;\">A comma-separated list of shortcuts forms a key sequence that must be pressed in order. Shortcut and action names are listed above in &quot;Possible shortcuts and actions&quot;.</span></p><p><span style=\" font-size:10pt;\">Flags (at least one action flag is required):</span></p><p><span style=\" font-size:10pt; font-weight:700;\">mainaction|ma</span><span style=\" font-size:10pt;\"> — the action to perform (HyprkiteAction).</span></p><p><span style=\" font-size:10pt; font-weight:700;\">registeraction|ra</span><span style=\" font-size:10pt;\"> — the action to perform while the register (meta) mode is active (HyprkiteAction). Use null to clear it.</span></p><p><span style=\" font-size:10pt; font-weight:700;\">null</span><span style=\" font-size:10pt;\"> — clears an action: ma=null disables the normal action, ra=null makes register mode fall back to the main action.</span></p><p><span style=\" font-size:10pt; font-weight:700;\">sequencetime|st</span><span style=\" font-size:10pt;\"> — milliseconds, overrides the &quot;Sequence time&quot; setting for that rule.</span></p><p><span style=\" font-size:10pt;\">Examples:</span></p><p><span style=\" font-size:10pt; font-weight:700;\">MoveLeftSC:ra=swapleft</span><span style=\" font-size:10pt;\"> — assign SwapLeft action to MoveLeftSC shortcut when register is on. </span></p><p><span style=\" font-size:10pt; font-weight:700;\">MoveDownSC:ra=null</span><span style=\" font-size:10pt;\"> — do not override the main action: MoveDownSC keeps using MoveDown while register is on.</span></p><p><span style=\" font-size:10pt; font-weight:700;\">GrowWidthSC,ShrinkWidthSC:ma=resetSurfaceCapacity,st=500</span><span style=\" font-size:10pt;\"> — assign shortcut sequence with sequence time overriding to 500 ml with main action to reset srf capacity.</span></p></body></html>"
-msgstr "<html><head/><body><p><span style=\" font-size:10pt;\">Her satıra bir kural. Büyük/küçük harfe duyarsız. Biçim:</span></p><p><span style=\" font-size:10pt; font-weight:700;\">&lt;Shortcut&gt;[,&lt;Shortcut&gt;...]:&lt;flag&gt;=&lt;value&gt;[,&lt;flag&gt;=&lt;value&gt;...]</span></p><p><span style=\" font-size:10pt;\">Virgülle ayrılmış kısayol listesi, sırayla basılması gereken bir tuş dizisi oluşturur. Kısayol ve eylem adları yukarıda &quot;Olası kısayollar ve eylemler&quot; altında listelenmiştir.</span></p><p><span style=\" font-size:10pt;\">Bayraklar (en az bir eylem bayrağı gereklidir):</span></p><p><span style=\" font-size:10pt; font-weight:700;\">mainaction|ma</span><span style=\" font-size:10pt;\"> — gerçekleştirilecek eylem (HyprkiteAction).</span></p><p><span style=\" font-size:10pt; font-weight:700;\">registeraction|ra</span><span style=\" font-size:10pt;\"> — ikincil (meta) kip etkinken gerçekleştirilecek eylem (HyprkiteAction). Temizlemek için null kullanın.</span></p><p><span style=\" font-size:10pt; font-weight:700;\">null</span><span style=\" font-size:10pt;\"> — bir eylemi temizler: ma=null normal eylemi devre dışı bırakır, ra=null ikincil kipin ana eyleme geri dönmesini sağlar.</span></p><p><span style=\" font-size:10pt; font-weight:700;\">sequencetime|st</span><span style=\" font-size:10pt;\"> — milisaniye; o kural için &quot;Dizi süresi&quot; ayarını geçersiz kılar.</span></p><p><span style=\" font-size:10pt;\">Örnekler:</span></p><p><span style=\" font-size:10pt; font-weight:700;\">MoveLeftSC:ra=swapleft</span><span style=\" font-size:10pt;\"> — ikincil kip açıkken MoveLeftSC kısayoluna SwapLeft eylemini atar. </span></p><p><span style=\" font-size:10pt; font-weight:700;\">MoveDownSC:ra=null</span><span style=\" font-size:10pt;\"> — ana eylemi geçersiz kılmaz: ikincil kip açıkken MoveDownSC, MoveDown kullanmaya devam eder.</span></p><p><span style=\" font-size:10pt; font-weight:700;\">GrowWidthSC,ShrinkWidthSC:ma=resetSurfaceCapacity,st=500</span><span style=\" font-size:10pt;\"> — dizi süresi 500 ms olarak geçersiz kılınmış, ana eylemi yüzey kapasitesini sıfırlamak olan bir kısayol dizisi atar.</span></p></body></html>"
+#: PlasmyrConfigForm%23267
+msgid "<html><head/><body><p><span style=\" font-size:10pt;\">One rule per line. Case insensitive. Format:</span></p><p><span style=\" font-size:10pt; font-weight:700;\">&lt;Shortcut&gt;[,&lt;Shortcut&gt;...]:&lt;flag&gt;=&lt;value&gt;[,&lt;flag&gt;=&lt;value&gt;...]</span></p><p><span style=\" font-size:10pt;\">A comma-separated list of shortcuts forms a key sequence that must be pressed in order. Shortcut and action names are listed above in &quot;Possible shortcuts and actions&quot;.</span></p><p><span style=\" font-size:10pt;\">Flags (at least one action flag is required):</span></p><p><span style=\" font-size:10pt; font-weight:700;\">mainaction|ma</span><span style=\" font-size:10pt;\"> — the action to perform (PlasmyrAction).</span></p><p><span style=\" font-size:10pt; font-weight:700;\">registeraction|ra</span><span style=\" font-size:10pt;\"> — the action to perform while the register (meta) mode is active (PlasmyrAction). Use null to clear it.</span></p><p><span style=\" font-size:10pt; font-weight:700;\">null</span><span style=\" font-size:10pt;\"> — clears an action: ma=null disables the normal action, ra=null makes register mode fall back to the main action.</span></p><p><span style=\" font-size:10pt; font-weight:700;\">sequencetime|st</span><span style=\" font-size:10pt;\"> — milliseconds, overrides the &quot;Sequence time&quot; setting for that rule.</span></p><p><span style=\" font-size:10pt;\">Examples:</span></p><p><span style=\" font-size:10pt; font-weight:700;\">MoveLeftSC:ra=swapleft</span><span style=\" font-size:10pt;\"> — assign SwapLeft action to MoveLeftSC shortcut when register is on. </span></p><p><span style=\" font-size:10pt; font-weight:700;\">MoveDownSC:ra=null</span><span style=\" font-size:10pt;\"> — do not override the main action: MoveDownSC keeps using MoveDown while register is on.</span></p><p><span style=\" font-size:10pt; font-weight:700;\">GrowWidthSC,ShrinkWidthSC:ma=resetSurfaceCapacity,st=500</span><span style=\" font-size:10pt;\"> — assign shortcut sequence with sequence time overriding to 500 ml with main action to reset srf capacity.</span></p></body></html>"
+msgstr "<html><head/><body><p><span style=\" font-size:10pt;\">Her satıra bir kural. Büyük/küçük harfe duyarsız. Biçim:</span></p><p><span style=\" font-size:10pt; font-weight:700;\">&lt;Shortcut&gt;[,&lt;Shortcut&gt;...]:&lt;flag&gt;=&lt;value&gt;[,&lt;flag&gt;=&lt;value&gt;...]</span></p><p><span style=\" font-size:10pt;\">Virgülle ayrılmış kısayol listesi, sırayla basılması gereken bir tuş dizisi oluşturur. Kısayol ve eylem adları yukarıda &quot;Olası kısayollar ve eylemler&quot; altında listelenmiştir.</span></p><p><span style=\" font-size:10pt;\">Bayraklar (en az bir eylem bayrağı gereklidir):</span></p><p><span style=\" font-size:10pt; font-weight:700;\">mainaction|ma</span><span style=\" font-size:10pt;\"> — gerçekleştirilecek eylem (PlasmyrAction).</span></p><p><span style=\" font-size:10pt; font-weight:700;\">registeraction|ra</span><span style=\" font-size:10pt;\"> — ikincil (meta) kip etkinken gerçekleştirilecek eylem (PlasmyrAction). Temizlemek için null kullanın.</span></p><p><span style=\" font-size:10pt; font-weight:700;\">null</span><span style=\" font-size:10pt;\"> — bir eylemi temizler: ma=null normal eylemi devre dışı bırakır, ra=null ikincil kipin ana eyleme geri dönmesini sağlar.</span></p><p><span style=\" font-size:10pt; font-weight:700;\">sequencetime|st</span><span style=\" font-size:10pt;\"> — milisaniye; o kural için &quot;Dizi süresi&quot; ayarını geçersiz kılar.</span></p><p><span style=\" font-size:10pt;\">Örnekler:</span></p><p><span style=\" font-size:10pt; font-weight:700;\">MoveLeftSC:ra=swapleft</span><span style=\" font-size:10pt;\"> — ikincil kip açıkken MoveLeftSC kısayoluna SwapLeft eylemini atar. </span></p><p><span style=\" font-size:10pt; font-weight:700;\">MoveDownSC:ra=null</span><span style=\" font-size:10pt;\"> — ana eylemi geçersiz kılmaz: ikincil kip açıkken MoveDownSC, MoveDown kullanmaya devam eder.</span></p><p><span style=\" font-size:10pt; font-weight:700;\">GrowWidthSC,ShrinkWidthSC:ma=resetSurfaceCapacity,st=500</span><span style=\" font-size:10pt;\"> — dizi süresi 500 ms olarak geçersiz kılınmış, ana eylemi yüzey kapasitesini sıfırlamak olan bir kısayol dizisi atar.</span></p></body></html>"
 
-#: HyprkiteConfigForm%23268
+#: PlasmyrConfigForm%23268
 msgid "?"
 msgstr ""
 
-#: HyprkiteConfigForm%23269
+#: PlasmyrConfigForm%23269
 msgid "Behavior"
 msgstr "Davranış"
 
-#: HyprkiteConfigForm%23270
+#: PlasmyrConfigForm%23270
 msgid "Layout Adjustment"
 msgstr "Düzen Ayarlama"
 
-#: HyprkiteConfigForm%23271
+#: PlasmyrConfigForm%23271
 msgid "Resizing window will cause layout to be adjusted. The actual behaviour might differ based on layout in use."
 msgstr "Pencereyi yeniden boyutlandırmak düzenin ayarlanmasına yol açar. Gerçek davranış kullanılan düzene göre değişebilir."
 
-#: HyprkiteConfigForm%23272
+#: PlasmyrConfigForm%23272
 msgid "Adjust layout by resizing windows"
 msgstr "Pencereleri yeniden boyutlandırarak düzeni ayarla"
 
-#: HyprkiteConfigForm%23273
+#: PlasmyrConfigForm%23273
 msgid "If enabled, resizing window will immediately adjust layout. If disabled, layout will be adjusted *after* window resizing is over."
 msgstr "Etkinse pencereyi yeniden boyutlandırmak düzeni hemen ayarlar. Devre dışıysa düzen, yeniden boyutlandırma *bittikten sonra* ayarlanır."
 
-#: HyprkiteConfigForm%23274
+#: PlasmyrConfigForm%23274
 msgid "Adjust layout in realtime as window is being resized"
 msgstr "Pencere yeniden boyutlandırılırken düzeni gerçek zamanlı ayarla"
 
-#: HyprkiteConfigForm%23275
+#: PlasmyrConfigForm%23275
 msgid "Focus/Move Keys"
 msgstr "Odak/Taşıma Tuşları"
 
-#: HyprkiteConfigForm%23276
+#: PlasmyrConfigForm%23276
 msgid "focusing/moving across Vdesktops"
 msgstr "sanal masaüstleri arasında odaklama/taşıma"
 
-#: HyprkiteConfigForm%23277
+#: PlasmyrConfigForm%23277
 msgid "Register"
 msgstr "İkincil kip"
 
-#: HyprkiteConfigForm%23278
+#: PlasmyrConfigForm%23278
 msgid "focusing/moving across screens"
 msgstr "ekranlar arasında odaklama/taşıma"
 
-#: HyprkiteConfigForm%23279
+#: PlasmyrConfigForm%23279
 msgid "Normal"
 msgstr "Normal"
 
-#: HyprkiteConfigForm%23280
-msgid "<html><head/><body><p>What types of window can be focused/moved using Hyprkite's focus/move keys. </p><p><span style=\" font-weight:700;\">Special : focus up - </span>walk on screens. <span style=\" font-weight:700;\">focus down - </span>walk on all the windows, even those that are not managed and registered by Hyprkite. <span style=\" font-weight:700;\">focus left/right - </span>walk on Virtual Desktops.</p></body></html>"
-msgstr "<html><head/><body><p>Hyprkite'ın odak/taşıma tuşlarıyla hangi tür pencerelerin odaklanabileceği/taşınabileceği. </p><p><span style=\" font-weight:700;\">Özel : yukarı odak - </span>ekranlar arasında gezinir. <span style=\" font-weight:700;\">aşağı odak - </span>Hyprkite'ın yönetmediği ve kaydetmediği pencereler dahil tüm pencereler arasında gezinir. <span style=\" font-weight:700;\">sola/sağa odak - </span>Sanal Masaüstleri arasında gezinir.</p></body></html>"
+#: PlasmyrConfigForm%23280
+msgid "<html><head/><body><p>What types of window can be focused/moved using Plasmyr's focus/move keys. </p><p><span style=\" font-weight:700;\">Special : focus up - </span>walk on screens. <span style=\" font-weight:700;\">focus down - </span>walk on all the windows, even those that are not managed and registered by Plasmyr. <span style=\" font-weight:700;\">focus left/right - </span>walk on Virtual Desktops.</p></body></html>"
+msgstr "<html><head/><body><p>Plasmyr'ın odak/taşıma tuşlarıyla hangi tür pencerelerin odaklanabileceği/taşınabileceği. </p><p><span style=\" font-weight:700;\">Özel : yukarı odak - </span>ekranlar arasında gezinir. <span style=\" font-weight:700;\">aşağı odak - </span>Plasmyr'ın yönetmediği ve kaydetmediği pencereler dahil tüm pencereler arasında gezinir. <span style=\" font-weight:700;\">sola/sağa odak - </span>Sanal Masaüstleri arasında gezinir.</p></body></html>"
 
-#: HyprkiteConfigForm%23281
+#: PlasmyrConfigForm%23281
 msgid "Tiled+Docked+Float"
 msgstr "Döşeli+Dock+Yüzen"
 
-#: HyprkiteConfigForm%23282
+#: PlasmyrConfigForm%23282
 msgid "Tiled"
 msgstr "Döşeli"
 
-#: HyprkiteConfigForm%23283
+#: PlasmyrConfigForm%23283
 msgid "Docked"
 msgstr "Dock'ta"
 
-#: HyprkiteConfigForm%23284
+#: PlasmyrConfigForm%23284
 msgid "Tiled+Float"
 msgstr "Döşeli+Yüzen"
 
-#: HyprkiteConfigForm%23285
+#: PlasmyrConfigForm%23285
 msgid "Tiled+Docked"
 msgstr "Döşeli+Dock"
 
-#: HyprkiteConfigForm%23286
+#: PlasmyrConfigForm%23286
 msgid "Float+Docked"
 msgstr "Yüzen+Dock"
 
-#: HyprkiteConfigForm%23287
+#: PlasmyrConfigForm%23287
 msgid "Special"
 msgstr "Özel"
 
-#: HyprkiteConfigForm%23288
-msgid "<html><head/><body><p>What types of window can be focused/moved using Hyprkite's focus/move keys in meta Mode. </p><p>Meta shortcuts: <span style=\" font-weight:700;\">MetaFocusLeft</span>, <span style=\" font-weight:700;\">MetaFocusRight</span>, <span style=\" font-weight:700;\">MetaFocusUp</span>, <span style=\" font-weight:700;\">MetaFocusDown</span></p><p>These Meta Shortcuts have configured on the same Focus keys. Can be overridden in Hyprkite Meta Mode configuration settings (see wiki).</p><p><span style=\" font-weight:700;\">Special : focus up - </span>walk on screens. <span style=\" font-weight:700;\">focus down - </span>walk on all the windows, even those that are not managed and registered by Hyprkite. <span style=\" font-weight:700;\">focus left/right - </span>walk on Virtual Desktops.</p></body></html>"
-msgstr "<html><head/><body><p>Meta kipinde Hyprkite'ın odak/taşıma tuşlarıyla hangi tür pencerelerin odaklanabileceği/taşınabileceği. </p><p>Meta kısayolları: <span style=\" font-weight:700;\">MetaFocusLeft</span>, <span style=\" font-weight:700;\">MetaFocusRight</span>, <span style=\" font-weight:700;\">MetaFocusUp</span>, <span style=\" font-weight:700;\">MetaFocusDown</span></p><p>Bu Meta kısayolları aynı Odak tuşlarına yapılandırılmıştır. Hyprkite Meta Kipi yapılandırma ayarlarında geçersiz kılınabilir (wiki'ye bakın).</p><p><span style=\" font-weight:700;\">Özel : yukarı odak - </span>ekranlar arasında gezinir. <span style=\" font-weight:700;\">aşağı odak - </span>Hyprkite'ın yönetmediği ve kaydetmediği pencereler dahil tüm pencereler arasında gezinir. <span style=\" font-weight:700;\">sola/sağa odak - </span>Sanal Masaüstleri arasında gezinir.</p></body></html>"
+#: PlasmyrConfigForm%23288
+msgid "<html><head/><body><p>What types of window can be focused/moved using Plasmyr's focus/move keys in meta Mode. </p><p>Meta shortcuts: <span style=\" font-weight:700;\">MetaFocusLeft</span>, <span style=\" font-weight:700;\">MetaFocusRight</span>, <span style=\" font-weight:700;\">MetaFocusUp</span>, <span style=\" font-weight:700;\">MetaFocusDown</span></p><p>These Meta Shortcuts have configured on the same Focus keys. Can be overridden in Plasmyr Meta Mode configuration settings (see wiki).</p><p><span style=\" font-weight:700;\">Special : focus up - </span>walk on screens. <span style=\" font-weight:700;\">focus down - </span>walk on all the windows, even those that are not managed and registered by Plasmyr. <span style=\" font-weight:700;\">focus left/right - </span>walk on Virtual Desktops.</p></body></html>"
+msgstr "<html><head/><body><p>Meta kipinde Plasmyr'ın odak/taşıma tuşlarıyla hangi tür pencerelerin odaklanabileceği/taşınabileceği. </p><p>Meta kısayolları: <span style=\" font-weight:700;\">MetaFocusLeft</span>, <span style=\" font-weight:700;\">MetaFocusRight</span>, <span style=\" font-weight:700;\">MetaFocusUp</span>, <span style=\" font-weight:700;\">MetaFocusDown</span></p><p>Bu Meta kısayolları aynı Odak tuşlarına yapılandırılmıştır. Plasmyr Meta Kipi yapılandırma ayarlarında geçersiz kılınabilir (wiki'ye bakın).</p><p><span style=\" font-weight:700;\">Özel : yukarı odak - </span>ekranlar arasında gezinir. <span style=\" font-weight:700;\">aşağı odak - </span>Plasmyr'ın yönetmediği ve kaydetmediği pencereler dahil tüm pencereler arasında gezinir. <span style=\" font-weight:700;\">sola/sağa odak - </span>Sanal Masaüstleri arasında gezinir.</p></body></html>"
 
-#: HyprkiteConfigForm%23289
+#: PlasmyrConfigForm%23289
 msgid "Move mouse cursor to the center of a window/screen when it becomes focused"
 msgstr "Bir pencere/ekran odak aldığında fare imlecini onun ortasına taşı"
 
-#: HyprkiteConfigForm%23290
+#: PlasmyrConfigForm%23290
 msgid "Move pointer to window/screen center on focus"
 msgstr "Odakta fare imlecini pencere/ekran ortasına taşı"
 
-#: HyprkiteConfigForm%23291
-msgid "Move the pointer only when focus changes through a Hyprkite shortcut, never when a new window takes focus on its own"
-msgstr "Fare imlecini yalnızca odak bir Hyprkite kısayoluyla değiştiğinde taşı; yeni bir pencere kendiliğinden odak aldığında asla taşıma"
+#: PlasmyrConfigForm%23291
+msgid "Move the pointer only when focus changes through a Plasmyr shortcut, never when a new window takes focus on its own"
+msgstr "Fare imlecini yalnızca odak bir Plasmyr kısayoluyla değiştiğinde taşı; yeni bir pencere kendiliğinden odak aldığında asla taşıma"
 
-#: HyprkiteConfigForm%23292
-msgid "Only on Hyprkite shortcuts"
-msgstr "Yalnızca Hyprkite kısayollarında"
+#: PlasmyrConfigForm%23292
+msgid "Only on Plasmyr shortcuts"
+msgstr "Yalnızca Plasmyr kısayollarında"
 
-#: HyprkiteConfigForm%23293
+#: PlasmyrConfigForm%23293
 msgid "Move mouse cursor to the center of the focused window whenever its size changes (tiling, shortcuts). Moving or resizing a window with the mouse never moves the pointer."
 msgstr "Odaktaki pencerenin boyutu değiştiğinde (döşeme, kısayollar) fare imlecini onun ortasına taşı. Pencereyi fareyle taşımak ya da yeniden boyutlandırmak imleci asla taşımaz."
 
-#: HyprkiteConfigForm%23294
+#: PlasmyrConfigForm%23294
 msgid "Also when the focused window is resized"
 msgstr "Odaktaki pencere yeniden boyutlandırıldığında da"
 
-#: HyprkiteConfigForm%23295
-msgid "Move mouse cursor to the center of a window that opens, or of the newly focused window when one closes. Only matters while \"Only on Hyprkite shortcuts\" is checked."
-msgstr "Fare imlecini açılan pencerenin ya da bir pencere kapandığında yeni odak alan pencerenin ortasına taşı. Yalnızca \"Yalnızca Hyprkite kısayollarında\" işaretliyken etkilidir."
+#: PlasmyrConfigForm%23295
+msgid "Move mouse cursor to the center of a window that opens, or of the newly focused window when one closes. Only matters while \"Only on Plasmyr shortcuts\" is checked."
+msgstr "Fare imlecini açılan pencerenin ya da bir pencere kapandığında yeni odak alan pencerenin ortasına taşı. Yalnızca \"Yalnızca Plasmyr kısayollarında\" işaretliyken etkilidir."
 
-#: HyprkiteConfigForm%23296
+#: PlasmyrConfigForm%23296
 msgid "Also when a window opens or closes"
 msgstr "Bir pencere açıldığında ya da kapandığında da"
 
-#: HyprkiteConfigForm%23297
+#: PlasmyrConfigForm%23297
 msgid "Position of the New Window"
 msgstr "Yeni Pencerenin Konumu"
 
-#: HyprkiteConfigForm%23298
+#: PlasmyrConfigForm%23298
 msgid "Last"
 msgstr "Son"
 
-#: HyprkiteConfigForm%23299
+#: PlasmyrConfigForm%23299
 msgid "Before Focus"
 msgstr "Odaktakinden Önce"
 
-#: HyprkiteConfigForm%23300
+#: PlasmyrConfigForm%23300
 msgid "After Focus"
 msgstr "Odaktakinden Sonra"
 
-#: HyprkiteConfigForm%23301
+#: PlasmyrConfigForm%23301
 msgid "Rules"
 msgstr "Kurallar"
 
-#: HyprkiteConfigForm%23302
+#: PlasmyrConfigForm%23302
 msgid "Ignore Windows"
 msgstr "Yoksayılan Pencereler"
 
-#: HyprkiteConfigForm%23303
+#: PlasmyrConfigForm%23303
 msgid "By Title"
 msgstr "Başlığa Göre"
 
-#: HyprkiteConfigForm%23304
+#: PlasmyrConfigForm%23304
 msgid "By Class"
 msgstr "Sınıfa Göre"
 
-#: HyprkiteConfigForm%23305
-msgid "Comma-separated list of window classes. Matching windows will not be tiled. These classes are always ignored: krunner, yakuake, spectacle, kded5, xwaylandvideobridge, plasmashell, ksplashqml, org.kde.plasmashell, org.kde.polkit-kde-authentication-agent-1, org.kde.kruler, kruler, kwin_wayland, ksmserver-logout-greeter, org.hyprkite.configurator"
-msgstr "Virgülle ayrılmış pencere sınıfları listesi. Eşleşen pencereler döşenmez. Şu sınıflar her zaman yoksayılır: krunner, yakuake, spectacle, kded5, xwaylandvideobridge, plasmashell, ksplashqml, org.kde.plasmashell, org.kde.polkit-kde-authentication-agent-1, org.kde.kruler, kruler, kwin_wayland, ksmserver-logout-greeter, org.hyprkite.configurator"
+#: PlasmyrConfigForm%23305
+msgid "Comma-separated list of window classes. Matching windows will not be tiled. These classes are always ignored: krunner, yakuake, spectacle, kded5, xwaylandvideobridge, plasmashell, ksplashqml, org.kde.plasmashell, org.kde.polkit-kde-authentication-agent-1, org.kde.kruler, kruler, kwin_wayland, ksmserver-logout-greeter, org.plasmyr.configurator"
+msgstr "Virgülle ayrılmış pencere sınıfları listesi. Eşleşen pencereler döşenmez. Şu sınıflar her zaman yoksayılır: krunner, yakuake, spectacle, kded5, xwaylandvideobridge, plasmashell, ksplashqml, org.kde.plasmashell, org.kde.polkit-kde-authentication-agent-1, org.kde.kruler, kruler, kwin_wayland, ksmserver-logout-greeter, org.plasmyr.configurator"
 
-#: HyprkiteConfigForm%23306
+#: PlasmyrConfigForm%23306
 msgid "Comma-separated list of keywords(or substrings). Any windows with matching title will not be tiled."
 msgstr "Virgülle ayrılmış anahtar sözcük (ya da alt dizgi) listesi. Başlığı eşleşen pencereler döşenmez."
 
-#: HyprkiteConfigForm%23307
+#: PlasmyrConfigForm%23307
 msgid "By Role"
 msgstr "Role Göre"
 
-#: HyprkiteConfigForm%23308
+#: PlasmyrConfigForm%23308
 msgid "Also match resource name"
 msgstr "Kaynak adını da eşleştir"
 
-#: HyprkiteConfigForm%23309
+#: PlasmyrConfigForm%23309
 msgid "Also match the resource name in class rules, both for ignoring and for floating windows: the WM_CLASS instance name on X11, or the executable file name on Wayland. On Wayland every window of an application shares the executable name, so an entry such as \"kitty\" matches all kitty windows even when its class (app id) is changed with --class."
 msgstr "Sınıf kurallarında, hem yoksayma hem de yüzen pencereler için kaynak adını da eşleştir: X11'de WM_CLASS örnek adı, Wayland'da çalıştırılabilir dosya adı. Wayland'da bir uygulamanın tüm pencereleri aynı çalıştırılabilir adı paylaşır; bu nedenle \"kitty\" gibi bir girdi, sınıfı (uygulama kimliği) --class ile değiştirilmiş olsa bile tüm kitty pencereleriyle eşleşir."
 
-#: HyprkiteConfigForm%23310
+#: PlasmyrConfigForm%23310
 msgid "Disable Tiling"
 msgstr "Döşemeyi Devre Dışı Bırak"
 
-#: HyprkiteConfigForm%23311
+#: PlasmyrConfigForm%23311
 msgid "<html><head/><body><p>Comma-separated list of activity IDs. See Readme or Issue #125 to know IDs. Windows in corresponding activities will not be tiled.</p></body></html>"
 msgstr "<html><head/><body><p>Virgülle ayrılmış etkinlik kimlikleri listesi. Kimlikleri öğrenmek için Readme'ye ya da #125 numaralı soruna bakın. İlgili etkinliklerdeki pencereler döşenmez.</p></body></html>"
 
-#: HyprkiteConfigForm%23312
+#: PlasmyrConfigForm%23312
 msgid "On Activity (activityId)"
 msgstr "Etkinlikte (activityId)"
 
-#: HyprkiteConfigForm%23313
+#: PlasmyrConfigForm%23313
 msgid "On Screen (name)"
 msgstr "Ekranda (ad)"
 
-#: HyprkiteConfigForm%23314
+#: PlasmyrConfigForm%23314
 msgid "Comma-separated list of screen names. Windows in corresponding screens will not be tiled."
 msgstr "Virgülle ayrılmış ekran adları listesi. İlgili ekranlardaki pencereler döşenmez."
 
-#: HyprkiteConfigForm%23315
+#: PlasmyrConfigForm%23315
 msgid "On Virtual Desktop"
 msgstr "Sanal Masaüstünde"
 
-#: HyprkiteConfigForm%23316
+#: PlasmyrConfigForm%23316
 msgid "Comma-separated list of Virtual Desktops names. Windows corresponding to these will not be tiled."
 msgstr "Virgülle ayrılmış Sanal Masaüstü adları listesi. Bunlara karşılık gelen pencereler döşenmez."
 
-#: HyprkiteConfigForm%23317
+#: PlasmyrConfigForm%23317
 msgid "Always, except by class"
 msgstr "Her zaman, sınıfa göre hariç"
 
-#: HyprkiteConfigForm%23318
+#: PlasmyrConfigForm%23318
 msgid "Comma-separated list of window classes. Matching windows will become tiled automatically."
 msgstr "Virgülle ayrılmış pencere sınıfları listesi. Eşleşen pencereler otomatik olarak döşenir."
 
-#: HyprkiteConfigForm%23319
+#: PlasmyrConfigForm%23319
 msgid "Screen default layout"
 msgstr "Ekranın varsayılan düzeni"
 
-#: HyprkiteConfigForm%23320
+#: PlasmyrConfigForm%23320
 msgid "<html><head/><body><p>Comma-separated list OutputName:LayoutName. 'Layout' word can be omit. </p><p>2 monitors example: HDMI-A-1:spread,DP-2:tile</p><p>Example with desktop name: HDMI-A-1:Desktop 1:1,HDMI-A-1:Desktop 2:columns</p></body></html>"
 msgstr "<html><head/><body><p>Virgülle ayrılmış liste: OutputName:LayoutName. 'Layout' sözcüğü atlanabilir. </p><p>2 monitör örneği: HDMI-A-1:spread,DP-2:tile</p><p>Masaüstü adıyla örnek: HDMI-A-1:Desktop 1:1,HDMI-A-1:Desktop 2:columns</p></body></html>"
 
-#: HyprkiteConfigForm%23321
+#: PlasmyrConfigForm%23321
 msgid "OutputName:LayoutName,..."
 msgstr ""
 
-#: HyprkiteConfigForm%23322
+#: PlasmyrConfigForm%23322
 msgid "Default floating windows settings"
 msgstr "Varsayılan yüzen pencere ayarları"
 
-#: HyprkiteConfigForm%23323
+#: PlasmyrConfigForm%23323
 msgid "Height"
 msgstr "Yükseklik"
 
-#: HyprkiteConfigForm%23324
+#: PlasmyrConfigForm%23324
 msgid "<html><head/><body><p>Percentage of the range from the top of the screen to the window placed in the center of the screen.Determines the randomization spread.</p></body></html>"
 msgstr "<html><head/><body><p>Ekranın üstünden ekranın ortasına yerleştirilen pencereye kadar olan aralığın yüzdesi. Rastgele dağılımın genişliğini belirler.</p></body></html>"
 
-#: HyprkiteConfigForm%23325
+#: PlasmyrConfigForm%23325
 msgid "Width "
 msgstr "Genişlik "
 
-#: HyprkiteConfigForm%23326
+#: PlasmyrConfigForm%23326
 msgid "<html><head/><body><p>The initial width of a floating window in percent of the screen width.</p></body></html>"
 msgstr "<html><head/><body><p>Yüzen pencerenin ekran genişliğinin yüzdesi olarak başlangıç genişliği.</p></body></html>"
 
-#: HyprkiteConfigForm%23327
+#: PlasmyrConfigForm%23327
 msgid "Randomize initial position "
 msgstr "Başlangıç konumunu rastgele yap "
 
-#: HyprkiteConfigForm%23328
+#: PlasmyrConfigForm%23328
 msgid "<html><head/><body><p>The initial height of a floating window in percent of the screen height.</p></body></html>"
 msgstr "<html><head/><body><p>Yüzen pencerenin ekran yüksekliğinin yüzdesi olarak başlangıç yüksekliği.</p></body></html>"
 
-#: HyprkiteConfigForm%23329
+#: PlasmyrConfigForm%23329
 msgid "Override native float size"
 msgstr "Özgün yüzen boyutu geçersiz kıl"
 
-#: HyprkiteConfigForm%23330
+#: PlasmyrConfigForm%23330
 msgid "Float window resize step"
 msgstr "Yüzen pencere boyutlandırma adımı"
 
-#: HyprkiteConfigForm%23331
+#: PlasmyrConfigForm%23331
 msgid "<html><head/><body><p>Percentage of the range from the left border of the screen to the window placed in the center of the screen.Determines the randomization spread.</p></body></html>"
 msgstr "<html><head/><body><p>Ekranın sol kenarından ekranın ortasına yerleştirilen pencereye kadar olan aralığın yüzdesi. Rastgele dağılımın genişliğini belirler.</p></body></html>"
 
-#: HyprkiteConfigForm%23332
+#: PlasmyrConfigForm%23332
 msgid "<html><head/><body><p>What percentage of the screen width will the floating window expand or contract by each time the keyboard shortcut is pressed?</p></body></html>"
 msgstr "<html><head/><body><p>Klavye kısayoluna her basıldığında yüzen pencere ekran genişliğinin yüzde kaçı kadar büyüsün ya da küçülsün?</p></body></html>"
 
-#: HyprkiteConfigForm%23333
+#: PlasmyrConfigForm%23333
 msgid "<html><head/><body><p>What percentage of the screen height will the floating window expand or contract by each time the keyboard shortcut is pressed?</p></body></html>"
 msgstr "<html><head/><body><p>Klavye kısayoluna her basıldığında yüzen pencere ekran yüksekliğinin yüzde kaçı kadar büyüsün ya da küçülsün?</p></body></html>"
 
-#: HyprkiteConfigForm%23334
+#: PlasmyrConfigForm%23334
 msgid "This is mainly for debugging purpose, but can also be used to meet some specific requirements."
 msgstr "Bu, çoğunlukla hata ayıklama amaçlıdır; ancak bazı özel gereksinimleri karşılamak için de kullanılabilir."
 
-#: HyprkiteConfigForm%23335
+#: PlasmyrConfigForm%23335
 msgid "by default all new windows become floating"
 msgstr "varsayılan olarak tüm yeni pencereler yüzen olur"
 
-#: HyprkiteConfigForm%23336
+#: PlasmyrConfigForm%23336
 msgid "Float utility windows(applies to window type Dialog, Splash, Utility)"
 msgstr "Yardımcı pencereleri yüzdür (Dialog, Splash, Utility pencere türlerine uygulanır)"
 
-#: HyprkiteConfigForm%23337
+#: PlasmyrConfigForm%23337
 msgid "Override default floating window settings"
 msgstr "Varsayılan yüzen pencere ayarlarını geçersiz kıl"
 
-#: HyprkiteConfigForm%23338
-msgid "<html><head/><body><p><span style=\" font-size:10pt;\">One rule per line. Format:</span></p><p><span style=\" font-size:10pt; font-weight:700;\">&lt;ClassName&gt;[,&lt;ClassName&gt;...][:&lt;Title&gt;]:&lt;param&gt;=&lt;value&gt;[,&lt;param&gt;=&lt;value&gt;...]</span></p><p><span style=\" font-size:10pt;\">Wrap title in [brackets] for substring match, e.g. [Firefox] matches &quot;Mozilla Firefox&quot;.</span></p><p><span style=\" font-size:10pt;\">Without brackets the title is matched exactly.<br/></span></p><p><span style=\" font-size:10pt;\">Class names match the window class (app id on Wayland). Resource names are matched only when <i>Also match resource name</i> is enabled in the Rules tab.<br/></span></p><p><span style=\" font-size:10pt;\">Examples:</span></p><p><span style=\" font-size:10pt;\">Make Hyprkite settings float:</span></p><p><span style=\" font-size:10pt; font-weight:700;\">systemsettings:Configure — System Settings:auto=1</span></p><p><span style=\" font-size:10pt;\">Windows with windowClass </span><span style=\" font-size:10pt; font-weight:700;\">konsole,kate </span><span style=\" font-size:10pt;\">will always be floating with init size width/height=60% of init screen and with left indent 120 pixel and top indent 10% of init screen height. </span></p><p><span style=\" font-size:10pt; font-weight:700;\">konsole,kate:width=60,height=60,li=120px,ti=10%</span></p><p><span style=\" font-size:10pt;\">Windows with windowClass 'firefox' and title contain 'Firefox' word will have width: 60%,height: native and will float when open by could be tile later.</span></p><p><span style=\" font-size:10pt; font-weight:700;\">firefox:[Firefox]:w=60,f=false,auto=true</span></p><p><span style=\" font-size:10pt;\">window with any class and 'gimp' title will have shoudFloat=true</span></p><p><span style=\" font-size:10pt; font-weight:700;\">:gimp: (all defaults) </span><span style=\" font-size:10pt;\"><br/></span></p><p><span style=\" font-size:10pt;\">Params could be omit:</span></p><p><span style=\" font-size:10pt;\">shoudFloat, f — makes window float forever. true or false (default: true)</span></p><p><span style=\" font-size:10pt;\">auto, a — open window float. true or false (default:  'by default all new windows become floating' flag value )</span></p><p><span style=\" font-size:10pt;\">width, w — 1-100 percent of screen (default: inherit global)</span></p><p><span style=\" font-size:10pt;\">height, h — 1-100 percent of screen (default: inherit global)</span></p><p><span style=\" font-size:10pt;\">leftIndent, left, li — offset from left in px (default) or % (e.g. 100, 50px, 20%). Default: inherit native</span></p><p><span style=\" font-size:10pt;\">topIndent, top, ti — offset from top in px (default) or % (e.g. 100, 50px, 20%). Default: inherit native</span></p><p><span style=\" font-size:10pt;\">stepWidth, sw — 0-100 percent of screen width by which the floating window move,expands/contracts per resize/move shortcut press (default: inherit global)</span></p><p><span style=\" font-size:10pt;\">stepHeight, sh — 0-100 percent of screen height by which the floating window move,expands/contracts per resize/move shortcut press (default: inherit global)</span></p></body></html>"
-msgstr "<html><head/><body><p><span style=\" font-size:10pt;\">Her satıra bir kural. Biçim:</span></p><p><span style=\" font-size:10pt; font-weight:700;\">&lt;ClassName&gt;[,&lt;ClassName&gt;...][:&lt;Title&gt;]:&lt;param&gt;=&lt;value&gt;[,&lt;param&gt;=&lt;value&gt;...]</span></p><p><span style=\" font-size:10pt;\">Alt dizgi eşleşmesi için başlığı [köşeli ayraç] içine alın; örneğin [Firefox], &quot;Mozilla Firefox&quot; ile eşleşir.</span></p><p><span style=\" font-size:10pt;\">Köşeli ayraç olmadan başlık tam olarak eşleştirilir.<br/></span></p><p><span style=\" font-size:10pt;\">Sınıf adları pencere sınıfıyla (Wayland'da uygulama kimliği) eşleşir. Kaynak adları yalnızca Kurallar sekmesinde <i>Kaynak adını da eşleştir</i> etkinse eşleştirilir.<br/></span></p><p><span style=\" font-size:10pt;\">Örnekler:</span></p><p><span style=\" font-size:10pt;\">Hyprkite ayarlarını yüzdür:</span></p><p><span style=\" font-size:10pt; font-weight:700;\">systemsettings:Configure — System Settings:auto=1</span></p><p><span style=\" font-size:10pt;\">windowClass değeri </span><span style=\" font-size:10pt; font-weight:700;\">konsole,kate </span><span style=\" font-size:10pt;\">olan pencereler her zaman yüzen olur; başlangıç genişliği/yüksekliği ilk ekranın %60'ı, sol girintisi 120 piksel ve üst girintisi ilk ekran yüksekliğinin %10'u olur. </span></p><p><span style=\" font-size:10pt; font-weight:700;\">konsole,kate:width=60,height=60,li=120px,ti=10%</span></p><p><span style=\" font-size:10pt;\">windowClass değeri 'firefox' olan ve başlığında 'Firefox' sözcüğü geçen pencereler %60 genişlikte, özgün yükseklikte olur; açılırken yüzer ama sonradan döşenebilir.</span></p><p><span style=\" font-size:10pt; font-weight:700;\">firefox:[Firefox]:w=60,f=false,auto=true</span></p><p><span style=\" font-size:10pt;\">herhangi bir sınıfa ve 'gimp' başlığına sahip pencere shoudFloat=true olur</span></p><p><span style=\" font-size:10pt; font-weight:700;\">:gimp: (tümü varsayılan) </span><span style=\" font-size:10pt;\"><br/></span></p><p><span style=\" font-size:10pt;\">Parametreler atlanabilir:</span></p><p><span style=\" font-size:10pt;\">shoudFloat, f — pencereyi kalıcı olarak yüzdürür. true ya da false (varsayılan: true)</span></p><p><span style=\" font-size:10pt;\">auto, a — pencereyi yüzen olarak açar. true ya da false (varsayılan: 'varsayılan olarak tüm yeni pencereler yüzen olur' seçeneğinin değeri)</span></p><p><span style=\" font-size:10pt;\">width, w — ekranın yüzde 1-100'ü (varsayılan: genel ayarı devralır)</span></p><p><span style=\" font-size:10pt;\">height, h — ekranın yüzde 1-100'ü (varsayılan: genel ayarı devralır)</span></p><p><span style=\" font-size:10pt;\">leftIndent, left, li — soldan uzaklık; px (varsayılan) ya da % (örn. 100, 50px, 20%). Varsayılan: özgün değeri devralır</span></p><p><span style=\" font-size:10pt;\">topIndent, top, ti — üstten uzaklık; px (varsayılan) ya da % (örn. 100, 50px, 20%). Varsayılan: özgün değeri devralır</span></p><p><span style=\" font-size:10pt;\">stepWidth, sw — yüzen pencerenin her boyutlandırma/taşıma kısayoluna basışta taşındığı, büyüdüğü/küçüldüğü, ekran genişliğinin yüzde 0-100'ü (varsayılan: genel ayarı devralır)</span></p><p><span style=\" font-size:10pt;\">stepHeight, sh — yüzen pencerenin her boyutlandırma/taşıma kısayoluna basışta taşındığı, büyüdüğü/küçüldüğü, ekran yüksekliğinin yüzde 0-100'ü (varsayılan: genel ayarı devralır)</span></p></body></html>"
+#: PlasmyrConfigForm%23338
+msgid "<html><head/><body><p><span style=\" font-size:10pt;\">One rule per line. Format:</span></p><p><span style=\" font-size:10pt; font-weight:700;\">&lt;ClassName&gt;[,&lt;ClassName&gt;...][:&lt;Title&gt;]:&lt;param&gt;=&lt;value&gt;[,&lt;param&gt;=&lt;value&gt;...]</span></p><p><span style=\" font-size:10pt;\">Wrap title in [brackets] for substring match, e.g. [Firefox] matches &quot;Mozilla Firefox&quot;.</span></p><p><span style=\" font-size:10pt;\">Without brackets the title is matched exactly.<br/></span></p><p><span style=\" font-size:10pt;\">Class names match the window class (app id on Wayland). Resource names are matched only when <i>Also match resource name</i> is enabled in the Rules tab.<br/></span></p><p><span style=\" font-size:10pt;\">Examples:</span></p><p><span style=\" font-size:10pt;\">Make Plasmyr settings float:</span></p><p><span style=\" font-size:10pt; font-weight:700;\">systemsettings:Configure — System Settings:auto=1</span></p><p><span style=\" font-size:10pt;\">Windows with windowClass </span><span style=\" font-size:10pt; font-weight:700;\">konsole,kate </span><span style=\" font-size:10pt;\">will always be floating with init size width/height=60% of init screen and with left indent 120 pixel and top indent 10% of init screen height. </span></p><p><span style=\" font-size:10pt; font-weight:700;\">konsole,kate:width=60,height=60,li=120px,ti=10%</span></p><p><span style=\" font-size:10pt;\">Windows with windowClass 'firefox' and title contain 'Firefox' word will have width: 60%,height: native and will float when open by could be tile later.</span></p><p><span style=\" font-size:10pt; font-weight:700;\">firefox:[Firefox]:w=60,f=false,auto=true</span></p><p><span style=\" font-size:10pt;\">window with any class and 'gimp' title will have shoudFloat=true</span></p><p><span style=\" font-size:10pt; font-weight:700;\">:gimp: (all defaults) </span><span style=\" font-size:10pt;\"><br/></span></p><p><span style=\" font-size:10pt;\">Params could be omit:</span></p><p><span style=\" font-size:10pt;\">shoudFloat, f — makes window float forever. true or false (default: true)</span></p><p><span style=\" font-size:10pt;\">auto, a — open window float. true or false (default:  'by default all new windows become floating' flag value )</span></p><p><span style=\" font-size:10pt;\">width, w — 1-100 percent of screen (default: inherit global)</span></p><p><span style=\" font-size:10pt;\">height, h — 1-100 percent of screen (default: inherit global)</span></p><p><span style=\" font-size:10pt;\">leftIndent, left, li — offset from left in px (default) or % (e.g. 100, 50px, 20%). Default: inherit native</span></p><p><span style=\" font-size:10pt;\">topIndent, top, ti — offset from top in px (default) or % (e.g. 100, 50px, 20%). Default: inherit native</span></p><p><span style=\" font-size:10pt;\">stepWidth, sw — 0-100 percent of screen width by which the floating window move,expands/contracts per resize/move shortcut press (default: inherit global)</span></p><p><span style=\" font-size:10pt;\">stepHeight, sh — 0-100 percent of screen height by which the floating window move,expands/contracts per resize/move shortcut press (default: inherit global)</span></p></body></html>"
+msgstr "<html><head/><body><p><span style=\" font-size:10pt;\">Her satıra bir kural. Biçim:</span></p><p><span style=\" font-size:10pt; font-weight:700;\">&lt;ClassName&gt;[,&lt;ClassName&gt;...][:&lt;Title&gt;]:&lt;param&gt;=&lt;value&gt;[,&lt;param&gt;=&lt;value&gt;...]</span></p><p><span style=\" font-size:10pt;\">Alt dizgi eşleşmesi için başlığı [köşeli ayraç] içine alın; örneğin [Firefox], &quot;Mozilla Firefox&quot; ile eşleşir.</span></p><p><span style=\" font-size:10pt;\">Köşeli ayraç olmadan başlık tam olarak eşleştirilir.<br/></span></p><p><span style=\" font-size:10pt;\">Sınıf adları pencere sınıfıyla (Wayland'da uygulama kimliği) eşleşir. Kaynak adları yalnızca Kurallar sekmesinde <i>Kaynak adını da eşleştir</i> etkinse eşleştirilir.<br/></span></p><p><span style=\" font-size:10pt;\">Örnekler:</span></p><p><span style=\" font-size:10pt;\">Plasmyr ayarlarını yüzdür:</span></p><p><span style=\" font-size:10pt; font-weight:700;\">systemsettings:Configure — System Settings:auto=1</span></p><p><span style=\" font-size:10pt;\">windowClass değeri </span><span style=\" font-size:10pt; font-weight:700;\">konsole,kate </span><span style=\" font-size:10pt;\">olan pencereler her zaman yüzen olur; başlangıç genişliği/yüksekliği ilk ekranın %60'ı, sol girintisi 120 piksel ve üst girintisi ilk ekran yüksekliğinin %10'u olur. </span></p><p><span style=\" font-size:10pt; font-weight:700;\">konsole,kate:width=60,height=60,li=120px,ti=10%</span></p><p><span style=\" font-size:10pt;\">windowClass değeri 'firefox' olan ve başlığında 'Firefox' sözcüğü geçen pencereler %60 genişlikte, özgün yükseklikte olur; açılırken yüzer ama sonradan döşenebilir.</span></p><p><span style=\" font-size:10pt; font-weight:700;\">firefox:[Firefox]:w=60,f=false,auto=true</span></p><p><span style=\" font-size:10pt;\">herhangi bir sınıfa ve 'gimp' başlığına sahip pencere shoudFloat=true olur</span></p><p><span style=\" font-size:10pt; font-weight:700;\">:gimp: (tümü varsayılan) </span><span style=\" font-size:10pt;\"><br/></span></p><p><span style=\" font-size:10pt;\">Parametreler atlanabilir:</span></p><p><span style=\" font-size:10pt;\">shoudFloat, f — pencereyi kalıcı olarak yüzdürür. true ya da false (varsayılan: true)</span></p><p><span style=\" font-size:10pt;\">auto, a — pencereyi yüzen olarak açar. true ya da false (varsayılan: 'varsayılan olarak tüm yeni pencereler yüzen olur' seçeneğinin değeri)</span></p><p><span style=\" font-size:10pt;\">width, w — ekranın yüzde 1-100'ü (varsayılan: genel ayarı devralır)</span></p><p><span style=\" font-size:10pt;\">height, h — ekranın yüzde 1-100'ü (varsayılan: genel ayarı devralır)</span></p><p><span style=\" font-size:10pt;\">leftIndent, left, li — soldan uzaklık; px (varsayılan) ya da % (örn. 100, 50px, 20%). Varsayılan: özgün değeri devralır</span></p><p><span style=\" font-size:10pt;\">topIndent, top, ti — üstten uzaklık; px (varsayılan) ya da % (örn. 100, 50px, 20%). Varsayılan: özgün değeri devralır</span></p><p><span style=\" font-size:10pt;\">stepWidth, sw — yüzen pencerenin her boyutlandırma/taşıma kısayoluna basışta taşındığı, büyüdüğü/küçüldüğü, ekran genişliğinin yüzde 0-100'ü (varsayılan: genel ayarı devralır)</span></p><p><span style=\" font-size:10pt;\">stepHeight, sh — yüzen pencerenin her boyutlandırma/taşıma kısayoluna basışta taşındığı, büyüdüğü/küçüldüğü, ekran yüksekliğinin yüzde 0-100'ü (varsayılan: genel ayarı devralır)</span></p></body></html>"
 
-#: HyprkiteConfigForm%23339
+#: PlasmyrConfigForm%23339
 msgid "Dock"
 msgstr "Dock Ayarları"
 
-#: HyprkiteConfigForm%23340
+#: PlasmyrConfigForm%23340
 msgid "Order of docked windows"
 msgstr "Dock'taki pencerelerin sırası"
 
-#: HyprkiteConfigForm%23341
+#: PlasmyrConfigForm%23341
 msgid "Surfaces configuration"
 msgstr "Yüzey yapılandırması"
 
-#: HyprkiteConfigForm%23342
+#: PlasmyrConfigForm%23342
 msgid "Default settings for a docked window"
 msgstr "Dock'taki pencere için varsayılan ayarlar"
 
-#: HyprkiteConfigForm%23343
+#: PlasmyrConfigForm%23343
 msgid "Up/Bottom Dock"
 msgstr "Üst/Alt Dock"
 
-#: HyprkiteConfigForm%23344
+#: PlasmyrConfigForm%23344
 msgid "Horizontal Spacer 'horizontalSpacer_5', 40 x 20"
 msgstr ""
 
-#: HyprkiteConfigForm%23345
+#: PlasmyrConfigForm%23345
 msgid "<html><head/><body><p><span style=\" font-size:12pt;\">short name:</span><span style=\" font-weight:700;\">hh</span></p></body></html>"
 msgstr "<html><head/><body><p><span style=\" font-size:12pt;\">kısa ad:</span><span style=\" font-weight:700;\">hh</span></p></body></html>"
 
-#: HyprkiteConfigForm%23346
+#: PlasmyrConfigForm%23346
 msgid " %"
 msgstr ""
 
-#: HyprkiteConfigForm%23347
+#: PlasmyrConfigForm%23347
 msgid "<html><head/><body><p><span style=\" font-size:12pt;\">short name: </span><span style=\" font-weight:700;\">hw</span></p></body></html>"
 msgstr "<html><head/><body><p><span style=\" font-size:12pt;\">kısa ad: </span><span style=\" font-weight:700;\">hw</span></p></body></html>"
 
-#: HyprkiteConfigForm%23348
+#: PlasmyrConfigForm%23348
 msgid "<html><head/><body><p>vw - short name</p></body></html>"
 msgstr "<html><head/><body><p>vw - kısa ad</p></body></html>"
 
-#: HyprkiteConfigForm%23349
+#: PlasmyrConfigForm%23349
 msgid "Wide"
 msgstr "Genişlik"
 
 # Geometri ve Boşluklar
-#: HyprkiteConfigForm%23350
+#: PlasmyrConfigForm%23350
 msgid "Gaps"
 msgstr "Boşluklar"
 
-#: HyprkiteConfigForm%23351
+#: PlasmyrConfigForm%23351
 msgid "Horizontal "
 msgstr "Yatay "
 
-#: HyprkiteConfigForm%23352
+#: PlasmyrConfigForm%23352
 msgid "<html><head/><body><p><span style=\" font-size:12pt;\">short name: </span><span style=\" font-weight:700;\">hgv</span></p></body></html>"
 msgstr "<html><head/><body><p><span style=\" font-size:12pt;\">kısa ad: </span><span style=\" font-weight:700;\">hgv</span></p></body></html>"
 
-#: HyprkiteConfigForm%23353
+#: PlasmyrConfigForm%23353
 msgid " px"
 msgstr ""
 
-#: HyprkiteConfigForm%23354
+#: PlasmyrConfigForm%23354
 msgid "<html><head/><body><p><span style=\" font-size:12pt;\">short name:</span><span style=\" font-weight:700;\">hgh</span></p></body></html>"
 msgstr "<html><head/><body><p><span style=\" font-size:12pt;\">kısa ad:</span><span style=\" font-weight:700;\">hgh</span></p></body></html>"
 
-#: HyprkiteConfigForm%23355
+#: PlasmyrConfigForm%23355
 msgid "Vertical"
 msgstr "Dikey"
 
-#: HyprkiteConfigForm%23356
+#: PlasmyrConfigForm%23356
 msgid "Alignment"
 msgstr "Hizalama"
 
-#: HyprkiteConfigForm%23357
+#: PlasmyrConfigForm%23357
 msgid "Horizontal"
 msgstr "Yatay"
 
-#: HyprkiteConfigForm%23358
+#: PlasmyrConfigForm%23358
 msgid "<html><head/><body><p><span style=\" font-size:12pt;\">short name: </span><span style=\" font-weight:700;\">he</span></p></body></html>"
 msgstr "<html><head/><body><p><span style=\" font-size:12pt;\">kısa ad: </span><span style=\" font-weight:700;\">he</span></p></body></html>"
 
-#: HyprkiteConfigForm%23359
+#: PlasmyrConfigForm%23359
 msgid "Outside"
 msgstr "Dışarıda"
 
-#: HyprkiteConfigForm%23360
+#: PlasmyrConfigForm%23360
 msgid "Middle"
 msgstr "Ortada"
 
-#: HyprkiteConfigForm%23361
+#: PlasmyrConfigForm%23361
 msgid "Inside"
 msgstr "İçeride"
 
-#: HyprkiteConfigForm%23362
+#: PlasmyrConfigForm%23362
 msgid "<html><head/><body><p><span style=\" font-size:12pt;\">short name:</span><span style=\" font-weight:700;\">ha</span></p></body></html>"
 msgstr "<html><head/><body><p><span style=\" font-size:12pt;\">kısa ad:</span><span style=\" font-weight:700;\">ha</span></p></body></html>"
 
-#: HyprkiteConfigForm%23363
+#: PlasmyrConfigForm%23363
 msgid "Left/Right Dock"
 msgstr "Sol/Sağ Dock"
 
-#: HyprkiteConfigForm%23364
+#: PlasmyrConfigForm%23364
 msgid "<html><head/><body><p><span style=\" font-size:12pt;\">short name: </span><span style=\" font-weight:700;\">vh</span></p></body></html>"
 msgstr "<html><head/><body><p><span style=\" font-size:12pt;\">kısa ad: </span><span style=\" font-weight:700;\">vh</span></p></body></html>"
 
-#: HyprkiteConfigForm%23365
+#: PlasmyrConfigForm%23365
 msgid "Horizontal Spacer 'horizontalSpacer_4', 40 x 20"
 msgstr ""
 
-#: HyprkiteConfigForm%23366
+#: PlasmyrConfigForm%23366
 msgid "<html><head/><body><p><span style=\" font-size:12pt;\">short name: </span><span style=\" font-weight:700;\">vw</span></p></body></html>"
 msgstr "<html><head/><body><p><span style=\" font-size:12pt;\">kısa ad: </span><span style=\" font-weight:700;\">vw</span></p></body></html>"
 
-#: HyprkiteConfigForm%23367
+#: PlasmyrConfigForm%23367
 msgid "<html><head/><body><p><span style=\" font-size:12pt;\">short name:</span><span style=\" font-weight:700;\">vgh</span></p></body></html>"
 msgstr "<html><head/><body><p><span style=\" font-size:12pt;\">kısa ad:</span><span style=\" font-weight:700;\">vgh</span></p></body></html>"
 
-#: HyprkiteConfigForm%23368
+#: PlasmyrConfigForm%23368
 msgid "<html><head/><body><p><span style=\" font-size:12pt;\">short name:</span><span style=\" font-weight:700;\">vgv</span></p></body></html>"
 msgstr "<html><head/><body><p><span style=\" font-size:12pt;\">kısa ad:</span><span style=\" font-weight:700;\">vgv</span></p></body></html>"
 
-#: HyprkiteConfigForm%23369
+#: PlasmyrConfigForm%23369
 msgid "<html><head/><body><p><span style=\" font-size:12pt;\">short name: </span><span style=\" font-weight:700;\">va</span></p></body></html>"
 msgstr "<html><head/><body><p><span style=\" font-size:12pt;\">kısa ad: </span><span style=\" font-weight:700;\">va</span></p></body></html>"
 
-#: HyprkiteConfigForm%23370
+#: PlasmyrConfigForm%23370
 msgid "<html><head/><body><p><span style=\" font-size:12pt;\">short name: </span><span style=\" font-weight:700;\">ve</span></p></body></html>"
 msgstr "<html><head/><body><p><span style=\" font-size:12pt;\">kısa ad: </span><span style=\" font-weight:700;\">ve</span></p></body></html>"
 
-#: HyprkiteConfigForm%23371
+#: PlasmyrConfigForm%23371
 msgid "Window class configuration"
 msgstr "Pencere sınıfı yapılandırması"
 
-#: HyprkiteConfigForm%23372
-msgid "<html><head/><body><p>Overriding default parameters for the specified WindowClass. Format:</p><p><span style=\" font-weight:700;\">WindowClass</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">SpecialFlag,SpecialFlag...</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">shortname=value,shortname=value...&lt;Enter&gt;</span></p><p>format with specified titlе, you can specify only part of the title by writing it in square brackets:</p><p><span style=\" font-weight:700;\">WindowClass</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">Title</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">SpecialFlag,SpecialFlag...</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">shortname=value,shortname=value...&lt;Enter&gt;</span></p><p><span style=\" font-weight:700;\">pin - </span>docked window with this flag will displace another if their positions are equal.</p><p><span style=\" font-weight:700;\">left,right,top,bottom</span> - you can use one them to explicitly set the initial position.</p><p><span style=\" font-weight:700;\">auto</span> - automatically makes a window docked. Hyprkite version &gt;=0.9.9.1</p><p>You can only write down the parameters you want to change. You can see the short name of the parameter if you hover over any default parameter above.</p><p>Examples:</p><p>1. if Elisa switches to dock it will have higher priority, top dock position and 10% of screen height </p><p>org.kde.elisa<span style=\" font-weight:700;\">:pin,top:hh=10</span></p><p>2. Conky automatic docking:     <span style=\" font-family:'Hack'; font-weight:700;\">Conky</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-family:'Hack'; font-weight:700;\">auto</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-family:'Hack'; font-weight:700;\"/></p><p><span style=\" font-family:'Hack';\">3.With title specified: </span><span style=\" font-weight:700;\">com.obsproject.Studio</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">Scripts</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">auto,left</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">vw=50</span></p></body></html>"
-msgstr "<html><head/><body><p>Belirtilen WindowClass için varsayılan parametreleri geçersiz kılar. Biçim:</p><p><span style=\" font-weight:700;\">WindowClass</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">SpecialFlag,SpecialFlag...</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">shortname=value,shortname=value...&lt;Enter&gt;</span></p><p>başlık belirtilen biçim; başlığın yalnızca bir bölümünü köşeli ayraç içinde yazarak belirtebilirsiniz:</p><p><span style=\" font-weight:700;\">WindowClass</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">Title</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">SpecialFlag,SpecialFlag...</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">shortname=value,shortname=value...&lt;Enter&gt;</span></p><p><span style=\" font-weight:700;\">pin - </span>bu bayrağa sahip dock penceresi, konumları aynıysa diğerinin yerini alır.</p><p><span style=\" font-weight:700;\">left,right,top,bottom</span> - başlangıç konumunu açıkça belirlemek için bunlardan birini kullanabilirsiniz.</p><p><span style=\" font-weight:700;\">auto</span> - pencereyi otomatik olarak dock'a yerleştirir. Hyprkite sürümü &gt;=0.9.9.1</p><p>Yalnızca değiştirmek istediğiniz parametreleri yazabilirsiniz. Yukarıdaki herhangi bir varsayılan parametrenin üzerine gelerek kısa adını görebilirsiniz.</p><p>Örnekler:</p><p>1. Elisa dock'a geçerse daha yüksek önceliğe, üst dock konumuna ve ekran yüksekliğinin %10'una sahip olur </p><p>org.kde.elisa<span style=\" font-weight:700;\">:pin,top:hh=10</span></p><p>2. Conky'yi otomatik dock'a yerleştirme:     <span style=\" font-family:'Hack'; font-weight:700;\">Conky</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-family:'Hack'; font-weight:700;\">auto</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-family:'Hack'; font-weight:700;\"/></p><p><span style=\" font-family:'Hack';\">3. Başlık belirtilerek: </span><span style=\" font-weight:700;\">com.obsproject.Studio</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">Scripts</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">auto,left</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">vw=50</span></p></body></html>"
+#: PlasmyrConfigForm%23372
+msgid "<html><head/><body><p>Overriding default parameters for the specified WindowClass. Format:</p><p><span style=\" font-weight:700;\">WindowClass</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">SpecialFlag,SpecialFlag...</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">shortname=value,shortname=value...&lt;Enter&gt;</span></p><p>format with specified titlе, you can specify only part of the title by writing it in square brackets:</p><p><span style=\" font-weight:700;\">WindowClass</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">Title</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">SpecialFlag,SpecialFlag...</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">shortname=value,shortname=value...&lt;Enter&gt;</span></p><p><span style=\" font-weight:700;\">pin - </span>docked window with this flag will displace another if their positions are equal.</p><p><span style=\" font-weight:700;\">left,right,top,bottom</span> - you can use one them to explicitly set the initial position.</p><p><span style=\" font-weight:700;\">auto</span> - automatically makes a window docked. Plasmyr version &gt;=0.9.9.1</p><p>You can only write down the parameters you want to change. You can see the short name of the parameter if you hover over any default parameter above.</p><p>Examples:</p><p>1. if Elisa switches to dock it will have higher priority, top dock position and 10% of screen height </p><p>org.kde.elisa<span style=\" font-weight:700;\">:pin,top:hh=10</span></p><p>2. Conky automatic docking:     <span style=\" font-family:'Hack'; font-weight:700;\">Conky</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-family:'Hack'; font-weight:700;\">auto</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-family:'Hack'; font-weight:700;\"/></p><p><span style=\" font-family:'Hack';\">3.With title specified: </span><span style=\" font-weight:700;\">com.obsproject.Studio</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">Scripts</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">auto,left</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">vw=50</span></p></body></html>"
+msgstr "<html><head/><body><p>Belirtilen WindowClass için varsayılan parametreleri geçersiz kılar. Biçim:</p><p><span style=\" font-weight:700;\">WindowClass</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">SpecialFlag,SpecialFlag...</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">shortname=value,shortname=value...&lt;Enter&gt;</span></p><p>başlık belirtilen biçim; başlığın yalnızca bir bölümünü köşeli ayraç içinde yazarak belirtebilirsiniz:</p><p><span style=\" font-weight:700;\">WindowClass</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">Title</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">SpecialFlag,SpecialFlag...</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">shortname=value,shortname=value...&lt;Enter&gt;</span></p><p><span style=\" font-weight:700;\">pin - </span>bu bayrağa sahip dock penceresi, konumları aynıysa diğerinin yerini alır.</p><p><span style=\" font-weight:700;\">left,right,top,bottom</span> - başlangıç konumunu açıkça belirlemek için bunlardan birini kullanabilirsiniz.</p><p><span style=\" font-weight:700;\">auto</span> - pencereyi otomatik olarak dock'a yerleştirir. Plasmyr sürümü &gt;=0.9.9.1</p><p>Yalnızca değiştirmek istediğiniz parametreleri yazabilirsiniz. Yukarıdaki herhangi bir varsayılan parametrenin üzerine gelerek kısa adını görebilirsiniz.</p><p>Örnekler:</p><p>1. Elisa dock'a geçerse daha yüksek önceliğe, üst dock konumuna ve ekran yüksekliğinin %10'una sahip olur </p><p>org.kde.elisa<span style=\" font-weight:700;\">:pin,top:hh=10</span></p><p>2. Conky'yi otomatik dock'a yerleştirme:     <span style=\" font-family:'Hack'; font-weight:700;\">Conky</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-family:'Hack'; font-weight:700;\">auto</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-family:'Hack'; font-weight:700;\"/></p><p><span style=\" font-family:'Hack';\">3. Başlık belirtilerek: </span><span style=\" font-weight:700;\">com.obsproject.Studio</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">Scripts</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">auto,left</span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-weight:700;\">vw=50</span></p></body></html>"
 
-#: HyprkiteConfigForm%23373
+#: PlasmyrConfigForm%23373
 msgid "<html><head/><body><p><span style=\" font-size:12pt;\">Overriding default parameters for every surface. Format: </span><span style=\" font-size:12pt; font-weight:700;\">OuputName:ActivityId:VirtualDesktopName:shortname=value,shortname=value... &lt;Enter&gt;</span></p><p><span style=\" font-size:12pt;\">You can only write down parameters you want to change. You can see the short name of the parameter if you hover over any default parameter above.</span></p><p><span style=\" font-size:12pt;\">Next example override three params on all surfaces with OutputName=HDMI-A-1 </span></p><p><span style=\" font-size:12pt; font-weight:700;\">HDMI-A-1:::hh=80,vw=80,ha=left</span></p><p><span style=\" font-size:12pt;\">this one, will override two params only for defined display, virtual desktop and activity</span></p><p><span style=\" font-size:12pt; font-weight:700;\">HDMI-A-1:99e10d31-e8f3-44aa-bbed-2a543f13fa54:Desktop 1:vg=5,va=2</span></p></body></html>"
 msgstr "<html><head/><body><p><span style=\" font-size:12pt;\">Her yüzey için varsayılan parametreleri geçersiz kılar. Biçim: </span><span style=\" font-size:12pt; font-weight:700;\">OuputName:ActivityId:VirtualDesktopName:shortname=value,shortname=value... &lt;Enter&gt;</span></p><p><span style=\" font-size:12pt;\">Yalnızca değiştirmek istediğiniz parametreleri yazabilirsiniz. Yukarıdaki herhangi bir varsayılan parametrenin üzerine gelerek kısa adını görebilirsiniz.</span></p><p><span style=\" font-size:12pt;\">Bu örnek, OutputName=HDMI-A-1 olan tüm yüzeylerde üç parametreyi geçersiz kılar </span></p><p><span style=\" font-size:12pt; font-weight:700;\">HDMI-A-1:::hh=80,vw=80,ha=left</span></p><p><span style=\" font-size:12pt;\">bu ise iki parametreyi yalnızca belirtilen ekran, sanal masaüstü ve etkinlik için geçersiz kılar</span></p><p><span style=\" font-size:12pt; font-weight:700;\">HDMI-A-1:99e10d31-e8f3-44aa-bbed-2a543f13fa54:Desktop 1:vg=5,va=2</span></p></body></html>"
 
-#: HyprkiteConfigForm%23374
+#: PlasmyrConfigForm%23374
 msgid "Dragging settings"
 msgstr "Sürükleme ayarları"
 
-#: HyprkiteConfigForm%23375
+#: PlasmyrConfigForm%23375
 msgid "Border"
 msgstr "Kenar"
 
-#: HyprkiteConfigForm%23376
+#: PlasmyrConfigForm%23376
 msgid "<html><head/><body><p>Fill color of the rectangle shown while dragging a window over a dock slot. <span style=\" font-weight:700; text-decoration: underline;\">Default value</span>: Red:<span style=\" font-weight:700;\">61</span>, Green:<span style=\" font-weight:700;\">135</span>, Blue:<span style=\" font-weight:700;\">240</span>, Alpha:<span style=\" font-weight:700;\">77</span></p></body></html>"
 msgstr "<html><head/><body><p>Bir pencere dock yuvası üzerinde sürüklenirken gösterilen dikdörtgenin dolgu rengi. <span style=\" font-weight:700; text-decoration: underline;\">Varsayılan değer</span>: Kırmızı:<span style=\" font-weight:700;\">61</span>, Yeşil:<span style=\" font-weight:700;\">135</span>, Mavi:<span style=\" font-weight:700;\">240</span>, Alfa:<span style=\" font-weight:700;\">77</span></p></body></html>"
 
-#: HyprkiteConfigForm%23377
+#: PlasmyrConfigForm%23377
 msgid "<html><head/><body><p>Thickness in pixels of the bottom screen edge that docks a dragged window. Set to 0 to disable docking to the bottom edge.</p></body></html>"
 msgstr "<html><head/><body><p>Sürüklenen pencereyi dock'a yerleştiren alt ekran kenarının piksel cinsinden kalınlığı. Alt kenara yerleştirmeyi devre dışı bırakmak için 0 yapın.</p></body></html>"
 
-#: HyprkiteConfigForm%23378
+#: PlasmyrConfigForm%23378
 msgid "Top "
 msgstr "Üst "
 
-#: HyprkiteConfigForm%23379
+#: PlasmyrConfigForm%23379
 msgid "<html><head/><body><p>Thickness in pixels of the right screen edge that docks a dragged window. Set to 0 to disable docking to the right edge.</p></body></html>"
 msgstr "<html><head/><body><p>Sürüklenen pencereyi dock'a yerleştiren sağ ekran kenarının piksel cinsinden kalınlığı. Sağ kenara yerleştirmeyi devre dışı bırakmak için 0 yapın.</p></body></html>"
 
-#: HyprkiteConfigForm%23380
+#: PlasmyrConfigForm%23380
 msgid "<html><head/><body><p>Thickness in pixels of the top screen edge that docks a dragged window. Set to 0 to disable docking to the top edge.</p></body></html>"
 msgstr "<html><head/><body><p>Sürüklenen pencereyi dock'a yerleştiren üst ekran kenarının piksel cinsinden kalınlığı. Üst kenara yerleştirmeyi devre dışı bırakmak için 0 yapın.</p></body></html>"
 
-#: HyprkiteConfigForm%23381
+#: PlasmyrConfigForm%23381
 msgid "<html><head/><body><p>Thickness in pixels of the left screen edge that docks a dragged window. Set to 0 to disable docking to the left edge.</p></body></html>"
 msgstr "<html><head/><body><p>Sürüklenen pencereyi dock'a yerleştiren sol ekran kenarının piksel cinsinden kalınlığı. Sol kenara yerleştirmeyi devre dışı bırakmak için 0 yapın.</p></body></html>"
 
-#: HyprkiteConfigForm%23382
+#: PlasmyrConfigForm%23382
 msgid "Frame"
 msgstr "Çerçeve"
 
-#: HyprkiteConfigForm%23383
+#: PlasmyrConfigForm%23383
 msgid "<html><head/><body><p>Border color of the rectangle shown while dragging a window over a dock slot. <span style=\" font-weight:700; text-decoration: underline;\">Default value</span>: Red:<span style=\" font-weight:700;\">61</span>, Green:<span style=\" font-weight:700;\">135</span>, Blue:<span style=\" font-weight:700;\">240</span>, Alpha:<span style=\" font-weight:700;\">230</span></p></body></html>"
 msgstr "<html><head/><body><p>Bir pencere dock yuvası üzerinde sürüklenirken gösterilen dikdörtgenin kenarlık rengi. <span style=\" font-weight:700; text-decoration: underline;\">Varsayılan değer</span>: Kırmızı:<span style=\" font-weight:700;\">61</span>, Yeşil:<span style=\" font-weight:700;\">135</span>, Mavi:<span style=\" font-weight:700;\">240</span>, Alfa:<span style=\" font-weight:700;\">230</span></p></body></html>"
 
-#: HyprkiteConfigForm%23384
+#: PlasmyrConfigForm%23384
 msgid "Options"
 msgstr "Seçenekler"
 
-#: HyprkiteConfigForm%23385
+#: PlasmyrConfigForm%23385
 msgid "Window Layer"
 msgstr "Pencere Katmanı"
 
-#: HyprkiteConfigForm%23386
+#: PlasmyrConfigForm%23386
 msgid "Above"
 msgstr "Üstte"
 
-#: HyprkiteConfigForm%23387
+#: PlasmyrConfigForm%23387
 msgid "Float  "
 msgstr "Yüzen  "
 
-#: HyprkiteConfigForm%23388
+#: PlasmyrConfigForm%23388
 msgid "The Sole Window properties"
 msgstr "Tek Pencere özellikleri"
 
-#: HyprkiteConfigForm%23389
+#: PlasmyrConfigForm%23389
 msgid "No Borders"
 msgstr "Kenarlık Yok"
 
-#: HyprkiteConfigForm%23390
+#: PlasmyrConfigForm%23390
 msgid "No Gaps"
 msgstr "Boşluk Yok"
 
-#: HyprkiteConfigForm%23391
+#: PlasmyrConfigForm%23391
 msgid "Output Override"
 msgstr "Çıkışa Göre Geçersiz Kılma"
 
-#: HyprkiteConfigForm%23392
+#: PlasmyrConfigForm%23392
 msgid "<html><head/><body><p>Comma-separated list to override the default Sole Window properties parameters: OutputName:Width:Height:NoBorders:NoGaps. Width and Height in % and can be from 1 to 100, NoBorders and NoGaps can be 0 or 1. You can omit parameters for example <span style=\" font-weight:700;\">DP-1:50</span> means you override only width to 50% on <span style=\" font-weight:700;\">DP-1</span> monitor. </p><p>Note. If you enable the No Gap option, this means that width and height no longer matter.</p><p><br/>Two monitors example:<span style=\" font-weight:700;\"> DP-1:::1:1,DP-2:80:70</span></p><p>on<span style=\" font-weight:700;\"> DP-1 </span>no Borders nor Gaps, on DP-2: 80% Width and 70% Height</p></body></html>"
 msgstr "<html><head/><body><p>Varsayılan Tek Pencere özelliklerini geçersiz kılmak için virgülle ayrılmış liste: OutputName:Width:Height:NoBorders:NoGaps. Width ve Height % cinsindendir ve 1 ile 100 arasında olabilir; NoBorders ve NoGaps 0 ya da 1 olabilir. Parametreleri atlayabilirsiniz; örneğin <span style=\" font-weight:700;\">DP-1:50</span>, <span style=\" font-weight:700;\">DP-1</span> monitöründe yalnızca genişliği %50 olarak geçersiz kılar. </p><p>Not: Boşluk Yok seçeneğini etkinleştirirseniz genişlik ve yükseklik artık önemli olmaz.</p><p><br/>İki monitör örneği:<span style=\" font-weight:700;\"> DP-1:::1:1,DP-2:80:70</span></p><p><span style=\" font-weight:700;\"> DP-1 </span>üzerinde ne kenarlık ne boşluk; DP-2 üzerinde %80 genişlik ve %70 yükseklik</p></body></html>"
 
-#: HyprkiteConfigForm%23393
+#: PlasmyrConfigForm%23393
 msgid "OutputName:Width:Height,NoBorders,NoGaps,..."
 msgstr ""
 
-#: HyprkiteConfigForm%23394
+#: PlasmyrConfigForm%23394
 msgid "Unfitted Windows"
 msgstr "Sığmayan Pencereler"
 
-#: HyprkiteConfigForm%23395
+#: PlasmyrConfigForm%23395
 msgid "If enable make all windows floating if the maximum size to small for tile"
 msgstr "Etkinse, en büyük boyutu döşeme için fazla küçük olan tüm pencereleri yüzen yap"
 
-#: HyprkiteConfigForm%23396
+#: PlasmyrConfigForm%23396
 msgid "make floating if  max. size of window less than Tile size "
 msgstr "pencerenin en büyük boyutu döşeme boyutundan küçükse yüzen yap "
 
-#: HyprkiteConfigForm%23397
-msgid "Some applications stay larger than the size they report as their minimum. Hyprkite then uses the size the window keeps as its minimum, so it no longer overlaps its neighbours."
-msgstr "Bazı uygulamalar en küçük boyut olarak bildirdiklerinden daha büyük kalır. Hyprkite o zaman pencerenin koruduğu boyutu en küçük boyutu sayar; pencere komşularının üstüne taşmaz."
+#: PlasmyrConfigForm%23397
+msgid "Some applications stay larger than the size they report as their minimum. Plasmyr then uses the size the window keeps as its minimum, so it no longer overlaps its neighbours."
+msgstr "Bazı uygulamalar en küçük boyut olarak bildirdiklerinden daha büyük kalır. Plasmyr o zaman pencerenin koruduğu boyutu en küçük boyutu sayar; pencere komşularının üstüne taşmaz."
 
-#: HyprkiteConfigForm%23398
+#: PlasmyrConfigForm%23398
 msgid "Learn the real minimum size of windows that refuse to shrink"
 msgstr "Küçülmeyi reddeden pencerelerin gerçek en küçük boyutunu öğren"
 
-#: HyprkiteConfigForm%23399
-msgid "Tiles ignore the minimum size of windows, and the part of a window that stays larger than its tile is cut off, as in Hyprland. Needs the Hyprkite Clip desktop effect; without it the window keeps its minimum size."
-msgstr "Döşemeler pencerelerin en küçük boyutunu yok sayar; pencerenin döşemesinden büyük kalan kısmı Hyprland'deki gibi kesilir. Hyprkite Kesme masaüstü efekti gerekir; efekt yoksa pencere en küçük boyutunu korur."
+#: PlasmyrConfigForm%23399
+msgid "Tiles ignore the minimum size of windows, and the part of a window that stays larger than its tile is cut off, as in Hyprland. Needs the Plasmyr Clip desktop effect; without it the window keeps its minimum size."
+msgstr "Döşemeler pencerelerin en küçük boyutunu yok sayar; pencerenin döşemesinden büyük kalan kısmı Hyprland'deki gibi kesilir. Plasmyr Kesme masaüstü efekti gerekir; efekt yoksa pencere en küçük boyutunu korur."
 
-#: HyprkiteConfigForm%23400
+#: PlasmyrConfigForm%23400
 msgid "Cut off windows that do not fit their tile (Hyprland style)"
 msgstr "Döşemesine sığmayan pencereleri kes (Hyprland tarzı)"
 
-#: HyprkiteConfigForm%23401
+#: PlasmyrConfigForm%23401
 msgid "If enable make all windows floating if they minimum size to large for tile"
 msgstr "Etkinse, en küçük boyutu döşeme için fazla büyük olan tüm pencereleri yüzen yap"
 
-#: HyprkiteConfigForm%23402
+#: PlasmyrConfigForm%23402
 msgid "(Experimental)make floating if  min. size of window greater than Tile size "
 msgstr "(Deneysel) pencerenin en küçük boyutu döşeme boyutundan büyükse yüzen yap "
 
-#: HyprkiteConfigForm%23403
+#: PlasmyrConfigForm%23403
 msgid "Notifications"
 msgstr "Bildirimler"
 
-#: HyprkiteConfigForm%23404
+#: PlasmyrConfigForm%23404
 msgid "<html><head/><body><p>Set the time (in milliseconds) for how long a pop-up notification will remain visible before it automatically disappears. A value of 0 will disable notifications.</p></body></html>"
 msgstr "<html><head/><body><p>Açılır bildirimin kendiliğinden kaybolmadan önce ne kadar süre (milisaniye) görünür kalacağını ayarlayın. 0 değeri bildirimleri devre dışı bırakır.</p></body></html>"
 
-#: HyprkiteConfigForm%23405
+#: PlasmyrConfigForm%23405
 msgid " ms"
 msgstr ""
 
-#: HyprkiteConfigForm%23406
+#: PlasmyrConfigForm%23406
 msgid "Duration  "
 msgstr "Süre  "
 
-#: HyprkiteConfigForm%23407
+#: PlasmyrConfigForm%23407
 msgid "All tiled windows will have no borders. Borders will be added back if window become float."
 msgstr "Tüm döşenen pencereler kenarlıksız olur. Pencere yüzen olursa kenarlıklar geri eklenir."
 
-#: HyprkiteConfigForm%23408
+#: PlasmyrConfigForm%23408
 msgid "Use separate layouts and window split ratios for each Activity"
 msgstr "Her Etkinlik için ayrı düzen ve pencere bölme oranları kullan"
 
-#: HyprkiteConfigForm%23409
+#: PlasmyrConfigForm%23409
 msgid "Use separate layouts and window split ratios for each Desktop"
 msgstr "Her Masaüstü için ayrı düzen ve pencere bölme oranları kullan"
 
-#: HyprkiteConfigForm%23410
+#: PlasmyrConfigForm%23410
 msgid "Remove borders of tiled windows"
 msgstr "Döşenen pencerelerin kenarlıklarını kaldır"
 
-#: HyprkiteConfigForm%23411
+#: PlasmyrConfigForm%23411
 msgid "Virtual Keyboard support"
 msgstr "Sanal Klavye desteği"
 
-#: HyprkiteConfigForm%23412
+#: PlasmyrConfigForm%23412
 msgid "Always preserve the tiling status of a window upon dragging"
 msgstr "Sürüklerken pencerenin döşeme durumunu her zaman koru"
 
-#: HyprkiteConfigForm%23413
+#: PlasmyrConfigForm%23413
 msgid "Keep a newly opened window invisible until the compositor has applied its tiled position. Prevents a window from being shown at the default position first, which is noticeable on slower systems."
 msgstr "Yeni açılan pencereyi, bileşikleştirici döşeme konumunu uygulayana kadar görünmez tut. Pencerenin önce varsayılan konumda görünmesini önler; bu, yavaş sistemlerde fark edilir."
 
-#: HyprkiteConfigForm%23414
-msgid "Hide new windows until Hyprkite has placed them"
-msgstr "Yeni pencereleri Hyprkite yerleştirene kadar gizle"
+#: PlasmyrConfigForm%23414
+msgid "Hide new windows until Plasmyr has placed them"
+msgstr "Yeni pencereleri Plasmyr yerleştirene kadar gizle"
 
-#: HyprkiteConfigForm%23415
+#: PlasmyrConfigForm%23415
 msgid "Draw a translucent rectangle at the dock slot a dragged window will occupy when the drag is over."
 msgstr "Sürükleme bittiğinde sürüklenen pencerenin yerleşeceği dock yuvasında yarı saydam bir dikdörtgen çiz."
 
-#: HyprkiteConfigForm%23416
+#: PlasmyrConfigForm%23416
 msgid "Show a preview rectangle when dragging a window over a dock slot"
 msgstr "Pencere bir dock yuvası üzerinde sürüklenirken önizleme dikdörtgeni göster"
 
-#: HyprkiteConfigForm%23417
+#: PlasmyrConfigForm%23417
 msgid "Prevent windows from minimizing (experimental)"
 msgstr "Pencerelerin simge durumuna küçültülmesini engelle (deneysel)"
 
-#: HyprkiteConfigForm%23418
+#: PlasmyrConfigForm%23418
 msgid "Prevent window from protruding from its screen"
 msgstr "Pencerenin ekranından taşmasını engelle"
 
-#: HyprkiteConfigForm%23419
+#: PlasmyrConfigForm%23419
 msgid "<html><head/><body><p>If enabled, all windows with property skipPager=true become floating. You can create KDE Window Rule and force  skipPager=true.</p></body></html>"
 msgstr "<html><head/><body><p>Etkinse skipPager=true özelliğine sahip tüm pencereler yüzen olur. Bir KDE Pencere Kuralı oluşturup skipPager=true değerini zorlayabilirsiniz.</p></body></html>"
 
-#: HyprkiteConfigForm%23420
+#: PlasmyrConfigForm%23420
 msgid "Make the window float if its property: skipPager=true (HACK)"
 msgstr "Pencerenin skipPager=true özelliği varsa yüzen yap (HACK)"
 
-#: HyprkiteConfigForm%23421
+#: PlasmyrConfigForm%23421
 msgid "Log"
 msgstr "Günlük"
 
-#: HyprkiteConfigForm%23422
+#: PlasmyrConfigForm%23422
 msgid "Use this option to debug the script or submit detailed bug report."
 msgstr "Betikte hata ayıklamak ya da ayrıntılı hata raporu göndermek için bu seçeneği kullanın."
 
-#: HyprkiteConfigForm%23423
+#: PlasmyrConfigForm%23423
 msgid "Logging"
 msgstr "Günlükleme"
 
-#: HyprkiteConfigForm%23424
-msgid "<html><head/><body><p><span style=\" font-size:12pt;\">logs all windows that Hyprkite indexes and manages</span></p></body></html>"
-msgstr "<html><head/><body><p><span style=\" font-size:12pt;\">Hyprkite'ın dizinlediği ve yönettiği tüm pencereleri günlüğe kaydeder</span></p></body></html>"
+#: PlasmyrConfigForm%23424
+msgid "<html><head/><body><p><span style=\" font-size:12pt;\">logs all windows that Plasmyr indexes and manages</span></p></body></html>"
+msgstr "<html><head/><body><p><span style=\" font-size:12pt;\">Plasmyr'ın dizinlediği ve yönettiği tüm pencereleri günlüğe kaydeder</span></p></body></html>"
 
-#: HyprkiteConfigForm%23425
+#: PlasmyrConfigForm%23425
 msgid "Added new windows"
 msgstr "Eklenen yeni pencereler"
 
-#: HyprkiteConfigForm%23426
-msgid "<html><head/><body><p><span style=\" font-size:12pt;\">logs all windows that Hyprkite does not manage for many reasons: service, dialog, etc.</span></p></body></html>"
-msgstr "<html><head/><body><p><span style=\" font-size:12pt;\">Hyprkite'ın çeşitli nedenlerle (hizmet, iletişim kutusu vb.) yönetmediği tüm pencereleri günlüğe kaydeder</span></p></body></html>"
+#: PlasmyrConfigForm%23426
+msgid "<html><head/><body><p><span style=\" font-size:12pt;\">logs all windows that Plasmyr does not manage for many reasons: service, dialog, etc.</span></p></body></html>"
+msgstr "<html><head/><body><p><span style=\" font-size:12pt;\">Plasmyr'ın çeşitli nedenlerle (hizmet, iletişim kutusu vb.) yönetmediği tüm pencereleri günlüğe kaydeder</span></p></body></html>"
 
-#: HyprkiteConfigForm%23427
+#: PlasmyrConfigForm%23427
 msgid "Filtered new windows"
 msgstr "Süzülen yeni pencereler"
 
-#: HyprkiteConfigForm%23428
+#: PlasmyrConfigForm%23428
 msgid "<html><head/><body><p><span style=\" font-size:12pt;\">logs all windows that Krohkite could manage if not for the filters in the configuration</span></p></body></html>"
 msgstr "<html><head/><body><p><span style=\" font-size:12pt;\">yapılandırmadaki süzgeçler olmasa Krohkite'ın yönetebileceği tüm pencereleri günlüğe kaydeder</span></p></body></html>"
 
-#: HyprkiteConfigForm%23429
+#: PlasmyrConfigForm%23429
 msgid "Unmanaged new windows"
 msgstr "Yönetilmeyen yeni pencereler"
 
-#: HyprkiteConfigForm%23430
+#: PlasmyrConfigForm%23430
 msgid "<html><head/><body><h4 style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:medium; font-weight:700;\">Filtering log modules</span></h4><p>the group of the log modules checkbox enables the entire group of log modules at once and in order to include only certain modules there is a line-edit nearby. Examples:</p><ul style=\"margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;\"><li style=\" margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-family:'Hack';\">1,4-</span> - enable only the first and from the fourth to the last module</li><li style=\" margin-top:0px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-family:'Hack';\">!1,4-6</span> - the exclamation mark at the beginning turns on the exclude mode, so this line will enable all modules except 1 and from 4 to 6. <span style=\" font-family:'Hack';\">!</span> - the exclamation mark you can use only once in the beginning, to enable the exclude mode.</li></ul></body></html>"
 msgstr "<html><head/><body><h4 style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:medium; font-weight:700;\">Günlük modüllerini süzme</span></h4><p>günlük modülü grubunun onay kutusu tüm modül grubunu birden etkinleştirir; yalnızca belirli modülleri dahil etmek için yanında bir metin alanı vardır. Örnekler:</p><ul style=\"margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;\"><li style=\" margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-family:'Hack';\">1,4-</span> - yalnızca birinci modülü ve dördüncüden sonuncuya kadar olanları etkinleştirir</li><li style=\" margin-top:0px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-family:'Hack';\">!1,4-6</span> - baştaki ünlem işareti hariç tutma kipini açar; bu satır 1 ile 4-6 arası dışındaki tüm modülleri etkinleştirir. <span style=\" font-family:'Hack';\">!</span> - ünlem işaretini hariç tutma kipini açmak için yalnızca bir kez, en başta kullanabilirsiniz.</li></ul></body></html>"
 
-#: HyprkiteConfigForm%23431
+#: PlasmyrConfigForm%23431
 msgid "filter log modules popup tooltip <<<hover me>>>"
 msgstr "günlük modülü süzgeci açıklaması <<<üzerine gelin>>>"
 
-#: HyprkiteConfigForm%23432
+#: PlasmyrConfigForm%23432
 msgid "<html><head/><body><h5 style=\" margin-top:12px; margin-bottom:4px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:11pt; font-weight:700;\">Workspace signals log modules</span></h5><p><span style=\" font-size:11pt;\">1. screensChanged</span></p><p><span style=\" font-size:11pt;\">2. virtualScreenGeometryChanged</span></p><p><span style=\" font-size:11pt;\">3. currentActivityChanged</span></p><p><span style=\" font-size:11pt;\">4. currentDesktopChanged</span></p><p><span style=\" font-size:11pt;\">5. windowAdded</span></p><p><span style=\" font-size:11pt;\">6. windowActivated</span></p><p><span style=\" font-size:11pt;\">7. windowRemoved</span></p><p><span style=\" font-size:11pt;\">8. surfaceChanged</span></p><p><br/></p></body></html>"
 msgstr "<html><head/><body><h5 style=\" margin-top:12px; margin-bottom:4px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:11pt; font-weight:700;\">Çalışma alanı sinyalleri günlük modülleri</span></h5><p><span style=\" font-size:11pt;\">1. screensChanged</span></p><p><span style=\" font-size:11pt;\">2. virtualScreenGeometryChanged</span></p><p><span style=\" font-size:11pt;\">3. currentActivityChanged</span></p><p><span style=\" font-size:11pt;\">4. currentDesktopChanged</span></p><p><span style=\" font-size:11pt;\">5. windowAdded</span></p><p><span style=\" font-size:11pt;\">6. windowActivated</span></p><p><span style=\" font-size:11pt;\">7. windowRemoved</span></p><p><span style=\" font-size:11pt;\">8. surfaceChanged</span></p><p><br/></p></body></html>"
 
-#: HyprkiteConfigForm%23433
+#: PlasmyrConfigForm%23433
 msgid "<html><head/><body><p><span style=\" font-size:11pt; font-weight:700;\">All other log modules</span></p><p><span style=\" font-size:11pt;\">1. shortcut</span></p><p><span style=\" font-size:11pt;\">2. arrangeScreen</span></p><p><span style=\" font-size:11pt;\">3. printConfig</span></p><p><span style=\" font-size:11pt;\">4. setTimeout</span></p><p><span style=\" font-size:11pt;\">5. window</span></p><p><span style=\" font-size:11pt;\">6. dbus</span></p></body></html>"
 msgstr "<html><head/><body><p><span style=\" font-size:11pt; font-weight:700;\">Diğer tüm günlük modülleri</span></p><p><span style=\" font-size:11pt;\">1. shortcut</span></p><p><span style=\" font-size:11pt;\">2. arrangeScreen</span></p><p><span style=\" font-size:11pt;\">3. printConfig</span></p><p><span style=\" font-size:11pt;\">4. setTimeout</span></p><p><span style=\" font-size:11pt;\">5. window</span></p><p><span style=\" font-size:11pt;\">6. dbus</span></p></body></html>"
 
-#: HyprkiteConfigForm%23434
+#: PlasmyrConfigForm%23434
 msgid "Workspace signals"
 msgstr "Çalışma alanı sinyalleri"
 
-#: HyprkiteConfigForm%23435
+#: PlasmyrConfigForm%23435
 msgid "Window signals     "
 msgstr "Pencere sinyalleri     "
 
-#: HyprkiteConfigForm%23436
+#: PlasmyrConfigForm%23436
 msgid "<html><head/><body><h5 style=\" margin-top:12px; margin-bottom:4px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:11pt; font-weight:700;\">Window signals log modules</span></h5><p><span style=\" font-size:11pt;\">1. activitiesChanged</span></p><p><span style=\" font-size:11pt;\">2. bufferGeometryChanged</span></p><p><span style=\" font-size:11pt;\">3. desktopsChanged</span></p><p><span style=\" font-size:11pt;\">4. fullScreenChanged</span></p><p><span style=\" font-size:11pt;\">5. interactiveMoveResizeStepped</span></p><p><span style=\" font-size:11pt;\">6. maximizedAboutToChange</span></p><p><span style=\" font-size:11pt;\">7. minimizedChanged</span></p><p><span style=\" font-size:11pt;\">8. moveResizedChanged</span></p><p><span style=\" font-size:11pt;\">9. outputChanged</span></p><p><span style=\" font-size:11pt;\">10. stackingOrderChanged</span></p></body></html>"
 msgstr "<html><head/><body><h5 style=\" margin-top:12px; margin-bottom:4px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:11pt; font-weight:700;\">Pencere sinyalleri günlük modülleri</span></h5><p><span style=\" font-size:11pt;\">1. activitiesChanged</span></p><p><span style=\" font-size:11pt;\">2. bufferGeometryChanged</span></p><p><span style=\" font-size:11pt;\">3. desktopsChanged</span></p><p><span style=\" font-size:11pt;\">4. fullScreenChanged</span></p><p><span style=\" font-size:11pt;\">5. interactiveMoveResizeStepped</span></p><p><span style=\" font-size:11pt;\">6. maximizedAboutToChange</span></p><p><span style=\" font-size:11pt;\">7. minimizedChanged</span></p><p><span style=\" font-size:11pt;\">8. moveResizedChanged</span></p><p><span style=\" font-size:11pt;\">9. outputChanged</span></p><p><span style=\" font-size:11pt;\">10. stackingOrderChanged</span></p></body></html>"
 
-#: HyprkiteConfigForm%23437
+#: PlasmyrConfigForm%23437
 msgid "Other                       "
 msgstr "Diğer                       "
 
-#: HyprkiteConfigForm%23438
+#: PlasmyrConfigForm%23438
 msgid "<html><head/><body><p><span style=\" font-size:11pt;\">Also, in addition to the fact that you can include only the modules you need, you can enable </span><span style=\" font-family:'Hack'; font-size:11pt;\">Filter</span><span style=\" font-size:11pt;\"> checkbox and use other filters in filter line edit:</span></p><p><span style=\" font-size:11pt;\">- </span><span style=\" font-size:11pt; font-weight:700;\">winclass</span></p><p><span style=\" font-size:11pt;\">Examples:</span></p><p><span style=\" font-family:'Hack'; font-size:11pt;\">- </span><span style=\" font-family:'Hack'; font-size:11pt; font-weight:700;\">winclass=[konsole]</span><span style=\" font-size:11pt; font-weight:700;\"/><span style=\" font-size:11pt;\">- some modules may be filtered by a window class, so this logs modules will show only windows with class that contains </span><span style=\" font-family:'Hack'; font-size:11pt;\">konsole</span><span style=\" font-size:11pt;\"> word.</span></p><p><span style=\" font-family:'Hack'; font-size:11pt;\">- </span><span style=\" font-family:'Hack'; font-size:11pt; font-weight:700;\">!winclass=org.kde.elisa:org.kde.ruler</span><span style=\" font-size:11pt;\"> -Exclude Elisa and Kruler from log output</span></p></body></html>"
 msgstr "<html><head/><body><p><span style=\" font-size:11pt;\">Yalnızca gereken modülleri dahil edebilmenin yanı sıra </span><span style=\" font-family:'Hack'; font-size:11pt;\">Filter</span><span style=\" font-size:11pt;\"> onay kutusunu etkinleştirip süzgeç metin alanında başka süzgeçler de kullanabilirsiniz:</span></p><p><span style=\" font-size:11pt;\">- </span><span style=\" font-size:11pt; font-weight:700;\">winclass</span></p><p><span style=\" font-size:11pt;\">Örnekler:</span></p><p><span style=\" font-family:'Hack'; font-size:11pt;\">- </span><span style=\" font-family:'Hack'; font-size:11pt; font-weight:700;\">winclass=[konsole]</span><span style=\" font-size:11pt; font-weight:700;\"/><span style=\" font-size:11pt;\">- bazı modüller pencere sınıfına göre süzülebilir; bu durumda bu günlük modülleri yalnızca sınıfında </span><span style=\" font-family:'Hack'; font-size:11pt;\">konsole</span><span style=\" font-size:11pt;\"> sözcüğü geçen pencereleri gösterir.</span></p><p><span style=\" font-family:'Hack'; font-size:11pt;\">- </span><span style=\" font-family:'Hack'; font-size:11pt; font-weight:700;\">!winclass=org.kde.elisa:org.kde.ruler</span><span style=\" font-size:11pt;\"> - Elisa ve Kruler'ı günlük çıktısından hariç tut</span></p></body></html>"
 
-#: HyprkiteConfigForm%23439
+#: PlasmyrConfigForm%23439
 msgid "Filter"
 msgstr "Süzgeç"

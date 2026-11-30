@@ -26,7 +26,7 @@ except ImportError:
     stub = types.ModuleType("config")
     for key, value in {
         "folder_path": "builds",
-        "kwin_script_name": "hyprkite",
+        "kwin_script_name": "plasmyr",
         "reload_after_install": True,
         "reload_script": "",
         "install_program": "kpackagetool6",
@@ -63,7 +63,7 @@ case "$*" in
         echo "Пакет найден"
         exit 0
     fi
-    echo "Ошибка: не удалось найти метаданные модуля «hyprkite»." >&2
+    echo "Ошибка: не удалось найти метаданные модуля «plasmyr»." >&2
     exit 3
     ;;
 esac
@@ -133,7 +133,7 @@ class FakeToolTestCase(unittest.TestCase):
 class KwinScriptInstallTests(FakeToolTestCase):
     def setUp(self):
         super().setUp()
-        self.package = self.tmp / "hyprkite-test.kwinscript"
+        self.package = self.tmp / "plasmyr-test.kwinscript"
         self.package.write_bytes(b"build")
         reload_patcher = mock.patch.object(
             autoinstalld, "reload_kwin_script", return_value=autoinstalld.RELOADED
@@ -158,7 +158,7 @@ class KwinScriptInstallTests(FakeToolTestCase):
 
         query = self.calls()[0]
         self.assertIn(" -s ", query)
-        self.assertIn(f"{data_home}/kwin/scripts/hyprkite", query)
+        self.assertIn(f"{data_home}/kwin/scripts/plasmyr", query)
 
     def test_foreign_stderr_of_a_successful_install_is_not_a_failure(self):
         self.assertTrue(autoinstalld.kwin_script_install(self.package))
@@ -206,7 +206,7 @@ class KwinScriptInstallTests(FakeToolTestCase):
 class ReloadKwinScriptTests(FakeToolTestCase):
     def setUp(self):
         super().setUp()
-        self.package = self.tmp / "hyprkite-test.kwinscript"
+        self.package = self.tmp / "plasmyr-test.kwinscript"
         self.package.write_bytes(b"build")
         self.helper = self.tmp / "reload-script.py"
         self.helper.write_text(FAKE_RELOAD_SCRIPT)
@@ -354,7 +354,7 @@ class FileEventHandlerTests(unittest.TestCase):
         autoinstalld.exit_event.clear()
         self._drain()
         self.handler = autoinstalld.FileEventHandler(
-            patterns=["hyprkite*.kwinscript"], ignore_directories=True
+            patterns=["plasmyr*.kwinscript"], ignore_directories=True
         )
 
     def _drain(self) -> None:
@@ -456,7 +456,7 @@ class InstallWorkerTests(unittest.TestCase):
     def test_build_that_was_only_created_is_installed(self):
         # watchdog reports a file moved into the folder as a creation and never
         # sends a close event for it.
-        package = self._build("hyprkite-moved.kwinscript")
+        package = self._build("plasmyr-moved.kwinscript")
         self._drop(package, False)
 
         self.assertTrue(self._wait_for(lambda: self.installed == [package]))
@@ -464,8 +464,8 @@ class InstallWorkerTests(unittest.TestCase):
     def test_build_dropped_under_another_name_is_installed_again(self):
         # KDE renames a conflicting copy to "name (1).kwinscript". Both files
         # are builds the user dropped, so both must be installed.
-        first = self._build("hyprkite-dropped.kwinscript")
-        second = self._build("hyprkite-dropped (1).kwinscript")
+        first = self._build("plasmyr-dropped.kwinscript")
+        second = self._build("plasmyr-dropped (1).kwinscript")
         self._drop(first)
         self.assertTrue(self._wait_for(lambda: self.installed == [first]))
 
@@ -473,7 +473,7 @@ class InstallWorkerTests(unittest.TestCase):
         self.assertTrue(self._wait_for(lambda: self.installed == [first, second]))
 
     def test_repeated_event_for_the_same_path_installs_once(self):
-        package = self._build("hyprkite-once.kwinscript")
+        package = self._build("plasmyr-once.kwinscript")
         self._drop(package)
         self._drop(package)
         self.assertTrue(self._wait_for(lambda: self.installed == [package]))
@@ -482,8 +482,8 @@ class InstallWorkerTests(unittest.TestCase):
         self.assertEqual(self.installed, [package])
 
     def test_burst_of_builds_is_not_dropped(self):
-        first = self._build("hyprkite-first.kwinscript")
-        second = self._build("hyprkite-second.kwinscript")
+        first = self._build("plasmyr-first.kwinscript")
+        second = self._build("plasmyr-second.kwinscript")
         self._drop(first)
         self._drop(second)
 
@@ -495,7 +495,7 @@ class InstallWorkerTests(unittest.TestCase):
 class RunDaemonTests(unittest.TestCase):
     def test_missing_watch_folder_raises(self):
         with mock.patch.object(
-            autoinstalld.config, "folder_path", "/nonexistent/hyprkite-builds"
+            autoinstalld.config, "folder_path", "/nonexistent/plasmyr-builds"
         ), self.assertRaises(NotADirectoryError):
             autoinstalld.run_daemon()
 

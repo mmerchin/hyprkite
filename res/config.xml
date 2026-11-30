@@ -386,7 +386,7 @@
         <default>3000</default>
     </entry>
     <entry name="altRegisterIsToggle" type="Bool">
-	    <label>Hyprkite alter register shorcut works as a switcher</label>
+	    <label>Plasmyr alter register shorcut works as a switcher</label>
         <default>false</default>
     </entry>
     <entry name="altRegisterIsPushedTwice" type="Bool">
@@ -417,11 +417,11 @@
     </entry>
 
     <entry name="focusNormal" type="Int">
-        <label>What types of window can be focused using Hyprkite's focus keys.</label>
+        <label>What types of window can be focused using Plasmyr's focus keys.</label>
         <default>0</default>
     </entry>
     <entry name="focusMeta" type="Int">
-        <label>What types of window can be focused using Hyprkite's meta focus shortcuts.</label>
+        <label>What types of window can be focused using Plasmyr's meta focus shortcuts.</label>
         <default>1</default>
     </entry>
     <entry name="focusMoveScreensNormal" type="Bool">
@@ -445,7 +445,7 @@
       <default>false</default>
     </entry>
     <entry name="movePointerOnFocusShortcutsOnly" type="Bool">
-      <label>Move the pointer on focus only when focus changes through a Hyprkite shortcut</label>
+      <label>Move the pointer on focus only when focus changes through a Plasmyr shortcut</label>
       <default>true</default>
     </entry>
     <entry name="movePointerOnResize" type="Bool">
@@ -519,7 +519,7 @@
       <!-- *************Float*********** -->
       <!-- ***************************** -->
     <entry name="floatDefaultSizeEnable" type="Bool">
-      <label>Will Hyprkite override native window float size</label>
+      <label>Will Plasmyr override native window float size</label>
         <default>false</default>
     </entry>
     <entry name="floatDefaultWidth" type="Int">
@@ -743,7 +743,7 @@
     </entry>
 
     <entry name="hideNewWindowsUntilTiled" type="Bool">
-        <label>Hide new windows until Hyprkite has placed them</label>
+        <label>Hide new windows until Plasmyr has placed them</label>
         <default>false</default>
     </entry>
 

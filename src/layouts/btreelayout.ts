@@ -172,18 +172,18 @@ class BinaryTreeLayout implements ILayout {
     }
   }
 
-  public handleShortcut(ctx: EngineContext, input: HyprkiteAction): boolean {
+  public handleShortcut(ctx: EngineContext, input: PlasmyrAction): boolean {
     /* A preselection is about the next window, not the focused one. */
     switch (input) {
-      case HyprkiteAction.PreselectLeft:
+      case PlasmyrAction.PreselectLeft:
         return this.setPreselect(ctx, "left");
-      case HyprkiteAction.PreselectRight:
+      case PlasmyrAction.PreselectRight:
         return this.setPreselect(ctx, "right");
-      case HyprkiteAction.PreselectUp:
+      case PlasmyrAction.PreselectUp:
         return this.setPreselect(ctx, "up");
-      case HyprkiteAction.PreselectDown:
+      case PlasmyrAction.PreselectDown:
         return this.setPreselect(ctx, "down");
-      case HyprkiteAction.PreselectClear:
+      case PlasmyrAction.PreselectClear:
         return this.setPreselect(ctx, null);
     }
 
@@ -192,42 +192,42 @@ class BinaryTreeLayout implements ILayout {
 
     this.configureTree();
     switch (input) {
-      case HyprkiteAction.MoveLeft:
+      case PlasmyrAction.MoveLeft:
         return this.moveToNeighbor(ctx, window, "left");
-      case HyprkiteAction.MoveRight:
+      case PlasmyrAction.MoveRight:
         return this.moveToNeighbor(ctx, window, "right");
-      case HyprkiteAction.MoveUp:
+      case PlasmyrAction.MoveUp:
         return this.moveToNeighbor(ctx, window, "up");
-      case HyprkiteAction.MoveDown:
+      case PlasmyrAction.MoveDown:
         return this.moveToNeighbor(ctx, window, "down");
-      case HyprkiteAction.SwapUp:
+      case PlasmyrAction.SwapUp:
         return this.moveInOrder(window, -1);
-      case HyprkiteAction.SwapDown:
+      case PlasmyrAction.SwapDown:
         return this.moveInOrder(window, +1);
-      case HyprkiteAction.Rotate:
+      case PlasmyrAction.Rotate:
         this.tree.rotateAll();
         return true;
-      case HyprkiteAction.RotatePart:
+      case PlasmyrAction.RotatePart:
         return this.tree.toggleSplit(window.id);
-      case HyprkiteAction.SwapSplit:
+      case PlasmyrAction.SwapSplit:
         return this.tree.swapSides(window.id, false);
-      case HyprkiteAction.MoveToRoot:
+      case PlasmyrAction.MoveToRoot:
         return this.tree.promoteToRoot(window.id);
-      case HyprkiteAction.IncreaseSplitRatio:
+      case PlasmyrAction.IncreaseSplitRatio:
         return this.tree.changeRatio(
           window.id,
           BinaryTreeLayout.ratioStep,
           this.lastMetrics,
         );
-      case HyprkiteAction.DecreaseSplitRatio:
+      case PlasmyrAction.DecreaseSplitRatio:
         return this.tree.changeRatio(
           window.id,
           -BinaryTreeLayout.ratioStep,
           this.lastMetrics,
         );
-      case HyprkiteAction.TogglePseudotile:
+      case PlasmyrAction.TogglePseudotile:
         return this.togglePseudotile(ctx, window);
-      case HyprkiteAction.SetMaster:
+      case PlasmyrAction.SetMaster:
         /* Dwindle has no master window; keep the focus where it is. */
         ctx.showNotification("BTree: no master");
         return true;

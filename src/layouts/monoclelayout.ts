@@ -48,22 +48,22 @@ class MonocleLayout implements ILayout {
     return this;
   }
 
-  public handleShortcut(ctx: EngineContext, input: HyprkiteAction): boolean {
+  public handleShortcut(ctx: EngineContext, input: PlasmyrAction): boolean {
     switch (input) {
-      // case HyprkiteAction.Up:
-      // case HyprkiteAction.Left:
-      case HyprkiteAction.DWMLeft:
-      case HyprkiteAction.FocusNext:
-      case HyprkiteAction.FocusUp:
-      case HyprkiteAction.FocusLeft:
+      // case PlasmyrAction.Up:
+      // case PlasmyrAction.Left:
+      case PlasmyrAction.DWMLeft:
+      case PlasmyrAction.FocusNext:
+      case PlasmyrAction.FocusUp:
+      case PlasmyrAction.FocusLeft:
         ctx.cycleFocus(-1);
         return true;
-      // case HyprkiteAction.Down:
-      // case HyprkiteAction.Right:
-      case HyprkiteAction.DWMRight:
-      case HyprkiteAction.FocusPrev:
-      case HyprkiteAction.FocusDown:
-      case HyprkiteAction.FocusRight:
+      // case PlasmyrAction.Down:
+      // case PlasmyrAction.Right:
+      case PlasmyrAction.DWMRight:
+      case PlasmyrAction.FocusPrev:
+      case PlasmyrAction.FocusDown:
+      case PlasmyrAction.FocusRight:
         ctx.cycleFocus(1);
         return true;
       default:

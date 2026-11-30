@@ -18,11 +18,11 @@ A dynamic tiling extension for KWin 6, inspired by dwm.
 ## Product description
 
 ```markdown
-**Hyprkite — dynamic tiling for KWin**
+**Plasmyr — dynamic tiling for KWin**
 
-Hyprkite is a dynamic tiling extension for KWin, the window manager of KDE Plasma 6. It tiles windows automatically according to the layout you choose, instead of making you place and resize every window by hand, while still integrating with KWin: multiple monitors, activities, virtual desktops, panels and native shortcuts keep working.
+Plasmyr is a dynamic tiling extension for KWin, the window manager of KDE Plasma 6. It tiles windows automatically according to the layout you choose, instead of making you place and resize every window by hand, while still integrating with KWin: multiple monitors, activities, virtual desktops, panels and native shortcuts keep working.
 
-Hyprkite is inspired by **dwm** from the suckless community and aims to stay simple in both development and usage.
+Plasmyr is inspired by **dwm** from the suckless community and aims to stay simple in both development and usage.
 
 **Layouts**
 
@@ -48,12 +48,12 @@ Hyprkite is inspired by **dwm** from the suckless community and aims to stay sim
 
 **Installation**
 
-1. Download `hyprkite.kwinscript`
+1. Download `plasmyr.kwinscript`
 2. Open System Settings, Window Management, KWin Scripts
 3. Use "Import KWin script..." in the top-right corner and select the file
-4. Enable Hyprkite, press Apply, then log out and back in
+4. Enable Plasmyr, press Apply, then log out and back in
 
-Or from a terminal, run `kpackagetool6 -t KWin/Script -i hyprkite.kwinscript`, then log out and back in so KWin loads the new package.
+Or from a terminal, run `kpackagetool6 -t KWin/Script -i plasmyr.kwinscript`, then log out and back in so KWin loads the new package.
 
 After changing the configuration, ask KWin to reload it with `qdbus6 org.kde.KWin /KWin org.kde.KWin.reconfigure`.
 
@@ -70,7 +70,7 @@ KWin 6 (KDE Plasma 6). Per-screen virtual desktops require KWin 6.7 or later. Ex
 ## Changelog 0.9.11.1
 
 ```markdown
-**Hyprkite 0.9.11.1**
+**Plasmyr 0.9.11.1**
 
 Reorder windows by dragging in five more layouts, one switch for the pointer options, and a diagnostics collector for bug reports.
 
@@ -78,7 +78,7 @@ Reorder windows by dragging in five more layouts, one switch for the pointer opt
 - The pointer options hang off one master switch; resize and window open/close are dependent options, off by default for open/close
 - Moving the pointer on window open/close no longer jumps to the centre on every retile
 - Spread layout keeps windows in place on focus and restacks them as a pyramid around the focused window
-- Optional: hide new windows until Hyprkite has placed them
+- Optional: hide new windows until Plasmyr has placed them
 - Class rules match only the window class by default; "Also match resource name" restores the previous behaviour
 - Focus shortcuts now reach tiles flush with the target screen edge
 - Size hints changed after a window is created are honored by the layout engine
@@ -89,7 +89,7 @@ Reorder windows by dragging in five more layouts, one switch for the pointer opt
 ## Changelog 0.9.11.0
 
 ```markdown
-**Hyprkite 0.9.11.0**
+**Plasmyr 0.9.11.0**
 
 An interactive layout chooser, a new overcapacity policy, multi-window docks and a dwindle mode for the Binary Tree layout.
 
@@ -99,9 +99,9 @@ An interactive layout chooser, a new overcapacity policy, multi-window docks and
 - New ShowCurrentCapacity action, bound as the register action of RaiseSurfaceCapacity
 - Docks can hold several windows per side, with drag insertion, swapping and shortcut reordering
 - Binary Tree layout: dwindle behaviour, drag and drop, outer tiles and SwapUp/SwapDown
-- Pointer options: centre on the focused window when it resizes, and follow focus only on Hyprkite shortcuts
+- Pointer options: centre on the focused window when it resizes, and follow focus only on Plasmyr shortcuts
 - Per-layout enable checkboxes and layout order starting at 1
 - The configuration dialog floats in System Settings; KDE system windows are always ignored
-- Reload Hyprkite without logging out (go-task reload)
+- Reload Plasmyr without logging out (go-task reload)
 - Updated Russian and Chinese translations
 ```

@@ -66,7 +66,7 @@ interface IDockEntry {
   remove(window: WindowClass): void;
   clearSlots(): void;
   arrange(dockedWindows: WindowClass[], workingArea: Rect): Rect;
-  handleShortcut(window: WindowClass, shortcut: HyprkiteAction): boolean;
+  handleShortcut(window: WindowClass, shortcut: PlasmyrAction): boolean;
 }
 
 interface IDockStore {

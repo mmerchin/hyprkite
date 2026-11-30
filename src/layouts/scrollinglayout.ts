@@ -210,7 +210,7 @@ class ScrollingLayout implements ILayout {
     dragAction.result.isArrangeNeeded = true;
   }
 
-  public handleShortcut(ctx: EngineContext, input: HyprkiteAction): boolean {
+  public handleShortcut(ctx: EngineContext, input: PlasmyrAction): boolean {
     const window = ctx.currentWindow;
     if (window === null || !window.isTiled) return false;
     const position = this.findWindow(window.id);
@@ -220,55 +220,55 @@ class ScrollingLayout implements ILayout {
     this.lastActiveId = window.id;
 
     switch (input) {
-      case HyprkiteAction.FocusLeft:
+      case PlasmyrAction.FocusLeft:
         return this.focusColumn(ctx, position, -1);
-      case HyprkiteAction.FocusRight:
+      case PlasmyrAction.FocusRight:
         return this.focusColumn(ctx, position, 1);
-      case HyprkiteAction.FocusUp:
+      case PlasmyrAction.FocusUp:
         return this.focusInColumn(ctx, position, -1);
-      case HyprkiteAction.FocusDown:
+      case PlasmyrAction.FocusDown:
         return this.focusInColumn(ctx, position, 1);
-      case HyprkiteAction.FocusNext:
+      case PlasmyrAction.FocusNext:
         return this.focusInTape(ctx, window.id, 1);
-      case HyprkiteAction.FocusPrev:
+      case PlasmyrAction.FocusPrev:
         return this.focusInTape(ctx, window.id, -1);
-      case HyprkiteAction.MoveLeft:
+      case PlasmyrAction.MoveLeft:
         return this.moveToColumn(window.id, -1);
-      case HyprkiteAction.MoveRight:
+      case PlasmyrAction.MoveRight:
         return this.moveToColumn(window.id, 1);
-      case HyprkiteAction.MoveUp:
+      case PlasmyrAction.MoveUp:
         return this.moveInColumn(window.id, -1);
-      case HyprkiteAction.MoveDown:
+      case PlasmyrAction.MoveDown:
         return this.moveInColumn(window.id, 1);
-      case HyprkiteAction.GrowWidth:
+      case PlasmyrAction.GrowWidth:
         return this.resizeColumn(position.column, SCROLLING_WIDTH_STEP);
-      case HyprkiteAction.ShrinkWidth:
+      case PlasmyrAction.ShrinkWidth:
         return this.resizeColumn(position.column, -SCROLLING_WIDTH_STEP);
-      case HyprkiteAction.GrowHeight:
+      case PlasmyrAction.GrowHeight:
         return this.resizeWindow(position, SCROLLING_HEIGHT_STEP);
-      case HyprkiteAction.ShrinkHeight:
+      case PlasmyrAction.ShrinkHeight:
         return this.resizeWindow(position, -SCROLLING_HEIGHT_STEP);
-      case HyprkiteAction.Increase:
+      case PlasmyrAction.Increase:
         return this.cyclePresetWidth(position.column, 1);
-      case HyprkiteAction.Decrease:
+      case PlasmyrAction.Decrease:
         return this.cyclePresetWidth(position.column, -1);
-      case HyprkiteAction.ScrollingSwapColumnLeft:
+      case PlasmyrAction.ScrollingSwapColumnLeft:
         return this.swapColumn(position.column, -1);
-      case HyprkiteAction.ScrollingSwapColumnRight:
+      case PlasmyrAction.ScrollingSwapColumnRight:
         return this.swapColumn(position.column, 1);
-      case HyprkiteAction.ScrollingFitActive:
+      case PlasmyrAction.ScrollingFitActive:
         return this.fitActive(position.column);
-      case HyprkiteAction.ScrollingFitVisible:
+      case PlasmyrAction.ScrollingFitVisible:
         return this.fitColumns(true);
-      case HyprkiteAction.ScrollingFitAll:
+      case PlasmyrAction.ScrollingFitAll:
         return this.fitColumns(false);
-      case HyprkiteAction.ScrollingPromote:
+      case PlasmyrAction.ScrollingPromote:
         return this.promote(window.id);
-      case HyprkiteAction.ScrollingConsumeOrExpelLeft:
+      case PlasmyrAction.ScrollingConsumeOrExpelLeft:
         return this.consumeOrExpel(window.id, -1);
-      case HyprkiteAction.ScrollingConsumeOrExpelRight:
+      case PlasmyrAction.ScrollingConsumeOrExpelRight:
         return this.consumeOrExpel(window.id, 1);
-      case HyprkiteAction.ScrollingCenterColumn:
+      case PlasmyrAction.ScrollingCenterColumn:
         return this.centerColumn(position.column);
       default:
         return false;
