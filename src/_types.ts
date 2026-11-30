@@ -71,6 +71,13 @@ const ConfigVariables = {
   columnsLimitColumns: "columnsLimitColumns",
   stairReverse: "stairReverse",
   spreadLayoutSpace: "spreadLayoutSpace",
+  binaryTreeDefaultSplitRatio: "binaryTreeDefaultSplitRatio",
+  binaryTreeSplitWidthMultiplier: "binaryTreeSplitWidthMultiplier",
+  binaryTreeForceSplit: "binaryTreeForceSplit",
+  binaryTreeSmartSplit: "binaryTreeSmartSplit",
+  binaryTreePreserveSplit: "binaryTreePreserveSplit",
+  binaryTreeSmartResizing: "binaryTreeSmartResizing",
+  binaryTreePermanentDirectionOverride: "binaryTreePermanentDirectionOverride",
   /* Layout enabled */
   tileLayoutEnabled: "tileLayoutEnabled",
   monocleLayoutEnabled: "monocleLayoutEnabled",

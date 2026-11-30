@@ -41,6 +41,13 @@ interface IConfig {
   columnsLimitColumns: boolean;
   stairReverse: boolean;
   spreadLayoutSpace: number;
+  binaryTreeDefaultSplitRatio: number;
+  binaryTreeSplitWidthMultiplier: number;
+  binaryTreeForceSplit: "position" | "pointer" | "first" | "second";
+  binaryTreeSmartSplit: boolean;
+  binaryTreePreserveSplit: boolean;
+  binaryTreeSmartResizing: boolean;
+  binaryTreePermanentDirectionOverride: boolean;
   layoutOrder: string[];
   layoutFactories: { [key: string]: () => ILayout };
 
