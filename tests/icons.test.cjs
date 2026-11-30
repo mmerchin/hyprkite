@@ -19,6 +19,7 @@ const APP_ICON_SOURCE = path.join(ROOT, 'res/appicon', `${APP_ICON}.svg`);
 const LAYOUTS = [
   'tile', 'monocle', 'threecolumn', 'spiral', 'quarter', 'stacked',
   'columns', 'spread', 'floating', 'stair', 'binarytree', 'cascade',
+  'scrolling',
 ];
 const LAYOUT_LABELS = {
   tile: 'Tile',
@@ -33,6 +34,7 @@ const LAYOUT_LABELS = {
   stair: 'Stair',
   binarytree: 'Binary Tree',
   cascade: 'Cascade',
+  scrolling: 'Scrolling',
 };
 const MARKER = 'icons/hicolor/.hyprkite-icons.pending';
 const LEGACY_MARKER = 'icons/hicolor/.hyprkite-layout-icons.pending';
@@ -115,7 +117,7 @@ test('installs original SVG bytes under every theme name', () => {
       fs.readFileSync(path.join(appIconDirectory(dataHome), `${APP_ICON}.svg`)),
       fs.readFileSync(APP_ICON_SOURCE),
     );
-    assert.match(result.stdout, /13 updated/);
+    assert.match(result.stdout, /14 updated/);
     const refreshCalls = refreshes(refreshLog);
     assert.equal(refreshCalls.length, 1);
     assert.deepEqual(refreshCalls[0], REFRESH_ARGS);
@@ -212,7 +214,7 @@ test('uninstall removes only Hyprkite icons and is idempotent', () => {
     fs.writeFileSync(obsolete, 'obsolete icon');
     const removed = invoke('--uninstall');
     assert.equal(removed.status, 0, removed.stderr);
-    assert.equal(removed.stdout.trim(), 'Hyprkite SVG theme icons: 14 removed');
+    assert.equal(removed.stdout.trim(), 'Hyprkite SVG theme icons: 15 removed');
     assert.equal(fs.readFileSync(unrelated, 'utf8'), 'keep icon');
     assert.equal(fs.readFileSync(unrelatedApp, 'utf8'), 'keep icon');
     assert.equal(fs.readFileSync(metadata, 'utf8'), 'keep theme metadata');
@@ -275,7 +277,7 @@ test('installs from the packaged contents/ui sources', () => {
       fs.readFileSync(path.join(appIconDirectory(dataHome), `${APP_ICON}.svg`)),
       fs.readFileSync(APP_ICON_SOURCE),
     );
-    assert.match(result.stdout, /13 updated/);
+    assert.match(result.stdout, /14 updated/);
     assert.equal(refreshes(refreshLog).length, 1);
     assert.equal(fs.existsSync(path.join(dataHome, MARKER)), false);
   });
@@ -389,8 +391,15 @@ layouts = [
     ("stair", "Stair Layout", "stairLayout", "GB_a_stairLayout", "GB_a_stairLayoutSettings", "label_109", "label_110", "label_56", True),
     ("binarytree", "Binary Tree Layout", "binaryTreeLayout", "GB_b_binaryTreeLayout", None, "label_111", "label_112", "label_57", True),
     ("cascade", "Cascade Layout", "cascadeLayout", "GB_c_cascadeLayout", None, "label_113", "label_114", "label_58", True),
+    ("scrolling", "Scrolling Layout", "scrollingLayout", "GB_d_scrollingLayout", "GB_d_scrollingLayoutSettings", "label_115", "label_116", None, False),
 ]
+# Layouts added after a release start disabled (see KWinConfig).
+disabled_by_default = {"scrolling"}
 for name, title, prefix, group_name, settings_group, title_label_name, order_label_name, capacity_label_name, has_capacity in layouts:
+    checkbox = form.findChild(QCheckBox, "kcfg_" + prefix + "Enabled")
+    assert checkbox is not None, name
+    assert checkbox.isChecked() == (name not in disabled_by_default), name
+    checkbox.setChecked(True)
     button = form.findChild(QToolButton, name + "LayoutPictogram")
     assert button is not None, name
     assert button.accessibleName(), name
@@ -408,9 +417,6 @@ for name, title, prefix, group_name, settings_group, title_label_name, order_lab
     assert solid is not None, name
     assert any(painted.pixelColor(x, y).rgb() == solid for y in range(painted.height()) for x in range(painted.width())), name
 
-    checkbox = form.findChild(QCheckBox, "kcfg_" + prefix + "Enabled")
-    assert checkbox is not None, name
-    assert checkbox.isChecked(), name
     assert checkbox.accessibleName() == title, name
     group = form.findChild(QGroupBox, group_name)
     assert group is not None, name

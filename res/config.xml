@@ -197,6 +197,39 @@
         <default>0</default>
     </entry>
 
+    <entry name="scrollingLayoutEnabled" type="Bool">
+        <label>Enable Scrolling layout</label>
+        <default>false</default>
+    </entry>
+    <entry name="scrollingLayoutOrder" type="Int">
+	    <label> Scrolling layout order</label>
+        <default>13</default>
+    </entry>
+    <entry name="scrollingColumnWidth" type="Double">
+	    <label>Width of a new scrolling column as a fraction of the screen (0.05 - 1)</label>
+        <default>0.5</default>
+    </entry>
+    <entry name="scrollingFullscreenOnOneColumn" type="Bool">
+	    <label>A lone scrolling column fills the screen</label>
+        <default>true</default>
+    </entry>
+    <entry name="scrollingFocusFitMethod" type="Int">
+	    <label>How the view follows the focused column: 0 - center, 1 - fit, 2 - clamped center</label>
+        <default>1</default>
+    </entry>
+    <entry name="scrollingExplicitColumnWidths" type="String">
+	    <label>Column width presets cycled by Increase and Decrease</label>
+        <default>0.333, 0.5, 0.667, 1.0</default>
+    </entry>
+    <entry name="scrollingWrapFocus" type="Bool">
+	    <label>Column focus wraps around the ends of the tape</label>
+        <default>true</default>
+    </entry>
+    <entry name="scrollingWrapSwapColumn" type="Bool">
+	    <label>Column swaps wrap around the ends of the tape</label>
+        <default>true</default>
+    </entry>
+
       <!-- ***************************** -->
       <!-- **********Surfaces*********** -->
       <!-- ***************************** -->

@@ -292,6 +292,76 @@ Item {
         text: "Hyprkite: Select Layout - Cascade";
         sequence: "";
     }
+    ShortcutHandler {
+        id: scrollingLayout;
+
+        name: "HyprkiteScrollingLayout";
+        text: "Hyprkite: Select Layout - Scrolling";
+        sequence: "";
+    }
+    ShortcutHandler {
+        id: scrollingSwapColumnLeft;
+
+        name: "HyprkiteScrollingSwapColumnLeft";
+        text: "Hyprkite: Scrolling - Swap Column Left";
+        sequence: "";
+    }
+    ShortcutHandler {
+        id: scrollingSwapColumnRight;
+
+        name: "HyprkiteScrollingSwapColumnRight";
+        text: "Hyprkite: Scrolling - Swap Column Right";
+        sequence: "";
+    }
+    ShortcutHandler {
+        id: scrollingFitActive;
+
+        name: "HyprkiteScrollingFitActive";
+        text: "Hyprkite: Scrolling - Fit Active Column";
+        sequence: "";
+    }
+    ShortcutHandler {
+        id: scrollingFitVisible;
+
+        name: "HyprkiteScrollingFitVisible";
+        text: "Hyprkite: Scrolling - Fit Visible Columns";
+        sequence: "";
+    }
+    ShortcutHandler {
+        id: scrollingFitAll;
+
+        name: "HyprkiteScrollingFitAll";
+        text: "Hyprkite: Scrolling - Fit All Columns";
+        sequence: "";
+    }
+    ShortcutHandler {
+        id: scrollingPromote;
+
+        name: "HyprkiteScrollingPromote";
+        text: "Hyprkite: Scrolling - Promote Window to Column";
+        sequence: "";
+    }
+    ShortcutHandler {
+        id: scrollingConsumeOrExpelLeft;
+
+        name: "HyprkiteScrollingConsumeOrExpelLeft";
+        text: "Hyprkite: Scrolling - Consume or Expel Left";
+        sequence: "";
+    }
+    ShortcutHandler {
+        id: scrollingConsumeOrExpelRight;
+
+        name: "HyprkiteScrollingConsumeOrExpelRight";
+        text: "Hyprkite: Scrolling - Consume or Expel Right";
+        sequence: "";
+    }
+    ShortcutHandler {
+        id: scrollingCenterColumn;
+
+        name: "HyprkiteScrollingCenterColumn";
+        text: "Hyprkite: Scrolling - Center Column";
+        sequence: "";
+    }
 
     property var shortcutList: [
         { name: "FocusNextSC", hdl: focusNext },
@@ -333,7 +403,17 @@ Item {
         { name: "SetColumnsLayoutSC", hdl: columnsLayout },
         { name: "SetSpiralLayoutSC", hdl: spiralLayout },
         { name: "SetBinaryTreeLayoutSC", hdl: bTreeLayout },
-        { name: "SetCascadeLayoutSC", hdl: cascadeLayout }
+        { name: "SetCascadeLayoutSC", hdl: cascadeLayout },
+        { name: "SetScrollingLayoutSC", hdl: scrollingLayout },
+        { name: "ScrollingSwapColumnLeftSC", hdl: scrollingSwapColumnLeft },
+        { name: "ScrollingSwapColumnRightSC", hdl: scrollingSwapColumnRight },
+        { name: "ScrollingFitActiveSC", hdl: scrollingFitActive },
+        { name: "ScrollingFitVisibleSC", hdl: scrollingFitVisible },
+        { name: "ScrollingFitAllSC", hdl: scrollingFitAll },
+        { name: "ScrollingPromoteSC", hdl: scrollingPromote },
+        { name: "ScrollingConsumeOrExpelLeftSC", hdl: scrollingConsumeOrExpelLeft },
+        { name: "ScrollingConsumeOrExpelRightSC", hdl: scrollingConsumeOrExpelRight },
+        { name: "ScrollingCenterColumnSC", hdl: scrollingCenterColumn }
     ];
 
 }

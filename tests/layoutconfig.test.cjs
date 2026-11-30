@@ -26,7 +26,12 @@ const LAYOUT_CLASSES = [
   'StairLayout',
   'BinaryTreeLayout',
   'CascadeLayout',
+  'ScrollingLayout',
 ];
+
+/* Layouts added after a release start disabled, so that an existing user's
+ * layout cycle does not change on its own. */
+const DISABLED_BY_DEFAULT = new Set(['ScrollingLayout']);
 
 function buildConfig(values = {}) {
   const context = vm.createContext({ __values: values });
@@ -101,6 +106,72 @@ test('layoutOrder contains every enabled layout exactly once', () => {
 
   assert.equal(config.layoutOrder.length, 12);
   assert.equal(new Set(config.layoutOrder).size, 12);
+});
+
+test('a layout added after a release stays out of the default cycle', () => {
+  const config = buildConfig();
+
+  assert.equal(config.layoutOrder.includes('ScrollingLayout'), false);
+  assert.equal(config.layoutFactories.ScrollingLayout, undefined);
+});
+
+test('enabling the scrolling layout appends it to the cycle', () => {
+  const config = buildConfig({ scrollingLayoutEnabled: true });
+
+  assert.equal(config.layoutOrder.length, 13);
+  assert.equal(config.layoutOrder[12], 'ScrollingLayout');
+  /* No capacity: the factory gets no capacity argument. */
+  assert.equal(config.layoutFactories.ScrollingLayout().capacity, undefined);
+});
+
+test('the scrolling layout accepts order 13 and can lead the cycle', () => {
+  const last = buildConfig({
+    scrollingLayoutEnabled: true,
+    scrollingLayoutOrder: 13,
+  });
+  assert.equal(last.layoutOrder[12], 'ScrollingLayout');
+
+  const first = buildConfig({
+    scrollingLayoutEnabled: true,
+    scrollingLayoutOrder: 1,
+    tileLayoutOrder: 2,
+  });
+  assert.equal(first.layoutOrder[0], 'ScrollingLayout');
+  assert.equal(first.layoutOrder[1], 'TileLayout');
+});
+
+test('scrolling options use the Hyprland defaults', () => {
+  const config = buildConfig();
+
+  assert.equal(config.scrollingColumnWidth, 0.5);
+  assert.equal(config.scrollingFullscreenOnOneColumn, true);
+  assert.equal(config.scrollingFocusFitMethod, 1);
+  assert.deepEqual([...config.scrollingExplicitColumnWidths], [0.333, 0.5, 0.667, 1]);
+  assert.equal(config.scrollingWrapFocus, true);
+  assert.equal(config.scrollingWrapSwapColumn, true);
+});
+
+test('scrolling width presets are sorted, deduplicated and range checked', () => {
+  const config = buildConfig({
+    scrollingExplicitColumnWidths: '1.0, 0.25,abc, 0.25, 0.01, 1.5, 0.75',
+  });
+  assert.deepEqual([...config.scrollingExplicitColumnWidths], [0.25, 0.75, 1]);
+
+  const fallback = buildConfig({ scrollingExplicitColumnWidths: 'x, 2' });
+  assert.deepEqual(
+    [...fallback.scrollingExplicitColumnWidths],
+    [0.333, 0.5, 0.667, 1],
+  );
+});
+
+test('invalid scrolling numbers fall back to their defaults', () => {
+  const config = buildConfig({
+    scrollingColumnWidth: 1.5,
+    scrollingFocusFitMethod: 7,
+  });
+
+  assert.equal(config.scrollingColumnWidth, 0.5);
+  assert.equal(config.scrollingFocusFitMethod, 1);
 });
 
 test('layoutOrder excludes layouts disabled by the enable flag', () => {
@@ -183,12 +254,13 @@ test('layout enable flags are wired through xml, ui and ConfigVariables', () => 
     const prefix = `${id.charAt(0).toLowerCase()}${id.slice(1)}`;
     const enabledKey = `${prefix}Enabled`;
     const orderKey = `${prefix}Order`;
+    const enabledByDefault = !DISABLED_BY_DEFAULT.has(id);
 
     assert.match(
       xml,
       new RegExp(
         `<entry name="${enabledKey}" type="Bool">\\s*` +
-          `<label>[^<]+</label>\\s*<default>true</default>\\s*</entry>`,
+          `<label>[^<]+</label>\\s*<default>${enabledByDefault}</default>\\s*</entry>`,
       ),
       enabledKey,
     );
@@ -207,7 +279,9 @@ test('layout enable flags are wired through xml, ui and ConfigVariables', () => 
     assert.ok(checkboxBlock, `${enabledKey} checkbox missing`);
     assert.match(
       checkboxBlock[0],
-      /<property name="checked">\s*<bool>true<\/bool>\s*<\/property>/,
+      new RegExp(
+        `<property name="checked">\\s*<bool>${enabledByDefault}</bool>\\s*</property>`,
+      ),
       enabledKey,
     );
     const accessibleName = checkboxBlock[0].match(
@@ -237,6 +311,14 @@ test('layout enable flags are wired through xml, ui and ConfigVariables', () => 
       /<string>Order in layout rotation<\/string>/,
       orderKey,
     );
+    /* Every layout can take any place in the cycle. */
+    assert.match(
+      orderBlock[0],
+      new RegExp(
+        `<property name="maximum">\\s*<number>${LAYOUT_CLASSES.length}</number>`,
+      ),
+      orderKey,
+    );
   }
 });
 
@@ -249,6 +331,7 @@ test('layout settings blocks follow their enable checkbox', () => {
     ['columnsLayoutEnabled', 'GB_7_columnsLayoutSettings'],
     ['spreadLayoutEnabled', 'GB_8_spreadLayoutSettings'],
     ['stairLayoutEnabled', 'GB_a_stairLayoutSettings'],
+    ['scrollingLayoutEnabled', 'GB_d_scrollingLayoutSettings'],
   ];
 
   for (const [sender, receiver] of pairs) {
