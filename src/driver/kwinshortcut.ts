@@ -165,6 +165,46 @@ const Shortcuts = {
     defaultAction: HyprkiteAction.SetCascadeLayout,
     defaultRegisterAction: null,
   },
+  SetScrollingLayoutSC: {
+    defaultAction: HyprkiteAction.SetScrollingLayout,
+    defaultRegisterAction: null,
+  },
+  ScrollingSwapColumnLeftSC: {
+    defaultAction: HyprkiteAction.ScrollingSwapColumnLeft,
+    defaultRegisterAction: null,
+  },
+  ScrollingSwapColumnRightSC: {
+    defaultAction: HyprkiteAction.ScrollingSwapColumnRight,
+    defaultRegisterAction: null,
+  },
+  ScrollingFitActiveSC: {
+    defaultAction: HyprkiteAction.ScrollingFitActive,
+    defaultRegisterAction: null,
+  },
+  ScrollingFitVisibleSC: {
+    defaultAction: HyprkiteAction.ScrollingFitVisible,
+    defaultRegisterAction: null,
+  },
+  ScrollingFitAllSC: {
+    defaultAction: HyprkiteAction.ScrollingFitAll,
+    defaultRegisterAction: null,
+  },
+  ScrollingPromoteSC: {
+    defaultAction: HyprkiteAction.ScrollingPromote,
+    defaultRegisterAction: null,
+  },
+  ScrollingConsumeOrExpelLeftSC: {
+    defaultAction: HyprkiteAction.ScrollingConsumeOrExpelLeft,
+    defaultRegisterAction: null,
+  },
+  ScrollingConsumeOrExpelRightSC: {
+    defaultAction: HyprkiteAction.ScrollingConsumeOrExpelRight,
+    defaultRegisterAction: null,
+  },
+  ScrollingCenterColumnSC: {
+    defaultAction: HyprkiteAction.ScrollingCenterColumn,
+    defaultRegisterAction: null,
+  },
 } as const;
 type ShortcutName = keyof typeof Shortcuts;
 

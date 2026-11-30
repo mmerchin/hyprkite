@@ -51,11 +51,13 @@ function buildController() {
   const restackCalls = [];
   const arrangeCalls = [];
   const focusRestackCalls = [];
+  const revealCalls = [];
   const rememberedWindows = [];
   const engine = {
     layouts: { getCurrentLayout: () => spread },
     restackSpread: (...args) => restackCalls.push(args),
     restackSpreadOnFocus: (...args) => focusRestackCalls.push(args),
+    revealScrolledWindow: (...args) => revealCalls.push(args),
     rememberFocused: (...args) => rememberedWindows.push(args),
     arrange: (...args) => arrangeCalls.push(args),
   };
@@ -66,6 +68,7 @@ function buildController() {
     restackCalls,
     arrangeCalls,
     focusRestackCalls,
+    revealCalls,
     rememberedWindows,
     controller: new context.TilingController(engine),
   };
@@ -118,11 +121,23 @@ test('a focused tile asks the engine to restack the spread', () => {
 });
 
 test('a focused floating window only records the focus time', () => {
-  const { controller, focusRestackCalls } = buildController();
+  const { controller, focusRestackCalls, revealCalls } = buildController();
   const window = { isTiled: false, focusTime: 0, surface: { id: 'surface' } };
 
   controller.onWindowFocused({}, window);
 
   assert.notEqual(window.focusTime, 0);
   assert.equal(focusRestackCalls.length, 0);
+  assert.equal(revealCalls.length, 0);
+});
+
+test('a focused tile asks the engine to scroll a scrolling layout to it', () => {
+  const { controller, revealCalls } = buildController();
+  const ctx = {};
+  const window = { isTiled: true, focusTime: 0, surface: { id: 'surface' } };
+
+  controller.onWindowFocused(ctx, window);
+
+  assert.equal(revealCalls.length, 1);
+  assert.deepEqual(revealCalls[0], [ctx, window]);
 });

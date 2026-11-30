@@ -143,6 +143,12 @@ class KWinConfig implements IConfig {
   public columnsLimitColumns: boolean;
   public stairReverse: boolean;
   public spreadLayoutSpace: number;
+  public scrollingColumnWidth: number;
+  public scrollingFullscreenOnOneColumn: boolean;
+  public scrollingFocusFitMethod: number;
+  public scrollingExplicitColumnWidths: number[];
+  public scrollingWrapFocus: boolean;
+  public scrollingWrapSwapColumn: boolean;
   public layoutOrder: string[];
   public layoutFactories: { [key: string]: () => ILayout };
   private layoutFactoryCapacities: { [key: string]: number | null };
@@ -308,7 +314,37 @@ class KWinConfig implements IConfig {
       0,
       15,
     );
+    this.scrollingColumnWidth = validateNumberWithDefault(
+      readConfig("scrollingColumnWidth", 0.5),
+      0.5,
+      "scrollingColumnWidth",
+      0.05,
+      1,
+      true,
+    );
+    this.scrollingFullscreenOnOneColumn = readConfig(
+      "scrollingFullscreenOnOneColumn",
+      true,
+    );
+    this.scrollingFocusFitMethod = validateNumberWithDefault(
+      readConfig("scrollingFocusFitMethod", 1),
+      1,
+      "scrollingFocusFitMethod",
+      0,
+      2,
+    );
+    this.scrollingExplicitColumnWidths = KWinConfig.parseColumnWidths(
+      readConfig(
+        "scrollingExplicitColumnWidths",
+        KWinConfig.defaultScrollingColumnWidths,
+      ),
+    );
+    this.scrollingWrapFocus = readConfig("scrollingWrapFocus", true);
+    this.scrollingWrapSwapColumn = readConfig("scrollingWrapSwapColumn", true);
 
+    /* [layout, has a capacity, enabled when the user never set it]. A layout
+     * added after a release starts disabled, so that it does not appear in
+     * the layout cycle of existing users on its own. */
     const layoutsList = [
       [TileLayout, true],
       [MonocleLayout, false],
@@ -322,7 +358,8 @@ class KWinConfig implements IConfig {
       [StairLayout, true],
       [BinaryTreeLayout, true],
       [CascadeLayout, true],
-    ] as Array<[ILayoutClass, boolean]>;
+      [ScrollingLayout, false, false],
+    ] as Array<[ILayoutClass, boolean, boolean?]>;
     const sortedLayouts: ISortedLayouts[] =
       KWinConfig.getSortedLayouts(layoutsList);
     this.layoutOrder = KWinConfig.getLayoutOrder(sortedLayouts);
@@ -815,17 +852,41 @@ class KWinConfig implements IConfig {
     return outputProps;
   }
 
+  private static readonly defaultScrollingColumnWidths =
+    "0.333, 0.5, 0.667, 1.0";
+
+  /**
+   * Parse the scrolling layout's preset widths: comma separated fractions in
+   * 0.05..1, sorted and without duplicates. Falls back to the defaults when no
+   * entry is valid.
+   */
+  private static parseColumnWidths(value: string): number[] {
+    const parse = (str: string): number[] =>
+      separate(String(str), ",")
+        .map((part) => parseFloat(part))
+        .filter((width) => isFinite(width) && width >= 0.05 && width <= 1)
+        .sort((a, b) => a - b)
+        .filter((width, i, widths) => i === 0 || width !== widths[i - 1]);
+    const widths = parse(value);
+    if (widths.length > 0) return widths;
+    warning(`kwinconfig: no valid scrolling column width in "${value}"`);
+    return parse(KWinConfig.defaultScrollingColumnWidths);
+  }
+
   private static getSortedLayouts(
-    layoutsList: [ILayoutClass, boolean][],
+    layoutsList: [ILayoutClass, boolean, boolean?][],
   ): ISortedLayouts[] {
     let sortedLayouts: ISortedLayouts[] = [];
-    for (const [idx, [layoutClass, isCapacity]] of layoutsList.entries()) {
+    for (const [
+      idx,
+      [layoutClass, isCapacity, enabledByDefault],
+    ] of layoutsList.entries()) {
       const enabledConfigKey = `${unCapitalize(layoutClass.id)}Enabled`;
       if (!isValidConfigKey(enabledConfigKey)) {
         warning(
           `kwinconfig: unrecognized config key "${enabledConfigKey}" for layout ${layoutClass.id}, treating layout as enabled`,
         );
-      } else if (!readConfig(enabledConfigKey, true)) {
+      } else if (!readConfig(enabledConfigKey, enabledByDefault !== false)) {
         continue;
       }
 
@@ -839,7 +900,7 @@ class KWinConfig implements IConfig {
       let validatedOrder = validateNumber(
         readConfig(orderConfigKey, idx + 1),
         1,
-        12,
+        layoutsList.length,
       );
       if (validatedOrder instanceof Err) {
         validatedOrder = idx + 1;

@@ -52,6 +52,7 @@ const ArrangeReason = {
   windowMoveResizedChangedCB: "windowMoveResizedChangedCB",
   windowBufferGeometryChangedCB: "windowBufferGeometryChangedCB",
   windowMaximizeAboutChangeCB: "windowMaximizeAboutChangeCB",
+  windowActivatedCB: "windowActivatedCB",
   stackingOrderChanged: "stackingOrderChanged",
   shortcutCB: "shortcutCB",
   shortcutLayoutCB: "shortcutLayoutCB",
@@ -71,6 +72,12 @@ const ConfigVariables = {
   columnsLimitColumns: "columnsLimitColumns",
   stairReverse: "stairReverse",
   spreadLayoutSpace: "spreadLayoutSpace",
+  scrollingColumnWidth: "scrollingColumnWidth",
+  scrollingFullscreenOnOneColumn: "scrollingFullscreenOnOneColumn",
+  scrollingFocusFitMethod: "scrollingFocusFitMethod",
+  scrollingExplicitColumnWidths: "scrollingExplicitColumnWidths",
+  scrollingWrapFocus: "scrollingWrapFocus",
+  scrollingWrapSwapColumn: "scrollingWrapSwapColumn",
   /* Layout enabled */
   tileLayoutEnabled: "tileLayoutEnabled",
   monocleLayoutEnabled: "monocleLayoutEnabled",
@@ -84,6 +91,7 @@ const ConfigVariables = {
   stairLayoutEnabled: "stairLayoutEnabled",
   binaryTreeLayoutEnabled: "binaryTreeLayoutEnabled",
   cascadeLayoutEnabled: "cascadeLayoutEnabled",
+  scrollingLayoutEnabled: "scrollingLayoutEnabled",
   /* Layout orders */
   tileLayoutOrder: "tileLayoutOrder",
   monocleLayoutOrder: "monocleLayoutOrder",
@@ -97,6 +105,7 @@ const ConfigVariables = {
   stairLayoutOrder: "stairLayoutOrder",
   binaryTreeLayoutOrder: "binaryTreeLayoutOrder",
   cascadeLayoutOrder: "cascadeLayoutOrder",
+  scrollingLayoutOrder: "scrollingLayoutOrder",
   /* Layout capacities */
   tileLayoutCapacity: "tileLayoutCapacity",
   threeColumnLayoutCapacity: "threeColumnLayoutCapacity",
@@ -303,11 +312,23 @@ const HyprkiteAction = {
   SetSpiralLayout: "SetSpiralLayout",
   SetBinaryTreeLayout: "SetBinaryTreeLayout",
   SetCascadeLayout: "SetCascadeLayout",
+  SetScrollingLayout: "SetScrollingLayout",
 
   Rotate: "Rotate",
   RotatePart: "RotatePart",
 
   ToggleDock: "ToggleDock",
+
+  /* Scrolling layout */
+  ScrollingSwapColumnLeft: "ScrollingSwapColumnLeft",
+  ScrollingSwapColumnRight: "ScrollingSwapColumnRight",
+  ScrollingFitActive: "ScrollingFitActive",
+  ScrollingFitVisible: "ScrollingFitVisible",
+  ScrollingFitAll: "ScrollingFitAll",
+  ScrollingPromote: "ScrollingPromote",
+  ScrollingConsumeOrExpelLeft: "ScrollingConsumeOrExpelLeft",
+  ScrollingConsumeOrExpelRight: "ScrollingConsumeOrExpelRight",
+  ScrollingCenterColumn: "ScrollingCenterColumn",
 
   RaiseSurfaceCapacity: "RaiseSurfaceCapacity",
   LowerSurfaceCapacity: "LowerSurfaceCapacity",
