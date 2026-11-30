@@ -17,12 +17,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://codeberg.org/anametologin/Krohnkite"
+    "url": "git+https://github.com/mmerchin/hyprkite"
   },
   "author": "Eon S. Jeon <esjeon@hyunmu.am>",
   "license": "MIT",
   "bugs": {
-    "url": "https://codeberg.org/anametologin/Krohnkite/issues"
+    "url": "https://github.com/mmerchin/hyprkite/issues"
   },
-  "homepage": "https://codeberg.org/anametologin/Krohnkite#readme"
+  "homepage": "https://github.com/mmerchin/hyprkite#readme"
 }
