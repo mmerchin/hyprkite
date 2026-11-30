@@ -1,5 +1,5 @@
 /*
-    SPDX-FileCopyrightText: 2026 Krohnkite contributors
+    SPDX-FileCopyrightText: 2026 Hyprkite contributors
 
     SPDX-License-Identifier: MIT
 */
@@ -40,7 +40,7 @@ function buildScene() {
     `
     var RectParts = { Top: 0, Bottom: 1, Left: 2, Right: 3, Whole: 4 };
     var WindowState = { Tiled: 'Tiled' };
-    var KrohnkiteAction = {
+    var HyprkiteAction = {
       ${ACTIONS.map((action) => `${action}: '${action}'`).join(',\n      ')}
     };
     var CONFIG = { newWindowPosition: 'last' };
@@ -65,7 +65,7 @@ function buildScene() {
       RectDelta,
       DwindleTree,
       CONFIG,
-      KrohnkiteAction,
+      HyprkiteAction,
     };`,
     context,
   );
@@ -394,7 +394,7 @@ test('move right trades sides with a lone sibling', () => {
   const b = addWindow(scene, 'b');
   applyLayout(scene, ['a', 'b']);
 
-  assert.equal(shortcut(scene, a, scene.api.KrohnkiteAction.MoveRight), true);
+  assert.equal(shortcut(scene, a, scene.api.HyprkiteAction.MoveRight), true);
   applyLayout(scene, ['a', 'b']);
 
   assert.deepEqual(geometryOf(b), [0, 0, 795, 900]);
@@ -416,7 +416,7 @@ test('moving toward a lone sibling resets the split ratio', () => {
   applyLayout(scene, ['a', 'b']);
   assert.ok(a.geometry.width > 795);
 
-  assert.equal(shortcut(scene, a, scene.api.KrohnkiteAction.MoveRight), true);
+  assert.equal(shortcut(scene, a, scene.api.HyprkiteAction.MoveRight), true);
   applyLayout(scene, ['a', 'b']);
 
   assert.deepEqual(geometryOf(a), [805, 0, 795, 900]);
@@ -429,7 +429,7 @@ test('an outer tile at the edge is left to the cross-surface move', () => {
   addWindow(scene, 'b');
   applyLayout(scene, ['a', 'b']);
 
-  assert.equal(shortcut(scene, a, scene.api.KrohnkiteAction.MoveLeft), false);
+  assert.equal(shortcut(scene, a, scene.api.HyprkiteAction.MoveLeft), false);
 });
 
 test('moving a nested window at the edge creates an outer tile', () => {
@@ -442,13 +442,13 @@ test('moving a nested window at the edge creates an outer tile', () => {
   applyLayout(scene, ['a', 'b', 'c']);
 
   /* b joins the left column and becomes its top tile. */
-  assert.equal(shortcut(scene, b, scene.api.KrohnkiteAction.MoveLeft), true);
+  assert.equal(shortcut(scene, b, scene.api.HyprkiteAction.MoveLeft), true);
   applyLayout(scene, ['a', 'b', 'c']);
   assert.deepEqual(geometryOf(b), [0, 0, 795, 445]);
 
   /* b is at the left edge, but nested in the left subtree: another left
    * move turns it into the outer left tile instead of leaving the surface. */
-  assert.equal(shortcut(scene, b, scene.api.KrohnkiteAction.MoveLeft), true);
+  assert.equal(shortcut(scene, b, scene.api.HyprkiteAction.MoveLeft), true);
   applyLayout(scene, ['a', 'b', 'c']);
 
   assert.deepEqual(geometryOf(b), [0, 0, 795, 900]);
@@ -464,7 +464,7 @@ test('a perpendicular root split lets an edge move create an outer tile', () => 
   applyLayout(scene, ['a'], area);
   applyLayout(scene, ['a', 'b'], area);
 
-  assert.equal(shortcut(scene, a, scene.api.KrohnkiteAction.MoveLeft), true);
+  assert.equal(shortcut(scene, a, scene.api.HyprkiteAction.MoveLeft), true);
   applyLayout(scene, ['a', 'b'], area);
 
   assert.deepEqual(geometryOf(a), [0, 0, 395, 1200]);
@@ -477,7 +477,7 @@ test('move down trades sides with a lone sibling', () => {
   const b = addWindow(scene, 'b');
   applyLayout(scene, ['a', 'b'], new scene.api.Rect(0, 0, 800, 1200));
 
-  assert.equal(shortcut(scene, a, scene.api.KrohnkiteAction.MoveDown), true);
+  assert.equal(shortcut(scene, a, scene.api.HyprkiteAction.MoveDown), true);
   applyLayout(scene, ['a', 'b'], new scene.api.Rect(0, 0, 800, 1200));
 
   assert.deepEqual(geometryOf(b), [0, 0, 800, 595]);
@@ -493,7 +493,7 @@ test('move left joins the column of the window it enters', () => {
   applyLayout(scene, ['a', 'b']);
   applyLayout(scene, ['a', 'b', 'c']);
 
-  assert.equal(shortcut(scene, b, scene.api.KrohnkiteAction.MoveLeft), true);
+  assert.equal(shortcut(scene, b, scene.api.HyprkiteAction.MoveLeft), true);
   applyLayout(scene, ['a', 'b', 'c']);
 
   assert.deepEqual(geometryOf(b), [0, 0, 795, 445]);
@@ -510,7 +510,7 @@ test('move left splits the first window along its long edge', () => {
   applyLayout(scene, ['a', 'b']);
   applyLayout(scene, ['a', 'b', 'c']);
 
-  assert.equal(shortcut(scene, c, scene.api.KrohnkiteAction.MoveLeft), true);
+  assert.equal(shortcut(scene, c, scene.api.HyprkiteAction.MoveLeft), true);
   applyLayout(scene, ['a', 'b', 'c']);
 
   assert.deepEqual(geometryOf(a), [0, 0, 795, 445]);
@@ -527,7 +527,7 @@ test('move up trades sides with the sibling above', () => {
   applyLayout(scene, ['a', 'b']);
   applyLayout(scene, ['a', 'b', 'c']);
 
-  assert.equal(shortcut(scene, c, scene.api.KrohnkiteAction.MoveUp), true);
+  assert.equal(shortcut(scene, c, scene.api.HyprkiteAction.MoveUp), true);
   applyLayout(scene, ['a', 'b', 'c']);
 
   assert.deepEqual(geometryOf(c), [805, 0, 795, 445]);
@@ -550,7 +550,7 @@ test('the vacated subtree keeps its ratios when a window leaves it', () => {
   applyLayout(scene, ['w1', 'w2', 'w3', 'w4', 'w5', 'w6']);
 
   const ids = ['w1', 'w2', 'w3', 'w4', 'w5', 'w6'];
-  assert.equal(shortcut(scene, w2, scene.api.KrohnkiteAction.MoveLeft), true);
+  assert.equal(shortcut(scene, w2, scene.api.HyprkiteAction.MoveLeft), true);
   applyLayout(scene, ids);
 
   /* w2 and w1 share the left column, w3 takes w2's old tile, and the
@@ -585,7 +585,7 @@ test('SwapDown exchanges windows without changing the tiles', () => {
   applyLayout(scene, ['a', 'b']);
   applyLayout(scene, ['a', 'b', 'c']);
 
-  assert.equal(shortcut(scene, a, scene.api.KrohnkiteAction.SwapDown), true);
+  assert.equal(shortcut(scene, a, scene.api.HyprkiteAction.SwapDown), true);
   applyLayout(scene, ['a', 'b', 'c']);
 
   /* b moved into a's tall tile; a took b's tile in the right column. */
@@ -601,7 +601,7 @@ test('RotatePart toggles only the parent split', () => {
   const c = addWindow(scene, 'c');
   applyLayout(scene, ['a', 'b', 'c']);
 
-  assert.equal(shortcut(scene, b, scene.api.KrohnkiteAction.RotatePart), true);
+  assert.equal(shortcut(scene, b, scene.api.HyprkiteAction.RotatePart), true);
   applyLayout(scene, ['a', 'b', 'c']);
 
   /* b/c were stacked; now they are side by side inside the right half. */
@@ -616,7 +616,7 @@ test('Rotate rotates every split in the tree', () => {
   const b = addWindow(scene, 'b');
   applyLayout(scene, ['a', 'b']);
 
-  assert.equal(shortcut(scene, a, scene.api.KrohnkiteAction.Rotate), true);
+  assert.equal(shortcut(scene, a, scene.api.HyprkiteAction.Rotate), true);
   applyLayout(scene, ['a', 'b']);
 
   assert.deepEqual(geometryOf(a), [0, 0, 1600, 445]);
@@ -629,7 +629,7 @@ test('SetMaster does not move focus or windows', () => {
   const b = addWindow(scene, 'b');
   applyLayout(scene, ['a', 'b']);
 
-  assert.equal(shortcut(scene, b, scene.api.KrohnkiteAction.SetMaster), true);
+  assert.equal(shortcut(scene, b, scene.api.HyprkiteAction.SetMaster), true);
   applyLayout(scene, ['a', 'b']);
 
   assert.equal(scene.ctx.currentWindow, b);
@@ -644,7 +644,7 @@ test('SwapUp exchanges windows with the previous leaf', () => {
   const c = addWindow(scene, 'c');
   applyLayout(scene, ['a', 'b', 'c']);
 
-  assert.equal(shortcut(scene, c, scene.api.KrohnkiteAction.SwapUp), true);
+  assert.equal(shortcut(scene, c, scene.api.HyprkiteAction.SwapUp), true);
   applyLayout(scene, ['a', 'b', 'c']);
 
   /* c moved above b, b takes the lower half. */
@@ -783,13 +783,13 @@ test('moving an outer tile back enters the adjacent group', () => {
 
   /* w4 becomes the right outer column; the old layout reflows into the
    * left half (w1 on top, w2/w3 below). */
-  assert.equal(shortcut(scene, w4, scene.api.KrohnkiteAction.MoveRight), true);
+  assert.equal(shortcut(scene, w4, scene.api.HyprkiteAction.MoveRight), true);
   applyLayout(scene, ['w1', 'w2', 'w3', 'w4']);
   assert.deepEqual(geometryOf(w4), [805, 0, 795, 900]);
 
   /* Moving back must enter the w2/w3 group instead of jumping over it to
    * the first window. */
-  assert.equal(shortcut(scene, w4, scene.api.KrohnkiteAction.MoveLeft), true);
+  assert.equal(shortcut(scene, w4, scene.api.HyprkiteAction.MoveLeft), true);
   applyLayout(scene, ['w1', 'w2', 'w3', 'w4']);
 
   assert.deepEqual(geometryOf(w1), [0, 0, 795, 900]);

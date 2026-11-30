@@ -317,7 +317,7 @@ def run_daemon() -> None:
 
     event_handler = FileEventHandler(
         patterns=[
-            "krohnkite*.kwinscript",
+            "hyprkite*.kwinscript",
         ],
         ignore_directories=True,
     )

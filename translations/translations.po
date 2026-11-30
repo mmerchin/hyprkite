@@ -12,139 +12,139 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: Translate Toolkit 3.20.0\n"
 
-#: KrohnkiteConfigForm%231
+#: HyprkiteConfigForm%231
 msgid "Form"
 msgstr ""
 
-#: KrohnkiteConfigForm%232
+#: HyprkiteConfigForm%232
 msgid "Layouts"
 msgstr ""
 
-#: KrohnkiteConfigForm%233
+#: HyprkiteConfigForm%233
 msgid "Tile Layout"
 msgstr ""
 
-#: KrohnkiteConfigForm%234
+#: HyprkiteConfigForm%234
 msgid "Tile Layout preview"
 msgstr ""
 
-#: KrohnkiteConfigForm%235
+#: HyprkiteConfigForm%235
 msgid "Capacity"
 msgstr ""
 
-#: KrohnkiteConfigForm%236
+#: HyprkiteConfigForm%236
 msgid "Order in layout rotation"
 msgstr ""
 
-#: KrohnkiteConfigForm%237
+#: HyprkiteConfigForm%237
 msgid "Order:"
 msgstr ""
 
-#: KrohnkiteConfigForm%238
+#: HyprkiteConfigForm%238
 msgid "<html><head/><body><p>0 - to disable</p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%239
+#: HyprkiteConfigForm%239
 msgid "0"
 msgstr ""
 
-#: KrohnkiteConfigForm%2310
+#: HyprkiteConfigForm%2310
 msgid "90"
 msgstr ""
 
-#: KrohnkiteConfigForm%2311
+#: HyprkiteConfigForm%2311
 msgid "180"
 msgstr ""
 
-#: KrohnkiteConfigForm%2312
+#: HyprkiteConfigForm%2312
 msgid "270"
 msgstr ""
 
-#: KrohnkiteConfigForm%2313
+#: HyprkiteConfigForm%2313
 msgid "Initial rotation angle"
 msgstr ""
 
-#: KrohnkiteConfigForm%2314
+#: HyprkiteConfigForm%2314
 msgid "Monocle Layout"
 msgstr ""
 
-#: KrohnkiteConfigForm%2315
+#: HyprkiteConfigForm%2315
 msgid "Monocle Layout preview"
 msgstr ""
 
-#: KrohnkiteConfigForm%2316
+#: HyprkiteConfigForm%2316
 msgid "All windows will be maximized in Monocle layout"
 msgstr ""
 
-#: KrohnkiteConfigForm%2317
+#: HyprkiteConfigForm%2317
 msgid "Fully maximize windows (no borders, no gaps)"
 msgstr ""
 
-#: KrohnkiteConfigForm%2318
+#: HyprkiteConfigForm%2318
 msgid "Minimize unfocused windows (WIP)"
 msgstr ""
 
-#: KrohnkiteConfigForm%2319
+#: HyprkiteConfigForm%2319
 msgid "Three Column Layout"
 msgstr ""
 
-#: KrohnkiteConfigForm%2320
+#: HyprkiteConfigForm%2320
 msgid "Three Column Layout preview"
 msgstr ""
 
-#: KrohnkiteConfigForm%2321
+#: HyprkiteConfigForm%2321
 msgid "Spiral Layout"
 msgstr ""
 
-#: KrohnkiteConfigForm%2322
+#: HyprkiteConfigForm%2322
 msgid "Spiral Layout preview"
 msgstr ""
 
-#: KrohnkiteConfigForm%2323
+#: HyprkiteConfigForm%2323
 msgid "Quarter Layout"
 msgstr ""
 
-#: KrohnkiteConfigForm%2324
+#: HyprkiteConfigForm%2324
 msgid "Quarter Layout preview"
 msgstr ""
 
-#: KrohnkiteConfigForm%2325
+#: HyprkiteConfigForm%2325
 msgid "Reset Quarter layout after closing a window"
 msgstr ""
 
-#: KrohnkiteConfigForm%2326
+#: HyprkiteConfigForm%2326
 msgid "Stacked Layout"
 msgstr ""
 
-#: KrohnkiteConfigForm%2327
+#: HyprkiteConfigForm%2327
 msgid "Stacked Layout preview"
 msgstr ""
 
-#: KrohnkiteConfigForm%2328
+#: HyprkiteConfigForm%2328
 msgid "Columns Layout"
 msgstr ""
 
-#: KrohnkiteConfigForm%2329
+#: HyprkiteConfigForm%2329
 msgid "Columns Layout preview"
 msgstr ""
 
-#: KrohnkiteConfigForm%2330
+#: HyprkiteConfigForm%2330
 msgid "Creating a new window in the shortest column"
 msgstr ""
 
-#: KrohnkiteConfigForm%2331
+#: HyprkiteConfigForm%2331
 msgid "Balanced"
 msgstr ""
 
-#: KrohnkiteConfigForm%2332
+#: HyprkiteConfigForm%2332
 msgid "Config"
 msgstr ""
 
-#: KrohnkiteConfigForm%2333
+#: HyprkiteConfigForm%2333
 msgid ""
 "<html><head/><body><p>Comma-separated list "
 "OutputName:VirtualDesktopName:ActivityId:ColumnWeight:ColumnWeight:... "
-"OutputName value you will see if run KSystemLog and type krohnkite in filter "
+"OutputName value you will see if run KSystemLog and type hyprkite in filter "
 "string. The data will right under Krohenkite start string.If all weights are "
 "equal they will not be taken into account </p><p>Example: Any monitors 3 "
 "columns without weights:</p><p>:::1:1:1</p><p>Example with desktop name and "
@@ -153,137 +153,137 @@ msgid ""
 "html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%2334
+#: HyprkiteConfigForm%2334
 msgid "Apply the \"Config\" to newly added columns."
 msgstr ""
 
-#: KrohnkiteConfigForm%2335
+#: HyprkiteConfigForm%2335
 msgid "Use config for new columns"
 msgstr ""
 
-#: KrohnkiteConfigForm%2336
+#: HyprkiteConfigForm%2336
 msgid ""
 "Limit the maximum number of columns in the columns layout according to the "
 "\"Config\"."
 msgstr ""
 
-#: KrohnkiteConfigForm%2337
+#: HyprkiteConfigForm%2337
 msgid "Limit columns"
 msgstr ""
 
-#: KrohnkiteConfigForm%2338
+#: HyprkiteConfigForm%2338
 msgid "Spread Layout"
 msgstr ""
 
-#: KrohnkiteConfigForm%2339
+#: HyprkiteConfigForm%2339
 msgid "Spread Layout preview"
 msgstr ""
 
-#: KrohnkiteConfigForm%2340
+#: HyprkiteConfigForm%2340
 msgid "%"
 msgstr ""
 
-#: KrohnkiteConfigForm%2341
+#: HyprkiteConfigForm%2341
 msgid "Space"
 msgstr ""
 
-#: KrohnkiteConfigForm%2342
+#: HyprkiteConfigForm%2342
 msgid "Floating Layout"
 msgstr ""
 
-#: KrohnkiteConfigForm%2343
+#: HyprkiteConfigForm%2343
 msgid "Floating Layout preview"
 msgstr ""
 
-#: KrohnkiteConfigForm%2344
+#: HyprkiteConfigForm%2344
 msgid "Stair Layout"
 msgstr ""
 
-#: KrohnkiteConfigForm%2345
+#: HyprkiteConfigForm%2345
 msgid "Stair Layout preview"
 msgstr ""
 
-#: KrohnkiteConfigForm%2346
+#: HyprkiteConfigForm%2346
 msgid "Reverse the stair layout's direction"
 msgstr ""
 
-#: KrohnkiteConfigForm%2347
+#: HyprkiteConfigForm%2347
 msgid "Binary Tree Layout"
 msgstr ""
 
-#: KrohnkiteConfigForm%2348
+#: HyprkiteConfigForm%2348
 msgid "Binary Tree Layout preview"
 msgstr ""
 
-#: KrohnkiteConfigForm%2349
+#: HyprkiteConfigForm%2349
 msgid "Cascade Layout"
 msgstr ""
 
-#: KrohnkiteConfigForm%2350
+#: HyprkiteConfigForm%2350
 msgid "Cascade Layout preview"
 msgstr ""
 
-#: KrohnkiteConfigForm%2351
+#: HyprkiteConfigForm%2351
 msgid "Surfaces"
 msgstr ""
 
-#: KrohnkiteConfigForm%2352
+#: HyprkiteConfigForm%2352
 msgid "Overcapacity windows configuration"
 msgstr ""
 
-#: KrohnkiteConfigForm%2353
+#: HyprkiteConfigForm%2353
 msgid "move overcapacity windows to Screens"
 msgstr ""
 
-#: KrohnkiteConfigForm%2354
+#: HyprkiteConfigForm%2354
 msgid "<html><head/><body><p>hv - short name</p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%2355
+#: HyprkiteConfigForm%2355
 msgid "Off"
 msgstr ""
 
-#: KrohnkiteConfigForm%2356
+#: HyprkiteConfigForm%2356
 msgid "First"
 msgstr ""
 
-#: KrohnkiteConfigForm%2357
+#: HyprkiteConfigForm%2357
 msgid "Second"
 msgstr ""
 
-#: KrohnkiteConfigForm%2358
+#: HyprkiteConfigForm%2358
 msgid "Third"
 msgstr ""
 
-#: KrohnkiteConfigForm%2359
+#: HyprkiteConfigForm%2359
 msgid "Fourth"
 msgstr ""
 
-#: KrohnkiteConfigForm%2360
+#: HyprkiteConfigForm%2360
 msgid "Top"
 msgstr ""
 
-#: KrohnkiteConfigForm%2361
+#: HyprkiteConfigForm%2361
 msgid "Bottom"
 msgstr ""
 
-#: KrohnkiteConfigForm%2362
+#: HyprkiteConfigForm%2362
 msgid "Right"
 msgstr ""
 
-#: KrohnkiteConfigForm%2363
+#: HyprkiteConfigForm%2363
 msgid "Left"
 msgstr ""
 
-#: KrohnkiteConfigForm%2364
+#: HyprkiteConfigForm%2364
 msgid "move overcapacity windows to Virtual Desktops"
 msgstr ""
 
-#: KrohnkiteConfigForm%2365
+#: HyprkiteConfigForm%2365
 msgid "Overcapacity windows handling"
 msgstr ""
 
-#: KrohnkiteConfigForm%2366
+#: HyprkiteConfigForm%2366
 msgid ""
 "<html><head/><body><p>Float: overcapacity windows<br/>become floating "
 "windows.</p><p>Minimize (default): hide the selected<br/>window and restore "
@@ -291,19 +291,19 @@ msgid ""
 "still runs first.</p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%2367
+#: HyprkiteConfigForm%2367
 msgid "Float"
 msgstr ""
 
-#: KrohnkiteConfigForm%2368
+#: HyprkiteConfigForm%2368
 msgid "Minimize"
 msgstr ""
 
-#: KrohnkiteConfigForm%2369
+#: HyprkiteConfigForm%2369
 msgid "Evict windows by"
 msgstr ""
 
-#: KrohnkiteConfigForm%2370
+#: HyprkiteConfigForm%2370
 msgid ""
 "<html><head/><body><p>last focused: evict the window that<br/>received focus "
 "most recently.</p><p>oldest windows (default): evict the<br/>window that "
@@ -311,27 +311,27 @@ msgid ""
 "p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%2371
+#: HyprkiteConfigForm%2371
 msgid "last focused"
 msgstr ""
 
-#: KrohnkiteConfigForm%2372
+#: HyprkiteConfigForm%2372
 msgid "oldest windows"
 msgstr ""
 
-#: KrohnkiteConfigForm%2373
+#: HyprkiteConfigForm%2373
 msgid "The moved window stays; the overcapacity policy evicts another window."
 msgstr ""
 
-#: KrohnkiteConfigForm%2374
+#: HyprkiteConfigForm%2374
 msgid "allow shortcut moves to a full surface"
 msgstr ""
 
-#: KrohnkiteConfigForm%2375
+#: HyprkiteConfigForm%2375
 msgid "Defining Surfaces"
 msgstr ""
 
-#: KrohnkiteConfigForm%2376
+#: HyprkiteConfigForm%2376
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">Surface is "
 "combination of three parameters: Screen(Output) name and optional "
@@ -350,7 +350,7 @@ msgid ""
 "style=\" font-size:12pt;\">to make label for all monitors or</span><span "
 "style=\" font-size:12pt; font-weight:700;\"> mainScreen=HDMI-A-1,DP-"
 "2:Desktop 1 </span><span style=\" font-size:12pt;\">in another parts of "
-"Krohnkite config you can use </span><span style=\" font-size:12pt; font-"
+"Hyprkite config you can use </span><span style=\" font-size:12pt; font-"
 "weight:700;\">mainMonitor</span><span style=\" font-size:12pt;\"> as surface "
 "name(</span><span style=\" font-size:12pt; font-weight:700;\">All Case "
 "Sensitive)</span><span style=\" font-size:12pt;\">.Please note that there "
@@ -361,11 +361,11 @@ msgid ""
 "and you want the monitor to have this config. </span></p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%2377
+#: HyprkiteConfigForm%2377
 msgid "Surfaces Configuration"
 msgstr ""
 
-#: KrohnkiteConfigForm%2378
+#: HyprkiteConfigForm%2378
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">Overriding default "
 "parameters for every surface. Format: </span><span style=\" font-size:12pt; "
@@ -381,27 +381,27 @@ msgid ""
 "disable overcapacity windows movement on them.</span></p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%2379
+#: HyprkiteConfigForm%2379
 msgid "Geometry"
 msgstr ""
 
-#: KrohnkiteConfigForm%2380
+#: HyprkiteConfigForm%2380
 msgid "Default Gaps"
 msgstr ""
 
-#: KrohnkiteConfigForm%2381
+#: HyprkiteConfigForm%2381
 msgid "px"
 msgstr ""
 
-#: KrohnkiteConfigForm%2382
+#: HyprkiteConfigForm%2382
 msgid "Between tiles"
 msgstr ""
 
-#: KrohnkiteConfigForm%2383
+#: HyprkiteConfigForm%2383
 msgid "Override default gaps for a screen"
 msgstr ""
 
-#: KrohnkiteConfigForm%2384
+#: HyprkiteConfigForm%2384
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">Overriding default "
 "gaps parameters for defined SurfaceLabel(see Surfaces tab). Format:</span></"
@@ -420,37 +420,37 @@ msgid ""
 "</p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%2385
+#: HyprkiteConfigForm%2385
 msgid "SurfaceLabel:<left,right,top,bottom,between>=number,...<Enter>"
 msgstr ""
 
-#: KrohnkiteConfigForm%2386
+#: HyprkiteConfigForm%2386
 msgid "Maximum Tile Width"
 msgstr ""
 
-#: KrohnkiteConfigForm%2387
+#: HyprkiteConfigForm%2387
 msgid "Ratio of the max width to screen height "
 msgstr ""
 
-#: KrohnkiteConfigForm%2388
+#: HyprkiteConfigForm%2388
 msgid ""
 "<html><head/><body><p>value 1.6 means the width of the tile can be 60% "
 "greater than  the height</p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%2389
+#: HyprkiteConfigForm%2389
 msgid "Limit the width of tiled windows"
 msgstr ""
 
-#: KrohnkiteConfigForm%2390
+#: HyprkiteConfigForm%2390
 msgid "Shortcuts"
 msgstr ""
 
-#: KrohnkiteConfigForm%2391
+#: HyprkiteConfigForm%2391
 msgid "Alter Register"
 msgstr ""
 
-#: KrohnkiteConfigForm%2392
+#: HyprkiteConfigForm%2392
 msgid ""
 "<html><head/><body><p>Double push AlterRegisterSC to toggle on/off  the "
 "Register.</p><p>add shortcut sequence:</p><p><span style=\" font-"
@@ -459,412 +459,412 @@ msgid ""
 "p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%2393
+#: HyprkiteConfigForm%2393
 msgid "Duration: "
 msgstr ""
 
-#: KrohnkiteConfigForm%2394
+#: HyprkiteConfigForm%2394
 msgid ""
 "<html><head/><body><p>Push twice AlterRegisterSC shortcut to toggle Register "
 "Mode</p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%2395
+#: HyprkiteConfigForm%2395
 msgid "Push twice  to toggle"
 msgstr ""
 
-#: KrohnkiteConfigForm%2396
+#: HyprkiteConfigForm%2396
 msgid ""
 "<html><head/><body><p>After this time the register state will return to its "
 "original state. Any shortcut will refresh this timer.</p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%2397
+#: HyprkiteConfigForm%2397
 msgid "ms"
 msgstr ""
 
-#: KrohnkiteConfigForm%2398
+#: HyprkiteConfigForm%2398
 msgid ""
 "<html><head/><body><p>Alter Register shortcut will toggle register. Switch "
 "on/off without timeout.</p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%2399
+#: HyprkiteConfigForm%2399
 msgid "Push to toggle"
 msgstr ""
 
-#: KrohnkiteConfigForm%23100
+#: HyprkiteConfigForm%23100
 msgid "Possible shortcuts and actions (for information only)"
 msgstr ""
 
-#: KrohnkiteConfigForm%23101
+#: HyprkiteConfigForm%23101
 msgid "AlterRegister"
 msgstr ""
 
-#: KrohnkiteConfigForm%23102
+#: HyprkiteConfigForm%23102
 msgid "Decrease"
 msgstr ""
 
-#: KrohnkiteConfigForm%23103
+#: HyprkiteConfigForm%23103
 msgid "DWMLeft"
 msgstr ""
 
-#: KrohnkiteConfigForm%23104
+#: HyprkiteConfigForm%23104
 msgid "DWMRight"
 msgstr ""
 
-#: KrohnkiteConfigForm%23105
+#: HyprkiteConfigForm%23105
 msgid "FocusDown"
 msgstr ""
 
-#: KrohnkiteConfigForm%23106
+#: HyprkiteConfigForm%23106
 msgid "FocusLeft"
 msgstr ""
 
-#: KrohnkiteConfigForm%23107
+#: HyprkiteConfigForm%23107
 msgid "FocusNext"
 msgstr ""
 
-#: KrohnkiteConfigForm%23108
+#: HyprkiteConfigForm%23108
 msgid "FocusPrev"
 msgstr ""
 
-#: KrohnkiteConfigForm%23109
+#: HyprkiteConfigForm%23109
 msgid "FocusRight"
 msgstr ""
 
-#: KrohnkiteConfigForm%23110
+#: HyprkiteConfigForm%23110
 msgid "FocusUp"
 msgstr ""
 
-#: KrohnkiteConfigForm%23111
+#: HyprkiteConfigForm%23111
 msgid "GrowHeight"
 msgstr ""
 
-#: KrohnkiteConfigForm%23112
+#: HyprkiteConfigForm%23112
 msgid "GrowWidth"
 msgstr ""
 
-#: KrohnkiteConfigForm%23113
+#: HyprkiteConfigForm%23113
 msgid "Increase"
 msgstr ""
 
-#: KrohnkiteConfigForm%23114
+#: HyprkiteConfigForm%23114
 msgid "LayoutChooser"
 msgstr ""
 
-#: KrohnkiteConfigForm%23115
+#: HyprkiteConfigForm%23115
 msgid "LowerSurfaceCapacity"
 msgstr ""
 
-#: KrohnkiteConfigForm%23116
+#: HyprkiteConfigForm%23116
 msgid "NextLayout"
 msgstr ""
 
-#: KrohnkiteConfigForm%23117
+#: HyprkiteConfigForm%23117
 msgid "PreviousLayout"
 msgstr ""
 
-#: KrohnkiteConfigForm%23118
+#: HyprkiteConfigForm%23118
 msgid "RaiseSurfaceCapacity"
 msgstr ""
 
-#: KrohnkiteConfigForm%23119
+#: HyprkiteConfigForm%23119
 msgid "ResetSurfaceCapacity"
 msgstr ""
 
-#: KrohnkiteConfigForm%23120
+#: HyprkiteConfigForm%23120
 msgid "Rotate"
 msgstr ""
 
-#: KrohnkiteConfigForm%23121
+#: HyprkiteConfigForm%23121
 msgid "RotatePart"
 msgstr ""
 
-#: KrohnkiteConfigForm%23122
+#: HyprkiteConfigForm%23122
 msgid "SetBinaryTreeLayout"
 msgstr ""
 
-#: KrohnkiteConfigForm%23123
+#: HyprkiteConfigForm%23123
 msgid "SetCascadeLayout"
 msgstr ""
 
-#: KrohnkiteConfigForm%23124
+#: HyprkiteConfigForm%23124
 msgid "SetColumnsLayout"
 msgstr ""
 
-#: KrohnkiteConfigForm%23125
+#: HyprkiteConfigForm%23125
 msgid "SetFloatingLayout"
 msgstr ""
 
-#: KrohnkiteConfigForm%23126
+#: HyprkiteConfigForm%23126
 msgid "SetMaster"
 msgstr ""
 
-#: KrohnkiteConfigForm%23127
+#: HyprkiteConfigForm%23127
 msgid "SetMonocleLayout"
 msgstr ""
 
-#: KrohnkiteConfigForm%23128
+#: HyprkiteConfigForm%23128
 msgid "SetQuarterLayout"
 msgstr ""
 
-#: KrohnkiteConfigForm%23129
+#: HyprkiteConfigForm%23129
 msgid "SetSpiralLayout"
 msgstr ""
 
-#: KrohnkiteConfigForm%23130
+#: HyprkiteConfigForm%23130
 msgid "SetSpreadLayout"
 msgstr ""
 
-#: KrohnkiteConfigForm%23131
+#: HyprkiteConfigForm%23131
 msgid "SetStackedLayout"
 msgstr ""
 
-#: KrohnkiteConfigForm%23132
+#: HyprkiteConfigForm%23132
 msgid "SetStairLayout"
 msgstr ""
 
-#: KrohnkiteConfigForm%23133
+#: HyprkiteConfigForm%23133
 msgid "SetThreeColumnLayout"
 msgstr ""
 
-#: KrohnkiteConfigForm%23134
+#: HyprkiteConfigForm%23134
 msgid "SetTileLayout"
 msgstr ""
 
-#: KrohnkiteConfigForm%23135
+#: HyprkiteConfigForm%23135
 msgid "ShowCurrentCapacity"
 msgstr ""
 
-#: KrohnkiteConfigForm%23136
+#: HyprkiteConfigForm%23136
 msgid "MoveDown"
 msgstr ""
 
-#: KrohnkiteConfigForm%23137
+#: HyprkiteConfigForm%23137
 msgid "MoveLeft"
 msgstr ""
 
-#: KrohnkiteConfigForm%23138
+#: HyprkiteConfigForm%23138
 msgid "MoveRight"
 msgstr ""
 
-#: KrohnkiteConfigForm%23139
+#: HyprkiteConfigForm%23139
 msgid "MoveUp"
 msgstr ""
 
-#: KrohnkiteConfigForm%23140
+#: HyprkiteConfigForm%23140
 msgid "ShrinkHeight"
 msgstr ""
 
-#: KrohnkiteConfigForm%23141
+#: HyprkiteConfigForm%23141
 msgid "ShrinkWidth"
 msgstr ""
 
-#: KrohnkiteConfigForm%23142
+#: HyprkiteConfigForm%23142
 msgid "SwapDown"
 msgstr ""
 
-#: KrohnkiteConfigForm%23143
+#: HyprkiteConfigForm%23143
 msgid "SwapUp"
 msgstr ""
 
-#: KrohnkiteConfigForm%23144
+#: HyprkiteConfigForm%23144
 msgid "ToggleDock"
 msgstr ""
 
-#: KrohnkiteConfigForm%23145
+#: HyprkiteConfigForm%23145
 msgid "ToggleFloat"
 msgstr ""
 
-#: KrohnkiteConfigForm%23146
+#: HyprkiteConfigForm%23146
 msgid "ToggleFloatAll"
 msgstr ""
 
-#: KrohnkiteConfigForm%23147
+#: HyprkiteConfigForm%23147
 msgid "ToggleRegister"
 msgstr ""
 
-#: KrohnkiteConfigForm%23148
+#: HyprkiteConfigForm%23148
 msgid "AlterRegisterSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23149
+#: HyprkiteConfigForm%23149
 msgid "DecreaseSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23150
+#: HyprkiteConfigForm%23150
 msgid "FocusDownSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23151
+#: HyprkiteConfigForm%23151
 msgid "FocusLeftSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23152
+#: HyprkiteConfigForm%23152
 msgid "FocusNextSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23153
+#: HyprkiteConfigForm%23153
 msgid "FocusPrevSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23154
+#: HyprkiteConfigForm%23154
 msgid "FocusRightSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23155
+#: HyprkiteConfigForm%23155
 msgid "FocusUpSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23156
+#: HyprkiteConfigForm%23156
 msgid "GrowHeightSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23157
+#: HyprkiteConfigForm%23157
 msgid "GrowWidthSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23158
+#: HyprkiteConfigForm%23158
 msgid "IncreaseSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23159
+#: HyprkiteConfigForm%23159
 msgid "LayoutChooserSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23160
+#: HyprkiteConfigForm%23160
 msgid "LowerSurfaceCapacitySC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23161
+#: HyprkiteConfigForm%23161
 msgid "NextLayoutSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23162
+#: HyprkiteConfigForm%23162
 msgid "PreviousLayoutSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23163
+#: HyprkiteConfigForm%23163
 msgid "RaiseSurfaceCapacitySC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23164
+#: HyprkiteConfigForm%23164
 msgid "RotateSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23165
+#: HyprkiteConfigForm%23165
 msgid "RotatePartSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23166
+#: HyprkiteConfigForm%23166
 msgid "SetBinaryTreeLayoutSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23167
+#: HyprkiteConfigForm%23167
 msgid "SetCascadeLayoutSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23168
+#: HyprkiteConfigForm%23168
 msgid "SetColumnsLayoutSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23169
+#: HyprkiteConfigForm%23169
 msgid "SetFloatingLayoutSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23170
+#: HyprkiteConfigForm%23170
 msgid "SetMasterSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23171
+#: HyprkiteConfigForm%23171
 msgid "SetMonocleLayoutSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23172
+#: HyprkiteConfigForm%23172
 msgid "SetQuarterLayoutSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23173
+#: HyprkiteConfigForm%23173
 msgid "SetSpiralLayoutSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23174
+#: HyprkiteConfigForm%23174
 msgid "SetSpreadLayoutSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23175
+#: HyprkiteConfigForm%23175
 msgid "SetStackedLayoutSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23176
+#: HyprkiteConfigForm%23176
 msgid "SetStairLayoutSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23177
+#: HyprkiteConfigForm%23177
 msgid "SetThreeColumnLayoutSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23178
+#: HyprkiteConfigForm%23178
 msgid "SetTileLayoutSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23179
+#: HyprkiteConfigForm%23179
 msgid "MoveDownSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23180
+#: HyprkiteConfigForm%23180
 msgid "MoveLeftSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23181
+#: HyprkiteConfigForm%23181
 msgid "MoveRightSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23182
+#: HyprkiteConfigForm%23182
 msgid "MoveUpSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23183
+#: HyprkiteConfigForm%23183
 msgid "ShrinkHeightSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23184
+#: HyprkiteConfigForm%23184
 msgid "ShrinkWidthSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23185
+#: HyprkiteConfigForm%23185
 msgid "ToggleDockSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23186
+#: HyprkiteConfigForm%23186
 msgid "ToggleFloatSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23187
+#: HyprkiteConfigForm%23187
 msgid "ToggleFloatAllSC"
 msgstr ""
 
-#: KrohnkiteConfigForm%23188
+#: HyprkiteConfigForm%23188
 msgid "Actions"
 msgstr ""
 
-#: KrohnkiteConfigForm%23189
+#: HyprkiteConfigForm%23189
 msgid "Default shortcuts override"
 msgstr ""
 
-#: KrohnkiteConfigForm%23190
+#: HyprkiteConfigForm%23190
 msgid ""
 "<html><head/><body><p>Max waiting time the sequence of shortcuts. By default "
 "no sequences configured, but you can configure them by yourself below text "
 "field.</p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23191
+#: HyprkiteConfigForm%23191
 msgid "Sequence time"
 msgstr ""
 
-#: KrohnkiteConfigForm%23192
+#: HyprkiteConfigForm%23192
 msgid ""
 "<html><head/><body><p><span style=\" font-size:10pt;\">One rule per line. "
 "Case insensitive. Format:</span></p><p><span style=\" font-size:10pt; font-"
@@ -876,10 +876,10 @@ msgid ""
 "actions&quot;.</span></p><p><span style=\" font-size:10pt;\">Flags (at least "
 "one action flag is required):</span></p><p><span style=\" font-size:10pt; "
 "font-weight:700;\">mainaction|ma</span><span style=\" font-size:10pt;\"> — "
-"the action to perform (KrohnkiteAction).</span></p><p><span style=\" font-"
+"the action to perform (HyprkiteAction).</span></p><p><span style=\" font-"
 "size:10pt; font-weight:700;\">registeraction|ra</span><span style=\" font-"
 "size:10pt;\"> — the action to perform while the register (meta) mode is "
-"active (KrohnkiteAction). Use null to clear it.</span></p><p><span style=\" "
+"active (HyprkiteAction). Use null to clear it.</span></p><p><span style=\" "
 "font-size:10pt; font-weight:700;\">null</span><span style=\" font-"
 "size:10pt;\"> — clears an action: ma=null disables the normal action, "
 "ra=null makes register mode fall back to the main action.</span></p><p><span "
@@ -899,210 +899,210 @@ msgid ""
 "body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23193
+#: HyprkiteConfigForm%23193
 msgid "?"
 msgstr ""
 
-#: KrohnkiteConfigForm%23194
+#: HyprkiteConfigForm%23194
 msgid "Behavior"
 msgstr ""
 
-#: KrohnkiteConfigForm%23195
+#: HyprkiteConfigForm%23195
 msgid "Layout Adjustment"
 msgstr ""
 
-#: KrohnkiteConfigForm%23196
+#: HyprkiteConfigForm%23196
 msgid ""
 "Resizing window will cause layout to be adjusted. The actual behaviour might "
 "differ based on layout in use."
 msgstr ""
 
-#: KrohnkiteConfigForm%23197
+#: HyprkiteConfigForm%23197
 msgid "Adjust layout by resizing windows"
 msgstr ""
 
-#: KrohnkiteConfigForm%23198
+#: HyprkiteConfigForm%23198
 msgid ""
 "If enabled, resizing window will immediately adjust layout. If disabled, "
 "layout will be adjusted *after* window resizing is over."
 msgstr ""
 
-#: KrohnkiteConfigForm%23199
+#: HyprkiteConfigForm%23199
 msgid "Adjust layout in realtime as window is being resized"
 msgstr ""
 
-#: KrohnkiteConfigForm%23200
+#: HyprkiteConfigForm%23200
 msgid "Focus/Move Keys"
 msgstr ""
 
-#: KrohnkiteConfigForm%23201
+#: HyprkiteConfigForm%23201
 msgid "focusing/moving across Vdesktops"
 msgstr ""
 
-#: KrohnkiteConfigForm%23202
+#: HyprkiteConfigForm%23202
 msgid "Register"
 msgstr ""
 
-#: KrohnkiteConfigForm%23203
+#: HyprkiteConfigForm%23203
 msgid "focusing/moving across screens"
 msgstr ""
 
-#: KrohnkiteConfigForm%23204
+#: HyprkiteConfigForm%23204
 msgid "Normal"
 msgstr ""
 
-#: KrohnkiteConfigForm%23205
+#: HyprkiteConfigForm%23205
 msgid ""
 "<html><head/><body><p>What types of window can be focused/moved using "
-"Krohnkite's focus/move keys. </p><p><span style=\" font-weight:700;\">"
+"Hyprkite's focus/move keys. </p><p><span style=\" font-weight:700;\">"
 "Special : focus up - </span>walk on screens. <span style=\" font-"
 "weight:700;\">focus down - </span>walk on all the windows, even those that "
-"are not managed and registered by Krohnkite. <span style=\" font-"
+"are not managed and registered by Hyprkite. <span style=\" font-"
 "weight:700;\">focus left/right - </span>walk on Virtual Desktops.</p></body>"
 "</html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23206
+#: HyprkiteConfigForm%23206
 msgid "Tiled+Docked+Float"
 msgstr ""
 
-#: KrohnkiteConfigForm%23207
+#: HyprkiteConfigForm%23207
 msgid "Tiled"
 msgstr ""
 
-#: KrohnkiteConfigForm%23208
+#: HyprkiteConfigForm%23208
 msgid "Docked"
 msgstr ""
 
-#: KrohnkiteConfigForm%23209
+#: HyprkiteConfigForm%23209
 msgid "Tiled+Float"
 msgstr ""
 
-#: KrohnkiteConfigForm%23210
+#: HyprkiteConfigForm%23210
 msgid "Tiled+Docked"
 msgstr ""
 
-#: KrohnkiteConfigForm%23211
+#: HyprkiteConfigForm%23211
 msgid "Float+Docked"
 msgstr ""
 
-#: KrohnkiteConfigForm%23212
+#: HyprkiteConfigForm%23212
 msgid "Special"
 msgstr ""
 
-#: KrohnkiteConfigForm%23213
+#: HyprkiteConfigForm%23213
 msgid ""
 "<html><head/><body><p>What types of window can be focused/moved using "
-"Krohnkite's focus/move keys in meta Mode. </p><p>Meta shortcuts: <span "
+"Hyprkite's focus/move keys in meta Mode. </p><p>Meta shortcuts: <span "
 "style=\" font-weight:700;\">MetaFocusLeft</span>, <span style=\" font-"
 "weight:700;\">MetaFocusRight</span>, <span style=\" font-weight:700;\">"
 "MetaFocusUp</span>, <span style=\" font-weight:700;\">MetaFocusDown</span></"
 "p><p>These Meta Shortcuts have configured on the same Focus keys. Can be "
-"overridden in Krohnkite Meta Mode configuration settings (see wiki).</p><p>"
+"overridden in Hyprkite Meta Mode configuration settings (see wiki).</p><p>"
 "<span style=\" font-weight:700;\">Special : focus up - </span>walk on "
 "screens. <span style=\" font-weight:700;\">focus down - </span>walk on all "
-"the windows, even those that are not managed and registered by Krohnkite. "
+"the windows, even those that are not managed and registered by Hyprkite. "
 "<span style=\" font-weight:700;\">focus left/right - </span>walk on Virtual "
 "Desktops.</p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23214
+#: HyprkiteConfigForm%23214
 msgid ""
 "Move mouse cursor to the center of a window/screen when it becomes focused"
 msgstr ""
 
-#: KrohnkiteConfigForm%23215
+#: HyprkiteConfigForm%23215
 msgid "Move pointer to window/screen center on focus"
 msgstr ""
 
-#: KrohnkiteConfigForm%23216
+#: HyprkiteConfigForm%23216
 msgid ""
-"Move the pointer only when focus changes through a Krohnkite shortcut, never "
+"Move the pointer only when focus changes through a Hyprkite shortcut, never "
 "when a new window takes focus on its own"
 msgstr ""
 
-#: KrohnkiteConfigForm%23217
-msgid "Only on Krohnkite shortcuts"
+#: HyprkiteConfigForm%23217
+msgid "Only on Hyprkite shortcuts"
 msgstr ""
 
-#: KrohnkiteConfigForm%23218
+#: HyprkiteConfigForm%23218
 msgid ""
 "Move mouse cursor to the center of the focused window whenever its size "
 "changes (tiling, shortcuts). Moving or resizing a window with the mouse "
 "never moves the pointer."
 msgstr ""
 
-#: KrohnkiteConfigForm%23219
+#: HyprkiteConfigForm%23219
 msgid "Also when the focused window is resized"
 msgstr ""
 
-#: KrohnkiteConfigForm%23220
+#: HyprkiteConfigForm%23220
 msgid ""
 "Move mouse cursor to the center of a window that opens, or of the newly "
-"focused window when one closes. Only matters while \"Only on Krohnkite "
+"focused window when one closes. Only matters while \"Only on Hyprkite "
 "shortcuts\" is checked."
 msgstr ""
 
-#: KrohnkiteConfigForm%23221
+#: HyprkiteConfigForm%23221
 msgid "Also when a window opens or closes"
 msgstr ""
 
-#: KrohnkiteConfigForm%23222
+#: HyprkiteConfigForm%23222
 msgid "Position of the New Window"
 msgstr ""
 
-#: KrohnkiteConfigForm%23223
+#: HyprkiteConfigForm%23223
 msgid "Last"
 msgstr ""
 
-#: KrohnkiteConfigForm%23224
+#: HyprkiteConfigForm%23224
 msgid "Before Focus"
 msgstr ""
 
-#: KrohnkiteConfigForm%23225
+#: HyprkiteConfigForm%23225
 msgid "After Focus"
 msgstr ""
 
-#: KrohnkiteConfigForm%23226
+#: HyprkiteConfigForm%23226
 msgid "Rules"
 msgstr ""
 
-#: KrohnkiteConfigForm%23227
+#: HyprkiteConfigForm%23227
 msgid "Ignore Windows"
 msgstr ""
 
-#: KrohnkiteConfigForm%23228
+#: HyprkiteConfigForm%23228
 msgid "By Title"
 msgstr ""
 
-#: KrohnkiteConfigForm%23229
+#: HyprkiteConfigForm%23229
 msgid "By Class"
 msgstr ""
 
-#: KrohnkiteConfigForm%23230
+#: HyprkiteConfigForm%23230
 msgid ""
 "Comma-separated list of window classes. Matching windows will not be tiled. "
 "These classes are always ignored: krunner, yakuake, spectacle, kded5, "
 "xwaylandvideobridge, plasmashell, ksplashqml, org.kde.plasmashell, "
 "org.kde.polkit-kde-authentication-agent-1, org.kde.kruler, kruler, "
-"kwin_wayland, ksmserver-logout-greeter, org.krohnkite.configurator"
+"kwin_wayland, ksmserver-logout-greeter, org.hyprkite.configurator"
 msgstr ""
 
-#: KrohnkiteConfigForm%23231
+#: HyprkiteConfigForm%23231
 msgid ""
 "Comma-separated list of keywords(or substrings). Any windows with matching "
 "title will not be tiled."
 msgstr ""
 
-#: KrohnkiteConfigForm%23232
+#: HyprkiteConfigForm%23232
 msgid "By Role"
 msgstr ""
 
-#: KrohnkiteConfigForm%23233
+#: HyprkiteConfigForm%23233
 msgid "Also match resource name"
 msgstr ""
 
-#: KrohnkiteConfigForm%23234
+#: HyprkiteConfigForm%23234
 msgid ""
 "Also match the resource name in class rules, both for ignoring and for "
 "floating windows: the WM_CLASS instance name on X11, or the executable file "
@@ -1111,56 +1111,56 @@ msgid ""
 "even when its class (app id) is changed with --class."
 msgstr ""
 
-#: KrohnkiteConfigForm%23235
+#: HyprkiteConfigForm%23235
 msgid "Disable Tiling"
 msgstr ""
 
-#: KrohnkiteConfigForm%23236
+#: HyprkiteConfigForm%23236
 msgid ""
 "<html><head/><body><p>Comma-separated list of activity IDs. See Readme or "
 "Issue #125 to know IDs. Windows in corresponding activities will not be "
 "tiled.</p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23237
+#: HyprkiteConfigForm%23237
 msgid "On Activity (activityId)"
 msgstr ""
 
-#: KrohnkiteConfigForm%23238
+#: HyprkiteConfigForm%23238
 msgid "On Screen (name)"
 msgstr ""
 
-#: KrohnkiteConfigForm%23239
+#: HyprkiteConfigForm%23239
 msgid ""
 "Comma-separated list of screen names. Windows in corresponding screens will "
 "not be tiled."
 msgstr ""
 
-#: KrohnkiteConfigForm%23240
+#: HyprkiteConfigForm%23240
 msgid "On Virtual Desktop"
 msgstr ""
 
-#: KrohnkiteConfigForm%23241
+#: HyprkiteConfigForm%23241
 msgid ""
 "Comma-separated list of Virtual Desktops names. Windows corresponding to "
 "these will not be tiled."
 msgstr ""
 
-#: KrohnkiteConfigForm%23242
+#: HyprkiteConfigForm%23242
 msgid "Always, except by class"
 msgstr ""
 
-#: KrohnkiteConfigForm%23243
+#: HyprkiteConfigForm%23243
 msgid ""
 "Comma-separated list of window classes. Matching windows will become tiled "
 "automatically."
 msgstr ""
 
-#: KrohnkiteConfigForm%23244
+#: HyprkiteConfigForm%23244
 msgid "Screen default layout"
 msgstr ""
 
-#: KrohnkiteConfigForm%23245
+#: HyprkiteConfigForm%23245
 msgid ""
 "<html><head/><body><p>Comma-separated list OutputName:LayoutName. 'Layout' "
 "word can be omit. </p><p>2 monitors example: HDMI-A-1:spread,DP-2:tile</p><p>"
@@ -1168,93 +1168,93 @@ msgid ""
 "p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23246
+#: HyprkiteConfigForm%23246
 msgid "OutputName:LayoutName,..."
 msgstr ""
 
-#: KrohnkiteConfigForm%23247
+#: HyprkiteConfigForm%23247
 msgid "Default floating windows settings"
 msgstr ""
 
-#: KrohnkiteConfigForm%23248
+#: HyprkiteConfigForm%23248
 msgid "Height"
 msgstr ""
 
-#: KrohnkiteConfigForm%23249
+#: HyprkiteConfigForm%23249
 msgid ""
 "<html><head/><body><p>Percentage of the range from the top of the screen to "
 "the window placed in the center of the screen.Determines the randomization "
 "spread.</p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23250
+#: HyprkiteConfigForm%23250
 msgid "Width "
 msgstr ""
 
-#: KrohnkiteConfigForm%23251
+#: HyprkiteConfigForm%23251
 msgid ""
 "<html><head/><body><p>The initial width of a floating window in percent of "
 "the screen width.</p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23252
+#: HyprkiteConfigForm%23252
 msgid "Randomize initial position "
 msgstr ""
 
-#: KrohnkiteConfigForm%23253
+#: HyprkiteConfigForm%23253
 msgid ""
 "<html><head/><body><p>The initial height of a floating window in percent of "
 "the screen height.</p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23254
+#: HyprkiteConfigForm%23254
 msgid "Override native float size"
 msgstr ""
 
-#: KrohnkiteConfigForm%23255
+#: HyprkiteConfigForm%23255
 msgid "Float window resize step"
 msgstr ""
 
-#: KrohnkiteConfigForm%23256
+#: HyprkiteConfigForm%23256
 msgid ""
 "<html><head/><body><p>Percentage of the range from the left border of the "
 "screen to the window placed in the center of the screen.Determines the "
 "randomization spread.</p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23257
+#: HyprkiteConfigForm%23257
 msgid ""
 "<html><head/><body><p>What percentage of the screen width will the floating "
 "window expand or contract by each time the keyboard shortcut is pressed?</p>"
 "</body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23258
+#: HyprkiteConfigForm%23258
 msgid ""
 "<html><head/><body><p>What percentage of the screen height will the floating "
 "window expand or contract by each time the keyboard shortcut is pressed?</p>"
 "</body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23259
+#: HyprkiteConfigForm%23259
 msgid ""
 "This is mainly for debugging purpose, but can also be used to meet some "
 "specific requirements."
 msgstr ""
 
-#: KrohnkiteConfigForm%23260
+#: HyprkiteConfigForm%23260
 msgid "by default all new windows become floating"
 msgstr ""
 
-#: KrohnkiteConfigForm%23261
+#: HyprkiteConfigForm%23261
 msgid "Float utility windows(applies to window type Dialog, Splash, Utility)"
 msgstr ""
 
-#: KrohnkiteConfigForm%23262
+#: HyprkiteConfigForm%23262
 msgid "Override default floating window settings"
 msgstr ""
 
-#: KrohnkiteConfigForm%23263
+#: HyprkiteConfigForm%23263
 msgid ""
 "<html><head/><body><p><span style=\" font-size:10pt;\">One rule per line. "
 "Format:</span></p><p><span style=\" font-size:10pt; font-weight:700;\">"
@@ -1266,7 +1266,7 @@ msgid ""
 "match the window class (app id on Wayland). Resource names are matched only "
 "when <i>Also match resource name</i> is enabled in the Rules tab.<br/></span>"
 "</p><p><span style=\" font-size:10pt;\">Examples:</span></p><p><span "
-"style=\" font-size:10pt;\">Make Krohnkite settings float:</span></p><p><span "
+"style=\" font-size:10pt;\">Make Hyprkite settings float:</span></p><p><span "
 "style=\" font-size:10pt; font-weight:700;\">systemsettings:Configure — "
 "System Settings:auto=1</span></p><p><span style=\" font-size:10pt;\">Windows "
 "with windowClass </span><span style=\" font-size:10pt; font-weight:700;\">"
@@ -1302,167 +1302,167 @@ msgid ""
 "global)</span></p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23264
+#: HyprkiteConfigForm%23264
 msgid "Dock"
 msgstr ""
 
-#: KrohnkiteConfigForm%23265
+#: HyprkiteConfigForm%23265
 msgid "Order of docked windows"
 msgstr ""
 
-#: KrohnkiteConfigForm%23266
+#: HyprkiteConfigForm%23266
 msgid "Surfaces configuration"
 msgstr ""
 
-#: KrohnkiteConfigForm%23267
+#: HyprkiteConfigForm%23267
 msgid "Default settings for a docked window"
 msgstr ""
 
-#: KrohnkiteConfigForm%23268
+#: HyprkiteConfigForm%23268
 msgid "Up/Bottom Dock"
 msgstr ""
 
-#: KrohnkiteConfigForm%23269
+#: HyprkiteConfigForm%23269
 msgid "Horizontal Spacer 'horizontalSpacer_5', 40 x 20"
 msgstr ""
 
-#: KrohnkiteConfigForm%23270
+#: HyprkiteConfigForm%23270
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">short name:</span>"
 "<span style=\" font-weight:700;\">hh</span></p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23271
+#: HyprkiteConfigForm%23271
 msgid " %"
 msgstr ""
 
-#: KrohnkiteConfigForm%23272
+#: HyprkiteConfigForm%23272
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">short name: </span>"
 "<span style=\" font-weight:700;\">hw</span></p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23273
+#: HyprkiteConfigForm%23273
 msgid "<html><head/><body><p>vw - short name</p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23274
+#: HyprkiteConfigForm%23274
 msgid "Wide"
 msgstr ""
 
-#: KrohnkiteConfigForm%23275
+#: HyprkiteConfigForm%23275
 msgid "Gaps"
 msgstr ""
 
-#: KrohnkiteConfigForm%23276
+#: HyprkiteConfigForm%23276
 msgid "Horizontal "
 msgstr ""
 
-#: KrohnkiteConfigForm%23277
+#: HyprkiteConfigForm%23277
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">short name: </span>"
 "<span style=\" font-weight:700;\">hgv</span></p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23278
+#: HyprkiteConfigForm%23278
 msgid " px"
 msgstr ""
 
-#: KrohnkiteConfigForm%23279
+#: HyprkiteConfigForm%23279
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">short name:</span>"
 "<span style=\" font-weight:700;\">hgh</span></p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23280
+#: HyprkiteConfigForm%23280
 msgid "Vertical"
 msgstr ""
 
-#: KrohnkiteConfigForm%23281
+#: HyprkiteConfigForm%23281
 msgid "Alignment"
 msgstr ""
 
-#: KrohnkiteConfigForm%23282
+#: HyprkiteConfigForm%23282
 msgid "Horizontal"
 msgstr ""
 
-#: KrohnkiteConfigForm%23283
+#: HyprkiteConfigForm%23283
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">short name: </span>"
 "<span style=\" font-weight:700;\">he</span></p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23284
+#: HyprkiteConfigForm%23284
 msgid "Outside"
 msgstr ""
 
-#: KrohnkiteConfigForm%23285
+#: HyprkiteConfigForm%23285
 msgid "Middle"
 msgstr ""
 
-#: KrohnkiteConfigForm%23286
+#: HyprkiteConfigForm%23286
 msgid "Inside"
 msgstr ""
 
-#: KrohnkiteConfigForm%23287
+#: HyprkiteConfigForm%23287
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">short name:</span>"
 "<span style=\" font-weight:700;\">ha</span></p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23288
+#: HyprkiteConfigForm%23288
 msgid "Center"
 msgstr ""
 
-#: KrohnkiteConfigForm%23289
+#: HyprkiteConfigForm%23289
 msgid "Left/Right Dock"
 msgstr ""
 
-#: KrohnkiteConfigForm%23290
+#: HyprkiteConfigForm%23290
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">short name: </span>"
 "<span style=\" font-weight:700;\">vh</span></p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23291
+#: HyprkiteConfigForm%23291
 msgid "Horizontal Spacer 'horizontalSpacer_4', 40 x 20"
 msgstr ""
 
-#: KrohnkiteConfigForm%23292
+#: HyprkiteConfigForm%23292
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">short name: </span>"
 "<span style=\" font-weight:700;\">vw</span></p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23293
+#: HyprkiteConfigForm%23293
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">short name:</span>"
 "<span style=\" font-weight:700;\">vgh</span></p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23294
+#: HyprkiteConfigForm%23294
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">short name:</span>"
 "<span style=\" font-weight:700;\">vgv</span></p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23295
+#: HyprkiteConfigForm%23295
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">short name: </span>"
 "<span style=\" font-weight:700;\">va</span></p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23296
+#: HyprkiteConfigForm%23296
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">short name: </span>"
 "<span style=\" font-weight:700;\">ve</span></p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23297
+#: HyprkiteConfigForm%23297
 msgid "Window class configuration"
 msgstr ""
 
-#: KrohnkiteConfigForm%23298
+#: HyprkiteConfigForm%23298
 msgid ""
 "<html><head/><body><p>Overriding default parameters for the specified "
 "WindowClass. Format:</p><p><span style=\" font-weight:700;\">WindowClass</"
@@ -1481,7 +1481,7 @@ msgid ""
 "will displace another if their positions are equal.</p><p><span style=\" "
 "font-weight:700;\">left,right,top,bottom</span> - you can use one them to "
 "explicitly set the initial position.</p><p><span style=\" font-weight:700;\">"
-"auto</span> - automatically makes a window docked. Krohnkite version "
+"auto</span> - automatically makes a window docked. Hyprkite version "
 "&gt;=0.9.9.1</p><p>You can only write down the parameters you want to "
 "change. You can see the short name of the parameter if you hover over any "
 "default parameter above.</p><p>Examples:</p><p>1. if Elisa switches to dock "
@@ -1501,7 +1501,7 @@ msgid ""
 "body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23299
+#: HyprkiteConfigForm%23299
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">Overriding default "
 "parameters for every surface. Format: </span><span style=\" font-size:12pt; "
@@ -1519,15 +1519,15 @@ msgid ""
 "2a543f13fa54:Desktop 1:vg=5,va=2</span></p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23300
+#: HyprkiteConfigForm%23300
 msgid "Dragging settings"
 msgstr ""
 
-#: KrohnkiteConfigForm%23301
+#: HyprkiteConfigForm%23301
 msgid "Border"
 msgstr ""
 
-#: KrohnkiteConfigForm%23302
+#: HyprkiteConfigForm%23302
 msgid ""
 "<html><head/><body><p>Fill color of the rectangle shown while dragging a "
 "window over a dock slot. <span style=\" font-weight:700; text-decoration: "
@@ -1537,43 +1537,43 @@ msgid ""
 "weight:700;\">77</span></p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23303
+#: HyprkiteConfigForm%23303
 msgid ""
 "<html><head/><body><p>Thickness in pixels of the bottom screen edge that "
 "docks a dragged window. Set to 0 to disable docking to the bottom edge.</p></"
 "body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23304
+#: HyprkiteConfigForm%23304
 msgid "Top "
 msgstr ""
 
-#: KrohnkiteConfigForm%23305
+#: HyprkiteConfigForm%23305
 msgid ""
 "<html><head/><body><p>Thickness in pixels of the right screen edge that "
 "docks a dragged window. Set to 0 to disable docking to the right edge.</p></"
 "body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23306
+#: HyprkiteConfigForm%23306
 msgid ""
 "<html><head/><body><p>Thickness in pixels of the top screen edge that docks "
 "a dragged window. Set to 0 to disable docking to the top edge.</p></body></"
 "html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23307
+#: HyprkiteConfigForm%23307
 msgid ""
 "<html><head/><body><p>Thickness in pixels of the left screen edge that docks "
 "a dragged window. Set to 0 to disable docking to the left edge.</p></body></"
 "html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23308
+#: HyprkiteConfigForm%23308
 msgid "Frame"
 msgstr ""
 
-#: KrohnkiteConfigForm%23309
+#: HyprkiteConfigForm%23309
 msgid ""
 "<html><head/><body><p>Border color of the rectangle shown while dragging a "
 "window over a dock slot. <span style=\" font-weight:700; text-decoration: "
@@ -1583,39 +1583,39 @@ msgid ""
 "weight:700;\">230</span></p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23310
+#: HyprkiteConfigForm%23310
 msgid "Options"
 msgstr ""
 
-#: KrohnkiteConfigForm%23311
+#: HyprkiteConfigForm%23311
 msgid "Window Layer"
 msgstr ""
 
-#: KrohnkiteConfigForm%23312
+#: HyprkiteConfigForm%23312
 msgid "Above"
 msgstr ""
 
-#: KrohnkiteConfigForm%23313
+#: HyprkiteConfigForm%23313
 msgid "Float  "
 msgstr ""
 
-#: KrohnkiteConfigForm%23314
+#: HyprkiteConfigForm%23314
 msgid "The Sole Window properties"
 msgstr ""
 
-#: KrohnkiteConfigForm%23315
+#: HyprkiteConfigForm%23315
 msgid "No Borders"
 msgstr ""
 
-#: KrohnkiteConfigForm%23316
+#: HyprkiteConfigForm%23316
 msgid "No Gaps"
 msgstr ""
 
-#: KrohnkiteConfigForm%23317
+#: HyprkiteConfigForm%23317
 msgid "Output Override"
 msgstr ""
 
-#: KrohnkiteConfigForm%23318
+#: HyprkiteConfigForm%23318
 msgid ""
 "<html><head/><body><p>Comma-separated list to override the default Sole "
 "Window properties parameters: OutputName:Width:Height:NoBorders:NoGaps. "
@@ -1629,163 +1629,163 @@ msgid ""
 "Borders nor Gaps, on DP-2: 80% Width and 70% Height</p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23319
+#: HyprkiteConfigForm%23319
 msgid "OutputName:Width:Height,NoBorders,NoGaps,..."
 msgstr ""
 
-#: KrohnkiteConfigForm%23320
+#: HyprkiteConfigForm%23320
 msgid "Unfitted Windows"
 msgstr ""
 
-#: KrohnkiteConfigForm%23321
+#: HyprkiteConfigForm%23321
 msgid ""
 "If enable make all windows floating if the maximum size to small for tile"
 msgstr ""
 
-#: KrohnkiteConfigForm%23322
+#: HyprkiteConfigForm%23322
 msgid "make floating if  max. size of window less than Tile size "
 msgstr ""
 
-#: KrohnkiteConfigForm%23323
+#: HyprkiteConfigForm%23323
 msgid ""
 "If enable make all windows floating if they minimum size to large for tile"
 msgstr ""
 
-#: KrohnkiteConfigForm%23324
+#: HyprkiteConfigForm%23324
 msgid ""
 "(Experimental)make floating if  min. size of window greater than Tile size "
 msgstr ""
 
-#: KrohnkiteConfigForm%23325
+#: HyprkiteConfigForm%23325
 msgid "Notifications"
 msgstr ""
 
-#: KrohnkiteConfigForm%23326
+#: HyprkiteConfigForm%23326
 msgid ""
 "<html><head/><body><p>Set the time (in milliseconds) for how long a pop-up "
 "notification will remain visible before it automatically disappears. A value "
 "of 0 will disable notifications.</p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23327
+#: HyprkiteConfigForm%23327
 msgid " ms"
 msgstr ""
 
-#: KrohnkiteConfigForm%23328
+#: HyprkiteConfigForm%23328
 msgid "Duration  "
 msgstr ""
 
-#: KrohnkiteConfigForm%23329
+#: HyprkiteConfigForm%23329
 msgid ""
 "All tiled windows will have no borders. Borders will be added back if window "
 "become float."
 msgstr ""
 
-#: KrohnkiteConfigForm%23330
+#: HyprkiteConfigForm%23330
 msgid "Use separate layouts and window split ratios for each Activity"
 msgstr ""
 
-#: KrohnkiteConfigForm%23331
+#: HyprkiteConfigForm%23331
 msgid "Use separate layouts and window split ratios for each Desktop"
 msgstr ""
 
-#: KrohnkiteConfigForm%23332
+#: HyprkiteConfigForm%23332
 msgid "Remove borders of tiled windows"
 msgstr ""
 
-#: KrohnkiteConfigForm%23333
+#: HyprkiteConfigForm%23333
 msgid "Virtual Keyboard support"
 msgstr ""
 
-#: KrohnkiteConfigForm%23334
+#: HyprkiteConfigForm%23334
 msgid "Always preserve the tiling status of a window upon dragging"
 msgstr ""
 
-#: KrohnkiteConfigForm%23335
+#: HyprkiteConfigForm%23335
 msgid ""
 "Keep a newly opened window invisible until the compositor has applied its "
 "tiled position. Prevents a window from being shown at the default position "
 "first, which is noticeable on slower systems."
 msgstr ""
 
-#: KrohnkiteConfigForm%23336
-msgid "Hide new windows until Krohnkite has placed them"
+#: HyprkiteConfigForm%23336
+msgid "Hide new windows until Hyprkite has placed them"
 msgstr ""
 
-#: KrohnkiteConfigForm%23337
+#: HyprkiteConfigForm%23337
 msgid ""
 "Draw a translucent rectangle at the dock slot a dragged window will occupy "
 "when the drag is over."
 msgstr ""
 
-#: KrohnkiteConfigForm%23338
+#: HyprkiteConfigForm%23338
 msgid "Show a preview rectangle when dragging a window over a dock slot"
 msgstr ""
 
-#: KrohnkiteConfigForm%23339
+#: HyprkiteConfigForm%23339
 msgid "Prevent windows from minimizing (experimental)"
 msgstr ""
 
-#: KrohnkiteConfigForm%23340
+#: HyprkiteConfigForm%23340
 msgid "Prevent window from protruding from its screen"
 msgstr ""
 
-#: KrohnkiteConfigForm%23341
+#: HyprkiteConfigForm%23341
 msgid ""
 "<html><head/><body><p>If enabled, all windows with property skipPager=true "
 "become floating. You can create KDE Window Rule and force  skipPager=true.</"
 "p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23342
+#: HyprkiteConfigForm%23342
 msgid "Make the window float if its property: skipPager=true (HACK)"
 msgstr ""
 
-#: KrohnkiteConfigForm%23343
+#: HyprkiteConfigForm%23343
 msgid "Log"
 msgstr ""
 
-#: KrohnkiteConfigForm%23344
+#: HyprkiteConfigForm%23344
 msgid "Use this option to debug the script or submit detailed bug report."
 msgstr ""
 
-#: KrohnkiteConfigForm%23345
+#: HyprkiteConfigForm%23345
 msgid "Logging"
 msgstr ""
 
-#: KrohnkiteConfigForm%23346
+#: HyprkiteConfigForm%23346
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">logs all windows that "
-"Krohnkite indexes and manages</span></p></body></html>"
+"Hyprkite indexes and manages</span></p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23347
+#: HyprkiteConfigForm%23347
 msgid "Added new windows"
 msgstr ""
 
-#: KrohnkiteConfigForm%23348
+#: HyprkiteConfigForm%23348
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">logs all windows that "
-"Krohnkite does not manage for many reasons: service, dialog, etc.</span></p>"
+"Hyprkite does not manage for many reasons: service, dialog, etc.</span></p>"
 "</body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23349
+#: HyprkiteConfigForm%23349
 msgid "Filtered new windows"
 msgstr ""
 
-#: KrohnkiteConfigForm%23350
+#: HyprkiteConfigForm%23350
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">logs all windows that "
 "Krohkite could manage if not for the filters in the configuration</span></p>"
 "</body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23351
+#: HyprkiteConfigForm%23351
 msgid "Unmanaged new windows"
 msgstr ""
 
-#: KrohnkiteConfigForm%23352
+#: HyprkiteConfigForm%23352
 msgid ""
 "<html><head/><body><h4 style=\" margin-top:12px; margin-bottom:12px; margin-"
 "left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span "
@@ -1806,11 +1806,11 @@ msgid ""
 "</body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23353
+#: HyprkiteConfigForm%23353
 msgid "filter log modules popup tooltip <<<hover me>>>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23354
+#: HyprkiteConfigForm%23354
 msgid ""
 "<html><head/><body><h5 style=\" margin-top:12px; margin-bottom:4px; margin-"
 "left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span "
@@ -1825,7 +1825,7 @@ msgid ""
 "8. surfaceChanged</span></p><p><br/></p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23355
+#: HyprkiteConfigForm%23355
 msgid ""
 "<html><head/><body><p><span style=\" font-size:11pt; font-weight:700;\">All "
 "other log modules</span></p><p><span style=\" font-size:11pt;\">1. shortcut</"
@@ -1836,15 +1836,15 @@ msgid ""
 "dbus</span></p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23356
+#: HyprkiteConfigForm%23356
 msgid "Workspace signals"
 msgstr ""
 
-#: KrohnkiteConfigForm%23357
+#: HyprkiteConfigForm%23357
 msgid "Window signals     "
 msgstr ""
 
-#: KrohnkiteConfigForm%23358
+#: HyprkiteConfigForm%23358
 msgid ""
 "<html><head/><body><h5 style=\" margin-top:12px; margin-bottom:4px; margin-"
 "left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span "
@@ -1861,11 +1861,11 @@ msgid ""
 "10. stackingOrderChanged</span></p></body></html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23359
+#: HyprkiteConfigForm%23359
 msgid "Other                       "
 msgstr ""
 
-#: KrohnkiteConfigForm%23360
+#: HyprkiteConfigForm%23360
 msgid ""
 "<html><head/><body><p><span style=\" font-size:11pt;\">Also, in addition to "
 "the fact that you can include only the modules you need, you can enable </"
@@ -1887,6 +1887,6 @@ msgid ""
 "html>"
 msgstr ""
 
-#: KrohnkiteConfigForm%23361
+#: HyprkiteConfigForm%23361
 msgid "Filter"
 msgstr ""

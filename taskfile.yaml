@@ -1,7 +1,7 @@
 version: "3"
 
 vars:
-  PROJECT_NAME: "krohnkite"
+  PROJECT_NAME: "hyprkite"
   PROJECT_VER:
     sh: "git describe --tags --abbrev=0 || echo ''"
   PROJECT_REV:
@@ -9,7 +9,7 @@ vars:
   KWINPKG_FILE_EXT: "kwinscript"
 
   # A release package is built from the exact commit a tag points at, so its
-  # name is simply krohnkite-<tag>.kwinscript. Any other commit gets a suffix
+  # name is simply hyprkite-<tag>.kwinscript. Any other commit gets a suffix
   # describing where it came from: -git on master, the branch name elsewhere.
   RELEASE_TAG:
     sh: "git describe --tags --exact-match HEAD 2>/dev/null || true"

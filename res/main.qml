@@ -23,7 +23,7 @@ Item {
         onLoaded: item.install()
         onStatusChanged: {
             if (status === Loader.Error)
-                console.warn("KROHNKITE: icon installer unavailable; "
+                console.warn("HYPRKITE: icon installer unavailable; "
                     + "install the Plasma5Support QML module or run install-icons.py manually");
         }
     }
@@ -99,7 +99,7 @@ Item {
     }
 
     Component.onCompleted: {
-        console.log("KROHNKITE: starting the script");
+        console.log("HYPRKITE: starting the script");
         const api = {
             "workspace": Workspace,
             // "options": Options,

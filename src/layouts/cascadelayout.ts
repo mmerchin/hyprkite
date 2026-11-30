@@ -96,13 +96,13 @@ class CascadeLayout implements ILayout {
     return new CascadeLayout(this.capacity, this.dir);
   }
 
-  public handleShortcut(ctx: EngineContext, input: KrohnkiteAction): boolean {
+  public handleShortcut(ctx: EngineContext, input: HyprkiteAction): boolean {
     switch (input) {
-      case KrohnkiteAction.Increase:
+      case HyprkiteAction.Increase:
         this.dir = (this.dir + 1 + 8) % 8;
         ctx.showNotification(this.description);
         break;
-      case KrohnkiteAction.Decrease:
+      case HyprkiteAction.Decrease:
         this.dir = (this.dir - 1 + 8) % 8;
         ctx.showNotification(this.description);
         break;

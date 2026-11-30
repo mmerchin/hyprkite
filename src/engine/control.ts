@@ -12,7 +12,7 @@
  * In short, this class is just a bunch of event handling methods.
  */
 
-const LayoutShortcutIds: Partial<Record<KrohnkiteAction, string>> = {
+const LayoutShortcutIds: Partial<Record<HyprkiteAction, string>> = {
   ["SetTileLayout"]: "TileLayout",
   ["SetMonocleLayout"]: "MonocleLayout",
   ["SetThreeColumnLayout"]: "ThreeColumnLayout",
@@ -468,7 +468,7 @@ class TilingController {
 
   public onShortcut(
     ctx: IDriverContext,
-    action: KrohnkiteAction | null,
+    action: HyprkiteAction | null,
     reason: keyof typeof ArrangeReason,
   ) {
     if (action === null) return;
@@ -488,92 +488,92 @@ class TilingController {
       return;
     }
     switch (action) {
-      case KrohnkiteAction.AlterRegister:
-      case KrohnkiteAction.ToggleRegister:
+      case HyprkiteAction.AlterRegister:
+      case HyprkiteAction.ToggleRegister:
         ctx.alterRegisterHdl(action);
         isArrangeNeeded = false;
         break;
-      case KrohnkiteAction.FocusNext:
+      case HyprkiteAction.FocusNext:
         this.engine.focusOrder(ctx, +1);
         isArrangeNeeded = false;
         break;
-      case KrohnkiteAction.FocusPrev:
+      case HyprkiteAction.FocusPrev:
         this.engine.focusOrder(ctx, -1);
         isArrangeNeeded = false;
         break;
 
-      case KrohnkiteAction.FocusUp:
+      case HyprkiteAction.FocusUp:
         isArrangeNeeded = this.engine.focusDir(ctx, "up");
         break;
-      case KrohnkiteAction.FocusDown:
+      case HyprkiteAction.FocusDown:
         isArrangeNeeded = this.engine.focusDir(ctx, "down");
         break;
-      case KrohnkiteAction.DWMLeft:
-      case KrohnkiteAction.FocusLeft:
+      case HyprkiteAction.DWMLeft:
+      case HyprkiteAction.FocusLeft:
         isArrangeNeeded = this.engine.focusDir(ctx, "left");
         break;
-      case KrohnkiteAction.DWMRight:
-      case KrohnkiteAction.FocusRight:
+      case HyprkiteAction.DWMRight:
+      case HyprkiteAction.FocusRight:
         isArrangeNeeded = this.engine.focusDir(ctx, "right");
         break;
 
-      case KrohnkiteAction.SetMaster:
+      case HyprkiteAction.SetMaster:
         if (window) this.engine.setMaster(ctx, window);
         break;
-      case KrohnkiteAction.ToggleFloat:
+      case HyprkiteAction.ToggleFloat:
         if (window) this.engine.toggleFloat(window);
         break;
-      case KrohnkiteAction.ToggleFloatAll:
+      case HyprkiteAction.ToggleFloatAll:
         this.engine.floatAll(ctx, ctx.currentSurface);
         break;
 
-      case KrohnkiteAction.NextLayout:
+      case HyprkiteAction.NextLayout:
         this.engine.cycleLayout(ctx, 1);
         break;
-      case KrohnkiteAction.PreviousLayout:
+      case HyprkiteAction.PreviousLayout:
         this.engine.cycleLayout(ctx, -1);
         break;
-      case KrohnkiteAction.LayoutChooser:
+      case HyprkiteAction.LayoutChooser:
         ctx.showLayoutChooser();
         isArrangeNeeded = false;
         break;
-      case KrohnkiteAction.SetTileLayout:
-      case KrohnkiteAction.SetMonocleLayout:
-      case KrohnkiteAction.SetThreeColumnLayout:
-      case KrohnkiteAction.SetSpreadLayout:
-      case KrohnkiteAction.SetStairLayout:
-      case KrohnkiteAction.SetFloatingLayout:
-      case KrohnkiteAction.SetQuarterLayout:
-      case KrohnkiteAction.SetStackedLayout:
-      case KrohnkiteAction.SetColumnsLayout:
-      case KrohnkiteAction.SetSpiralLayout:
-      case KrohnkiteAction.SetBinaryTreeLayout:
-      case KrohnkiteAction.SetCascadeLayout:
+      case HyprkiteAction.SetTileLayout:
+      case HyprkiteAction.SetMonocleLayout:
+      case HyprkiteAction.SetThreeColumnLayout:
+      case HyprkiteAction.SetSpreadLayout:
+      case HyprkiteAction.SetStairLayout:
+      case HyprkiteAction.SetFloatingLayout:
+      case HyprkiteAction.SetQuarterLayout:
+      case HyprkiteAction.SetStackedLayout:
+      case HyprkiteAction.SetColumnsLayout:
+      case HyprkiteAction.SetSpiralLayout:
+      case HyprkiteAction.SetBinaryTreeLayout:
+      case HyprkiteAction.SetCascadeLayout:
         this.engine.setLayout(ctx, LayoutShortcutIds[action]!);
         break;
 
-      case KrohnkiteAction.ToggleDock:
+      case HyprkiteAction.ToggleDock:
         if (window) this.engine.toggleDock(window);
         break;
 
-      case KrohnkiteAction.RaiseSurfaceCapacity:
+      case HyprkiteAction.RaiseSurfaceCapacity:
         currentCapacity = this.engine.raiseSurfaceCapacity(ctx);
         ctx.showNotification(
           `Surface capacity: ${currentCapacity !== null ? currentCapacity : "unlimited"}`,
         );
         break;
-      case KrohnkiteAction.LowerSurfaceCapacity:
+      case HyprkiteAction.LowerSurfaceCapacity:
         currentCapacity = this.engine.lowerSurfaceCapacity(ctx);
         ctx.showNotification(`Surface capacity: ${currentCapacity}`);
         break;
-      case KrohnkiteAction.ResetSurfaceCapacity:
+      case HyprkiteAction.ResetSurfaceCapacity:
         currentCapacity = this.engine.ResetSurfaceCapacity(ctx);
         ctx.showNotification(
           `Surface capacity: ${currentCapacity !== null ? currentCapacity : "unlimited"}`,
         );
         isArrangeNeeded = false;
         break;
-      case KrohnkiteAction.ShowCurrentCapacity:
+      case HyprkiteAction.ShowCurrentCapacity:
         currentCapacity = this.engine.getCurrentSurfaceCapacity(ctx);
         ctx.showNotification(
           `Surface capacity: ${currentCapacity !== null ? currentCapacity : "unlimited"}`,

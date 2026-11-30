@@ -6,173 +6,173 @@
 
 const Shortcuts = {
   AlterRegisterSC: {
-    defaultAction: KrohnkiteAction.AlterRegister,
-    defaultRegisterAction: KrohnkiteAction.AlterRegister,
+    defaultAction: HyprkiteAction.AlterRegister,
+    defaultRegisterAction: HyprkiteAction.AlterRegister,
   },
   FocusNextSC: {
-    defaultAction: KrohnkiteAction.FocusNext,
-    defaultRegisterAction: KrohnkiteAction.SwapUp,
+    defaultAction: HyprkiteAction.FocusNext,
+    defaultRegisterAction: HyprkiteAction.SwapUp,
   },
   FocusPrevSC: {
-    defaultAction: KrohnkiteAction.FocusPrev,
-    defaultRegisterAction: KrohnkiteAction.SwapDown,
+    defaultAction: HyprkiteAction.FocusPrev,
+    defaultRegisterAction: HyprkiteAction.SwapDown,
   },
   FocusLeftSC: {
-    defaultAction: KrohnkiteAction.FocusLeft,
-    defaultRegisterAction: KrohnkiteAction.FocusLeft,
+    defaultAction: HyprkiteAction.FocusLeft,
+    defaultRegisterAction: HyprkiteAction.FocusLeft,
   },
   FocusRightSC: {
-    defaultAction: KrohnkiteAction.FocusRight,
-    defaultRegisterAction: KrohnkiteAction.FocusRight,
+    defaultAction: HyprkiteAction.FocusRight,
+    defaultRegisterAction: HyprkiteAction.FocusRight,
   },
   FocusDownSC: {
-    defaultAction: KrohnkiteAction.FocusDown,
-    defaultRegisterAction: KrohnkiteAction.FocusDown,
+    defaultAction: HyprkiteAction.FocusDown,
+    defaultRegisterAction: HyprkiteAction.FocusDown,
   },
   FocusUpSC: {
-    defaultAction: KrohnkiteAction.FocusUp,
-    defaultRegisterAction: KrohnkiteAction.FocusUp,
+    defaultAction: HyprkiteAction.FocusUp,
+    defaultRegisterAction: HyprkiteAction.FocusUp,
   },
   MoveDownSC: {
-    defaultAction: KrohnkiteAction.MoveDown,
-    defaultRegisterAction: KrohnkiteAction.SwapDown,
+    defaultAction: HyprkiteAction.MoveDown,
+    defaultRegisterAction: HyprkiteAction.SwapDown,
   },
   MoveUpSC: {
-    defaultAction: KrohnkiteAction.MoveUp,
-    defaultRegisterAction: KrohnkiteAction.SwapUp,
+    defaultAction: HyprkiteAction.MoveUp,
+    defaultRegisterAction: HyprkiteAction.SwapUp,
   },
   MoveLeftSC: {
-    defaultAction: KrohnkiteAction.MoveLeft,
+    defaultAction: HyprkiteAction.MoveLeft,
     defaultRegisterAction: null,
   },
   MoveRightSC: {
-    defaultAction: KrohnkiteAction.MoveRight,
+    defaultAction: HyprkiteAction.MoveRight,
     defaultRegisterAction: null,
   },
   ToggleDockSC: {
-    defaultAction: KrohnkiteAction.ToggleDock,
+    defaultAction: HyprkiteAction.ToggleDock,
     defaultRegisterAction: null,
   },
   GrowHeightSC: {
-    defaultAction: KrohnkiteAction.GrowHeight,
+    defaultAction: HyprkiteAction.GrowHeight,
     defaultRegisterAction: null,
   },
   ShrinkHeightSC: {
-    defaultAction: KrohnkiteAction.ShrinkHeight,
+    defaultAction: HyprkiteAction.ShrinkHeight,
     defaultRegisterAction: null,
   },
   ShrinkWidthSC: {
-    defaultAction: KrohnkiteAction.ShrinkWidth,
+    defaultAction: HyprkiteAction.ShrinkWidth,
     defaultRegisterAction: null,
   },
   GrowWidthSC: {
-    defaultAction: KrohnkiteAction.GrowWidth,
+    defaultAction: HyprkiteAction.GrowWidth,
     defaultRegisterAction: null,
   },
   IncreaseSC: {
-    defaultAction: KrohnkiteAction.Increase,
-    defaultRegisterAction: KrohnkiteAction.FocusNext,
+    defaultAction: HyprkiteAction.Increase,
+    defaultRegisterAction: HyprkiteAction.FocusNext,
   },
   DecreaseSC: {
-    defaultAction: KrohnkiteAction.Decrease,
-    defaultRegisterAction: KrohnkiteAction.FocusPrev,
+    defaultAction: HyprkiteAction.Decrease,
+    defaultRegisterAction: HyprkiteAction.FocusPrev,
   },
   ToggleFloatSC: {
-    defaultAction: KrohnkiteAction.ToggleFloat,
+    defaultAction: HyprkiteAction.ToggleFloat,
     defaultRegisterAction: null,
   },
   ToggleFloatAllSC: {
-    defaultAction: KrohnkiteAction.ToggleFloatAll,
+    defaultAction: HyprkiteAction.ToggleFloatAll,
     defaultRegisterAction: null,
   },
   NextLayoutSC: {
-    defaultAction: KrohnkiteAction.NextLayout,
+    defaultAction: HyprkiteAction.NextLayout,
     defaultRegisterAction: null,
   },
   PreviousLayoutSC: {
-    defaultAction: KrohnkiteAction.PreviousLayout,
+    defaultAction: HyprkiteAction.PreviousLayout,
     defaultRegisterAction: null,
   },
   LayoutChooserSC: {
-    defaultAction: KrohnkiteAction.LayoutChooser,
+    defaultAction: HyprkiteAction.LayoutChooser,
     defaultRegisterAction: null,
   },
   RotateSC: {
-    defaultAction: KrohnkiteAction.Rotate,
-    defaultRegisterAction: KrohnkiteAction.RotatePart,
+    defaultAction: HyprkiteAction.Rotate,
+    defaultRegisterAction: HyprkiteAction.RotatePart,
   },
   RotatePartSC: {
-    defaultAction: KrohnkiteAction.RotatePart,
-    defaultRegisterAction: KrohnkiteAction.Rotate,
+    defaultAction: HyprkiteAction.RotatePart,
+    defaultRegisterAction: HyprkiteAction.Rotate,
   },
   SetMasterSC: {
-    defaultAction: KrohnkiteAction.SetMaster,
+    defaultAction: HyprkiteAction.SetMaster,
     defaultRegisterAction: null,
   },
   RaiseSurfaceCapacitySC: {
-    defaultAction: KrohnkiteAction.RaiseSurfaceCapacity,
-    defaultRegisterAction: KrohnkiteAction.ShowCurrentCapacity,
+    defaultAction: HyprkiteAction.RaiseSurfaceCapacity,
+    defaultRegisterAction: HyprkiteAction.ShowCurrentCapacity,
   },
   LowerSurfaceCapacitySC: {
-    defaultAction: KrohnkiteAction.LowerSurfaceCapacity,
-    defaultRegisterAction: KrohnkiteAction.ResetSurfaceCapacity,
+    defaultAction: HyprkiteAction.LowerSurfaceCapacity,
+    defaultRegisterAction: HyprkiteAction.ResetSurfaceCapacity,
   },
   SetTileLayoutSC: {
-    defaultAction: KrohnkiteAction.SetTileLayout,
+    defaultAction: HyprkiteAction.SetTileLayout,
     defaultRegisterAction: null,
   },
   SetMonocleLayoutSC: {
-    defaultAction: KrohnkiteAction.SetMonocleLayout,
+    defaultAction: HyprkiteAction.SetMonocleLayout,
     defaultRegisterAction: null,
   },
   SetThreeColumnLayoutSC: {
-    defaultAction: KrohnkiteAction.SetThreeColumnLayout,
+    defaultAction: HyprkiteAction.SetThreeColumnLayout,
     defaultRegisterAction: null,
   },
   SetSpreadLayoutSC: {
-    defaultAction: KrohnkiteAction.SetSpreadLayout,
+    defaultAction: HyprkiteAction.SetSpreadLayout,
     defaultRegisterAction: null,
   },
   SetStairLayoutSC: {
-    defaultAction: KrohnkiteAction.SetStairLayout,
+    defaultAction: HyprkiteAction.SetStairLayout,
     defaultRegisterAction: null,
   },
   SetFloatingLayoutSC: {
-    defaultAction: KrohnkiteAction.SetFloatingLayout,
+    defaultAction: HyprkiteAction.SetFloatingLayout,
     defaultRegisterAction: null,
   },
   SetQuarterLayoutSC: {
-    defaultAction: KrohnkiteAction.SetQuarterLayout,
+    defaultAction: HyprkiteAction.SetQuarterLayout,
     defaultRegisterAction: null,
   },
   SetStackedLayoutSC: {
-    defaultAction: KrohnkiteAction.SetStackedLayout,
+    defaultAction: HyprkiteAction.SetStackedLayout,
     defaultRegisterAction: null,
   },
   SetColumnsLayoutSC: {
-    defaultAction: KrohnkiteAction.SetColumnsLayout,
+    defaultAction: HyprkiteAction.SetColumnsLayout,
     defaultRegisterAction: null,
   },
   SetSpiralLayoutSC: {
-    defaultAction: KrohnkiteAction.SetSpiralLayout,
+    defaultAction: HyprkiteAction.SetSpiralLayout,
     defaultRegisterAction: null,
   },
   SetBinaryTreeLayoutSC: {
-    defaultAction: KrohnkiteAction.SetBinaryTreeLayout,
+    defaultAction: HyprkiteAction.SetBinaryTreeLayout,
     defaultRegisterAction: null,
   },
   SetCascadeLayoutSC: {
-    defaultAction: KrohnkiteAction.SetCascadeLayout,
+    defaultAction: HyprkiteAction.SetCascadeLayout,
     defaultRegisterAction: null,
   },
 } as const;
 type ShortcutName = keyof typeof Shortcuts;
 
 abstract class ShortcutBase {
-  public action!: KrohnkiteAction | null;
-  public registerAction!: KrohnkiteAction | null;
+  public action!: HyprkiteAction | null;
+  public registerAction!: HyprkiteAction | null;
 
-  public resolve(isRegister: boolean): KrohnkiteAction | null {
+  public resolve(isRegister: boolean): HyprkiteAction | null {
     if (isRegister && this.registerAction !== null) return this.registerAction;
     return this.action;
   }
@@ -181,8 +181,8 @@ abstract class ShortcutBase {
 class Shortcut extends ShortcutBase {
   public name: ShortcutName;
   public hdl: ShortcutHandler;
-  public defaultAction: KrohnkiteAction;
-  public defaultRegisterAction: KrohnkiteAction | null;
+  public defaultAction: HyprkiteAction;
+  public defaultRegisterAction: HyprkiteAction | null;
 
   constructor(entry: IShortcutEntry) {
     super();

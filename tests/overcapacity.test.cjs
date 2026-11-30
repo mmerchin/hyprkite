@@ -1,5 +1,5 @@
 /*
-    SPDX-FileCopyrightText: 2026 Krohnkite contributors
+    SPDX-FileCopyrightText: 2026 Hyprkite contributors
 
     SPDX-License-Identifier: MIT
 */
@@ -429,10 +429,10 @@ test('ShowCurrentCapacity is wired as the RaiseSurfaceCapacity alter action', ()
   assert.ok(raiseShortcut, 'RaiseSurfaceCapacitySC entry missing');
   assert.match(
     raiseShortcut[0],
-    /defaultRegisterAction: KrohnkiteAction\.ShowCurrentCapacity/,
+    /defaultRegisterAction: HyprkiteAction\.ShowCurrentCapacity/,
   );
 
-  assert.match(control, /case KrohnkiteAction\.ShowCurrentCapacity:/);
+  assert.match(control, /case HyprkiteAction\.ShowCurrentCapacity:/);
   assert.match(control, /getCurrentSurfaceCapacity\(ctx\)/);
   assert.match(
     engine,

@@ -53,13 +53,13 @@ class StairLayout implements ILayout {
     return other;
   }
 
-  public handleShortcut(ctx: EngineContext, input: KrohnkiteAction) {
+  public handleShortcut(ctx: EngineContext, input: HyprkiteAction) {
     switch (input) {
-      case KrohnkiteAction.Decrease:
+      case HyprkiteAction.Decrease:
         // TODO: define arbitrary constants
         this.space = Math.max(16, this.space - 8);
         break;
-      case KrohnkiteAction.Increase:
+      case HyprkiteAction.Increase:
         // TODO: define arbitrary constants
         this.space = Math.min(160, this.space + 8);
         break;

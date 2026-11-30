@@ -1,6 +1,6 @@
 /*
     SPDX-FileCopyrightText: 2024 Vjatcheslav V. Kolchkov <akl334@protonmail.ch>
-    SPDX-FileCopyrightText: 2026 Krohnkite contributors
+    SPDX-FileCopyrightText: 2026 Hyprkite contributors
 
     SPDX-License-Identifier: MIT
 */
@@ -16,9 +16,9 @@ Item {
         onNewData: function(sourceName, data) {
             disconnectSource(sourceName);
             if (data["exit code"] !== 0)
-                console.warn("KROHNKITE: SVG icon installation failed: " + data.stderr);
+                console.warn("HYPRKITE: SVG icon installation failed: " + data.stderr);
             else if (data.stderr)
-                console.warn("KROHNKITE: SVG icon installation warning: " + data.stderr);
+                console.warn("HYPRKITE: SVG icon installation warning: " + data.stderr);
         }
 
         function install() {

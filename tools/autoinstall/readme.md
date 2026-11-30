@@ -1,10 +1,10 @@
 [Deskription]
-This tool was written to automatically install/update krohnkite*.kwinscript files in a specified folder. This is only useful for developers.
+This tool was written to automatically install/update hyprkite*.kwinscript files in a specified folder. This is only useful for developers.
 I use it on my Arch Linux virtual mashine. I drag and drop a build into virtual mashine, and it installs automatically.
 
 After a successful installation the daemon runs reload-script.py, so a running
-Krohnkite switches to the new build without a logout. The reload is skipped when
-Krohnkite is not loaded (fresh install or disabled plugin): the installed files
+Hyprkite switches to the new build without a logout. The reload is skipped when
+Hyprkite is not loaded (fresh install or disabled plugin): the installed files
 are used on the next login. Set reload_after_install = False in config.py to
 install only.
 
@@ -18,7 +18,7 @@ qdbus6 and a running KWin session - to apply a build without logging out.
 
 [Installation]
 chmod +x install.py
-./install ~/folder_when_krohnkite_scripts_will_appear
+./install ~/folder_when_hyprkite_scripts_will_appear
 
 The default search finds ../reload-script.py in a repository checkout. For a
 standalone copy, put reload-script.py next to autoinstalld.py or pass
@@ -28,7 +28,7 @@ standalone copy, put reload-script.py next to autoinstalld.py or pass
 2. Update pip
 3. Install watchdog
 4. Generate config.py
-5. Generate systemd krohnkite_autoinstall.service
+5. Generate systemd hyprkite_autoinstall.service
 6. move service to ~/.config/systemd/user
 7. Run and enable the service
 

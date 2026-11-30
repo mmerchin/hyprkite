@@ -1,11 +1,11 @@
 /*
-    SPDX-FileCopyrightText: 2026 Krohnkite contributors
+    SPDX-FileCopyrightText: 2026 Hyprkite contributors
 
     SPDX-License-Identifier: MIT
 */
 
 /**
- * Single entry point for reading Krohnkite settings from KWin's KConfig cache.
+ * Single entry point for reading Hyprkite settings from KWin's KConfig cache.
  *
  * Keeping every read behind this function lets the live configuration channel
  * substitute values without editing the call sites in `kwinconfig.ts`. The

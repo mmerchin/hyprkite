@@ -1,6 +1,6 @@
 /*
     SPDX-FileCopyrightText: 2024 Vjatcheslav V. Kolchkov <akl334@protonmail.ch>
-    SPDX-FileCopyrightText: 2026 Krohnkite contributors
+    SPDX-FileCopyrightText: 2026 Hyprkite contributors
 
     SPDX-License-Identifier: MIT
 */
@@ -126,29 +126,29 @@ class BinaryTreeLayout implements ILayout {
     }
   }
 
-  public handleShortcut(ctx: EngineContext, input: KrohnkiteAction): boolean {
+  public handleShortcut(ctx: EngineContext, input: HyprkiteAction): boolean {
     const window = ctx.currentWindow;
     if (window === null || !window.isTiled) return false;
 
     switch (input) {
-      case KrohnkiteAction.MoveLeft:
+      case HyprkiteAction.MoveLeft:
         return this.moveToNeighbor(ctx, window, "left");
-      case KrohnkiteAction.MoveRight:
+      case HyprkiteAction.MoveRight:
         return this.moveToNeighbor(ctx, window, "right");
-      case KrohnkiteAction.MoveUp:
+      case HyprkiteAction.MoveUp:
         return this.moveToNeighbor(ctx, window, "up");
-      case KrohnkiteAction.MoveDown:
+      case HyprkiteAction.MoveDown:
         return this.moveToNeighbor(ctx, window, "down");
-      case KrohnkiteAction.SwapUp:
+      case HyprkiteAction.SwapUp:
         return this.moveInOrder(window, -1);
-      case KrohnkiteAction.SwapDown:
+      case HyprkiteAction.SwapDown:
         return this.moveInOrder(window, +1);
-      case KrohnkiteAction.Rotate:
+      case HyprkiteAction.Rotate:
         this.tree.rotateAll();
         return true;
-      case KrohnkiteAction.RotatePart:
+      case HyprkiteAction.RotatePart:
         return this.tree.toggleSplit(window.id);
-      case KrohnkiteAction.SetMaster:
+      case HyprkiteAction.SetMaster:
         /* Dwindle has no master window; keep the focus where it is. */
         ctx.showNotification("BTree: no master");
         return true;

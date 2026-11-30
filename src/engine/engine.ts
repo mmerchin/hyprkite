@@ -1606,7 +1606,7 @@ class TilingEngine {
   public handleDockWinShortcut(
     ctx: IDriverContext,
     window: WindowClass | null,
-    action: KrohnkiteAction,
+    action: HyprkiteAction,
     reason: keyof typeof ArrangeReason,
   ): boolean {
     if (window === null || !window.isDocked) return false;
@@ -1619,35 +1619,35 @@ class TilingEngine {
   public handleFloatWinShortcut(
     ctx: IDriverContext,
     window: WindowClass | null,
-    action: KrohnkiteAction,
+    action: HyprkiteAction,
   ): boolean {
     if (window === null || !window.isFloating) return false;
     switch (action) {
-      case KrohnkiteAction.Increase:
-      case KrohnkiteAction.Decrease:
+      case HyprkiteAction.Increase:
+      case HyprkiteAction.Decrease:
         break;
-      case KrohnkiteAction.GrowWidth:
+      case HyprkiteAction.GrowWidth:
         this.resizeFloat(ctx, window, "east", 1);
         break;
-      case KrohnkiteAction.ShrinkWidth:
+      case HyprkiteAction.ShrinkWidth:
         this.resizeFloat(ctx, window, "east", -1);
         break;
-      case KrohnkiteAction.GrowHeight:
+      case HyprkiteAction.GrowHeight:
         this.resizeFloat(ctx, window, "south", 1);
         break;
-      case KrohnkiteAction.ShrinkHeight:
+      case HyprkiteAction.ShrinkHeight:
         this.resizeFloat(ctx, window, "south", -1);
         break;
-      case KrohnkiteAction.MoveLeft:
+      case HyprkiteAction.MoveLeft:
         this._moveFloat(ctx, window, "left");
         break;
-      case KrohnkiteAction.MoveUp:
+      case HyprkiteAction.MoveUp:
         this._moveFloat(ctx, window, "up");
         break;
-      case KrohnkiteAction.MoveRight:
+      case HyprkiteAction.MoveRight:
         this._moveFloat(ctx, window, "right");
         break;
-      case KrohnkiteAction.MoveDown:
+      case HyprkiteAction.MoveDown:
         this._moveFloat(ctx, window, "down");
         break;
       default:
@@ -1662,7 +1662,7 @@ class TilingEngine {
    */
   public handleLayoutShortcut(
     ctx: IDriverContext,
-    action: KrohnkiteAction,
+    action: HyprkiteAction,
     reason: keyof typeof ArrangeReason,
   ): boolean {
     const layout = this.layouts.getCurrentLayout(ctx.currentSurface);
@@ -1681,42 +1681,42 @@ class TilingEngine {
   public handleTiledWinShortcut(
     ctx: IDriverContext,
     window: WindowClass | null,
-    action: KrohnkiteAction,
+    action: HyprkiteAction,
     reason: keyof typeof ArrangeReason,
   ): boolean {
     if (window === null || !window.isTiled) return false;
     let isArrangeNeeded = true;
     switch (action) {
-      case KrohnkiteAction.GrowWidth:
+      case HyprkiteAction.GrowWidth:
         this.resizeTile(window, "east", 1);
         break;
-      case KrohnkiteAction.ShrinkWidth:
+      case HyprkiteAction.ShrinkWidth:
         this.resizeTile(window, "east", -1);
         break;
-      case KrohnkiteAction.GrowHeight:
+      case HyprkiteAction.GrowHeight:
         this.resizeTile(window, "south", 1);
         break;
-      case KrohnkiteAction.ShrinkHeight:
+      case HyprkiteAction.ShrinkHeight:
         this.resizeTile(window, "south", -1);
         break;
 
-      case KrohnkiteAction.SwapUp:
+      case HyprkiteAction.SwapUp:
         this.swapOrder(window, -1);
         break;
-      case KrohnkiteAction.SwapDown:
+      case HyprkiteAction.SwapDown:
         this.swapOrder(window, +1);
         break;
 
-      case KrohnkiteAction.MoveUp:
+      case HyprkiteAction.MoveUp:
         isArrangeNeeded = this.moveTiledWindow(ctx, "up");
         break;
-      case KrohnkiteAction.MoveDown:
+      case HyprkiteAction.MoveDown:
         isArrangeNeeded = this.moveTiledWindow(ctx, "down");
         break;
-      case KrohnkiteAction.MoveLeft:
+      case HyprkiteAction.MoveLeft:
         isArrangeNeeded = this.moveTiledWindow(ctx, "left");
         break;
-      case KrohnkiteAction.MoveRight:
+      case HyprkiteAction.MoveRight:
         isArrangeNeeded = this.moveTiledWindow(ctx, "right");
         break;
       default:

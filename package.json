@@ -1,8 +1,8 @@
 {
-  "name": "krohnkite",
+  "name": "hyprkite",
   "version": "0.9.11.1",
   "description": "A dynamic tiling extension for KWin",
-  "main": "krohnkite.js",
+  "main": "hyprkite.js",
   "directories": {
     "test": "test"
   },

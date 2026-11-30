@@ -11,15 +11,15 @@ function parseShortcutConf(lines: string[]): IShortcutConfEntry[] {
   for (const name of Object.keys(Shortcuts) as ShortcutName[]) {
     shortcutNames[name.toLowerCase()] = name;
   }
-  const actionNames: { [lower: string]: KrohnkiteAction } = {};
-  for (const key of Object.keys(KrohnkiteAction)) {
-    const action = KrohnkiteAction[key as keyof typeof KrohnkiteAction];
+  const actionNames: { [lower: string]: HyprkiteAction } = {};
+  for (const key of Object.keys(HyprkiteAction)) {
+    const action = HyprkiteAction[key as keyof typeof HyprkiteAction];
     actionNames[action.toLowerCase()] = action;
   }
   /* undefined means the flag was not given; "null" clears the action. */
   const parseAction = (
     rawVal: string,
-  ): KrohnkiteAction | null | undefined => {
+  ): HyprkiteAction | null | undefined => {
     if (rawVal.toLowerCase() === "null") return null;
     return actionNames[rawVal.toLowerCase()];
   };
@@ -54,8 +54,8 @@ function parseShortcutConf(lines: string[]): IShortcutConfEntry[] {
     }
     if (!valid) continue;
 
-    let mainAction: KrohnkiteAction | null | undefined = undefined;
-    let registerAction: KrohnkiteAction | null | undefined = undefined;
+    let mainAction: HyprkiteAction | null | undefined = undefined;
+    let registerAction: HyprkiteAction | null | undefined = undefined;
     let sequenceTime: number | null = null;
 
     const flags = separate(parts[1], ",");

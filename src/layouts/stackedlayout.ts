@@ -65,9 +65,9 @@ class StackedLayout implements ILayout {
     return other;
   }
 
-  public handleShortcut(ctx: EngineContext, input: KrohnkiteAction) {
+  public handleShortcut(ctx: EngineContext, input: HyprkiteAction) {
     switch (input) {
-      case KrohnkiteAction.Rotate:
+      case HyprkiteAction.Rotate:
         this.parts.rotate(90);
         break;
       default:

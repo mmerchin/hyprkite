@@ -1,10 +1,10 @@
 /*
-    SPDX-FileCopyrightText: 2026 Krohnkite contributors
+    SPDX-FileCopyrightText: 2026 Hyprkite contributors
 
     SPDX-License-Identifier: MIT
 */
 
-/** Owns the replaceable Krohnkite driver for the lifetime of the QML script. */
+/** Owns the replaceable Hyprkite driver for the lifetime of the QML script. */
 class KWinRuntime {
   private readonly api: Api;
   private driver: KWinDriver | null = null;
@@ -31,7 +31,7 @@ class KWinRuntime {
     this.startDriver(config, false);
   }
 
-  /** Reload only when one of Krohnkite's effective settings changed. */
+  /** Reload only when one of Hyprkite's effective settings changed. */
   public reloadIfChanged(): boolean {
     if (this.disposed || this.reloading || this.config === null) return false;
 
@@ -97,7 +97,7 @@ class KWinRuntime {
     this.driver = nextDriver;
     this.generation++;
     if (isReload)
-      print(`KROHNKITE: configuration reloaded (generation ${this.generation})`);
+      print(`HYPRKITE: configuration reloaded (generation ${this.generation})`);
   }
 
   private stopDriver(): void {
