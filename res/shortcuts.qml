@@ -181,6 +181,76 @@ Item {
         sequence: "Meta+Shift+R";
     }
     ShortcutHandler {
+        id: increaseSplitRatio;
+
+        name: "HyprkiteIncreaseSplitRatio";
+        text: "Hyprkite: BTree: Increase Split Ratio";
+        sequence: "";
+    }
+    ShortcutHandler {
+        id: decreaseSplitRatio;
+
+        name: "HyprkiteDecreaseSplitRatio";
+        text: "Hyprkite: BTree: Decrease Split Ratio";
+        sequence: "";
+    }
+    ShortcutHandler {
+        id: preselectLeft;
+
+        name: "HyprkitePreselectLeft";
+        text: "Hyprkite: BTree: Preselect Left";
+        sequence: "";
+    }
+    ShortcutHandler {
+        id: preselectRight;
+
+        name: "HyprkitePreselectRight";
+        text: "Hyprkite: BTree: Preselect Right";
+        sequence: "";
+    }
+    ShortcutHandler {
+        id: preselectUp;
+
+        name: "HyprkitePreselectUp";
+        text: "Hyprkite: BTree: Preselect Up";
+        sequence: "";
+    }
+    ShortcutHandler {
+        id: preselectDown;
+
+        name: "HyprkitePreselectDown";
+        text: "Hyprkite: BTree: Preselect Down";
+        sequence: "";
+    }
+    ShortcutHandler {
+        id: preselectClear;
+
+        name: "HyprkitePreselectClear";
+        text: "Hyprkite: BTree: Clear Preselection";
+        sequence: "";
+    }
+    ShortcutHandler {
+        id: swapSplit;
+
+        name: "HyprkiteSwapSplit";
+        text: "Hyprkite: BTree: Swap Split";
+        sequence: "";
+    }
+    ShortcutHandler {
+        id: moveToRoot;
+
+        name: "HyprkiteMoveToRoot";
+        text: "Hyprkite: BTree: Move To Root";
+        sequence: "";
+    }
+    ShortcutHandler {
+        id: togglePseudotile;
+
+        name: "HyprkiteTogglePseudotile";
+        text: "Hyprkite: BTree: Toggle Pseudotile";
+        sequence: "";
+    }
+    ShortcutHandler {
         id: setMaster;
 
         name: "HyprkiteSetMaster";
@@ -318,6 +388,16 @@ Item {
         { name: "LayoutChooserSC", hdl: layoutChooser },
         { name: "RotateSC", hdl: rotate },
         { name: "RotatePartSC", hdl: rotatePart },
+        { name: "IncreaseSplitRatioSC", hdl: increaseSplitRatio },
+        { name: "DecreaseSplitRatioSC", hdl: decreaseSplitRatio },
+        { name: "PreselectLeftSC", hdl: preselectLeft },
+        { name: "PreselectRightSC", hdl: preselectRight },
+        { name: "PreselectUpSC", hdl: preselectUp },
+        { name: "PreselectDownSC", hdl: preselectDown },
+        { name: "PreselectClearSC", hdl: preselectClear },
+        { name: "SwapSplitSC", hdl: swapSplit },
+        { name: "MoveToRootSC", hdl: moveToRoot },
+        { name: "TogglePseudotileSC", hdl: togglePseudotile },
         { name: "SetMasterSC", hdl: setMaster },
         { name: "RaiseSurfaceCapacitySC", hdl: raiseSurfaceCapacity },
         { name: "LowerSurfaceCapacitySC", hdl: lowerSurfaceCapacity },

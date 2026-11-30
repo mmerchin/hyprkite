@@ -3937,6 +3937,56 @@
             </item>
             <item>
              <property name="text">
+              <string>IncreaseSplitRatio</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>DecreaseSplitRatio</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>PreselectLeft</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>PreselectRight</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>PreselectUp</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>PreselectDown</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>PreselectClear</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>SwapSplit</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>MoveToRoot</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>TogglePseudotile</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
               <string>SetBinaryTreeLayout</string>
              </property>
             </item>
@@ -4170,6 +4220,56 @@
             <item>
              <property name="text">
               <string>RotatePartSC</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>IncreaseSplitRatioSC</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>DecreaseSplitRatioSC</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>PreselectLeftSC</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>PreselectRightSC</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>PreselectUpSC</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>PreselectDownSC</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>PreselectClearSC</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>SwapSplitSC</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>MoveToRootSC</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>TogglePseudotileSC</string>
              </property>
             </item>
             <item>

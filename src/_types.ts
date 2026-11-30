@@ -307,6 +307,18 @@ const HyprkiteAction = {
   Rotate: "Rotate",
   RotatePart: "RotatePart",
 
+  /* Dwindle (BTree) */
+  IncreaseSplitRatio: "IncreaseSplitRatio",
+  DecreaseSplitRatio: "DecreaseSplitRatio",
+  PreselectLeft: "PreselectLeft",
+  PreselectRight: "PreselectRight",
+  PreselectUp: "PreselectUp",
+  PreselectDown: "PreselectDown",
+  PreselectClear: "PreselectClear",
+  SwapSplit: "SwapSplit",
+  MoveToRoot: "MoveToRoot",
+  TogglePseudotile: "TogglePseudotile",
+
   ToggleDock: "ToggleDock",
 
   RaiseSurfaceCapacity: "RaiseSurfaceCapacity",
