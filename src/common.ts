@@ -154,6 +154,7 @@ interface IConfig {
 
   unfitLess: boolean;
   unfitGreater: boolean;
+  learnRefusedMinSize: boolean;
 
   notificationDuration: number;
 

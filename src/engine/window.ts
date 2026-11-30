@@ -65,7 +65,31 @@ class WindowClass implements IWindowClass {
     return RectDelta.fromRects(this.geometry, this.actualGeometry);
   }
   public get minSize(): ISize {
-    return this.window.minSize;
+    const reported = this.window.minSize;
+    const learned = this.learnedMinSize;
+    if (learned === null) return reported;
+    return {
+      width: Math.max(reported.width, learned.width),
+      height: Math.max(reported.height, learned.height),
+    };
+  }
+  /**
+   * Remember a size the window kept after refusing a smaller tile, so layouts
+   * treat it as the minimum the client did not report. Returns whether the
+   * effective minimum grew.
+   */
+  public learnMinSize(size: ISize): boolean {
+    const before = this.minSize;
+    const learned = this.learnedMinSize ?? { width: 0, height: 0 };
+    this.learnedMinSize = {
+      width: Math.max(learned.width, size.width),
+      height: Math.max(learned.height, size.height),
+    };
+    const after = this.minSize;
+    return after.width > before.width || after.height > before.height;
+  }
+  public forgetLearnedMinSize(): void {
+    this.learnedMinSize = null;
   }
   public get maxSize(): ISize {
     return this.window.maxSize;
@@ -94,8 +118,11 @@ class WindowClass implements IWindowClass {
     if (
       (state === WindowState.Unmanaged || this.isTileable || this.isDocked) &&
       WindowClass.isFloatingState(value)
-    )
+    ) {
       this.shouldCommitFloat = true;
+      /* A window floated by hand may have shrunk in the meantime. */
+      this.learnedMinSize = null;
+    }
     else if (
       this.isFloating &&
       (WindowClass.isTileableState(value) || WindowClass.isDockedState(value))
@@ -203,6 +230,7 @@ class WindowClass implements IWindowClass {
 
   private internalState: WindowState;
   private shouldCommitFloat: boolean;
+  private learnedMinSize: ISize | null = null;
   private weightMap: { [key: string]: number };
   private _dock: Dock | null;
   private _dockTemplate: Dock;

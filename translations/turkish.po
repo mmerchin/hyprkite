@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Hyprkite\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 23:49+0300\n"
+"POT-Creation-Date: 2026-12-01 00:48+0300\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -1596,157 +1596,165 @@ msgid "make floating if  max. size of window less than Tile size "
 msgstr "pencerenin en büyük boyutu döşeme boyutundan küçükse yüzen yap "
 
 #: HyprkiteConfigForm%23397
+msgid "Some applications stay larger than the size they report as their minimum. Hyprkite then uses the size the window keeps as its minimum, so it no longer overlaps its neighbours."
+msgstr "Bazı uygulamalar en küçük boyut olarak bildirdiklerinden daha büyük kalır. Hyprkite o zaman pencerenin koruduğu boyutu en küçük boyutu sayar; pencere komşularının üstüne taşmaz."
+
+#: HyprkiteConfigForm%23398
+msgid "Learn the real minimum size of windows that refuse to shrink"
+msgstr "Küçülmeyi reddeden pencerelerin gerçek en küçük boyutunu öğren"
+
+#: HyprkiteConfigForm%23399
 msgid "If enable make all windows floating if they minimum size to large for tile"
 msgstr "Etkinse, en küçük boyutu döşeme için fazla büyük olan tüm pencereleri yüzen yap"
 
-#: HyprkiteConfigForm%23398
+#: HyprkiteConfigForm%23400
 msgid "(Experimental)make floating if  min. size of window greater than Tile size "
 msgstr "(Deneysel) pencerenin en küçük boyutu döşeme boyutundan büyükse yüzen yap "
 
-#: HyprkiteConfigForm%23399
+#: HyprkiteConfigForm%23401
 msgid "Notifications"
 msgstr "Bildirimler"
 
-#: HyprkiteConfigForm%23400
+#: HyprkiteConfigForm%23402
 msgid "<html><head/><body><p>Set the time (in milliseconds) for how long a pop-up notification will remain visible before it automatically disappears. A value of 0 will disable notifications.</p></body></html>"
 msgstr "<html><head/><body><p>Açılır bildirimin kendiliğinden kaybolmadan önce ne kadar süre (milisaniye) görünür kalacağını ayarlayın. 0 değeri bildirimleri devre dışı bırakır.</p></body></html>"
 
-#: HyprkiteConfigForm%23401
+#: HyprkiteConfigForm%23403
 msgid " ms"
 msgstr ""
 
-#: HyprkiteConfigForm%23402
+#: HyprkiteConfigForm%23404
 msgid "Duration  "
 msgstr "Süre  "
 
-#: HyprkiteConfigForm%23403
+#: HyprkiteConfigForm%23405
 msgid "All tiled windows will have no borders. Borders will be added back if window become float."
 msgstr "Tüm döşenen pencereler kenarlıksız olur. Pencere yüzen olursa kenarlıklar geri eklenir."
 
-#: HyprkiteConfigForm%23404
+#: HyprkiteConfigForm%23406
 msgid "Use separate layouts and window split ratios for each Activity"
 msgstr "Her Etkinlik için ayrı düzen ve pencere bölme oranları kullan"
 
-#: HyprkiteConfigForm%23405
+#: HyprkiteConfigForm%23407
 msgid "Use separate layouts and window split ratios for each Desktop"
 msgstr "Her Masaüstü için ayrı düzen ve pencere bölme oranları kullan"
 
-#: HyprkiteConfigForm%23406
+#: HyprkiteConfigForm%23408
 msgid "Remove borders of tiled windows"
 msgstr "Döşenen pencerelerin kenarlıklarını kaldır"
 
-#: HyprkiteConfigForm%23407
+#: HyprkiteConfigForm%23409
 msgid "Virtual Keyboard support"
 msgstr "Sanal Klavye desteği"
 
-#: HyprkiteConfigForm%23408
+#: HyprkiteConfigForm%23410
 msgid "Always preserve the tiling status of a window upon dragging"
 msgstr "Sürüklerken pencerenin döşeme durumunu her zaman koru"
 
-#: HyprkiteConfigForm%23409
+#: HyprkiteConfigForm%23411
 msgid "Keep a newly opened window invisible until the compositor has applied its tiled position. Prevents a window from being shown at the default position first, which is noticeable on slower systems."
 msgstr "Yeni açılan pencereyi, bileşikleştirici döşeme konumunu uygulayana kadar görünmez tut. Pencerenin önce varsayılan konumda görünmesini önler; bu, yavaş sistemlerde fark edilir."
 
-#: HyprkiteConfigForm%23410
+#: HyprkiteConfigForm%23412
 msgid "Hide new windows until Hyprkite has placed them"
 msgstr "Yeni pencereleri Hyprkite yerleştirene kadar gizle"
 
-#: HyprkiteConfigForm%23411
+#: HyprkiteConfigForm%23413
 msgid "Draw a translucent rectangle at the dock slot a dragged window will occupy when the drag is over."
 msgstr "Sürükleme bittiğinde sürüklenen pencerenin yerleşeceği dock yuvasında yarı saydam bir dikdörtgen çiz."
 
-#: HyprkiteConfigForm%23412
+#: HyprkiteConfigForm%23414
 msgid "Show a preview rectangle when dragging a window over a dock slot"
 msgstr "Pencere bir dock yuvası üzerinde sürüklenirken önizleme dikdörtgeni göster"
 
-#: HyprkiteConfigForm%23413
+#: HyprkiteConfigForm%23415
 msgid "Prevent windows from minimizing (experimental)"
 msgstr "Pencerelerin simge durumuna küçültülmesini engelle (deneysel)"
 
-#: HyprkiteConfigForm%23414
+#: HyprkiteConfigForm%23416
 msgid "Prevent window from protruding from its screen"
 msgstr "Pencerenin ekranından taşmasını engelle"
 
-#: HyprkiteConfigForm%23415
+#: HyprkiteConfigForm%23417
 msgid "<html><head/><body><p>If enabled, all windows with property skipPager=true become floating. You can create KDE Window Rule and force  skipPager=true.</p></body></html>"
 msgstr "<html><head/><body><p>Etkinse skipPager=true özelliğine sahip tüm pencereler yüzen olur. Bir KDE Pencere Kuralı oluşturup skipPager=true değerini zorlayabilirsiniz.</p></body></html>"
 
-#: HyprkiteConfigForm%23416
+#: HyprkiteConfigForm%23418
 msgid "Make the window float if its property: skipPager=true (HACK)"
 msgstr "Pencerenin skipPager=true özelliği varsa yüzen yap (HACK)"
 
-#: HyprkiteConfigForm%23417
+#: HyprkiteConfigForm%23419
 msgid "Log"
 msgstr "Günlük"
 
-#: HyprkiteConfigForm%23418
+#: HyprkiteConfigForm%23420
 msgid "Use this option to debug the script or submit detailed bug report."
 msgstr "Betikte hata ayıklamak ya da ayrıntılı hata raporu göndermek için bu seçeneği kullanın."
 
-#: HyprkiteConfigForm%23419
+#: HyprkiteConfigForm%23421
 msgid "Logging"
 msgstr "Günlükleme"
 
-#: HyprkiteConfigForm%23420
+#: HyprkiteConfigForm%23422
 msgid "<html><head/><body><p><span style=\" font-size:12pt;\">logs all windows that Hyprkite indexes and manages</span></p></body></html>"
 msgstr "<html><head/><body><p><span style=\" font-size:12pt;\">Hyprkite'ın dizinlediği ve yönettiği tüm pencereleri günlüğe kaydeder</span></p></body></html>"
 
-#: HyprkiteConfigForm%23421
+#: HyprkiteConfigForm%23423
 msgid "Added new windows"
 msgstr "Eklenen yeni pencereler"
 
-#: HyprkiteConfigForm%23422
+#: HyprkiteConfigForm%23424
 msgid "<html><head/><body><p><span style=\" font-size:12pt;\">logs all windows that Hyprkite does not manage for many reasons: service, dialog, etc.</span></p></body></html>"
 msgstr "<html><head/><body><p><span style=\" font-size:12pt;\">Hyprkite'ın çeşitli nedenlerle (hizmet, iletişim kutusu vb.) yönetmediği tüm pencereleri günlüğe kaydeder</span></p></body></html>"
 
-#: HyprkiteConfigForm%23423
+#: HyprkiteConfigForm%23425
 msgid "Filtered new windows"
 msgstr "Süzülen yeni pencereler"
 
-#: HyprkiteConfigForm%23424
+#: HyprkiteConfigForm%23426
 msgid "<html><head/><body><p><span style=\" font-size:12pt;\">logs all windows that Krohkite could manage if not for the filters in the configuration</span></p></body></html>"
 msgstr "<html><head/><body><p><span style=\" font-size:12pt;\">yapılandırmadaki süzgeçler olmasa Krohkite'ın yönetebileceği tüm pencereleri günlüğe kaydeder</span></p></body></html>"
 
-#: HyprkiteConfigForm%23425
+#: HyprkiteConfigForm%23427
 msgid "Unmanaged new windows"
 msgstr "Yönetilmeyen yeni pencereler"
 
-#: HyprkiteConfigForm%23426
+#: HyprkiteConfigForm%23428
 msgid "<html><head/><body><h4 style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:medium; font-weight:700;\">Filtering log modules</span></h4><p>the group of the log modules checkbox enables the entire group of log modules at once and in order to include only certain modules there is a line-edit nearby. Examples:</p><ul style=\"margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;\"><li style=\" margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-family:'Hack';\">1,4-</span> - enable only the first and from the fourth to the last module</li><li style=\" margin-top:0px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-family:'Hack';\">!1,4-6</span> - the exclamation mark at the beginning turns on the exclude mode, so this line will enable all modules except 1 and from 4 to 6. <span style=\" font-family:'Hack';\">!</span> - the exclamation mark you can use only once in the beginning, to enable the exclude mode.</li></ul></body></html>"
 msgstr "<html><head/><body><h4 style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:medium; font-weight:700;\">Günlük modüllerini süzme</span></h4><p>günlük modülü grubunun onay kutusu tüm modül grubunu birden etkinleştirir; yalnızca belirli modülleri dahil etmek için yanında bir metin alanı vardır. Örnekler:</p><ul style=\"margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;\"><li style=\" margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-family:'Hack';\">1,4-</span> - yalnızca birinci modülü ve dördüncüden sonuncuya kadar olanları etkinleştirir</li><li style=\" margin-top:0px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-family:'Hack';\">!1,4-6</span> - baştaki ünlem işareti hariç tutma kipini açar; bu satır 1 ile 4-6 arası dışındaki tüm modülleri etkinleştirir. <span style=\" font-family:'Hack';\">!</span> - ünlem işaretini hariç tutma kipini açmak için yalnızca bir kez, en başta kullanabilirsiniz.</li></ul></body></html>"
 
-#: HyprkiteConfigForm%23427
+#: HyprkiteConfigForm%23429
 msgid "filter log modules popup tooltip <<<hover me>>>"
 msgstr "günlük modülü süzgeci açıklaması <<<üzerine gelin>>>"
 
-#: HyprkiteConfigForm%23428
+#: HyprkiteConfigForm%23430
 msgid "<html><head/><body><h5 style=\" margin-top:12px; margin-bottom:4px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:11pt; font-weight:700;\">Workspace signals log modules</span></h5><p><span style=\" font-size:11pt;\">1. screensChanged</span></p><p><span style=\" font-size:11pt;\">2. virtualScreenGeometryChanged</span></p><p><span style=\" font-size:11pt;\">3. currentActivityChanged</span></p><p><span style=\" font-size:11pt;\">4. currentDesktopChanged</span></p><p><span style=\" font-size:11pt;\">5. windowAdded</span></p><p><span style=\" font-size:11pt;\">6. windowActivated</span></p><p><span style=\" font-size:11pt;\">7. windowRemoved</span></p><p><span style=\" font-size:11pt;\">8. surfaceChanged</span></p><p><br/></p></body></html>"
 msgstr "<html><head/><body><h5 style=\" margin-top:12px; margin-bottom:4px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:11pt; font-weight:700;\">Çalışma alanı sinyalleri günlük modülleri</span></h5><p><span style=\" font-size:11pt;\">1. screensChanged</span></p><p><span style=\" font-size:11pt;\">2. virtualScreenGeometryChanged</span></p><p><span style=\" font-size:11pt;\">3. currentActivityChanged</span></p><p><span style=\" font-size:11pt;\">4. currentDesktopChanged</span></p><p><span style=\" font-size:11pt;\">5. windowAdded</span></p><p><span style=\" font-size:11pt;\">6. windowActivated</span></p><p><span style=\" font-size:11pt;\">7. windowRemoved</span></p><p><span style=\" font-size:11pt;\">8. surfaceChanged</span></p><p><br/></p></body></html>"
 
-#: HyprkiteConfigForm%23429
+#: HyprkiteConfigForm%23431
 msgid "<html><head/><body><p><span style=\" font-size:11pt; font-weight:700;\">All other log modules</span></p><p><span style=\" font-size:11pt;\">1. shortcut</span></p><p><span style=\" font-size:11pt;\">2. arrangeScreen</span></p><p><span style=\" font-size:11pt;\">3. printConfig</span></p><p><span style=\" font-size:11pt;\">4. setTimeout</span></p><p><span style=\" font-size:11pt;\">5. window</span></p><p><span style=\" font-size:11pt;\">6. dbus</span></p></body></html>"
 msgstr "<html><head/><body><p><span style=\" font-size:11pt; font-weight:700;\">Diğer tüm günlük modülleri</span></p><p><span style=\" font-size:11pt;\">1. shortcut</span></p><p><span style=\" font-size:11pt;\">2. arrangeScreen</span></p><p><span style=\" font-size:11pt;\">3. printConfig</span></p><p><span style=\" font-size:11pt;\">4. setTimeout</span></p><p><span style=\" font-size:11pt;\">5. window</span></p><p><span style=\" font-size:11pt;\">6. dbus</span></p></body></html>"
 
-#: HyprkiteConfigForm%23430
+#: HyprkiteConfigForm%23432
 msgid "Workspace signals"
 msgstr "Çalışma alanı sinyalleri"
 
-#: HyprkiteConfigForm%23431
+#: HyprkiteConfigForm%23433
 msgid "Window signals     "
 msgstr "Pencere sinyalleri     "
 
-#: HyprkiteConfigForm%23432
+#: HyprkiteConfigForm%23434
 msgid "<html><head/><body><h5 style=\" margin-top:12px; margin-bottom:4px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:11pt; font-weight:700;\">Window signals log modules</span></h5><p><span style=\" font-size:11pt;\">1. activitiesChanged</span></p><p><span style=\" font-size:11pt;\">2. bufferGeometryChanged</span></p><p><span style=\" font-size:11pt;\">3. desktopsChanged</span></p><p><span style=\" font-size:11pt;\">4. fullScreenChanged</span></p><p><span style=\" font-size:11pt;\">5. interactiveMoveResizeStepped</span></p><p><span style=\" font-size:11pt;\">6. maximizedAboutToChange</span></p><p><span style=\" font-size:11pt;\">7. minimizedChanged</span></p><p><span style=\" font-size:11pt;\">8. moveResizedChanged</span></p><p><span style=\" font-size:11pt;\">9. outputChanged</span></p><p><span style=\" font-size:11pt;\">10. stackingOrderChanged</span></p></body></html>"
 msgstr "<html><head/><body><h5 style=\" margin-top:12px; margin-bottom:4px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:11pt; font-weight:700;\">Pencere sinyalleri günlük modülleri</span></h5><p><span style=\" font-size:11pt;\">1. activitiesChanged</span></p><p><span style=\" font-size:11pt;\">2. bufferGeometryChanged</span></p><p><span style=\" font-size:11pt;\">3. desktopsChanged</span></p><p><span style=\" font-size:11pt;\">4. fullScreenChanged</span></p><p><span style=\" font-size:11pt;\">5. interactiveMoveResizeStepped</span></p><p><span style=\" font-size:11pt;\">6. maximizedAboutToChange</span></p><p><span style=\" font-size:11pt;\">7. minimizedChanged</span></p><p><span style=\" font-size:11pt;\">8. moveResizedChanged</span></p><p><span style=\" font-size:11pt;\">9. outputChanged</span></p><p><span style=\" font-size:11pt;\">10. stackingOrderChanged</span></p></body></html>"
 
-#: HyprkiteConfigForm%23433
+#: HyprkiteConfigForm%23435
 msgid "Other                       "
 msgstr "Diğer                       "
 
-#: HyprkiteConfigForm%23434
+#: HyprkiteConfigForm%23436
 msgid "<html><head/><body><p><span style=\" font-size:11pt;\">Also, in addition to the fact that you can include only the modules you need, you can enable </span><span style=\" font-family:'Hack'; font-size:11pt;\">Filter</span><span style=\" font-size:11pt;\"> checkbox and use other filters in filter line edit:</span></p><p><span style=\" font-size:11pt;\">- </span><span style=\" font-size:11pt; font-weight:700;\">winclass</span></p><p><span style=\" font-size:11pt;\">Examples:</span></p><p><span style=\" font-family:'Hack'; font-size:11pt;\">- </span><span style=\" font-family:'Hack'; font-size:11pt; font-weight:700;\">winclass=[konsole]</span><span style=\" font-size:11pt; font-weight:700;\"/><span style=\" font-size:11pt;\">- some modules may be filtered by a window class, so this logs modules will show only windows with class that contains </span><span style=\" font-family:'Hack'; font-size:11pt;\">konsole</span><span style=\" font-size:11pt;\"> word.</span></p><p><span style=\" font-family:'Hack'; font-size:11pt;\">- </span><span style=\" font-family:'Hack'; font-size:11pt; font-weight:700;\">!winclass=org.kde.elisa:org.kde.ruler</span><span style=\" font-size:11pt;\"> -Exclude Elisa and Kruler from log output</span></p></body></html>"
 msgstr "<html><head/><body><p><span style=\" font-size:11pt;\">Yalnızca gereken modülleri dahil edebilmenin yanı sıra </span><span style=\" font-family:'Hack'; font-size:11pt;\">Filter</span><span style=\" font-size:11pt;\"> onay kutusunu etkinleştirip süzgeç metin alanında başka süzgeçler de kullanabilirsiniz:</span></p><p><span style=\" font-size:11pt;\">- </span><span style=\" font-size:11pt; font-weight:700;\">winclass</span></p><p><span style=\" font-size:11pt;\">Örnekler:</span></p><p><span style=\" font-family:'Hack'; font-size:11pt;\">- </span><span style=\" font-family:'Hack'; font-size:11pt; font-weight:700;\">winclass=[konsole]</span><span style=\" font-size:11pt; font-weight:700;\"/><span style=\" font-size:11pt;\">- bazı modüller pencere sınıfına göre süzülebilir; bu durumda bu günlük modülleri yalnızca sınıfında </span><span style=\" font-family:'Hack'; font-size:11pt;\">konsole</span><span style=\" font-size:11pt;\"> sözcüğü geçen pencereleri gösterir.</span></p><p><span style=\" font-family:'Hack'; font-size:11pt;\">- </span><span style=\" font-family:'Hack'; font-size:11pt; font-weight:700;\">!winclass=org.kde.elisa:org.kde.ruler</span><span style=\" font-size:11pt;\"> - Elisa ve Kruler'ı günlük çıktısından hariç tut</span></p></body></html>"
 
-#: HyprkiteConfigForm%23435
+#: HyprkiteConfigForm%23437
 msgid "Filter"
 msgstr "Süzgeç"
