@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2026 Hyprkite contributors
+# SPDX-FileCopyrightText: 2026 Krohnkite contributors
 # SPDX-License-Identifier: MIT
 """Install Hyprkite's shared SVGs as user-local hicolor theme icons."""
 
