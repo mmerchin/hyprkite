@@ -373,9 +373,11 @@ test('falls back to KWin support information for displays', () => {
 
 test('packaging copies the diagnostics collector', () => {
   const taskfile = fs.readFileSync(path.join(root, 'taskfile.yaml'), 'utf8');
+  assert.match(taskfile, /sh tools\/build-kwinscript\.sh \{\{\.KWINPKG_DIR\}\}/);
+  const builder = fs.readFileSync(path.join(root, 'tools/build-kwinscript.sh'), 'utf8');
   assert.match(
-    taskfile,
-    /cp tools\/collect-diagnostics\.py \{\{\.KWINPKG_DIR\}\}\/contents\/code\/collect-diagnostics\.py/,
+    builder,
+    /cp tools\/install-icons\.py tools\/collect-diagnostics\.py "\$out\/contents\/code\/"/,
   );
 
   const makefile = fs.readFileSync(path.join(root, 'Makefile'), 'utf8');

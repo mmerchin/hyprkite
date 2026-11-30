@@ -1,0 +1,45 @@
+# Maintainer: Mustafa Erçin <mmerchin@gmail.com>
+#
+# Hyprkite in one package: the tiling script and the Hyprkite Clip effect.
+# The effect is built against the installed KWin and turns itself off under
+# any other KWin version, so rebuild this package after a KWin update.
+
+pkgname=hyprkite-git
+pkgver=0.9.11.1.r0.g0000000
+pkgrel=1
+pkgdesc="Hyprland-style dynamic tiling for KWin, with a window clipping effect"
+arch=('x86_64' 'aarch64')
+url="https://github.com/mmerchin/hyprkite"
+license=('MIT')
+depends=('kwin' 'qt6-base' 'qt6-declarative' 'kcoreaddons' 'kconfig' 'kwindowsystem' 'python')
+makedepends=('git' 'npm' 'cmake' 'extra-cmake-modules')
+provides=('hyprkite')
+conflicts=('hyprkite')
+source=("$pkgname::git+$url.git")
+sha256sums=('SKIP')
+
+pkgver() {
+    cd "$pkgname"
+    git describe --long --tags --abbrev=7 | sed 's/^v//;s/\([^-]*-g\)/r\1/;s/-/./g'
+}
+
+build() {
+    cd "$pkgname"
+    npm ci --no-audit --no-fund
+    npm run tsc
+    sh tools/build-kwinscript.sh build/kwinscript \
+        "$(git describe --tags --abbrev=0)" "$(git rev-parse --short HEAD)"
+
+    cmake -B build/effect -S effect \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_INSTALL_PREFIX=/usr
+    cmake --build build/effect
+}
+
+package() {
+    cd "$pkgname"
+    install -dm755 "$pkgdir/usr/share/kwin/scripts"
+    cp -r build/kwinscript "$pkgdir/usr/share/kwin/scripts/hyprkite"
+    DESTDIR="$pkgdir" cmake --install build/effect
+    install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+}
