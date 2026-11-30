@@ -13,7 +13,8 @@ import sys
 APP_ICON = "hyprkite"
 LAYOUT_PREFIX = "hyprkite-layout-"
 LAYOUTS = ("tile", "monocle", "threecolumn", "spiral", "quarter", "stacked",
-           "columns", "spread", "floating", "stair", "binarytree", "cascade")
+           "columns", "spread", "floating", "stair", "binarytree", "cascade",
+           "scrolling")
 
 MARKER = ".hyprkite-icons.pending"
 # Markers written by earlier releases; removed once the new marker is used.
