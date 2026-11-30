@@ -63,7 +63,7 @@ class SpiralLayout implements ILayout {
     this.dragState.drag(ctx, dragAction);
   }
 
-  //handleShortcut?(ctx: EngineContext, input: HyprkiteAction, data?: any): boolean;
+  //handleShortcut?(ctx: EngineContext, input: PlasmyrAction, data?: any): boolean;
 
   public toString(): string {
     return "Spiral()";

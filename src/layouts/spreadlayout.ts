@@ -126,13 +126,13 @@ class SpreadLayout implements ILayout {
     return other;
   }
 
-  public handleShortcut(ctx: EngineContext, input: HyprkiteAction) {
+  public handleShortcut(ctx: EngineContext, input: PlasmyrAction) {
     switch (input) {
-      case HyprkiteAction.Decrease:
+      case PlasmyrAction.Decrease:
         // TODO: define arbitrary constants
         this.space = Math.max(0.04, this.space - 0.01);
         break;
-      case HyprkiteAction.Increase:
+      case PlasmyrAction.Increase:
         // TODO: define arbitrary constants
         this.space = Math.min(0.1, this.space + 0.01);
         break;

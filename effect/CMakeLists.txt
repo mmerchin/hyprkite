@@ -1,11 +1,11 @@
-# SPDX-FileCopyrightText: 2026 Hyprkite contributors
+# SPDX-FileCopyrightText: 2026 Plasmyr contributors
 # SPDX-License-Identifier: MIT
 #
-# Hyprkite's companion KWin effect: clips a tiled window that refuses to shrink
-# to the tile Hyprkite gave it, like Hyprland does.
+# Plasmyr's companion KWin effect: clips a tiled window that refuses to shrink
+# to the tile Plasmyr gave it, like Hyprland does.
 
 cmake_minimum_required(VERSION 3.20)
-project(hyprkiteclip LANGUAGES CXX)
+project(plasmyrclip LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -21,9 +21,9 @@ find_package(Qt6 REQUIRED COMPONENTS Core DBus Gui Quick Widgets)
 find_package(KF6 REQUIRED COMPONENTS CoreAddons Config WindowSystem)
 find_package(KWin REQUIRED)
 
-kcoreaddons_add_plugin(hyprkiteclip
+kcoreaddons_add_plugin(plasmyrclip
     SOURCES main.cpp
     INSTALL_NAMESPACE "kwin/effects/plugins")
-target_link_libraries(hyprkiteclip PRIVATE KWin::kwin Qt6::DBus KF6::CoreAddons)
+target_link_libraries(plasmyrclip PRIVATE KWin::kwin Qt6::DBus KF6::CoreAddons)
 
-target_compile_definitions(hyprkiteclip PRIVATE HYPRKITE_KWIN_VERSION="${KWin_VERSION}")
+target_compile_definitions(plasmyrclip PRIVATE PLASMYR_KWIN_VERSION="${KWin_VERSION}")

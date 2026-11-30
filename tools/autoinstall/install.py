@@ -43,7 +43,7 @@ def generate_cfg(p: Path, reload_script: str = "") -> bool:
     cfg = f"""
 folder_path: str = "{p}"
 
-kwin_script_name: str = "hyprkite"
+kwin_script_name: str = "plasmyr"
 reload_after_install: bool = True
 reload_script: str = "{reload_script}"
 install_program = "kpackagetool6"
@@ -59,7 +59,7 @@ notify_program = "notify-send"
 def render_systemd_service(project_dir: Path) -> str:
     return f"""
 [Unit]
-Description=Hyprkite autoinstall
+Description=Plasmyr autoinstall
 
 [Service]
 Type=simple
@@ -101,7 +101,7 @@ if __name__ == "__main__":
     )
     parser.add_argument(
         "dirpath",
-        help="Absolute or relative path to directory where will appear hyprkite packages",
+        help="Absolute or relative path to directory where will appear plasmyr packages",
     )
     parser.add_argument(
         "--reload-script",
@@ -192,7 +192,7 @@ if __name__ == "__main__":
 
     # systemd
     systemd_service_folder = Path.joinpath(Path.home(), ".config/systemd/user")
-    systemd_service_name = "hyprkite_autoinstall.service"
+    systemd_service_name = "plasmyr_autoinstall.service"
     systemd_service_path = Path.joinpath(systemd_service_folder, systemd_service_name)
     service_text = render_systemd_service(current_dir)
     if (
@@ -213,19 +213,19 @@ if __name__ == "__main__":
         exit(1)
     success("6 Reload systemd units")
 
-    result = run_cmd(["systemctl", "--user", "start", "hyprkite_autoinstall.service"])
+    result = run_cmd(["systemctl", "--user", "start", "plasmyr_autoinstall.service"])
     if result is None:
-        fail("7 Start service [hyprkite_autoinstall]")
+        fail("7 Start service [plasmyr_autoinstall]")
         exit(1)
-    success("7 Start service [hyprkite_autoinstall]")
+    success("7 Start service [plasmyr_autoinstall]")
 
-    run_cmd(["systemctl", "--user", "enable", "hyprkite_autoinstall.service"], is_stilly=True)
-    result_bin = run_cmd(["systemctl", "--user", "is-enabled", "hyprkite_autoinstall.service"])
+    run_cmd(["systemctl", "--user", "enable", "plasmyr_autoinstall.service"], is_stilly=True)
+    result_bin = run_cmd(["systemctl", "--user", "is-enabled", "plasmyr_autoinstall.service"])
 
     result = result_bin.stdout.decode('utf-8') if result_bin is not None else None
 
     if result is None or "enabled" not in result :
-        fail(f"8 Enable service '{result}' [hyprkite_autoinstall]")
+        fail(f"8 Enable service '{result}' [plasmyr_autoinstall]")
         exit(1)
-    success("8 Enable service [hyprkite_autoinstall]")
+    success("8 Enable service [plasmyr_autoinstall]")
 

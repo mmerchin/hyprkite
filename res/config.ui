@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ui version="4.0">
- <class>HyprkiteConfigForm</class>
- <widget class="QWidget" name="HyprkiteConfigForm">
+ <class>PlasmyrConfigForm</class>
+ <widget class="QWidget" name="PlasmyrConfigForm">
   <property name="geometry">
    <rect>
     <x>0</x>
@@ -110,7 +110,7 @@
           <item row="2" column="1">
            <widget class="QToolButton" name="tileLayoutPictogram">
             <property name="icon">
-             <iconset theme="hyprkite-layout-tile"/>
+             <iconset theme="plasmyr-layout-tile"/>
             </property>
             <property name="iconSize">
              <size><width>48</width><height>32</height></size>
@@ -428,7 +428,7 @@
           <item row="0" column="1">
            <widget class="QToolButton" name="monocleLayoutPictogram">
             <property name="icon">
-             <iconset theme="hyprkite-layout-monocle"/>
+             <iconset theme="plasmyr-layout-monocle"/>
             </property>
             <property name="iconSize">
              <size><width>48</width><height>32</height></size>
@@ -632,7 +632,7 @@
           <item row="1" column="1">
            <widget class="QToolButton" name="threecolumnLayoutPictogram">
             <property name="icon">
-             <iconset theme="hyprkite-layout-threecolumn"/>
+             <iconset theme="plasmyr-layout-threecolumn"/>
             </property>
             <property name="iconSize">
              <size><width>48</width><height>32</height></size>
@@ -814,7 +814,7 @@
           <item row="0" column="1">
            <widget class="QToolButton" name="spiralLayoutPictogram">
             <property name="icon">
-             <iconset theme="hyprkite-layout-spiral"/>
+             <iconset theme="plasmyr-layout-spiral"/>
             </property>
             <property name="iconSize">
              <size><width>48</width><height>32</height></size>
@@ -996,7 +996,7 @@
           <item row="0" column="1">
            <widget class="QToolButton" name="quarterLayoutPictogram">
             <property name="icon">
-             <iconset theme="hyprkite-layout-quarter"/>
+             <iconset theme="plasmyr-layout-quarter"/>
             </property>
             <property name="iconSize">
              <size><width>48</width><height>32</height></size>
@@ -1182,7 +1182,7 @@
           <item row="0" column="1">
            <widget class="QToolButton" name="stackedLayoutPictogram">
             <property name="icon">
-             <iconset theme="hyprkite-layout-stacked"/>
+             <iconset theme="plasmyr-layout-stacked"/>
             </property>
             <property name="iconSize">
              <size><width>48</width><height>32</height></size>
@@ -1364,7 +1364,7 @@
           <item row="0" column="1">
            <widget class="QToolButton" name="columnsLayoutPictogram">
             <property name="icon">
-             <iconset theme="hyprkite-layout-columns"/>
+             <iconset theme="plasmyr-layout-columns"/>
             </property>
             <property name="iconSize">
              <size><width>48</width><height>32</height></size>
@@ -1652,7 +1652,7 @@
                </font>
               </property>
               <property name="toolTip">
-               <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Comma-separated list OutputName:VirtualDesktopName:ActivityId:ColumnWeight:ColumnWeight:... OutputName value you will see if run KSystemLog and type hyprkite in filter string. The data will right under Krohenkite start string.If all weights are equal they will not be taken into account &lt;/p&gt;&lt;p&gt;Example: Any monitors 3 columns without weights:&lt;/p&gt;&lt;p&gt;:::1:1:1&lt;/p&gt;&lt;p&gt;Example with desktop name and activity id 3 columns the third one is twice as big as the first two:&lt;/p&gt;&lt;p&gt;HDMI-A-1:Desktop 1:99e10d31-e8f3-44aa-bbed-2a543f13fa54:1:1:2&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+               <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Comma-separated list OutputName:VirtualDesktopName:ActivityId:ColumnWeight:ColumnWeight:... OutputName value you will see if run KSystemLog and type plasmyr in filter string. The data will right under Krohenkite start string.If all weights are equal they will not be taken into account &lt;/p&gt;&lt;p&gt;Example: Any monitors 3 columns without weights:&lt;/p&gt;&lt;p&gt;:::1:1:1&lt;/p&gt;&lt;p&gt;Example with desktop name and activity id 3 columns the third one is twice as big as the first two:&lt;/p&gt;&lt;p&gt;HDMI-A-1:Desktop 1:99e10d31-e8f3-44aa-bbed-2a543f13fa54:1:1:2&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
               </property>
              </widget>
             </item>
@@ -1731,7 +1731,7 @@
           <item row="0" column="1">
            <widget class="QToolButton" name="spreadLayoutPictogram">
             <property name="icon">
-             <iconset theme="hyprkite-layout-spread"/>
+             <iconset theme="plasmyr-layout-spread"/>
             </property>
             <property name="iconSize">
              <size><width>48</width><height>32</height></size>
@@ -1991,7 +1991,7 @@
           <item row="0" column="1">
            <widget class="QToolButton" name="floatingLayoutPictogram">
             <property name="icon">
-             <iconset theme="hyprkite-layout-floating"/>
+             <iconset theme="plasmyr-layout-floating"/>
             </property>
             <property name="iconSize">
              <size><width>48</width><height>32</height></size>
@@ -2135,7 +2135,7 @@
           <item row="0" column="1">
            <widget class="QToolButton" name="stairLayoutPictogram">
             <property name="icon">
-             <iconset theme="hyprkite-layout-stair"/>
+             <iconset theme="plasmyr-layout-stair"/>
             </property>
             <property name="iconSize">
              <size><width>48</width><height>32</height></size>
@@ -2365,7 +2365,7 @@
           <item row="0" column="1">
            <widget class="QToolButton" name="binarytreeLayoutPictogram">
             <property name="icon">
-             <iconset theme="hyprkite-layout-binarytree"/>
+             <iconset theme="plasmyr-layout-binarytree"/>
             </property>
             <property name="iconSize">
              <size><width>48</width><height>32</height></size>
@@ -2861,7 +2861,7 @@
           <item row="0" column="1">
            <widget class="QToolButton" name="cascadeLayoutPictogram">
             <property name="icon">
-             <iconset theme="hyprkite-layout-cascade"/>
+             <iconset theme="plasmyr-layout-cascade"/>
             </property>
             <property name="iconSize">
              <size><width>48</width><height>32</height></size>
@@ -3046,7 +3046,7 @@
              <bool>false</bool>
             </property>
             <property name="icon">
-             <iconset theme="hyprkite-layout-scrolling"/>
+             <iconset theme="plasmyr-layout-scrolling"/>
             </property>
             <property name="iconSize">
              <size><width>48</width><height>32</height></size>
@@ -3965,7 +3965,7 @@
           </size>
          </property>
          <property name="toolTip">
-          <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:12pt;&quot;&gt;Surface is combination of three parameters: Screen(Output) name and optional VirtualDesktops and ActivityId. For example:&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:12pt; font-weight:700;&quot;&gt;HDMI-A-1:Desktop 1:99e10d31-e8f3-44aa-bbed-2a543f13fa54- &lt;/span&gt;&lt;span style=&quot; font-size:12pt;&quot;&gt;this uniquely defines one surface, another example defines group of surfaces: &lt;/span&gt;&lt;span style=&quot; font-size:12pt; font-weight:700;&quot;&gt;DP-2 &lt;/span&gt;&lt;span style=&quot; font-size:12pt;&quot;&gt;- this include all surfaces with any activities and virtual desktops on monitor DP-2. To define a surface for further use in program configuration use the next format: &lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:12pt; font-weight:700;&quot;&gt;label=&amp;lt;outputName&amp;gt;,&amp;lt;outputName&amp;gt;...[:&amp;lt;virtualDesktop&amp;gt;,&amp;lt;virtualDesktop&amp;gt;...[:&amp;lt;activityId&amp;gt;]] &lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:12pt;&quot;&gt;For example:&lt;/span&gt;&lt;span style=&quot; font-size:12pt; font-weight:700;&quot;&gt; allMonitors=: &lt;/span&gt;&lt;span style=&quot; font-size:12pt;&quot;&gt;to make label for all monitors or&lt;/span&gt;&lt;span style=&quot; font-size:12pt; font-weight:700;&quot;&gt; mainScreen=HDMI-A-1,DP-2:Desktop 1 &lt;/span&gt;&lt;span style=&quot; font-size:12pt;&quot;&gt;in another parts of Hyprkite config you can use &lt;/span&gt;&lt;span style=&quot; font-size:12pt; font-weight:700;&quot;&gt;mainMonitor&lt;/span&gt;&lt;span style=&quot; font-size:12pt;&quot;&gt; as surface name(&lt;/span&gt;&lt;span style=&quot; font-size:12pt; font-weight:700;&quot;&gt;All Case Sensitive)&lt;/span&gt;&lt;span style=&quot; font-size:12pt;&quot;&gt;.Please note that there may be multiple monitor names, separated by commas as in the example, or there may be none. The first one has higher priority and if this monitor works in this moment the surface in example will belong ONLY him NOT BOTH.This can be useful if you apply monitor to your notebook for example and you want the monitor to have this config. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+          <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:12pt;&quot;&gt;Surface is combination of three parameters: Screen(Output) name and optional VirtualDesktops and ActivityId. For example:&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:12pt; font-weight:700;&quot;&gt;HDMI-A-1:Desktop 1:99e10d31-e8f3-44aa-bbed-2a543f13fa54- &lt;/span&gt;&lt;span style=&quot; font-size:12pt;&quot;&gt;this uniquely defines one surface, another example defines group of surfaces: &lt;/span&gt;&lt;span style=&quot; font-size:12pt; font-weight:700;&quot;&gt;DP-2 &lt;/span&gt;&lt;span style=&quot; font-size:12pt;&quot;&gt;- this include all surfaces with any activities and virtual desktops on monitor DP-2. To define a surface for further use in program configuration use the next format: &lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:12pt; font-weight:700;&quot;&gt;label=&amp;lt;outputName&amp;gt;,&amp;lt;outputName&amp;gt;...[:&amp;lt;virtualDesktop&amp;gt;,&amp;lt;virtualDesktop&amp;gt;...[:&amp;lt;activityId&amp;gt;]] &lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:12pt;&quot;&gt;For example:&lt;/span&gt;&lt;span style=&quot; font-size:12pt; font-weight:700;&quot;&gt; allMonitors=: &lt;/span&gt;&lt;span style=&quot; font-size:12pt;&quot;&gt;to make label for all monitors or&lt;/span&gt;&lt;span style=&quot; font-size:12pt; font-weight:700;&quot;&gt; mainScreen=HDMI-A-1,DP-2:Desktop 1 &lt;/span&gt;&lt;span style=&quot; font-size:12pt;&quot;&gt;in another parts of Plasmyr config you can use &lt;/span&gt;&lt;span style=&quot; font-size:12pt; font-weight:700;&quot;&gt;mainMonitor&lt;/span&gt;&lt;span style=&quot; font-size:12pt;&quot;&gt; as surface name(&lt;/span&gt;&lt;span style=&quot; font-size:12pt; font-weight:700;&quot;&gt;All Case Sensitive)&lt;/span&gt;&lt;span style=&quot; font-size:12pt;&quot;&gt;.Please note that there may be multiple monitor names, separated by commas as in the example, or there may be none. The first one has higher priority and if this monitor works in this moment the surface in example will belong ONLY him NOT BOTH.This can be useful if you apply monitor to your notebook for example and you want the monitor to have this config. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
          </property>
          <property name="inputMethodHints">
           <set>Qt::InputMethodHint::ImhMultiLine</set>
@@ -5271,7 +5271,7 @@
              <enum>Qt::ContextMenuPolicy::NoContextMenu</enum>
             </property>
             <property name="toolTip">
-             <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;One rule per line. Case insensitive. Format:&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt; font-weight:700;&quot;&gt;&amp;lt;Shortcut&amp;gt;[,&amp;lt;Shortcut&amp;gt;...]:&amp;lt;flag&amp;gt;=&amp;lt;value&amp;gt;[,&amp;lt;flag&amp;gt;=&amp;lt;value&amp;gt;...]&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;A comma-separated list of shortcuts forms a key sequence that must be pressed in order. Shortcut and action names are listed above in &amp;quot;Possible shortcuts and actions&amp;quot;.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Flags (at least one action flag is required):&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt; font-weight:700;&quot;&gt;mainaction|ma&lt;/span&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt; — the action to perform (HyprkiteAction).&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt; font-weight:700;&quot;&gt;registeraction|ra&lt;/span&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt; — the action to perform while the register (meta) mode is active (HyprkiteAction). Use null to clear it.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt; font-weight:700;&quot;&gt;null&lt;/span&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt; — clears an action: ma=null disables the normal action, ra=null makes register mode fall back to the main action.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt; font-weight:700;&quot;&gt;sequencetime|st&lt;/span&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt; — milliseconds, overrides the &amp;quot;Sequence time&amp;quot; setting for that rule.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Examples:&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt; font-weight:700;&quot;&gt;MoveLeftSC:ra=swapleft&lt;/span&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt; — assign SwapLeft action to MoveLeftSC shortcut when register is on. &lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt; font-weight:700;&quot;&gt;MoveDownSC:ra=null&lt;/span&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt; — do not override the main action: MoveDownSC keeps using MoveDown while register is on.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt; font-weight:700;&quot;&gt;GrowWidthSC,ShrinkWidthSC:ma=resetSurfaceCapacity,st=500&lt;/span&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt; — assign shortcut sequence with sequence time overriding to 500 ml with main action to reset srf capacity.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+             <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;One rule per line. Case insensitive. Format:&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt; font-weight:700;&quot;&gt;&amp;lt;Shortcut&amp;gt;[,&amp;lt;Shortcut&amp;gt;...]:&amp;lt;flag&amp;gt;=&amp;lt;value&amp;gt;[,&amp;lt;flag&amp;gt;=&amp;lt;value&amp;gt;...]&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;A comma-separated list of shortcuts forms a key sequence that must be pressed in order. Shortcut and action names are listed above in &amp;quot;Possible shortcuts and actions&amp;quot;.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Flags (at least one action flag is required):&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt; font-weight:700;&quot;&gt;mainaction|ma&lt;/span&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt; — the action to perform (PlasmyrAction).&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt; font-weight:700;&quot;&gt;registeraction|ra&lt;/span&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt; — the action to perform while the register (meta) mode is active (PlasmyrAction). Use null to clear it.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt; font-weight:700;&quot;&gt;null&lt;/span&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt; — clears an action: ma=null disables the normal action, ra=null makes register mode fall back to the main action.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt; font-weight:700;&quot;&gt;sequencetime|st&lt;/span&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt; — milliseconds, overrides the &amp;quot;Sequence time&amp;quot; setting for that rule.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Examples:&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt; font-weight:700;&quot;&gt;MoveLeftSC:ra=swapleft&lt;/span&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt; — assign SwapLeft action to MoveLeftSC shortcut when register is on. &lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt; font-weight:700;&quot;&gt;MoveDownSC:ra=null&lt;/span&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt; — do not override the main action: MoveDownSC keeps using MoveDown while register is on.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt; font-weight:700;&quot;&gt;GrowWidthSC,ShrinkWidthSC:ma=resetSurfaceCapacity,st=500&lt;/span&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt; — assign shortcut sequence with sequence time overriding to 500 ml with main action to reset srf capacity.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
             </property>
             <property name="text">
              <string>?</string>
@@ -5437,7 +5437,7 @@
              <item row="0" column="1">
               <widget class="QComboBox" name="kcfg_focusNormal">
                <property name="toolTip">
-                <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;What types of window can be focused/moved using Hyprkite's focus/move keys. &lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;Special : focus up - &lt;/span&gt;walk on screens. &lt;span style=&quot; font-weight:700;&quot;&gt;focus down - &lt;/span&gt;walk on all the windows, even those that are not managed and registered by Hyprkite. &lt;span style=&quot; font-weight:700;&quot;&gt;focus left/right - &lt;/span&gt;walk on Virtual Desktops.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+                <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;What types of window can be focused/moved using Plasmyr's focus/move keys. &lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;Special : focus up - &lt;/span&gt;walk on screens. &lt;span style=&quot; font-weight:700;&quot;&gt;focus down - &lt;/span&gt;walk on all the windows, even those that are not managed and registered by Plasmyr. &lt;span style=&quot; font-weight:700;&quot;&gt;focus left/right - &lt;/span&gt;walk on Virtual Desktops.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
                </property>
                <item>
                 <property name="text">
@@ -5489,7 +5489,7 @@
              <item row="3" column="1">
               <widget class="QComboBox" name="kcfg_focusMeta">
                <property name="toolTip">
-                <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;What types of window can be focused/moved using Hyprkite's focus/move keys in meta Mode. &lt;/p&gt;&lt;p&gt;Meta shortcuts: &lt;span style=&quot; font-weight:700;&quot;&gt;MetaFocusLeft&lt;/span&gt;, &lt;span style=&quot; font-weight:700;&quot;&gt;MetaFocusRight&lt;/span&gt;, &lt;span style=&quot; font-weight:700;&quot;&gt;MetaFocusUp&lt;/span&gt;, &lt;span style=&quot; font-weight:700;&quot;&gt;MetaFocusDown&lt;/span&gt;&lt;/p&gt;&lt;p&gt;These Meta Shortcuts have configured on the same Focus keys. Can be overridden in Hyprkite Meta Mode configuration settings (see wiki).&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;Special : focus up - &lt;/span&gt;walk on screens. &lt;span style=&quot; font-weight:700;&quot;&gt;focus down - &lt;/span&gt;walk on all the windows, even those that are not managed and registered by Hyprkite. &lt;span style=&quot; font-weight:700;&quot;&gt;focus left/right - &lt;/span&gt;walk on Virtual Desktops.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+                <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;What types of window can be focused/moved using Plasmyr's focus/move keys in meta Mode. &lt;/p&gt;&lt;p&gt;Meta shortcuts: &lt;span style=&quot; font-weight:700;&quot;&gt;MetaFocusLeft&lt;/span&gt;, &lt;span style=&quot; font-weight:700;&quot;&gt;MetaFocusRight&lt;/span&gt;, &lt;span style=&quot; font-weight:700;&quot;&gt;MetaFocusUp&lt;/span&gt;, &lt;span style=&quot; font-weight:700;&quot;&gt;MetaFocusDown&lt;/span&gt;&lt;/p&gt;&lt;p&gt;These Meta Shortcuts have configured on the same Focus keys. Can be overridden in Plasmyr Meta Mode configuration settings (see wiki).&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;Special : focus up - &lt;/span&gt;walk on screens. &lt;span style=&quot; font-weight:700;&quot;&gt;focus down - &lt;/span&gt;walk on all the windows, even those that are not managed and registered by Plasmyr. &lt;span style=&quot; font-weight:700;&quot;&gt;focus left/right - &lt;/span&gt;walk on Virtual Desktops.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
                </property>
                <property name="currentIndex">
                 <number>1</number>
@@ -5603,10 +5603,10 @@
                   <bool>false</bool>
                  </property>
                  <property name="toolTip">
-                  <string>Move the pointer only when focus changes through a Hyprkite shortcut, never when a new window takes focus on its own</string>
+                  <string>Move the pointer only when focus changes through a Plasmyr shortcut, never when a new window takes focus on its own</string>
                  </property>
                  <property name="text">
-                  <string>Only on Hyprkite shortcuts</string>
+                  <string>Only on Plasmyr shortcuts</string>
                  </property>
                 </widget>
                </item>
@@ -5643,7 +5643,7 @@
                   <bool>false</bool>
                  </property>
                  <property name="toolTip">
-                  <string>Move mouse cursor to the center of a window that opens, or of the newly focused window when one closes. Only matters while "Only on Hyprkite shortcuts" is checked.</string>
+                  <string>Move mouse cursor to the center of a window that opens, or of the newly focused window when one closes. Only matters while "Only on Plasmyr shortcuts" is checked.</string>
                  </property>
                  <property name="text">
                   <string>Also when a window opens or closes</string>
@@ -5745,7 +5745,7 @@
           <item row="0" column="1">
            <widget class="QLineEdit" name="kcfg_ignoreClass">
             <property name="toolTip">
-             <string>Comma-separated list of window classes. Matching windows will not be tiled. These classes are always ignored: krunner, yakuake, spectacle, kded5, xwaylandvideobridge, plasmashell, ksplashqml, org.kde.plasmashell, org.kde.polkit-kde-authentication-agent-1, org.kde.kruler, kruler, kwin_wayland, ksmserver-logout-greeter, org.hyprkite.configurator</string>
+             <string>Comma-separated list of window classes. Matching windows will not be tiled. These classes are always ignored: krunner, yakuake, spectacle, kded5, xwaylandvideobridge, plasmashell, ksplashqml, org.kde.plasmashell, org.kde.polkit-kde-authentication-agent-1, org.kde.kruler, kruler, kwin_wayland, ksmserver-logout-greeter, org.plasmyr.configurator</string>
             </property>
            </widget>
           </item>
@@ -6164,7 +6164,7 @@
           <item row="4" column="1">
            <widget class="QPlainTextEdit" name="kcfg_floatConfig">
             <property name="toolTip">
-             <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;One rule per line. Format:&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt; font-weight:700;&quot;&gt;&amp;lt;ClassName&amp;gt;[,&amp;lt;ClassName&amp;gt;...][:&amp;lt;Title&amp;gt;]:&amp;lt;param&amp;gt;=&amp;lt;value&amp;gt;[,&amp;lt;param&amp;gt;=&amp;lt;value&amp;gt;...]&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Wrap title in [brackets] for substring match, e.g. [Firefox] matches &amp;quot;Mozilla Firefox&amp;quot;.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Without brackets the title is matched exactly.&lt;br/&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Class names match the window class (app id on Wayland). Resource names are matched only when &lt;i&gt;Also match resource name&lt;/i&gt; is enabled in the Rules tab.&lt;br/&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Examples:&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Make Hyprkite settings float:&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt; font-weight:700;&quot;&gt;systemsettings:Configure — System Settings:auto=1&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Windows with windowClass &lt;/span&gt;&lt;span style=&quot; font-size:10pt; font-weight:700;&quot;&gt;konsole,kate &lt;/span&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;will always be floating with init size width/height=60% of init screen and with left indent 120 pixel and top indent 10% of init screen height. &lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt; font-weight:700;&quot;&gt;konsole,kate:width=60,height=60,li=120px,ti=10%&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Windows with windowClass 'firefox' and title contain 'Firefox' word will have width: 60%,height: native and will float when open by could be tile later.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt; font-weight:700;&quot;&gt;firefox:[Firefox]:w=60,f=false,auto=true&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;window with any class and 'gimp' title will have shoudFloat=true&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt; font-weight:700;&quot;&gt;:gimp: (all defaults) &lt;/span&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;&lt;br/&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Params could be omit:&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;shoudFloat, f — makes window float forever. true or false (default: true)&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;auto, a — open window float. true or false (default:  'by default all new windows become floating' flag value )&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;width, w — 1-100 percent of screen (default: inherit global)&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;height, h — 1-100 percent of screen (default: inherit global)&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;leftIndent, left, li — offset from left in px (default) or % (e.g. 100, 50px, 20%). Default: inherit native&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;topIndent, top, ti — offset from top in px (default) or % (e.g. 100, 50px, 20%). Default: inherit native&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;stepWidth, sw — 0-100 percent of screen width by which the floating window move,expands/contracts per resize/move shortcut press (default: inherit global)&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;stepHeight, sh — 0-100 percent of screen height by which the floating window move,expands/contracts per resize/move shortcut press (default: inherit global)&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+             <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;One rule per line. Format:&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt; font-weight:700;&quot;&gt;&amp;lt;ClassName&amp;gt;[,&amp;lt;ClassName&amp;gt;...][:&amp;lt;Title&amp;gt;]:&amp;lt;param&amp;gt;=&amp;lt;value&amp;gt;[,&amp;lt;param&amp;gt;=&amp;lt;value&amp;gt;...]&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Wrap title in [brackets] for substring match, e.g. [Firefox] matches &amp;quot;Mozilla Firefox&amp;quot;.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Without brackets the title is matched exactly.&lt;br/&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Class names match the window class (app id on Wayland). Resource names are matched only when &lt;i&gt;Also match resource name&lt;/i&gt; is enabled in the Rules tab.&lt;br/&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Examples:&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Make Plasmyr settings float:&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt; font-weight:700;&quot;&gt;systemsettings:Configure — System Settings:auto=1&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Windows with windowClass &lt;/span&gt;&lt;span style=&quot; font-size:10pt; font-weight:700;&quot;&gt;konsole,kate &lt;/span&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;will always be floating with init size width/height=60% of init screen and with left indent 120 pixel and top indent 10% of init screen height. &lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt; font-weight:700;&quot;&gt;konsole,kate:width=60,height=60,li=120px,ti=10%&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Windows with windowClass 'firefox' and title contain 'Firefox' word will have width: 60%,height: native and will float when open by could be tile later.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt; font-weight:700;&quot;&gt;firefox:[Firefox]:w=60,f=false,auto=true&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;window with any class and 'gimp' title will have shoudFloat=true&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt; font-weight:700;&quot;&gt;:gimp: (all defaults) &lt;/span&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;&lt;br/&gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Params could be omit:&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;shoudFloat, f — makes window float forever. true or false (default: true)&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;auto, a — open window float. true or false (default:  'by default all new windows become floating' flag value )&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;width, w — 1-100 percent of screen (default: inherit global)&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;height, h — 1-100 percent of screen (default: inherit global)&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;leftIndent, left, li — offset from left in px (default) or % (e.g. 100, 50px, 20%). Default: inherit native&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;topIndent, top, ti — offset from top in px (default) or % (e.g. 100, 50px, 20%). Default: inherit native&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;stepWidth, sw — 0-100 percent of screen width by which the floating window move,expands/contracts per resize/move shortcut press (default: inherit global)&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;stepHeight, sh — 0-100 percent of screen height by which the floating window move,expands/contracts per resize/move shortcut press (default: inherit global)&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
             </property>
            </widget>
           </item>
@@ -7173,7 +7173,7 @@
        <item row="6" column="0">
         <widget class="QPlainTextEdit" name="kcfg_dockWindowClassConfig">
          <property name="toolTip">
-          <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Overriding default parameters for the specified WindowClass. Format:&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;WindowClass&lt;/span&gt;&lt;span style=&quot; font-weight:700; color:#ff0000;&quot;&gt;:&lt;/span&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;SpecialFlag,SpecialFlag...&lt;/span&gt;&lt;span style=&quot; font-weight:700; color:#ff0000;&quot;&gt;:&lt;/span&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;shortname=value,shortname=value...&amp;lt;Enter&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;format with specified titlе, you can specify only part of the title by writing it in square brackets:&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;WindowClass&lt;/span&gt;&lt;span style=&quot; font-weight:700; color:#ff0000;&quot;&gt;:&lt;/span&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;Title&lt;/span&gt;&lt;span style=&quot; font-weight:700; color:#ff0000;&quot;&gt;:&lt;/span&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;SpecialFlag,SpecialFlag...&lt;/span&gt;&lt;span style=&quot; font-weight:700; color:#ff0000;&quot;&gt;:&lt;/span&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;shortname=value,shortname=value...&amp;lt;Enter&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;pin - &lt;/span&gt;docked window with this flag will displace another if their positions are equal.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;left,right,top,bottom&lt;/span&gt; - you can use one them to explicitly set the initial position.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;auto&lt;/span&gt; - automatically makes a window docked. Hyprkite version &amp;gt;=0.9.9.1&lt;/p&gt;&lt;p&gt;You can only write down the parameters you want to change. You can see the short name of the parameter if you hover over any default parameter above.&lt;/p&gt;&lt;p&gt;Examples:&lt;/p&gt;&lt;p&gt;1. if Elisa switches to dock it will have higher priority, top dock position and 10% of screen height &lt;/p&gt;&lt;p&gt;org.kde.elisa&lt;span style=&quot; font-weight:700;&quot;&gt;:pin,top:hh=10&lt;/span&gt;&lt;/p&gt;&lt;p&gt;2. Conky automatic docking:     &lt;span style=&quot; font-family:'Hack'; font-weight:700;&quot;&gt;Conky&lt;/span&gt;&lt;span style=&quot; font-weight:700; color:#ff0000;&quot;&gt;:&lt;/span&gt;&lt;span style=&quot; font-family:'Hack'; font-weight:700;&quot;&gt;auto&lt;/span&gt;&lt;span style=&quot; font-weight:700; color:#ff0000;&quot;&gt;:&lt;/span&gt;&lt;span style=&quot; font-family:'Hack'; font-weight:700;&quot;/&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:'Hack';&quot;&gt;3.With title specified: &lt;/span&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;com.obsproject.Studio&lt;/span&gt;&lt;span style=&quot; font-weight:700; color:#ff0000;&quot;&gt;:&lt;/span&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;Scripts&lt;/span&gt;&lt;span style=&quot; font-weight:700; color:#ff0000;&quot;&gt;:&lt;/span&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;auto,left&lt;/span&gt;&lt;span style=&quot; font-weight:700; color:#ff0000;&quot;&gt;:&lt;/span&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;vw=50&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+          <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Overriding default parameters for the specified WindowClass. Format:&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;WindowClass&lt;/span&gt;&lt;span style=&quot; font-weight:700; color:#ff0000;&quot;&gt;:&lt;/span&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;SpecialFlag,SpecialFlag...&lt;/span&gt;&lt;span style=&quot; font-weight:700; color:#ff0000;&quot;&gt;:&lt;/span&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;shortname=value,shortname=value...&amp;lt;Enter&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;format with specified titlе, you can specify only part of the title by writing it in square brackets:&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;WindowClass&lt;/span&gt;&lt;span style=&quot; font-weight:700; color:#ff0000;&quot;&gt;:&lt;/span&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;Title&lt;/span&gt;&lt;span style=&quot; font-weight:700; color:#ff0000;&quot;&gt;:&lt;/span&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;SpecialFlag,SpecialFlag...&lt;/span&gt;&lt;span style=&quot; font-weight:700; color:#ff0000;&quot;&gt;:&lt;/span&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;shortname=value,shortname=value...&amp;lt;Enter&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;pin - &lt;/span&gt;docked window with this flag will displace another if their positions are equal.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;left,right,top,bottom&lt;/span&gt; - you can use one them to explicitly set the initial position.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;auto&lt;/span&gt; - automatically makes a window docked. Plasmyr version &amp;gt;=0.9.9.1&lt;/p&gt;&lt;p&gt;You can only write down the parameters you want to change. You can see the short name of the parameter if you hover over any default parameter above.&lt;/p&gt;&lt;p&gt;Examples:&lt;/p&gt;&lt;p&gt;1. if Elisa switches to dock it will have higher priority, top dock position and 10% of screen height &lt;/p&gt;&lt;p&gt;org.kde.elisa&lt;span style=&quot; font-weight:700;&quot;&gt;:pin,top:hh=10&lt;/span&gt;&lt;/p&gt;&lt;p&gt;2. Conky automatic docking:     &lt;span style=&quot; font-family:'Hack'; font-weight:700;&quot;&gt;Conky&lt;/span&gt;&lt;span style=&quot; font-weight:700; color:#ff0000;&quot;&gt;:&lt;/span&gt;&lt;span style=&quot; font-family:'Hack'; font-weight:700;&quot;&gt;auto&lt;/span&gt;&lt;span style=&quot; font-weight:700; color:#ff0000;&quot;&gt;:&lt;/span&gt;&lt;span style=&quot; font-family:'Hack'; font-weight:700;&quot;/&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:'Hack';&quot;&gt;3.With title specified: &lt;/span&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;com.obsproject.Studio&lt;/span&gt;&lt;span style=&quot; font-weight:700; color:#ff0000;&quot;&gt;:&lt;/span&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;Scripts&lt;/span&gt;&lt;span style=&quot; font-weight:700; color:#ff0000;&quot;&gt;:&lt;/span&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;auto,left&lt;/span&gt;&lt;span style=&quot; font-weight:700; color:#ff0000;&quot;&gt;:&lt;/span&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;vw=50&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
          </property>
         </widget>
        </item>
@@ -7662,7 +7662,7 @@
           <item>
            <widget class="QCheckBox" name="kcfg_learnRefusedMinSize">
             <property name="toolTip">
-             <string>Some applications stay larger than the size they report as their minimum. Hyprkite then uses the size the window keeps as its minimum, so it no longer overlaps its neighbours.</string>
+             <string>Some applications stay larger than the size they report as their minimum. Plasmyr then uses the size the window keeps as its minimum, so it no longer overlaps its neighbours.</string>
             </property>
             <property name="text">
              <string>Learn the real minimum size of windows that refuse to shrink</string>
@@ -7675,7 +7675,7 @@
           <item>
            <widget class="QCheckBox" name="kcfg_clipOversizedWindows">
             <property name="toolTip">
-             <string>Tiles ignore the minimum size of windows, and the part of a window that stays larger than its tile is cut off, as in Hyprland. Needs the Hyprkite Clip desktop effect; without it the window keeps its minimum size.</string>
+             <string>Tiles ignore the minimum size of windows, and the part of a window that stays larger than its tile is cut off, as in Hyprland. Needs the Plasmyr Clip desktop effect; without it the window keeps its minimum size.</string>
             </property>
             <property name="text">
              <string>Cut off windows that do not fit their tile (Hyprland style)</string>
@@ -7805,7 +7805,7 @@
           <string>Keep a newly opened window invisible until the compositor has applied its tiled position. Prevents a window from being shown at the default position first, which is noticeable on slower systems.</string>
          </property>
          <property name="text">
-          <string>Hide new windows until Hyprkite has placed them</string>
+          <string>Hide new windows until Plasmyr has placed them</string>
          </property>
         </widget>
        </item>
@@ -7934,7 +7934,7 @@
                 </font>
                </property>
                <property name="toolTip">
-                <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:12pt;&quot;&gt;logs all windows that Hyprkite indexes and manages&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+                <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:12pt;&quot;&gt;logs all windows that Plasmyr indexes and manages&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
                </property>
                <property name="text">
                 <string>Added new windows</string>
@@ -7952,7 +7952,7 @@
                 </font>
                </property>
                <property name="toolTip">
-                <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:12pt;&quot;&gt;logs all windows that Hyprkite does not manage for many reasons: service, dialog, etc.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+                <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:12pt;&quot;&gt;logs all windows that Plasmyr does not manage for many reasons: service, dialog, etc.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
                </property>
                <property name="text">
                 <string>Filtered new windows</string>

@@ -1,7 +1,7 @@
 version: "3"
 
 vars:
-  PROJECT_NAME: "hyprkite"
+  PROJECT_NAME: "plasmyr"
   PROJECT_VER:
     sh: "git describe --tags --abbrev=0 || echo ''"
   PROJECT_REV:
@@ -9,7 +9,7 @@ vars:
   KWINPKG_FILE_EXT: "kwinscript"
 
   # A release package is built from the exact commit a tag points at, so its
-  # name is simply hyprkite-<tag>.kwinscript. Any other commit gets a suffix
+  # name is simply plasmyr-<tag>.kwinscript. Any other commit gets a suffix
   # describing where it came from: -git on master, the branch name elsewhere.
   RELEASE_TAG:
     sh: "git describe --tags --exact-match HEAD 2>/dev/null || true"
@@ -148,7 +148,7 @@ tasks:
       - bash tools/update-translations.sh
 
   effect:
-    desc: Build the Hyprkite Clip KWin effect (effect/)
+    desc: Build the Plasmyr Clip KWin effect (effect/)
     dir: effect
     cmds:
       - cmake -B build -DCMAKE_BUILD_TYPE=Release
@@ -158,22 +158,22 @@ tasks:
       - metadata.json
       - CMakeLists.txt
     generates:
-      - build/bin/kwin/effects/plugins/hyprkiteclip.so
+      - build/bin/kwin/effects/plugins/plasmyrclip.so
 
   effect-install:
-    desc: Install the Hyprkite Clip effect for KWin (sudo) and load it
+    desc: Install the Plasmyr Clip effect for KWin (sudo) and load it
     deps: [effect]
     cmds:
-      - sudo install -Dm644 effect/build/bin/kwin/effects/plugins/hyprkiteclip.so /usr/lib/qt6/plugins/kwin/effects/plugins/hyprkiteclip.so
-      - sed "s|@SOURCE_DIR@|$PWD/effect|g; s|@USER@|$USER|g" effect/hyprkiteclip.hook | sudo install -Dm644 /dev/stdin /etc/pacman.d/hooks/hyprkiteclip.hook
-      - qdbus6 org.kde.KWin /Effects unloadEffect hyprkiteclip || true
-      - qdbus6 org.kde.KWin /Effects loadEffect hyprkiteclip
+      - sudo install -Dm644 effect/build/bin/kwin/effects/plugins/plasmyrclip.so /usr/lib/qt6/plugins/kwin/effects/plugins/plasmyrclip.so
+      - sed "s|@SOURCE_DIR@|$PWD/effect|g; s|@USER@|$USER|g" effect/plasmyrclip.hook | sudo install -Dm644 /dev/stdin /etc/pacman.d/hooks/plasmyrclip.hook
+      - qdbus6 org.kde.KWin /Effects unloadEffect plasmyrclip || true
+      - qdbus6 org.kde.KWin /Effects loadEffect plasmyrclip
       # KWin never unloads a plugin library, so a rebuilt effect only takes
       # over at the next login.
-      - echo "If KWin had loaded Hyprkite Clip before, log out and in to use the new build."
+      - echo "If KWin had loaded Plasmyr Clip before, log out and in to use the new build."
 
   effect-uninstall:
-    desc: Unload and remove the Hyprkite Clip effect
+    desc: Unload and remove the Plasmyr Clip effect
     cmds:
-      - qdbus6 org.kde.KWin /Effects unloadEffect hyprkiteclip || true
-      - sudo rm -f /usr/lib/qt6/plugins/kwin/effects/plugins/hyprkiteclip.so /etc/pacman.d/hooks/hyprkiteclip.hook
+      - qdbus6 org.kde.KWin /Effects unloadEffect plasmyrclip || true
+      - sudo rm -f /usr/lib/qt6/plugins/kwin/effects/plugins/plasmyrclip.so /etc/pacman.d/hooks/plasmyrclip.hook

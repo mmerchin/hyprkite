@@ -123,35 +123,35 @@ class TileLayout implements ILayout {
     return other;
   }
 
-  public handleShortcut(ctx: EngineContext, input: HyprkiteAction) {
+  public handleShortcut(ctx: EngineContext, input: PlasmyrAction) {
     switch (input) {
-      case HyprkiteAction.DWMLeft:
+      case PlasmyrAction.DWMLeft:
         this.masterRatio = clip(
           slide(this.masterRatio, -0.05),
           TileLayout.MIN_MASTER_RATIO,
           TileLayout.MAX_MASTER_RATIO,
         );
         break;
-      case HyprkiteAction.DWMRight:
+      case PlasmyrAction.DWMRight:
         this.masterRatio = clip(
           slide(this.masterRatio, +0.05),
           TileLayout.MIN_MASTER_RATIO,
           TileLayout.MAX_MASTER_RATIO,
         );
         break;
-      case HyprkiteAction.Increase:
+      case PlasmyrAction.Increase:
         // TODO: define arbitrary constant
         if (this.numMaster < 10) this.numMaster += 1;
         ctx.showNotification(this.description);
         break;
-      case HyprkiteAction.Decrease:
+      case PlasmyrAction.Decrease:
         if (this.numMaster > 0) this.numMaster -= 1;
         ctx.showNotification(this.description);
         break;
-      case HyprkiteAction.Rotate:
+      case PlasmyrAction.Rotate:
         this.parts.rotate(90);
         break;
-      case HyprkiteAction.RotatePart:
+      case PlasmyrAction.RotatePart:
         this.parts.inner.primary.rotate(90);
         break;
       default:

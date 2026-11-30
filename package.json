@@ -1,8 +1,8 @@
 {
-  "name": "hyprkite",
+  "name": "plasmyr",
   "version": "0.9.11.1",
   "description": "A dynamic tiling extension for KWin",
-  "main": "hyprkite.js",
+  "main": "plasmyr.js",
   "directories": {
     "test": "test"
   },

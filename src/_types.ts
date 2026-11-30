@@ -10,7 +10,7 @@ type PartialWithRequired<T, K extends keyof T> = Partial<T> &
   Required<Pick<T, K>>;
 type percentType = number;
 type Direction = "up" | "down" | "left" | "right";
-/* Where the pointer should land when Hyprkite moves it: the center of the
+/* Where the pointer should land when Plasmyr moves it: the center of the
  * active window or the center of the active screen. */
 type PointerTarget = "window" | "screen";
 // TODO: DELETE Position type
@@ -277,7 +277,7 @@ const WindowState = {
 type WindowState = (typeof WindowState)[keyof typeof WindowState];
 type ToggleableState = Extract<WindowState, "Tiled" | "Floating" | "Docked">;
 
-const HyprkiteAction = {
+const PlasmyrAction = {
   FocusNext: "FocusNext",
   FocusPrev: "FocusPrev",
   DWMLeft: "DWMLeft",
@@ -361,7 +361,7 @@ const HyprkiteAction = {
   AlterRegister: "AlterRegister",
   ToggleRegister: "ToggleRegister",
 } as const;
-type HyprkiteAction = (typeof HyprkiteAction)[keyof typeof HyprkiteAction];
+type PlasmyrAction = (typeof PlasmyrAction)[keyof typeof PlasmyrAction];
 
 // Logging
 const LogModules = {

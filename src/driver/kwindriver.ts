@@ -33,8 +33,8 @@ const LayoutOSDNames: { [id: string]: { name: string; icon: string } } = {
 type RunningShortcutSeq = {
   pressTime: number;
   seq: ShortcutSequence[];
-  finishAction: HyprkiteAction | null | "empty";
-  actionCandidate: HyprkiteAction | null;
+  finishAction: PlasmyrAction | null | "empty";
+  actionCandidate: PlasmyrAction | null;
 };
 
 function logProtectedError(e: any) {
@@ -267,7 +267,7 @@ class KWinDriver implements IDriverContext {
       if (this._disposed) return;
       if (loaded && !CLIP_EFFECT_LOADED) {
         CLIP_EFFECT_LOADED = true;
-        info("Hyprkite Clip effect found");
+        info("Plasmyr Clip effect found");
         this.control.onSurfaceUpdate(this, "forcedArrangeScreen");
       } else if (!loaded && retry)
         this.setTimeout(() => this.checkClipEffect(false), 3000);
@@ -785,22 +785,22 @@ class KWinDriver implements IDriverContext {
   }
   /* While the chooser is open, the focus shortcuts drive its selection instead
    * of moving focus between windows. Returns true when the action was consumed. */
-  public handleLayoutChooserShortcut(action: HyprkiteAction): boolean {
+  public handleLayoutChooserShortcut(action: PlasmyrAction): boolean {
     if (!layoutChooserDialog.isOpen()) return false;
 
     switch (action) {
-      case HyprkiteAction.DWMLeft:
-      case HyprkiteAction.FocusLeft:
+      case PlasmyrAction.DWMLeft:
+      case PlasmyrAction.FocusLeft:
         layoutChooserDialog.navigate(-1, 0);
         return true;
-      case HyprkiteAction.DWMRight:
-      case HyprkiteAction.FocusRight:
+      case PlasmyrAction.DWMRight:
+      case PlasmyrAction.FocusRight:
         layoutChooserDialog.navigate(1, 0);
         return true;
-      case HyprkiteAction.FocusUp:
+      case PlasmyrAction.FocusUp:
         layoutChooserDialog.navigate(0, -1);
         return true;
-      case HyprkiteAction.FocusDown:
+      case PlasmyrAction.FocusDown:
         layoutChooserDialog.navigate(0, 1);
         return true;
       default:
@@ -862,7 +862,7 @@ class KWinDriver implements IDriverContext {
       timeout ?? CONFIG.notificationDuration + 5,
     );
   }
-  public alterRegisterHdl(action: HyprkiteAction) {
+  public alterRegisterHdl(action: PlasmyrAction) {
     switch (action) {
       case "AlterRegister": {
         this._isRegister.state = !this._isRegister.state;
@@ -1521,7 +1521,7 @@ class KWinDriver implements IDriverContext {
   private _onShortcut(shortcut: Shortcut) {
     this._shortcutPressTime = getTime();
     const token = ++this._shortcutFinishToken;
-    const control = (action: HyprkiteAction | null) => {
+    const control = (action: PlasmyrAction | null) => {
       if (shortcut.name) {
         LOG?.send("shortcut", "ControlFuncCall", `action:${action}`);
         this.control.onShortcut(this, action, "shortcutCB");
@@ -1644,9 +1644,9 @@ class KWinDriver implements IDriverContext {
     for (const shortcut of this._shortcuts.values()) {
       const action = shortcut.action;
       const registerAction = shortcut.registerAction;
-      const isRegisterAction = (a: HyprkiteAction | null) =>
-        a === HyprkiteAction.AlterRegister ||
-        a === HyprkiteAction.ToggleRegister;
+      const isRegisterAction = (a: PlasmyrAction | null) =>
+        a === PlasmyrAction.AlterRegister ||
+        a === PlasmyrAction.ToggleRegister;
       if (isRegisterAction(action) || isRegisterAction(registerAction)) {
         if (action !== registerAction) {
           warning(
@@ -1774,7 +1774,7 @@ class KWinDriver implements IDriverContext {
       );
       if (client.active && window !== null) {
         this.control.onWindowFocused(this, window);
-        /* A new window takes focus without any Hyprkite shortcut. */
+        /* A new window takes focus without any Plasmyr shortcut. */
         this.requestPointerOnNewWindow(window);
       }
     });
@@ -1953,7 +1953,7 @@ class KWinDriver implements IDriverContext {
   }
 
   /* Whether window-list changes (open, close) may move the pointer. They are
-   * not Hyprkite shortcuts, so the shortcuts-only option applies. */
+   * not Plasmyr shortcuts, so the shortcuts-only option applies. */
   private _windowListPointerAllowed(): boolean {
     if (!CONFIG.movePointerOnFocus) return false;
     return (
@@ -1997,7 +1997,7 @@ class KWinDriver implements IDriverContext {
     if (!this._layoutPassActive) this._flushPointerRequest();
   }
 
-  /* A window opened without any Hyprkite shortcut. The move lands on the
+  /* A window opened without any Plasmyr shortcut. The move lands on the
    * window center, which is only known once the tiled geometry is applied;
    * _flushPointerRequest waits for it. */
   public requestPointerOnNewWindow(window: WindowClass): void {

@@ -13,7 +13,7 @@ case "$edition" in
 esac
 
 projdir=$(realpath "$(dirname "$0")/..")
-ctname="hyprkite-$edition"
+ctname="plasmyr-$edition"
 
 Xephyr \
 	-dpi 96 \

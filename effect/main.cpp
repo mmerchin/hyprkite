@@ -1,13 +1,13 @@
 /*
-    SPDX-FileCopyrightText: 2026 Hyprkite contributors
+    SPDX-FileCopyrightText: 2026 Plasmyr contributors
     SPDX-License-Identifier: MIT
 
     Hyprland draws a tiled window only inside its tile: when the client keeps a
     larger buffer than the tile, the rest is cut off. KWin scripts cannot change
-    how a window is painted, so Hyprkite tells this effect the tile size of such
+    how a window is painted, so Plasmyr tells this effect the tile size of such
     windows over D-Bus and the effect clips them to it.
 
-    D-Bus: org.kde.KWin /HyprkiteClip org.hyprkite.Clip
+    D-Bus: org.kde.KWin /PlasmyrClip org.plasmyr.Clip
       setClip(QString internalId, double width, double height)
       clearClip(QString internalId)
     The clip rectangle starts at the window's frame position, so it follows the
@@ -33,31 +33,31 @@
 namespace KWin
 {
 
-class HyprkiteClipEffect : public Effect
+class PlasmyrClipEffect : public Effect
 {
     Q_OBJECT
-    Q_CLASSINFO("D-Bus Interface", "org.hyprkite.Clip")
+    Q_CLASSINFO("D-Bus Interface", "org.plasmyr.Clip")
 
 public:
-    HyprkiteClipEffect()
+    PlasmyrClipEffect()
     {
-        QDBusConnection::sessionBus().registerObject(QStringLiteral("/HyprkiteClip"), this,
+        QDBusConnection::sessionBus().registerObject(QStringLiteral("/PlasmyrClip"), this,
                                                      QDBusConnection::ExportScriptableSlots);
         connect(effects, &EffectsHandler::windowClosed, this, [this](EffectWindow *w) {
             m_clips.remove(w->internalId());
         });
     }
 
-    ~HyprkiteClipEffect() override
+    ~PlasmyrClipEffect() override
     {
-        QDBusConnection::sessionBus().unregisterObject(QStringLiteral("/HyprkiteClip"));
+        QDBusConnection::sessionBus().unregisterObject(QStringLiteral("/PlasmyrClip"));
     }
 
     /* KWin has no stable plugin ABI, so only load into the KWin this was
      * built against; after a KWin update the effect stays off until rebuilt. */
     static bool supported()
     {
-        return QCoreApplication::applicationVersion() == QStringLiteral(HYPRKITE_KWIN_VERSION);
+        return QCoreApplication::applicationVersion() == QStringLiteral(PLASMYR_KWIN_VERSION);
     }
 
     /* Kept in the paint chain while any window has a clip. */
@@ -226,7 +226,7 @@ private:
     QHash<QUuid, QSizeF> m_clips;
 };
 
-KWIN_EFFECT_FACTORY_SUPPORTED(HyprkiteClipEffect, "metadata.json", return HyprkiteClipEffect::supported();)
+KWIN_EFFECT_FACTORY_SUPPORTED(PlasmyrClipEffect, "metadata.json", return PlasmyrClipEffect::supported();)
 
 } // namespace KWin
 

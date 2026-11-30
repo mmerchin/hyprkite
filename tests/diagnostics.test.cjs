@@ -25,7 +25,7 @@ function escapeRegExp(value) {
 }
 
 function fixture({ withQdbus = true, withKscreen = true } = {}) {
-  const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'hyprkite diagnostics '));
+  const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'plasmyr diagnostics '));
   fixtures.push(directory);
 
   const home = path.join(directory, 'home');
@@ -35,7 +35,7 @@ function fixture({ withQdbus = true, withKscreen = true } = {}) {
   const bin = path.join(directory, 'bin');
   for (const directoryName of [
     config,
-    path.join(data, 'kwin/scripts/hyprkite'),
+    path.join(data, 'kwin/scripts/plasmyr'),
     path.join(data, 'kwin/scripts/huake'),
     out,
     bin,
@@ -51,11 +51,11 @@ function fixture({ withQdbus = true, withKscreen = true } = {}) {
   const privateEmail = 'user@example.com';
 
   const kwinrc = `[Plugins]
-hyprkiteEnabled=true
+plasmyrEnabled=true
 huakeEnabled=true
 blurEnabled=true
 
-[Script-hyprkite]
+[Script-plasmyr]
 tileLayoutEnabled=true
 ignoreTitle=Top Secret Project
 floatConfig=secretapp:Top Secret Window
@@ -71,18 +71,18 @@ floatingTitle=Legacy Secret Caption
   fs.writeFileSync(path.join(config, 'kwinrc'), kwinrc);
 
   const shortcuts = String.raw`[kwin]
-HyprkiteFocusNext=Meta+.\tMeta+Ctrl+F10,none,Hyprkite: Focus Next
-HyprkiteFocusPrev=Meta+\\,\tMeta+Ctrl+F9,none,Hyprkite: Focus Previous
-HyprkiteFocusDown=Meta+J,none,Hyprkite: Focus Down
+PlasmyrFocusNext=Meta+.\tMeta+Ctrl+F10,none,Plasmyr: Focus Next
+PlasmyrFocusPrev=Meta+\\,\tMeta+Ctrl+F9,none,Plasmyr: Focus Previous
+PlasmyrFocusDown=Meta+J,none,Plasmyr: Focus Down
 OtherFocus=Meta+J,none,Other: Focus
 `;
   fs.writeFileSync(path.join(config, 'kglobalshortcutsrc'), shortcuts);
 
   fs.writeFileSync(
-    path.join(data, 'kwin/scripts/hyprkite/metadata.json'),
+    path.join(data, 'kwin/scripts/plasmyr/metadata.json'),
     JSON.stringify({
       KPlugin: {
-        Name: 'Hyprkite',
+        Name: 'Plasmyr',
         Version: '0.9.11.0',
         Description: 'A dynamic tiling script for KWin (4197587)',
       },
@@ -119,7 +119,7 @@ OtherFocus=Meta+J,none,Other: Focus
   if (withKscreen) {
     writeExecutable(
       path.join(bin, 'kscreen-doctor'),
-      `#!/bin/sh\ncat <<'HYPRKITE_EOF'\n${kscreen}\nHYPRKITE_EOF\n`,
+      `#!/bin/sh\ncat <<'PLASMYR_EOF'\n${kscreen}\nPLASMYR_EOF\n`,
     );
   } else {
     writeExecutable(path.join(bin, 'kscreen-doctor'), "#!/bin/sh\nexit 1\n");
@@ -167,9 +167,9 @@ Refresh Rate: 59999
       `#!/bin/sh
 case "$*" in
   *supportInformation*)
-    cat <<'HYPRKITE_EOF'
+    cat <<'PLASMYR_EOF'
 ${supportInfo}
-HYPRKITE_EOF
+PLASMYR_EOF
     ;;
   *isScriptLoaded*)
     echo true
@@ -216,13 +216,13 @@ esac
   };
 }
 
-test('collects the environment and every Hyprkite setting without private data', () => {
+test('collects the environment and every Plasmyr setting without private data', () => {
   const current = fixture();
   const result = current.run(['--stdout']);
   assert.equal(result.status, 0, result.stderr);
   const output = result.stdout;
 
-  assert.match(output, /^Hyprkite diagnostics$/m);
+  assert.match(output, /^Plasmyr diagnostics$/m);
   assert.match(output, /^Package: user install$/m);
   assert.match(output, /^Version: 0\.9\.11\.0$/m);
   assert.match(output, /^Revision: 4197587$/m);
@@ -230,7 +230,7 @@ test('collects the environment and every Hyprkite setting without private data',
   assert.match(output, /^Loaded in KWin: yes$/m);
 
   assert.match(output, /huake 1\.0\.0 \(user\)/);
-  assert.match(output, /hyprkite 0\.9\.11\.0 \(user\)/);
+  assert.match(output, /plasmyr 0\.9\.11\.0 \(user\)/);
   assert.match(output, /Other enabled plugins\/effects:/);
   assert.match(output, /^  blur$/m);
 
@@ -246,11 +246,11 @@ test('collects the environment and every Hyprkite setting without private data',
   assert.doesNotMatch(output, /Loaded Effects:/);
 
   assert.ok(
-    output.includes('HyprkiteFocusPrev = "Meta+,, Meta+Ctrl+F9"'),
+    output.includes('PlasmyrFocusPrev = "Meta+,, Meta+Ctrl+F9"'),
   );
-  assert.ok(output.includes('HyprkiteFocusNext = "Meta+., Meta+Ctrl+F10"'));
+  assert.ok(output.includes('PlasmyrFocusNext = "Meta+., Meta+Ctrl+F10"'));
   assert.match(output, /Conflicts with other KWin shortcuts:/);
-  assert.match(output, /HyprkiteFocusDown \(Hyprkite: Focus Down\)/);
+  assert.match(output, /PlasmyrFocusDown \(Plasmyr: Focus Down\)/);
   assert.match(output, /OtherFocus \(Other: Focus\)/);
 
   const configXml = fs.readFileSync(path.join(root, 'res/config.xml'), 'utf8');
@@ -300,7 +300,7 @@ test('collects the environment and every Hyprkite setting without private data',
   assert.match(output, /<email>/);
 
   assert.deepEqual(
-    fs.readdirSync(current.out).filter((name) => name.startsWith('hyprkite-diagnostics-')),
+    fs.readdirSync(current.out).filter((name) => name.startsWith('plasmyr-diagnostics-')),
     [],
   );
 });
@@ -340,11 +340,11 @@ test('writes a report file by default and honors --output', () => {
 
   const files = fs
     .readdirSync(current.out)
-    .filter((name) => name.startsWith('hyprkite-diagnostics-'));
+    .filter((name) => name.startsWith('plasmyr-diagnostics-'));
   assert.equal(files.length, 1);
   const content = fs.readFileSync(path.join(current.out, files[0]), 'utf8');
-  assert.match(content, /Hyprkite diagnostics/);
-  assert.match(content, /^Hyprkite configuration$/m);
+  assert.match(content, /Plasmyr diagnostics/);
+  assert.match(content, /^Plasmyr configuration$/m);
 
   const second = current.run(['-o', 'custom.txt']);
   assert.equal(second.status, 0, second.stderr);

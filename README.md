@@ -1,24 +1,24 @@
-# Hyprkite
+# Plasmyr
 
-Hyprkite is a fork of [Krohnkite](https://codeberg.org/anametologin/Krohnkite), the dynamic tiling extension for KWin 6. It keeps Krohnkite's layouts and adds Hyprland-style tiling features on top. All credit for the original work goes to Eon S. Jeon and anametologin.
+Plasmyr is a fork of [Krohnkite](https://codeberg.org/anametologin/Krohnkite), the dynamic tiling extension for KWin 6. It keeps Krohnkite's layouts and adds Hyprland-style tiling features on top. All credit for the original work goes to Eon S. Jeon and anametologin.
 
-## Installing Hyprkite
+## Installing Plasmyr
 
-Hyprkite ships as one package with three parts:
+Plasmyr ships as one package with three parts:
 
-- **The KWin script** (`/usr/share/kwin/scripts/hyprkite`): all layouts, shortcuts and settings. Written in TypeScript and compiled to JavaScript, so it works on any KWin 6.
-- **The Hyprkite Clip effect** (`/usr/lib/qt6/plugins/kwin/effects/plugins/hyprkiteclip.so`): a small native KWin effect that crops tiled windows larger than their tile, the way Hyprland does. It is optional. Without it, or when it was built for a different KWin version, the script falls back to Krohnkite's behaviour and leaves such windows at their minimum size.
+- **The KWin script** (`/usr/share/kwin/scripts/plasmyr`): all layouts, shortcuts and settings. Written in TypeScript and compiled to JavaScript, so it works on any KWin 6.
+- **The Plasmyr Clip effect** (`/usr/lib/qt6/plugins/kwin/effects/plugins/plasmyrclip.so`): a small native KWin effect that crops tiled windows larger than their tile, the way Hyprland does. It is optional. Without it, or when it was built for a different KWin version, the script falls back to Krohnkite's behaviour and leaves such windows at their minimum size.
 - **The Klassy window decoration** ([paulmcauley/klassy](https://github.com/paulmcauley/klassy), GPL): built unchanged from the release pinned by the `third_party/klassy` submodule. The package replaces a separately installed `klassy` package; your Klassy settings are kept. The clip effect works with any decoration, Klassy is just the one we ship.
 
 ### Arch Linux (AUR)
 
 ```
-yay -S hyprkite-git
+yay -S plasmyr-git
 ```
 
-Then enable **Hyprkite** in _System Settings_ > _Window Management_ > _KWin Scripts_, pick **Klassy** under _Window Decorations_ if you want it, and log out and back in once so KWin loads the effect.
+Then enable **Plasmyr** in _System Settings_ > _Window Management_ > _KWin Scripts_, pick **Klassy** under _Window Decorations_ if you want it, and log out and back in once so KWin loads the effect.
 
-The effect links against KWin's internal API, so it has to match the installed KWin exactly. After a KWin upgrade, rebuild the package (`yay -S hyprkite-git` again). Until then the effect stays disabled and the script keeps working.
+The effect links against KWin's internal API, so it has to match the installed KWin exactly. After a KWin upgrade, rebuild the package (`yay -S plasmyr-git` again). Until then the effect stays disabled and the script keeps working.
 
 ### Building the package yourself
 

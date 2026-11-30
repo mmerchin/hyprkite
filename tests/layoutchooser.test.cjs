@@ -30,7 +30,7 @@ function transpile(relativePath) {
 test('LayoutChooser action opens the chooser and does not arrange', () => {
   const context = vm.createContext({
     CONFIG: { movePointerOnFocus: false },
-    HyprkiteAction: new Proxy({}, { get: (_target, action) => String(action) }),
+    PlasmyrAction: new Proxy({}, { get: (_target, action) => String(action) }),
     getMethodName: () => 'test',
   });
   const source = `${transpile('src/engine/engine.ts')}\n${transpile('src/engine/control.ts')}`;
@@ -49,7 +49,7 @@ test('LayoutChooser action opens the chooser and does not arrange', () => {
       showLayoutChooser: () => calls.push(['chooser']),
       handleLayoutChooserShortcut: () => false,
     };
-    controller.onShortcut(ctx, HyprkiteAction.LayoutChooser, 'keyboard');
+    controller.onShortcut(ctx, PlasmyrAction.LayoutChooser, 'keyboard');
     return calls;
   })()`, context);
   assert.deepEqual(JSON.parse(JSON.stringify(calls)), [['chooser']]);
@@ -58,7 +58,7 @@ test('LayoutChooser action opens the chooser and does not arrange', () => {
 test('focus shortcuts consumed by the chooser neither move window focus nor arrange', () => {
   const context = vm.createContext({
     CONFIG: { movePointerOnFocus: false },
-    HyprkiteAction: new Proxy({}, { get: (_target, action) => String(action) }),
+    PlasmyrAction: new Proxy({}, { get: (_target, action) => String(action) }),
     getMethodName: () => 'test',
   });
   const source = `${transpile('src/engine/engine.ts')}\n${transpile('src/engine/control.ts')}`;
@@ -78,8 +78,8 @@ test('focus shortcuts consumed by the chooser neither move window focus nor arra
       showLayoutChooser: () => calls.push(['chooser']),
       handleLayoutChooserShortcut: (action) => action === 'FocusLeft',
     };
-    controller.onShortcut(ctx, HyprkiteAction.FocusLeft, 'keyboard');
-    controller.onShortcut(ctx, HyprkiteAction.FocusRight, 'keyboard');
+    controller.onShortcut(ctx, PlasmyrAction.FocusLeft, 'keyboard');
+    controller.onShortcut(ctx, PlasmyrAction.FocusRight, 'keyboard');
     return calls;
   })()`, context);
   assert.deepEqual(JSON.parse(JSON.stringify(calls)), [
@@ -227,7 +227,7 @@ test('the chooser opens on another surface even when it is already open', () => 
 test('focus shortcuts navigate the open chooser instead of the windows', () => {
   const calls = [];
   const context = vm.createContext({
-    HyprkiteAction: new Proxy({}, { get: (_target, action) => String(action) }),
+    PlasmyrAction: new Proxy({}, { get: (_target, action) => String(action) }),
     layoutChooserDialog: {
       isOpen: () => true,
       navigate: (dx, dy) => calls.push([dx, dy]),
@@ -252,7 +252,7 @@ test('focus shortcuts navigate the open chooser instead of the windows', () => {
 test('focus shortcuts are left alone when the chooser is closed', () => {
   const calls = [];
   const context = vm.createContext({
-    HyprkiteAction: new Proxy({}, { get: (_target, action) => String(action) }),
+    PlasmyrAction: new Proxy({}, { get: (_target, action) => String(action) }),
     layoutChooserDialog: {
       isOpen: () => false,
       navigate: (dx, dy) => calls.push([dx, dy]),
@@ -442,12 +442,12 @@ test('main.qml wires chooser clicks and keyboard navigation to the runtime', () 
 test('LayoutChooserSC is bound to the LayoutChooser action', () => {
   const handler = shortcuts.match(/ShortcutHandler\s*\{\s*id: layoutChooser;([\s\S]*?)\n\s*\}/);
   assert.ok(handler);
-  assert.match(handler[0], /name: "HyprkiteLayoutChooser"/);
-  assert.match(handler[0], /text: "Hyprkite: Layout Chooser"/);
+  assert.match(handler[0], /name: "PlasmyrLayoutChooser"/);
+  assert.match(handler[0], /text: "Plasmyr: Layout Chooser"/);
   assert.match(handler[0], /sequence: ""/);
   assert.match(shortcuts, /\{ name: "LayoutChooserSC", hdl: layoutChooser \}/);
   assert.match(
     shortcutMap,
-    /LayoutChooserSC:\s*\{\s*defaultAction: HyprkiteAction\.LayoutChooser,\s*defaultRegisterAction: null,/,
+    /LayoutChooserSC:\s*\{\s*defaultAction: PlasmyrAction\.LayoutChooser,\s*defaultRegisterAction: null,/,
   );
 });

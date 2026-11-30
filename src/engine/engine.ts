@@ -1111,7 +1111,7 @@ class TilingEngine {
   }
 
   /**
-   * Scroll a scrolling layout to a window focused from outside Hyprkite (a
+   * Scroll a scrolling layout to a window focused from outside Plasmyr (a
    * click, Alt+Tab, the task manager) when its column is not fully in view.
    */
   public revealScrolledWindow(ctx: IDriverContext, window: WindowClass): void {
@@ -1692,7 +1692,7 @@ class TilingEngine {
   public handleDockWinShortcut(
     ctx: IDriverContext,
     window: WindowClass | null,
-    action: HyprkiteAction,
+    action: PlasmyrAction,
     reason: keyof typeof ArrangeReason,
   ): boolean {
     if (window === null || !window.isDocked) return false;
@@ -1705,35 +1705,35 @@ class TilingEngine {
   public handleFloatWinShortcut(
     ctx: IDriverContext,
     window: WindowClass | null,
-    action: HyprkiteAction,
+    action: PlasmyrAction,
   ): boolean {
     if (window === null || !window.isFloating) return false;
     switch (action) {
-      case HyprkiteAction.Increase:
-      case HyprkiteAction.Decrease:
+      case PlasmyrAction.Increase:
+      case PlasmyrAction.Decrease:
         break;
-      case HyprkiteAction.GrowWidth:
+      case PlasmyrAction.GrowWidth:
         this.resizeFloat(ctx, window, "east", 1);
         break;
-      case HyprkiteAction.ShrinkWidth:
+      case PlasmyrAction.ShrinkWidth:
         this.resizeFloat(ctx, window, "east", -1);
         break;
-      case HyprkiteAction.GrowHeight:
+      case PlasmyrAction.GrowHeight:
         this.resizeFloat(ctx, window, "south", 1);
         break;
-      case HyprkiteAction.ShrinkHeight:
+      case PlasmyrAction.ShrinkHeight:
         this.resizeFloat(ctx, window, "south", -1);
         break;
-      case HyprkiteAction.MoveLeft:
+      case PlasmyrAction.MoveLeft:
         this._moveFloat(ctx, window, "left");
         break;
-      case HyprkiteAction.MoveUp:
+      case PlasmyrAction.MoveUp:
         this._moveFloat(ctx, window, "up");
         break;
-      case HyprkiteAction.MoveRight:
+      case PlasmyrAction.MoveRight:
         this._moveFloat(ctx, window, "right");
         break;
-      case HyprkiteAction.MoveDown:
+      case PlasmyrAction.MoveDown:
         this._moveFloat(ctx, window, "down");
         break;
       default:
@@ -1748,7 +1748,7 @@ class TilingEngine {
    */
   public handleLayoutShortcut(
     ctx: IDriverContext,
-    action: HyprkiteAction,
+    action: PlasmyrAction,
     reason: keyof typeof ArrangeReason,
   ): boolean {
     const layout = this.layouts.getCurrentLayout(ctx.currentSurface);
@@ -1767,42 +1767,42 @@ class TilingEngine {
   public handleTiledWinShortcut(
     ctx: IDriverContext,
     window: WindowClass | null,
-    action: HyprkiteAction,
+    action: PlasmyrAction,
     reason: keyof typeof ArrangeReason,
   ): boolean {
     if (window === null || !window.isTiled) return false;
     let isArrangeNeeded = true;
     switch (action) {
-      case HyprkiteAction.GrowWidth:
+      case PlasmyrAction.GrowWidth:
         this.resizeTile(window, "east", 1);
         break;
-      case HyprkiteAction.ShrinkWidth:
+      case PlasmyrAction.ShrinkWidth:
         this.resizeTile(window, "east", -1);
         break;
-      case HyprkiteAction.GrowHeight:
+      case PlasmyrAction.GrowHeight:
         this.resizeTile(window, "south", 1);
         break;
-      case HyprkiteAction.ShrinkHeight:
+      case PlasmyrAction.ShrinkHeight:
         this.resizeTile(window, "south", -1);
         break;
 
-      case HyprkiteAction.SwapUp:
+      case PlasmyrAction.SwapUp:
         this.swapOrder(window, -1);
         break;
-      case HyprkiteAction.SwapDown:
+      case PlasmyrAction.SwapDown:
         this.swapOrder(window, +1);
         break;
 
-      case HyprkiteAction.MoveUp:
+      case PlasmyrAction.MoveUp:
         isArrangeNeeded = this.moveTiledWindow(ctx, "up");
         break;
-      case HyprkiteAction.MoveDown:
+      case PlasmyrAction.MoveDown:
         isArrangeNeeded = this.moveTiledWindow(ctx, "down");
         break;
-      case HyprkiteAction.MoveLeft:
+      case PlasmyrAction.MoveLeft:
         isArrangeNeeded = this.moveTiledWindow(ctx, "left");
         break;
-      case HyprkiteAction.MoveRight:
+      case PlasmyrAction.MoveRight:
         isArrangeNeeded = this.moveTiledWindow(ctx, "right");
         break;
       default:

@@ -7,12 +7,12 @@
             }
         ],
         "Category": "Window Management",
-        "Description": "Clips tiled windows that refuse to shrink to the tile Hyprkite gave them",
-        "Description[tr]": "Küçülmeyi reddeden döşeli pencereleri Hyprkite'ın verdiği alana göre keser",
+        "Description": "Clips tiled windows that refuse to shrink to the tile Plasmyr gave them",
+        "Description[tr]": "Küçülmeyi reddeden döşeli pencereleri Plasmyr'ın verdiği alana göre keser",
         "EnabledByDefault": true,
         "License": "MIT",
-        "Name": "Hyprkite Clip",
-        "Name[tr]": "Hyprkite Kesme",
+        "Name": "Plasmyr Clip",
+        "Name[tr]": "Plasmyr Kesme",
         "Website": "https://github.com/mmerchin/hyprkite"
     },
     "org.kde.kwin.effect": {

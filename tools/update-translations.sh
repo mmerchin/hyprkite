@@ -45,5 +45,5 @@ for pair in ru:russian zh:chinese tr:turkish; do
 
     mkdir -p "$LOCALE_DIR/$lang/LC_MESSAGES"
     msgfmt --check --statistics \
-        -o "$LOCALE_DIR/$lang/LC_MESSAGES/hyprkite.mo" "$pofile"
+        -o "$LOCALE_DIR/$lang/LC_MESSAGES/plasmyr.mo" "$pofile"
 done

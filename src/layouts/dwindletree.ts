@@ -26,7 +26,7 @@
 
 type DwindleDir = "h" | "v";
 
-/** Split ratio limits, Hyprland's 0.1–1.9 in Hyprkite's 0..1 terms. */
+/** Split ratio limits, Hyprland's 0.1–1.9 in Plasmyr's 0..1 terms. */
 const DWINDLE_MIN_RATIO = 0.05;
 const DWINDLE_MAX_RATIO = 0.95;
 

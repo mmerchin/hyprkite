@@ -471,14 +471,14 @@ class DockStore implements IDockStore {
   public handleShortcut(
     ctx: IDriverContext,
     window: WindowClass,
-    action: HyprkiteAction,
+    action: PlasmyrAction,
   ): boolean {
     let result = false;
     const entry = this.store[ctx.currentSurface.id];
     switch (action) {
-      case HyprkiteAction.GrowWidth:
-      case HyprkiteAction.ShrinkWidth: {
-        const increment = action === HyprkiteAction.GrowWidth ? 1 : -1;
+      case PlasmyrAction.GrowWidth:
+      case PlasmyrAction.ShrinkWidth: {
+        const increment = action === PlasmyrAction.GrowWidth ? 1 : -1;
         if (
           window.dock.position === DockPosition.left ||
           window.dock.position === DockPosition.right
@@ -492,9 +492,9 @@ class DockStore implements IDockStore {
         result = true;
         break;
       }
-      case HyprkiteAction.GrowHeight:
-      case HyprkiteAction.ShrinkHeight: {
-        const increment = action === HyprkiteAction.GrowHeight ? 1 : -1;
+      case PlasmyrAction.GrowHeight:
+      case PlasmyrAction.ShrinkHeight: {
+        const increment = action === PlasmyrAction.GrowHeight ? 1 : -1;
         if (
           window.dock.position === DockPosition.left ||
           window.dock.position === DockPosition.right
@@ -508,10 +508,10 @@ class DockStore implements IDockStore {
         result = true;
         break;
       }
-      case HyprkiteAction.MoveLeft:
-      case HyprkiteAction.MoveUp:
-      case HyprkiteAction.MoveRight:
-      case HyprkiteAction.MoveDown:
+      case PlasmyrAction.MoveLeft:
+      case PlasmyrAction.MoveUp:
+      case PlasmyrAction.MoveRight:
+      case PlasmyrAction.MoveDown:
         if (entry !== undefined) {
           result = entry.handleShortcut(window, action);
         }

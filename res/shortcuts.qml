@@ -15,421 +15,421 @@ Item {
     ShortcutHandler {
         id: focusNext;
 
-        name: "HyprkiteFocusNext";
-        text: "Hyprkite: Focus Next";
+        name: "PlasmyrFocusNext";
+        text: "Plasmyr: Focus Next";
         sequence: "Meta+.";
     }
     ShortcutHandler {
         id: focusPrev;
 
-        name: "HyprkiteFocusPrev";
-        text: "Hyprkite: Focus Previous";
+        name: "PlasmyrFocusPrev";
+        text: "Plasmyr: Focus Previous";
         sequence: "Meta+,";
     }
     ShortcutHandler {
         id: focusLeft;
 
-        name: "HyprkiteFocusLeft";
-        text: "Hyprkite: Focus Left";
+        name: "PlasmyrFocusLeft";
+        text: "Plasmyr: Focus Left";
         sequence: "Meta+H";
     }
     ShortcutHandler {
         id: focusRight;
 
-        name: "HyprkiteFocusRight";
-        text: "Hyprkite: Focus Right";
+        name: "PlasmyrFocusRight";
+        text: "Plasmyr: Focus Right";
         sequence: "Meta+L";
     }
     ShortcutHandler {
         id: toggleDock;
 
-        name: "HyprkitetoggleDock";
-        text: "Hyprkite: Toggle Dock";
+        name: "PlasmyrtoggleDock";
+        text: "Plasmyr: Toggle Dock";
         sequence: "";
     }
     ShortcutHandler {
         id: focusDown;
 
-        name: "HyprkiteFocusDown";
-        text: "Hyprkite: Focus Down";
+        name: "PlasmyrFocusDown";
+        text: "Plasmyr: Focus Down";
         sequence: "Meta+J";
     }
     ShortcutHandler {
         id: focusUp;
 
-        name: "HyprkiteFocusUp";
-        text: "Hyprkite: Focus Up";
+        name: "PlasmyrFocusUp";
+        text: "Plasmyr: Focus Up";
         sequence: "Meta+K";
     }
     ShortcutHandler {
         id: shiftDown;
 
-        name: "HyprkiteShiftDown";
-        text: "Hyprkite: Move Down/Next";
+        name: "PlasmyrShiftDown";
+        text: "Plasmyr: Move Down/Next";
         sequence: "Meta+Shift+J";
     }
     ShortcutHandler {
         id: shiftUp;
 
-        name: "HyprkiteShiftUp";
-        text: "Hyprkite: Move Up/Prev";
+        name: "PlasmyrShiftUp";
+        text: "Plasmyr: Move Up/Prev";
         sequence: "Meta+Shift+K";
     }
     ShortcutHandler {
         id: shiftLeft;
 
-        name: "HyprkiteShiftLeft";
-        text: "Hyprkite: Move Left";
+        name: "PlasmyrShiftLeft";
+        text: "Plasmyr: Move Left";
         sequence: "Meta+Shift+H";
     }
     ShortcutHandler {
         id: shiftRight;
 
-        name: "HyprkiteShiftRight";
-        text: "Hyprkite: Move Right";
+        name: "PlasmyrShiftRight";
+        text: "Plasmyr: Move Right";
         sequence: "Meta+Shift+L";
     }
     ShortcutHandler {
         id: growHeight;
 
-        name: "HyprkiteGrowHeight";
-        text: "Hyprkite: Grow Height";
+        name: "PlasmyrGrowHeight";
+        text: "Plasmyr: Grow Height";
         sequence: "Meta+Ctrl+J";
     }
     ShortcutHandler {
         id: shrinkHeight;
 
-        name: "HyprkiteShrinkHeight";
-        text: "Hyprkite: Shrink Height";
+        name: "PlasmyrShrinkHeight";
+        text: "Plasmyr: Shrink Height";
         sequence: "Meta+Ctrl+K";
     }
     ShortcutHandler {
         id: shrinkWidth;
 
-        name: "HyprkiteShrinkWidth";
-        text: "Hyprkite: Shrink Width";
+        name: "PlasmyrShrinkWidth";
+        text: "Plasmyr: Shrink Width";
         sequence: "Meta+Ctrl+H";
     }
     ShortcutHandler {
         id: growWidth;
 
-        name: "HyprkitegrowWidth";
-        text: "Hyprkite: Grow Width";
+        name: "PlasmyrgrowWidth";
+        text: "Plasmyr: Grow Width";
         sequence: "Meta+Ctrl+L";
     }
     ShortcutHandler {
         id: increase;
 
-        name: "HyprkiteIncrease";
-        text: "Hyprkite: Increase";
+        name: "PlasmyrIncrease";
+        text: "Plasmyr: Increase";
         sequence: "Meta+I";
     }
     ShortcutHandler {
         id: decrease;
 
-        name: "HyprkiteDecrease";
-        text: "Hyprkite: Decrease";
+        name: "PlasmyrDecrease";
+        text: "Plasmyr: Decrease";
         sequence: "Meta+D";
     }
     ShortcutHandler {
         id: toggleFloat;
 
-        name: "HyprkiteToggleFloat";
-        text: "Hyprkite: Toggle Float";
+        name: "PlasmyrToggleFloat";
+        text: "Plasmyr: Toggle Float";
         sequence: "Meta+F";
     }
     ShortcutHandler {
         id: floatAll;
 
-        name: "HyprkiteFloatAll";
-        text: "Hyprkite: Toggle Float All";
+        name: "PlasmyrFloatAll";
+        text: "Plasmyr: Toggle Float All";
         sequence: "Meta+Shift+F";
     }
     ShortcutHandler {
         id: nextLayout;
 
-        name: "HyprkiteNextLayout";
-        text: "Hyprkite: Next Layout";
+        name: "PlasmyrNextLayout";
+        text: "Plasmyr: Next Layout";
         sequence: "Meta+\\";
     }
     ShortcutHandler {
         id: previousLayout;
 
-        name: "HyprkitePreviousLayout";
-        text: "Hyprkite: Previous Layout";
+        name: "PlasmyrPreviousLayout";
+        text: "Plasmyr: Previous Layout";
         sequence: "Meta+|";
     }
     ShortcutHandler {
         id: layoutChooser;
 
-        name: "HyprkiteLayoutChooser";
-        text: "Hyprkite: Layout Chooser";
+        name: "PlasmyrLayoutChooser";
+        text: "Plasmyr: Layout Chooser";
         sequence: "";
     }
     ShortcutHandler {
         id: rotate;
 
-        name: "HyprkiteRotate";
-        text: "Hyprkite: Rotate";
+        name: "PlasmyrRotate";
+        text: "Plasmyr: Rotate";
         sequence: "Meta+R";
     }
     ShortcutHandler {
         id: rotatePart;
 
-        name: "HyprkiteRotatePart";
-        text: "Hyprkite: Rotate Part";
+        name: "PlasmyrRotatePart";
+        text: "Plasmyr: Rotate Part";
         sequence: "Meta+Shift+R";
     }
     ShortcutHandler {
         id: increaseSplitRatio;
 
-        name: "HyprkiteIncreaseSplitRatio";
-        text: "Hyprkite: BTree: Increase Split Ratio";
+        name: "PlasmyrIncreaseSplitRatio";
+        text: "Plasmyr: BTree: Increase Split Ratio";
         sequence: "";
     }
     ShortcutHandler {
         id: decreaseSplitRatio;
 
-        name: "HyprkiteDecreaseSplitRatio";
-        text: "Hyprkite: BTree: Decrease Split Ratio";
+        name: "PlasmyrDecreaseSplitRatio";
+        text: "Plasmyr: BTree: Decrease Split Ratio";
         sequence: "";
     }
     ShortcutHandler {
         id: preselectLeft;
 
-        name: "HyprkitePreselectLeft";
-        text: "Hyprkite: BTree: Preselect Left";
+        name: "PlasmyrPreselectLeft";
+        text: "Plasmyr: BTree: Preselect Left";
         sequence: "";
     }
     ShortcutHandler {
         id: preselectRight;
 
-        name: "HyprkitePreselectRight";
-        text: "Hyprkite: BTree: Preselect Right";
+        name: "PlasmyrPreselectRight";
+        text: "Plasmyr: BTree: Preselect Right";
         sequence: "";
     }
     ShortcutHandler {
         id: preselectUp;
 
-        name: "HyprkitePreselectUp";
-        text: "Hyprkite: BTree: Preselect Up";
+        name: "PlasmyrPreselectUp";
+        text: "Plasmyr: BTree: Preselect Up";
         sequence: "";
     }
     ShortcutHandler {
         id: preselectDown;
 
-        name: "HyprkitePreselectDown";
-        text: "Hyprkite: BTree: Preselect Down";
+        name: "PlasmyrPreselectDown";
+        text: "Plasmyr: BTree: Preselect Down";
         sequence: "";
     }
     ShortcutHandler {
         id: preselectClear;
 
-        name: "HyprkitePreselectClear";
-        text: "Hyprkite: BTree: Clear Preselection";
+        name: "PlasmyrPreselectClear";
+        text: "Plasmyr: BTree: Clear Preselection";
         sequence: "";
     }
     ShortcutHandler {
         id: swapSplit;
 
-        name: "HyprkiteSwapSplit";
-        text: "Hyprkite: BTree: Swap Split";
+        name: "PlasmyrSwapSplit";
+        text: "Plasmyr: BTree: Swap Split";
         sequence: "";
     }
     ShortcutHandler {
         id: moveToRoot;
 
-        name: "HyprkiteMoveToRoot";
-        text: "Hyprkite: BTree: Move To Root";
+        name: "PlasmyrMoveToRoot";
+        text: "Plasmyr: BTree: Move To Root";
         sequence: "";
     }
     ShortcutHandler {
         id: togglePseudotile;
 
-        name: "HyprkiteTogglePseudotile";
-        text: "Hyprkite: BTree: Toggle Pseudotile";
+        name: "PlasmyrTogglePseudotile";
+        text: "Plasmyr: BTree: Toggle Pseudotile";
         sequence: "";
     }
     ShortcutHandler {
         id: setMaster;
 
-        name: "HyprkiteSetMaster";
-        text: "Hyprkite: Set master";
+        name: "PlasmyrSetMaster";
+        text: "Plasmyr: Set master";
         sequence: "Meta+Return";
     }
     ShortcutHandler {
         id: raiseSurfaceCapacity;
 
-        name: "HyprkiteRaiseSurfaceCapacity";
-        text: "Hyprkite: Raise Surface Capacity";
+        name: "PlasmyrRaiseSurfaceCapacity";
+        text: "Plasmyr: Raise Surface Capacity";
         sequence: "";
     }
     ShortcutHandler {
         id: lowerSurfaceCapacity;
 
-        name: "HyprkiteLowerSurfaceCapacity";
-        text: "Hyprkite: Lower Surface Capacity";
+        name: "PlasmyrLowerSurfaceCapacity";
+        text: "Plasmyr: Lower Surface Capacity";
         sequence: "";
     }
     ShortcutHandler {
         id: alterRegister;
 
-        name: "HyprkiteMeta";
-        text: "Hyprkite: Alter Register";
+        name: "PlasmyrMeta";
+        text: "Plasmyr: Alter Register";
         sequence: "";
     }
     ShortcutHandler {
         id: tileLayout;
 
-        name: "HyprkiteTileLayout";
-        text: "Hyprkite: Select Layout - Tile";
+        name: "PlasmyrTileLayout";
+        text: "Plasmyr: Select Layout - Tile";
         sequence: "Meta+T";
     }
     ShortcutHandler {
         id: monocleLayout;
 
-        name: "HyprkiteMonocleLayout";
-        text: "Hyprkite: Select Layout - Monocle";
+        name: "PlasmyrMonocleLayout";
+        text: "Plasmyr: Select Layout - Monocle";
         sequence: "Meta+M";
     }
     ShortcutHandler {
         id: treeColumnLayout;
 
-        name: "HyprkiteTreeColumnLayout";
-        text: "Hyprkite: Select Layout -  Three Column";
+        name: "PlasmyrTreeColumnLayout";
+        text: "Plasmyr: Select Layout -  Three Column";
         sequence: "";
     }
     ShortcutHandler {
         id: spreadLayout;
 
-        name: "HyprkiteSpreadLayout";
-        text: "Hyprkite: Select Layout - Spread";
+        name: "PlasmyrSpreadLayout";
+        text: "Plasmyr: Select Layout - Spread";
         sequence: "";
     }
     ShortcutHandler {
         id: stairLayout;
 
-        name: "HyprkiteStairLayout";
-        text: "Hyprkite: Select Layout - Stair";
+        name: "PlasmyrStairLayout";
+        text: "Plasmyr: Select Layout - Stair";
         sequence: "";
     }
     ShortcutHandler {
         id: floatingLayout;
 
-        name: "HyprkiteFloatingLayout";
-        text: "Hyprkite: Select Layout - Floating";
+        name: "PlasmyrFloatingLayout";
+        text: "Plasmyr: Select Layout - Floating";
         sequence: "";
     }
     ShortcutHandler {
         id: quarterLayout;
 
-        name: "HyprkiteQuarterLayout";
-        text: "Hyprkite: Select Layout - Quarter";
+        name: "PlasmyrQuarterLayout";
+        text: "Plasmyr: Select Layout - Quarter";
         sequence: "";
     }
     ShortcutHandler {
         id: stackedLayout;
 
-        name: "HyprkiteStackedLayout";
-        text: "Hyprkite: Select Layout - Stacked";
+        name: "PlasmyrStackedLayout";
+        text: "Plasmyr: Select Layout - Stacked";
         sequence: "";
     }
     ShortcutHandler {
         id: bTreeLayout;
 
-        name: "HyprkiteBTreeLayout";
-        text: "Hyprkite: Select Layout - BTree";
+        name: "PlasmyrBTreeLayout";
+        text: "Plasmyr: Select Layout - BTree";
         sequence: "";
     }
     ShortcutHandler {
         id: spiralLayout;
 
-        name: "HyprkiteSpiralLayout";
-        text: "Hyprkite: Select Layout - Spiral";
+        name: "PlasmyrSpiralLayout";
+        text: "Plasmyr: Select Layout - Spiral";
         sequence: "";
     }
     ShortcutHandler {
         id: columnsLayout;
 
-        name: "HyprkiteColumnsLayout";
-        text: "Hyprkite: Select Layout - Columns";
+        name: "PlasmyrColumnsLayout";
+        text: "Plasmyr: Select Layout - Columns";
         sequence: "";
     }
     ShortcutHandler {
         id: cascadeLayout;
 
-        name: "HyprkiteCascadeLayout";
-        text: "Hyprkite: Select Layout - Cascade";
+        name: "PlasmyrCascadeLayout";
+        text: "Plasmyr: Select Layout - Cascade";
         sequence: "";
     }
     ShortcutHandler {
         id: scrollingLayout;
 
-        name: "HyprkiteScrollingLayout";
-        text: "Hyprkite: Select Layout - Scrolling";
+        name: "PlasmyrScrollingLayout";
+        text: "Plasmyr: Select Layout - Scrolling";
         sequence: "";
     }
     ShortcutHandler {
         id: scrollingSwapColumnLeft;
 
-        name: "HyprkiteScrollingSwapColumnLeft";
-        text: "Hyprkite: Scrolling - Swap Column Left";
+        name: "PlasmyrScrollingSwapColumnLeft";
+        text: "Plasmyr: Scrolling - Swap Column Left";
         sequence: "";
     }
     ShortcutHandler {
         id: scrollingSwapColumnRight;
 
-        name: "HyprkiteScrollingSwapColumnRight";
-        text: "Hyprkite: Scrolling - Swap Column Right";
+        name: "PlasmyrScrollingSwapColumnRight";
+        text: "Plasmyr: Scrolling - Swap Column Right";
         sequence: "";
     }
     ShortcutHandler {
         id: scrollingFitActive;
 
-        name: "HyprkiteScrollingFitActive";
-        text: "Hyprkite: Scrolling - Fit Active Column";
+        name: "PlasmyrScrollingFitActive";
+        text: "Plasmyr: Scrolling - Fit Active Column";
         sequence: "";
     }
     ShortcutHandler {
         id: scrollingFitVisible;
 
-        name: "HyprkiteScrollingFitVisible";
-        text: "Hyprkite: Scrolling - Fit Visible Columns";
+        name: "PlasmyrScrollingFitVisible";
+        text: "Plasmyr: Scrolling - Fit Visible Columns";
         sequence: "";
     }
     ShortcutHandler {
         id: scrollingFitAll;
 
-        name: "HyprkiteScrollingFitAll";
-        text: "Hyprkite: Scrolling - Fit All Columns";
+        name: "PlasmyrScrollingFitAll";
+        text: "Plasmyr: Scrolling - Fit All Columns";
         sequence: "";
     }
     ShortcutHandler {
         id: scrollingPromote;
 
-        name: "HyprkiteScrollingPromote";
-        text: "Hyprkite: Scrolling - Promote Window to Column";
+        name: "PlasmyrScrollingPromote";
+        text: "Plasmyr: Scrolling - Promote Window to Column";
         sequence: "";
     }
     ShortcutHandler {
         id: scrollingConsumeOrExpelLeft;
 
-        name: "HyprkiteScrollingConsumeOrExpelLeft";
-        text: "Hyprkite: Scrolling - Consume or Expel Left";
+        name: "PlasmyrScrollingConsumeOrExpelLeft";
+        text: "Plasmyr: Scrolling - Consume or Expel Left";
         sequence: "";
     }
     ShortcutHandler {
         id: scrollingConsumeOrExpelRight;
 
-        name: "HyprkiteScrollingConsumeOrExpelRight";
-        text: "Hyprkite: Scrolling - Consume or Expel Right";
+        name: "PlasmyrScrollingConsumeOrExpelRight";
+        text: "Plasmyr: Scrolling - Consume or Expel Right";
         sequence: "";
     }
     ShortcutHandler {
         id: scrollingCenterColumn;
 
-        name: "HyprkiteScrollingCenterColumn";
-        text: "Hyprkite: Scrolling - Center Column";
+        name: "PlasmyrScrollingCenterColumn";
+        text: "Plasmyr: Scrolling - Center Column";
         sequence: "";
     }
 

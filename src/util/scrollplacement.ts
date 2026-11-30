@@ -12,7 +12,7 @@
  * rect). A column scrolled off a lone monitor can therefore stay at its tape
  * position: KWin keeps it on that monitor and nothing draws it. With several
  * monitors the same position may lie on, or nearer to, another output, which
- * would show the window there and make Hyprkite tile it on that surface.
+ * would show the window there and make Plasmyr tile it on that surface.
  *
  * Such a window is parked instead: moved right outside its own output, below
  * or above it first, so that it touches no output and its center still is

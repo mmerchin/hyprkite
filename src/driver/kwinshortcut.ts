@@ -6,253 +6,253 @@
 
 const Shortcuts = {
   AlterRegisterSC: {
-    defaultAction: HyprkiteAction.AlterRegister,
-    defaultRegisterAction: HyprkiteAction.AlterRegister,
+    defaultAction: PlasmyrAction.AlterRegister,
+    defaultRegisterAction: PlasmyrAction.AlterRegister,
   },
   FocusNextSC: {
-    defaultAction: HyprkiteAction.FocusNext,
-    defaultRegisterAction: HyprkiteAction.SwapUp,
+    defaultAction: PlasmyrAction.FocusNext,
+    defaultRegisterAction: PlasmyrAction.SwapUp,
   },
   FocusPrevSC: {
-    defaultAction: HyprkiteAction.FocusPrev,
-    defaultRegisterAction: HyprkiteAction.SwapDown,
+    defaultAction: PlasmyrAction.FocusPrev,
+    defaultRegisterAction: PlasmyrAction.SwapDown,
   },
   FocusLeftSC: {
-    defaultAction: HyprkiteAction.FocusLeft,
-    defaultRegisterAction: HyprkiteAction.FocusLeft,
+    defaultAction: PlasmyrAction.FocusLeft,
+    defaultRegisterAction: PlasmyrAction.FocusLeft,
   },
   FocusRightSC: {
-    defaultAction: HyprkiteAction.FocusRight,
-    defaultRegisterAction: HyprkiteAction.FocusRight,
+    defaultAction: PlasmyrAction.FocusRight,
+    defaultRegisterAction: PlasmyrAction.FocusRight,
   },
   FocusDownSC: {
-    defaultAction: HyprkiteAction.FocusDown,
-    defaultRegisterAction: HyprkiteAction.FocusDown,
+    defaultAction: PlasmyrAction.FocusDown,
+    defaultRegisterAction: PlasmyrAction.FocusDown,
   },
   FocusUpSC: {
-    defaultAction: HyprkiteAction.FocusUp,
-    defaultRegisterAction: HyprkiteAction.FocusUp,
+    defaultAction: PlasmyrAction.FocusUp,
+    defaultRegisterAction: PlasmyrAction.FocusUp,
   },
   MoveDownSC: {
-    defaultAction: HyprkiteAction.MoveDown,
-    defaultRegisterAction: HyprkiteAction.SwapDown,
+    defaultAction: PlasmyrAction.MoveDown,
+    defaultRegisterAction: PlasmyrAction.SwapDown,
   },
   MoveUpSC: {
-    defaultAction: HyprkiteAction.MoveUp,
-    defaultRegisterAction: HyprkiteAction.SwapUp,
+    defaultAction: PlasmyrAction.MoveUp,
+    defaultRegisterAction: PlasmyrAction.SwapUp,
   },
   MoveLeftSC: {
-    defaultAction: HyprkiteAction.MoveLeft,
+    defaultAction: PlasmyrAction.MoveLeft,
     defaultRegisterAction: null,
   },
   MoveRightSC: {
-    defaultAction: HyprkiteAction.MoveRight,
+    defaultAction: PlasmyrAction.MoveRight,
     defaultRegisterAction: null,
   },
   ToggleDockSC: {
-    defaultAction: HyprkiteAction.ToggleDock,
+    defaultAction: PlasmyrAction.ToggleDock,
     defaultRegisterAction: null,
   },
   GrowHeightSC: {
-    defaultAction: HyprkiteAction.GrowHeight,
+    defaultAction: PlasmyrAction.GrowHeight,
     defaultRegisterAction: null,
   },
   ShrinkHeightSC: {
-    defaultAction: HyprkiteAction.ShrinkHeight,
+    defaultAction: PlasmyrAction.ShrinkHeight,
     defaultRegisterAction: null,
   },
   ShrinkWidthSC: {
-    defaultAction: HyprkiteAction.ShrinkWidth,
+    defaultAction: PlasmyrAction.ShrinkWidth,
     defaultRegisterAction: null,
   },
   GrowWidthSC: {
-    defaultAction: HyprkiteAction.GrowWidth,
+    defaultAction: PlasmyrAction.GrowWidth,
     defaultRegisterAction: null,
   },
   IncreaseSC: {
-    defaultAction: HyprkiteAction.Increase,
-    defaultRegisterAction: HyprkiteAction.FocusNext,
+    defaultAction: PlasmyrAction.Increase,
+    defaultRegisterAction: PlasmyrAction.FocusNext,
   },
   DecreaseSC: {
-    defaultAction: HyprkiteAction.Decrease,
-    defaultRegisterAction: HyprkiteAction.FocusPrev,
+    defaultAction: PlasmyrAction.Decrease,
+    defaultRegisterAction: PlasmyrAction.FocusPrev,
   },
   ToggleFloatSC: {
-    defaultAction: HyprkiteAction.ToggleFloat,
+    defaultAction: PlasmyrAction.ToggleFloat,
     defaultRegisterAction: null,
   },
   ToggleFloatAllSC: {
-    defaultAction: HyprkiteAction.ToggleFloatAll,
+    defaultAction: PlasmyrAction.ToggleFloatAll,
     defaultRegisterAction: null,
   },
   NextLayoutSC: {
-    defaultAction: HyprkiteAction.NextLayout,
+    defaultAction: PlasmyrAction.NextLayout,
     defaultRegisterAction: null,
   },
   PreviousLayoutSC: {
-    defaultAction: HyprkiteAction.PreviousLayout,
+    defaultAction: PlasmyrAction.PreviousLayout,
     defaultRegisterAction: null,
   },
   LayoutChooserSC: {
-    defaultAction: HyprkiteAction.LayoutChooser,
+    defaultAction: PlasmyrAction.LayoutChooser,
     defaultRegisterAction: null,
   },
   RotateSC: {
-    defaultAction: HyprkiteAction.Rotate,
-    defaultRegisterAction: HyprkiteAction.RotatePart,
+    defaultAction: PlasmyrAction.Rotate,
+    defaultRegisterAction: PlasmyrAction.RotatePart,
   },
   RotatePartSC: {
-    defaultAction: HyprkiteAction.RotatePart,
-    defaultRegisterAction: HyprkiteAction.Rotate,
+    defaultAction: PlasmyrAction.RotatePart,
+    defaultRegisterAction: PlasmyrAction.Rotate,
   },
   IncreaseSplitRatioSC: {
-    defaultAction: HyprkiteAction.IncreaseSplitRatio,
+    defaultAction: PlasmyrAction.IncreaseSplitRatio,
     defaultRegisterAction: null,
   },
   DecreaseSplitRatioSC: {
-    defaultAction: HyprkiteAction.DecreaseSplitRatio,
+    defaultAction: PlasmyrAction.DecreaseSplitRatio,
     defaultRegisterAction: null,
   },
   PreselectLeftSC: {
-    defaultAction: HyprkiteAction.PreselectLeft,
+    defaultAction: PlasmyrAction.PreselectLeft,
     defaultRegisterAction: null,
   },
   PreselectRightSC: {
-    defaultAction: HyprkiteAction.PreselectRight,
+    defaultAction: PlasmyrAction.PreselectRight,
     defaultRegisterAction: null,
   },
   PreselectUpSC: {
-    defaultAction: HyprkiteAction.PreselectUp,
+    defaultAction: PlasmyrAction.PreselectUp,
     defaultRegisterAction: null,
   },
   PreselectDownSC: {
-    defaultAction: HyprkiteAction.PreselectDown,
+    defaultAction: PlasmyrAction.PreselectDown,
     defaultRegisterAction: null,
   },
   PreselectClearSC: {
-    defaultAction: HyprkiteAction.PreselectClear,
+    defaultAction: PlasmyrAction.PreselectClear,
     defaultRegisterAction: null,
   },
   SwapSplitSC: {
-    defaultAction: HyprkiteAction.SwapSplit,
+    defaultAction: PlasmyrAction.SwapSplit,
     defaultRegisterAction: null,
   },
   MoveToRootSC: {
-    defaultAction: HyprkiteAction.MoveToRoot,
+    defaultAction: PlasmyrAction.MoveToRoot,
     defaultRegisterAction: null,
   },
   TogglePseudotileSC: {
-    defaultAction: HyprkiteAction.TogglePseudotile,
+    defaultAction: PlasmyrAction.TogglePseudotile,
     defaultRegisterAction: null,
   },
   SetMasterSC: {
-    defaultAction: HyprkiteAction.SetMaster,
+    defaultAction: PlasmyrAction.SetMaster,
     defaultRegisterAction: null,
   },
   RaiseSurfaceCapacitySC: {
-    defaultAction: HyprkiteAction.RaiseSurfaceCapacity,
-    defaultRegisterAction: HyprkiteAction.ShowCurrentCapacity,
+    defaultAction: PlasmyrAction.RaiseSurfaceCapacity,
+    defaultRegisterAction: PlasmyrAction.ShowCurrentCapacity,
   },
   LowerSurfaceCapacitySC: {
-    defaultAction: HyprkiteAction.LowerSurfaceCapacity,
-    defaultRegisterAction: HyprkiteAction.ResetSurfaceCapacity,
+    defaultAction: PlasmyrAction.LowerSurfaceCapacity,
+    defaultRegisterAction: PlasmyrAction.ResetSurfaceCapacity,
   },
   SetTileLayoutSC: {
-    defaultAction: HyprkiteAction.SetTileLayout,
+    defaultAction: PlasmyrAction.SetTileLayout,
     defaultRegisterAction: null,
   },
   SetMonocleLayoutSC: {
-    defaultAction: HyprkiteAction.SetMonocleLayout,
+    defaultAction: PlasmyrAction.SetMonocleLayout,
     defaultRegisterAction: null,
   },
   SetThreeColumnLayoutSC: {
-    defaultAction: HyprkiteAction.SetThreeColumnLayout,
+    defaultAction: PlasmyrAction.SetThreeColumnLayout,
     defaultRegisterAction: null,
   },
   SetSpreadLayoutSC: {
-    defaultAction: HyprkiteAction.SetSpreadLayout,
+    defaultAction: PlasmyrAction.SetSpreadLayout,
     defaultRegisterAction: null,
   },
   SetStairLayoutSC: {
-    defaultAction: HyprkiteAction.SetStairLayout,
+    defaultAction: PlasmyrAction.SetStairLayout,
     defaultRegisterAction: null,
   },
   SetFloatingLayoutSC: {
-    defaultAction: HyprkiteAction.SetFloatingLayout,
+    defaultAction: PlasmyrAction.SetFloatingLayout,
     defaultRegisterAction: null,
   },
   SetQuarterLayoutSC: {
-    defaultAction: HyprkiteAction.SetQuarterLayout,
+    defaultAction: PlasmyrAction.SetQuarterLayout,
     defaultRegisterAction: null,
   },
   SetStackedLayoutSC: {
-    defaultAction: HyprkiteAction.SetStackedLayout,
+    defaultAction: PlasmyrAction.SetStackedLayout,
     defaultRegisterAction: null,
   },
   SetColumnsLayoutSC: {
-    defaultAction: HyprkiteAction.SetColumnsLayout,
+    defaultAction: PlasmyrAction.SetColumnsLayout,
     defaultRegisterAction: null,
   },
   SetSpiralLayoutSC: {
-    defaultAction: HyprkiteAction.SetSpiralLayout,
+    defaultAction: PlasmyrAction.SetSpiralLayout,
     defaultRegisterAction: null,
   },
   SetBinaryTreeLayoutSC: {
-    defaultAction: HyprkiteAction.SetBinaryTreeLayout,
+    defaultAction: PlasmyrAction.SetBinaryTreeLayout,
     defaultRegisterAction: null,
   },
   SetCascadeLayoutSC: {
-    defaultAction: HyprkiteAction.SetCascadeLayout,
+    defaultAction: PlasmyrAction.SetCascadeLayout,
     defaultRegisterAction: null,
   },
   SetScrollingLayoutSC: {
-    defaultAction: HyprkiteAction.SetScrollingLayout,
+    defaultAction: PlasmyrAction.SetScrollingLayout,
     defaultRegisterAction: null,
   },
   ScrollingSwapColumnLeftSC: {
-    defaultAction: HyprkiteAction.ScrollingSwapColumnLeft,
+    defaultAction: PlasmyrAction.ScrollingSwapColumnLeft,
     defaultRegisterAction: null,
   },
   ScrollingSwapColumnRightSC: {
-    defaultAction: HyprkiteAction.ScrollingSwapColumnRight,
+    defaultAction: PlasmyrAction.ScrollingSwapColumnRight,
     defaultRegisterAction: null,
   },
   ScrollingFitActiveSC: {
-    defaultAction: HyprkiteAction.ScrollingFitActive,
+    defaultAction: PlasmyrAction.ScrollingFitActive,
     defaultRegisterAction: null,
   },
   ScrollingFitVisibleSC: {
-    defaultAction: HyprkiteAction.ScrollingFitVisible,
+    defaultAction: PlasmyrAction.ScrollingFitVisible,
     defaultRegisterAction: null,
   },
   ScrollingFitAllSC: {
-    defaultAction: HyprkiteAction.ScrollingFitAll,
+    defaultAction: PlasmyrAction.ScrollingFitAll,
     defaultRegisterAction: null,
   },
   ScrollingPromoteSC: {
-    defaultAction: HyprkiteAction.ScrollingPromote,
+    defaultAction: PlasmyrAction.ScrollingPromote,
     defaultRegisterAction: null,
   },
   ScrollingConsumeOrExpelLeftSC: {
-    defaultAction: HyprkiteAction.ScrollingConsumeOrExpelLeft,
+    defaultAction: PlasmyrAction.ScrollingConsumeOrExpelLeft,
     defaultRegisterAction: null,
   },
   ScrollingConsumeOrExpelRightSC: {
-    defaultAction: HyprkiteAction.ScrollingConsumeOrExpelRight,
+    defaultAction: PlasmyrAction.ScrollingConsumeOrExpelRight,
     defaultRegisterAction: null,
   },
   ScrollingCenterColumnSC: {
-    defaultAction: HyprkiteAction.ScrollingCenterColumn,
+    defaultAction: PlasmyrAction.ScrollingCenterColumn,
     defaultRegisterAction: null,
   },
 } as const;
 type ShortcutName = keyof typeof Shortcuts;
 
 abstract class ShortcutBase {
-  public action!: HyprkiteAction | null;
-  public registerAction!: HyprkiteAction | null;
+  public action!: PlasmyrAction | null;
+  public registerAction!: PlasmyrAction | null;
 
-  public resolve(isRegister: boolean): HyprkiteAction | null {
+  public resolve(isRegister: boolean): PlasmyrAction | null {
     if (isRegister && this.registerAction !== null) return this.registerAction;
     return this.action;
   }
@@ -261,8 +261,8 @@ abstract class ShortcutBase {
 class Shortcut extends ShortcutBase {
   public name: ShortcutName;
   public hdl: ShortcutHandler;
-  public defaultAction: HyprkiteAction;
-  public defaultRegisterAction: HyprkiteAction | null;
+  public defaultAction: PlasmyrAction;
+  public defaultRegisterAction: PlasmyrAction | null;
 
   constructor(entry: IShortcutEntry) {
     super();

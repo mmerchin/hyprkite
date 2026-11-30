@@ -23,7 +23,7 @@ function buildController() {
   const context = vm.createContext({
     KWINCONFIG: { spreadLayoutSpace: 4 },
     WindowState: { Tiled: 'Tiled' },
-    HyprkiteAction: new Proxy(
+    PlasmyrAction: new Proxy(
       {},
       { get: (_target, property) => String(property) },
     ),

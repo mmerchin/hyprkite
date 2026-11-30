@@ -64,9 +64,9 @@ interface IFloatWindow {
 interface IShortcutConfEntry {
   shortcuts: ShortcutName[];
   /** undefined: flag not specified; null: explicitly cleared with "null". */
-  mainAction: HyprkiteAction | null | undefined;
+  mainAction: PlasmyrAction | null | undefined;
   /** undefined: flag not specified; null: explicitly cleared with "null". */
-  registerAction: HyprkiteAction | null | undefined;
+  registerAction: PlasmyrAction | null | undefined;
   sequenceTime: number | null;
 }
 
@@ -88,10 +88,10 @@ const hardcodedIgnoreClasses: string[] = [
   "kruler",
   "kwin_wayland",
   "ksmserver-logout-greeter",
-  "org.hyprkite.configurator",
+  "org.plasmyr.configurator",
 ];
 
-/* System Settings hosts the Hyprkite configuration form in a separate
+/* System Settings hosts the Plasmyr configuration form in a separate
  * "Configure — System Settings" dialog. Match that dialog's exact localized
  * caption, not just the app name: brackets would also match the main System
  * Settings window, which must stay tiled. */
@@ -1027,7 +1027,7 @@ class KWinConfig implements IConfig {
     return { factories: layoutFactories, capacities: layoutFactoryCapacities };
   }
 
-  /** Stable representation of every effective value used by Hyprkite. */
+  /** Stable representation of every effective value used by Plasmyr. */
   public signature(): string {
     const serializable: { [key: string]: any } = {};
     for (const key of Object.keys(this).sort()) {
