@@ -10,9 +10,17 @@
  *
  * A new window splits the window that was focused before it appeared, and the
  * new window takes the second (right/bottom) half, or the first one when
- * `newWindowPosition` is "first" or "before_focus". Split directions follow
- * the longer edge of
- * the area unless a split was flipped manually (`RotatePart`, `Rotate`).
+ * `newWindowPosition` is "first" or "before_focus". `binaryTreeForceSplit`
+ * can override that side for this layout (pointer side, always first, always
+ * second), `binaryTreeSmartSplit` lets the pointer pick the side and the
+ * direction, and a preselected direction (`PreselectLeft` ...) beats both.
+ * Split directions follow the longer edge of the area unless a split was
+ * flipped manually (`RotatePart`, `Rotate`) or `binaryTreePreserveSplit` is on.
+ *
+ * Hyprland's dwindle layoutmsgs map to: `togglesplit` → `RotatePart`,
+ * `swapsplit` → `SwapSplit`, `movetoroot` (stable) → `MoveToRoot`,
+ * `preselect` → `Preselect*`, `splitratio ±` → `Increase/DecreaseSplitRatio`,
+ * and the `pseudo` dispatcher → `TogglePseudotile`.
  *
  * Directional moves take the window out of its tile and split the tile it
  * enters along that tile's longer edge; a lone sibling across the parent's
@@ -22,6 +30,8 @@
  */
 class BinaryTreeLayout implements ILayout {
   public static readonly id = "BinaryTreeLayout";
+  /** Split ratio change per shortcut, Hyprland's `splitratio 0.1`. */
+  public static readonly ratioStep = 0.05;
 
   public readonly classID = BinaryTreeLayout.id;
   public readonly capacity?: number | null;
@@ -38,6 +48,10 @@ class BinaryTreeLayout implements ILayout {
   private lastMetrics: DwindleMetrics | null;
   private dragSession: DragAction | null;
   private dragKey: string | null;
+  /** Direction the next new window opens in, relative to the split window. */
+  private preselect: Direction | null;
+  /** Pseudotiled windows and the size each one keeps inside its tile. */
+  private pseudo: Map<string, ISize>;
 
   constructor(capacity?: number | null) {
     this.capacity = capacity !== undefined ? capacity : null;
@@ -48,6 +62,8 @@ class BinaryTreeLayout implements ILayout {
     this.lastMetrics = null;
     this.dragSession = null;
     this.dragKey = null;
+    this.preselect = null;
+    this.pseudo = new Map();
   }
 
   public apply(
@@ -58,6 +74,7 @@ class BinaryTreeLayout implements ILayout {
   ): void {
     tileables.forEach((tileable) => (tileable.state = WindowState.Tiled));
 
+    this.configureTree();
     this.synchronize(ctx, tileables, area, gap);
 
     const metrics = this.metrics(tileables);
@@ -67,7 +84,10 @@ class BinaryTreeLayout implements ILayout {
     this.rendered = this.tree.geometry(area, gap, metrics);
     tileables.forEach((tileable) => {
       const geometry = this.rendered.get(tileable.id);
-      if (geometry !== undefined) tileable.geometry = geometry;
+      if (geometry === undefined) return;
+      const size = this.pseudo.get(tileable.id);
+      tileable.geometry =
+        size !== undefined ? this.pseudoGeometry(geometry, size) : geometry;
     });
   }
 
@@ -79,6 +99,31 @@ class BinaryTreeLayout implements ILayout {
     gap: number,
   ): void {
     if (this.tree.find(basis.id) === null) return;
+
+    /* A pseudotiled window changes its own size, never wider or taller than
+     * its tile, and leaves the tiles alone. */
+    const size = this.pseudo.get(basis.id);
+    if (size !== undefined) {
+      const tile = this.rendered.get(basis.id);
+      const maxWidth = tile !== undefined ? tile.width : size.width;
+      const maxHeight = tile !== undefined ? tile.height : size.height;
+      this.pseudo.set(basis.id, {
+        width: Math.min(
+          maxWidth,
+          Math.max(basis.minSize.width, size.width + delta.east + delta.west),
+        ),
+        height: Math.min(
+          maxHeight,
+          Math.max(
+            basis.minSize.height,
+            size.height + delta.south + delta.north,
+          ),
+        ),
+      });
+      return;
+    }
+
+    this.configureTree();
     this.tree.adjust(area, gap, this.metrics(tiles), basis.id, delta);
   }
 
@@ -127,9 +172,24 @@ class BinaryTreeLayout implements ILayout {
   }
 
   public handleShortcut(ctx: EngineContext, input: HyprkiteAction): boolean {
+    /* A preselection is about the next window, not the focused one. */
+    switch (input) {
+      case HyprkiteAction.PreselectLeft:
+        return this.setPreselect(ctx, "left");
+      case HyprkiteAction.PreselectRight:
+        return this.setPreselect(ctx, "right");
+      case HyprkiteAction.PreselectUp:
+        return this.setPreselect(ctx, "up");
+      case HyprkiteAction.PreselectDown:
+        return this.setPreselect(ctx, "down");
+      case HyprkiteAction.PreselectClear:
+        return this.setPreselect(ctx, null);
+    }
+
     const window = ctx.currentWindow;
     if (window === null || !window.isTiled) return false;
 
+    this.configureTree();
     switch (input) {
       case HyprkiteAction.MoveLeft:
         return this.moveToNeighbor(ctx, window, "left");
@@ -148,6 +208,24 @@ class BinaryTreeLayout implements ILayout {
         return true;
       case HyprkiteAction.RotatePart:
         return this.tree.toggleSplit(window.id);
+      case HyprkiteAction.SwapSplit:
+        return this.tree.swapSides(window.id, false);
+      case HyprkiteAction.MoveToRoot:
+        return this.tree.promoteToRoot(window.id);
+      case HyprkiteAction.IncreaseSplitRatio:
+        return this.tree.changeRatio(
+          window.id,
+          BinaryTreeLayout.ratioStep,
+          this.lastMetrics,
+        );
+      case HyprkiteAction.DecreaseSplitRatio:
+        return this.tree.changeRatio(
+          window.id,
+          -BinaryTreeLayout.ratioStep,
+          this.lastMetrics,
+        );
+      case HyprkiteAction.TogglePseudotile:
+        return this.togglePseudotile(ctx, window);
       case HyprkiteAction.SetMaster:
         /* Dwindle has no master window; keep the focus where it is. */
         ctx.showNotification("BTree: no master");
@@ -184,6 +262,9 @@ class BinaryTreeLayout implements ILayout {
   ): void {
     for (const windowId of this.tree.order) {
       if (ctx.getWindowById(windowId) === null) this.tree.remove(windowId);
+    }
+    for (const windowId of Array.from(this.pseudo.keys())) {
+      if (this.tree.find(windowId) === null) this.pseudo.delete(windowId);
     }
 
     const missing = tileables.filter(
@@ -224,8 +305,10 @@ class BinaryTreeLayout implements ILayout {
           this.tree.insert(
             tileable.id,
             firstLeaf,
-            this.newWindowGoesFirst(),
+            this.newWindowGoesFirst(ctx, null, "h"),
             "h",
+            false,
+            CONFIG.binaryTreeDefaultSplitRatio,
           );
         }
         lastInserted = tileable.id;
@@ -241,30 +324,164 @@ class BinaryTreeLayout implements ILayout {
           this.tree.insert(
             tileable.id,
             fallbackId,
-            this.newWindowGoesFirst(),
+            this.newWindowGoesFirst(ctx, null, "h"),
             "h",
+            false,
+            CONFIG.binaryTreeDefaultSplitRatio,
           );
         lastInserted = tileable.id;
         continue;
       }
 
-      /* Split along the longer side of the window being split. */
-      const dir: DwindleDir =
-        anchorRect.width >= anchorRect.height ? "h" : "v";
+      const placement = this.placement(ctx, anchorRect);
       this.tree.insert(
         tileable.id,
         anchorId,
-        this.newWindowGoesFirst(),
-        dir,
+        placement.before,
+        placement.dir,
+        placement.locked,
+        CONFIG.binaryTreeDefaultSplitRatio,
       );
       lastInserted = tileable.id;
     }
   }
 
-  private newWindowGoesFirst(): boolean {
+  /**
+   * How a new window splits the tile of the window it opens next to, in
+   * Hyprland's order of priority: a preselected direction, then the pointer
+   * position with smart split, then the longer side of the tile with the
+   * side chosen by `newWindowGoesFirst`. The first two are explicit choices,
+   * so their split is locked like a dropped one.
+   */
+  private placement(
+    ctx: EngineContext,
+    anchorRect: Rect,
+  ): { dir: DwindleDir; before: boolean; locked: boolean } {
+    const preselect = this.preselect;
+    if (preselect !== null) {
+      if (!CONFIG.binaryTreePermanentDirectionOverride) this.preselect = null;
+      return {
+        dir: preselect === "left" || preselect === "right" ? "h" : "v",
+        before: preselect === "left" || preselect === "up",
+        locked: true,
+      };
+    }
+
+    const pointer = this.pointer(ctx);
+    if (
+      CONFIG.binaryTreeSmartSplit &&
+      pointer !== null &&
+      anchorRect.includesPoint(pointer)
+    ) {
+      const side = this.sideAt(anchorRect, pointer);
+      return {
+        dir: side === "left" || side === "right" ? "h" : "v",
+        before: side === "left" || side === "up",
+        locked: true,
+      };
+    }
+
+    /* Split along the longer side of the window being split. */
+    const dir = DwindleTree.orientation(
+      anchorRect,
+      CONFIG.binaryTreeSplitWidthMultiplier,
+    );
+    return {
+      dir,
+      before: this.newWindowGoesFirst(ctx, anchorRect, dir),
+      locked: false,
+    };
+  }
+
+  /**
+   * Whether a new window takes the first (left/top) half of the split.
+   *
+   * By default this follows `newWindowPosition`, like every other layout;
+   * `binaryTreeForceSplit` overrides it for this layout only, matching
+   * Hyprland's `force_split` (pointer side, always first, always second).
+   */
+  private newWindowGoesFirst(
+    ctx: EngineContext,
+    anchorRect: Rect | null,
+    dir: DwindleDir,
+  ): boolean {
+    switch (CONFIG.binaryTreeForceSplit) {
+      case "first":
+        return true;
+      case "second":
+        return false;
+      case "pointer": {
+        const pointer = this.pointer(ctx);
+        if (pointer === null || anchorRect === null) break;
+        return dir === "h"
+          ? pointer.x < anchorRect.x + anchorRect.width / 2
+          : pointer.y < anchorRect.y + anchorRect.height / 2;
+      }
+    }
     return (
       CONFIG.newWindowPosition === "first" ||
       CONFIG.newWindowPosition === "before_focus"
+    );
+  }
+
+  private pointer(ctx: EngineContext): QPoint | null {
+    return ctx.cursorPos ?? null;
+  }
+
+  /** Pass the layout options down to the tree before it lays anything out. */
+  private configureTree(): void {
+    this.tree.preserveSplit = CONFIG.binaryTreePreserveSplit;
+    this.tree.widthMultiplier = CONFIG.binaryTreeSplitWidthMultiplier;
+    this.tree.smartResizing = CONFIG.binaryTreeSmartResizing;
+  }
+
+  private setPreselect(
+    ctx: EngineContext,
+    direction: Direction | null,
+  ): boolean {
+    this.preselect = direction;
+    ctx.showNotification(
+      direction !== null
+        ? `BTree: next window ${direction}`
+        : "BTree: no preselection",
+    );
+    return true;
+  }
+
+  /**
+   * Toggle pseudotiling: the window keeps the size it has now, centred in
+   * its tile and scaled down (aspect ratio kept) when the tile is smaller.
+   */
+  private togglePseudotile(ctx: EngineContext, window: WindowClass): boolean {
+    if (this.pseudo.delete(window.id)) {
+      ctx.showNotification("BTree: pseudotile off");
+      return true;
+    }
+    const tile = this.rendered.get(window.id);
+    if (tile === undefined) return false;
+    const geometry = window.geometry ?? tile;
+    this.pseudo.set(window.id, {
+      width: geometry.width,
+      height: geometry.height,
+    });
+    ctx.showNotification("BTree: pseudotile on");
+    return true;
+  }
+
+  /** The pseudotiled size fitted and centred in its tile. */
+  private pseudoGeometry(tile: Rect, size: ISize): Rect {
+    const scale = Math.min(
+      1,
+      tile.width / Math.max(1, size.width),
+      tile.height / Math.max(1, size.height),
+    );
+    const width = Math.floor(size.width * scale);
+    const height = Math.floor(size.height * scale);
+    return new Rect(
+      tile.x + Math.floor((tile.width - width) / 2),
+      tile.y + Math.floor((tile.height - height) / 2),
+      width,
+      height,
     );
   }
 
@@ -408,7 +625,9 @@ class BinaryTreeLayout implements ILayout {
     if (neighborId === null) return false;
     const target = this.rendered.get(neighborId);
     if (target === undefined) return false;
-    const targetHorizontal = target.width >= target.height;
+    const targetHorizontal =
+      DwindleTree.orientation(target, CONFIG.binaryTreeSplitWidthMultiplier) ===
+      "h";
     const first = targetHorizontal
       ? focalX < target.x + target.width / 2
       : focalY < target.y + target.height / 2;

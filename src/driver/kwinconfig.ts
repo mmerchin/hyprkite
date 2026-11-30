@@ -149,6 +149,13 @@ class KWinConfig implements IConfig {
   public scrollingExplicitColumnWidths: number[];
   public scrollingWrapFocus: boolean;
   public scrollingWrapSwapColumn: boolean;
+  public binaryTreeDefaultSplitRatio: number;
+  public binaryTreeSplitWidthMultiplier: number;
+  public binaryTreeForceSplit: "position" | "pointer" | "first" | "second";
+  public binaryTreeSmartSplit: boolean;
+  public binaryTreePreserveSplit: boolean;
+  public binaryTreeSmartResizing: boolean;
+  public binaryTreePermanentDirectionOverride: boolean;
   public layoutOrder: string[];
   public layoutFactories: { [key: string]: () => ILayout };
   private layoutFactoryCapacities: { [key: string]: number | null };
@@ -341,6 +348,42 @@ class KWinConfig implements IConfig {
     );
     this.scrollingWrapFocus = readConfig("scrollingWrapFocus", true);
     this.scrollingWrapSwapColumn = readConfig("scrollingWrapSwapColumn", true);
+    this.binaryTreeDefaultSplitRatio = validateNumberWithDefault(
+      readConfig("binaryTreeDefaultSplitRatio", 0.5),
+      0.5,
+      "binaryTreeDefaultSplitRatio",
+      0.05,
+      0.95,
+      true,
+    );
+    this.binaryTreeSplitWidthMultiplier = validateNumberWithDefault(
+      readConfig("binaryTreeSplitWidthMultiplier", 1.0),
+      1.0,
+      "binaryTreeSplitWidthMultiplier",
+      0.1,
+      3,
+      true,
+    );
+    this.binaryTreeForceSplit =
+      (["position", "pointer", "first", "second"] as const)[
+        validateNumberWithDefault(
+          readConfig("binaryTreeForceSplit", 0),
+          0,
+          "binaryTreeForceSplit",
+          0,
+          3,
+        )
+      ] ?? "position";
+    this.binaryTreeSmartSplit = readConfig("binaryTreeSmartSplit", false);
+    this.binaryTreePreserveSplit = readConfig("binaryTreePreserveSplit", false);
+    this.binaryTreeSmartResizing = readConfig(
+      "binaryTreeSmartResizing",
+      false,
+    );
+    this.binaryTreePermanentDirectionOverride = readConfig(
+      "binaryTreePermanentDirectionOverride",
+      false,
+    );
 
     /* [layout, has a capacity, enabled when the user never set it]. A layout
      * added after a release starts disabled, so that it does not appear in

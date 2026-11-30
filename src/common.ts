@@ -47,6 +47,13 @@ interface IConfig {
   scrollingExplicitColumnWidths: number[];
   scrollingWrapFocus: boolean;
   scrollingWrapSwapColumn: boolean;
+  binaryTreeDefaultSplitRatio: number;
+  binaryTreeSplitWidthMultiplier: number;
+  binaryTreeForceSplit: "position" | "pointer" | "first" | "second";
+  binaryTreeSmartSplit: boolean;
+  binaryTreePreserveSplit: boolean;
+  binaryTreeSmartResizing: boolean;
+  binaryTreePermanentDirectionOverride: boolean;
   layoutOrder: string[];
   layoutFactories: { [key: string]: () => ILayout };
 

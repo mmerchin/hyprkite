@@ -13,8 +13,11 @@
  * area of their subtree in two.
  *
  * A split follows the longer edge of its area on every layout pass, unless it
- * is locked (`RotatePart`, `Rotate`). This is what makes a subtree re-orient
- * when the area it occupies changes shape.
+ * is locked (`RotatePart`, `Rotate`, a preselected or dropped split) or
+ * `preserveSplit` is on. This is what makes a subtree re-orient when the area
+ * it occupies changes shape. `widthMultiplier` biases that choice like
+ * Hyprland's `split_width_multiplier`: an area is split side by side when its
+ * width is at least its height times the multiplier.
  *
  * A leaf whose window is currently absent from the tiled set (floating,
  * minimized, on another desktop, over capacity) takes no space: its sibling
@@ -22,6 +25,14 @@
  */
 
 type DwindleDir = "h" | "v";
+
+/** Split ratio limits, Hyprland's 0.1–1.9 in Hyprkite's 0..1 terms. */
+const DWINDLE_MIN_RATIO = 0.05;
+const DWINDLE_MAX_RATIO = 0.95;
+
+function clampDwindleRatio(ratio: number): number {
+  return Math.min(DWINDLE_MAX_RATIO, Math.max(DWINDLE_MIN_RATIO, ratio));
+}
 /** Minimum sizes of the windows that are currently part of the tiling. */
 type DwindleMetrics = Map<string, ISize>;
 
@@ -58,9 +69,23 @@ type DwindleNode = DwindleLeaf | DwindleSplit;
 
 class DwindleTree {
   public root: DwindleNode | null;
+  /** Unlocked splits keep the direction they were created with. */
+  public preserveSplit: boolean;
+  /** Bias of the longer-edge rule, see `orientation`. */
+  public widthMultiplier: number;
+  /** Resizing moves only the grabbed edge (Hyprland's `smart_resizing`). */
+  public smartResizing: boolean;
 
   constructor() {
     this.root = null;
+    this.preserveSplit = false;
+    this.widthMultiplier = 1;
+    this.smartResizing = false;
+  }
+
+  /** Split direction for an area: side by side when it is wide enough. */
+  public static orientation(area: Rect, widthMultiplier: number): DwindleDir {
+    return area.width >= area.height * widthMultiplier ? "h" : "v";
   }
 
   public get isEmpty(): boolean {
@@ -111,6 +136,7 @@ class DwindleTree {
    *
    * @param before when true the new window takes the first (left/top) half,
    *               otherwise the second (right/bottom) one.
+   * @param ratio  share of the first half.
    */
   public insert(
     windowId: string,
@@ -118,6 +144,7 @@ class DwindleTree {
     before: boolean,
     dir: DwindleDir,
     locked: boolean = false,
+    ratio: number = 0.5,
   ): boolean {
     if (this.find(windowId) !== null) return false;
     const anchor = this.find(anchorId);
@@ -125,9 +152,10 @@ class DwindleTree {
 
     const parent = anchor.parent;
     const leaf = new DwindleLeaf(windowId);
+    const share = clampDwindleRatio(ratio);
     const split = before
-      ? new DwindleSplit(leaf, anchor, dir, 0.5, locked)
-      : new DwindleSplit(anchor, leaf, dir, 0.5, locked);
+      ? new DwindleSplit(leaf, anchor, dir, share, locked)
+      : new DwindleSplit(anchor, leaf, dir, share, locked);
     this.link(parent, anchor, split);
     return true;
   }
@@ -208,15 +236,85 @@ class DwindleTree {
     return true;
   }
 
-  /** Swap the two children of the parent of the given window. */
-  public swapSides(windowId: string): boolean {
+  /**
+   * Swap the two children of the parent of the given window.
+   *
+   * @param resetRatio when false the split keeps its ratio, so the two sides
+   *                   also trade sizes (Hyprland's `swapsplit`).
+   */
+  public swapSides(windowId: string, resetRatio: boolean = true): boolean {
     const leaf = this.find(windowId);
     const parent = leaf !== null ? leaf.parent : null;
     if (parent === null) return false;
     const first = parent.first;
     parent.first = parent.second;
     parent.second = first;
-    parent.ratio = 0.5;
+    if (resetRatio) parent.ratio = 0.5;
+    return true;
+  }
+
+  /**
+   * Make the window a direct child of the root, keeping it on the side of the
+   * screen it is on (Hyprland's stable `movetoroot`): the window trades places
+   * with the root child it does not belong to, then the root's two children
+   * swap so the window stays on its side.
+   */
+  public promoteToRoot(windowId: string): boolean {
+    const leaf = this.find(windowId);
+    if (leaf === null || leaf.parent === null) return false;
+
+    let ancestor: DwindleNode = leaf;
+    let root: DwindleSplit = leaf.parent;
+    while (root.parent !== null) {
+      ancestor = root;
+      root = root.parent;
+    }
+    /* Already a child of the root. */
+    if (ancestor === leaf) return false;
+
+    const other = root.first === ancestor ? root.second : root.first;
+    this.link(leaf.parent, leaf, other);
+    if (root.first === ancestor) {
+      root.first = leaf;
+      root.second = ancestor;
+    } else {
+      root.first = ancestor;
+      root.second = leaf;
+    }
+    leaf.parent = root;
+    ancestor.parent = root;
+    return true;
+  }
+
+  /**
+   * Change the ratio of the split that holds the given window (Hyprland's
+   * `splitratio`): the closest ancestor whose both sides are laid out, so a
+   * split collapsed around a floating window is skipped.
+   *
+   * @param delta added to the share of the first (left/top) side.
+   */
+  public changeRatio(
+    windowId: string,
+    delta: number,
+    metrics: DwindleMetrics | null,
+  ): boolean {
+    const leaf = this.find(windowId);
+    if (leaf === null) return false;
+    let split = leaf.parent;
+    while (
+      split !== null &&
+      metrics !== null &&
+      !(
+        this.hasPresent(split.first, metrics) &&
+        this.hasPresent(split.second, metrics)
+      )
+    )
+      split = split.parent;
+    if (split === null) return false;
+
+    const ratio = clampDwindleRatio(split.ratio + delta);
+    if (ratio === split.ratio) return false;
+    split.ratio = ratio;
     return true;
   }
 
@@ -272,7 +370,9 @@ class DwindleTree {
     delta: RectDelta,
   ): void {
     if (this.root === null) return;
-    this.adjustNode(this.root, area, gap, metrics, basisId, delta);
+    if (this.smartResizing)
+      this.adjustSmart(this.root, area, gap, metrics, basisId, delta);
+    else this.adjustNode(this.root, area, gap, metrics, basisId, delta);
   }
 
   private link(
@@ -307,9 +407,7 @@ class DwindleTree {
     if (!secondPresent)
       return this.layoutNode(node.first, area, gap, metrics, result);
 
-    /* An unlocked split follows the longer edge of its current area. */
-    if (!node.locked)
-      node.dir = area.width >= area.height ? "h" : "v";
+    this.orient(node, area);
 
     const splitAxis = node.horizontal ? "x" : "y";
     const minFirst = this.minLength(node.first, splitAxis, gap, metrics);
@@ -348,9 +446,7 @@ class DwindleTree {
       return this.adjustNode(child, area, gap, metrics, basisId, delta);
     }
 
-    /* An unlocked split follows the longer edge of its current area. */
-    if (!node.locked)
-      node.dir = area.width >= area.height ? "h" : "v";
+    this.orient(node, area);
 
     const splitAxis = node.horizontal ? "x" : "y";
     const minFirst = this.minLength(node.first, splitAxis, gap, metrics);
@@ -398,6 +494,137 @@ class DwindleTree {
     return node.horizontal
       ? new RectDelta(0, 0, remainder.south, remainder.north)
       : new RectDelta(remainder.east, remainder.west, 0, 0);
+  }
+
+  /** An unlocked split follows the longer edge of its current area. */
+  private orient(node: DwindleSplit, area: Rect): void {
+    if (node.locked || this.preserveSplit) return;
+    node.dir = DwindleTree.orientation(area, this.widthMultiplier);
+  }
+
+  /**
+   * Resize so that only the grabbed edges of the window move, following
+   * Hyprland's `smart_resizing`.
+   *
+   * Per axis, the split whose divider is the grabbed edge is the closest
+   * ancestor that has the window on the near side of its divider. That
+   * divider follows the delta. The same-axis splits below it keep their
+   * dividers where they are on screen, so the opposite edge of the window
+   * stays in place instead of drifting with the resized subtree.
+   */
+  private adjustSmart(
+    root: DwindleNode,
+    area: Rect,
+    gap: number,
+    metrics: DwindleMetrics,
+    basisId: string,
+    delta: RectDelta,
+  ): void {
+    /* The splits laid out on the way from the root to the window. */
+    const path: Array<{ split: DwindleSplit; area: Rect; inFirst: boolean }> =
+      [];
+    let node = root;
+    let nodeArea = area;
+    while (node instanceof DwindleSplit) {
+      const inFirst = this.contains(node.first, basisId);
+      if (!inFirst && !this.contains(node.second, basisId)) return;
+      const child = inFirst ? node.first : node.second;
+      if (
+        this.hasPresent(node.first, metrics) &&
+        this.hasPresent(node.second, metrics)
+      ) {
+        this.orient(node, nodeArea);
+        path.push({ split: node, area: nodeArea, inFirst });
+        nodeArea = this.splitArea(node, nodeArea, gap, metrics)[
+          inFirst ? 0 : 1
+        ];
+      }
+      node = child;
+    }
+    if (!(node instanceof DwindleLeaf) || node.windowId !== basisId) return;
+
+    for (const horizontal of [true, false]) {
+      const steps = path.filter((step) => step.split.horizontal === horizontal);
+      if (steps.length === 0) continue;
+      const forward = horizontal ? delta.east : delta.south;
+      const backward = horizontal ? delta.west : delta.north;
+      const axis = horizontal ? "x" : "y";
+
+      /* Old divider positions: the end of each first side. */
+      const targets = steps.map((step) => {
+        const [first] = this.splitArea(step.split, step.area, gap, metrics);
+        return horizontal ? first.maxX : first.maxY;
+      });
+      let outerFw = -1;
+      let outerBw = -1;
+      steps.forEach((step, index) => {
+        if (step.inFirst) outerFw = index;
+        else outerBw = index;
+      });
+      if (forward !== 0 && outerFw >= 0) targets[outerFw] += forward;
+      if (backward !== 0 && outerBw >= 0) targets[outerBw] -= backward;
+
+      /* Walk down along this axis, re-deriving each ratio from its divider
+       * once something above (or the split itself) moved. */
+      let begin = horizontal ? steps[0].area.x : steps[0].area.y;
+      let length = horizontal ? steps[0].area.width : steps[0].area.height;
+      let moved = false;
+      steps.forEach((step, index) => {
+        const split = step.split;
+        const isOuter =
+          (forward !== 0 && index === outerFw) ||
+          (backward !== 0 && index === outerBw);
+        const stepBegin = horizontal ? step.area.x : step.area.y;
+        const stepLength = horizontal ? step.area.width : step.area.height;
+        if (!moved) {
+          /* Nothing above changed: this split still has its old extent. */
+          begin = stepBegin;
+          length = stepLength;
+        }
+        const available = length - gap;
+        if ((moved || isOuter) && available > 0) {
+          const minFirst = this.minLength(split.first, axis, gap, metrics);
+          const minSecond = this.minLength(split.second, axis, gap, metrics);
+          let firstLength = targets[index] - begin;
+          if (minFirst + minSecond <= available)
+            firstLength = Math.min(
+              available - minSecond,
+              Math.max(minFirst, firstLength),
+            );
+          /* Half a pixel keeps the floor() in the split on the target. */
+          split.ratio = clampDwindleRatio((firstLength + 0.5) / available);
+          moved = true;
+        }
+        const current = horizontal
+          ? new Rect(begin, step.area.y, length, step.area.height)
+          : new Rect(step.area.x, begin, step.area.width, length);
+        const child = this.splitArea(split, current, gap, metrics)[
+          step.inFirst ? 0 : 1
+        ];
+        begin = horizontal ? child.x : child.y;
+        length = horizontal ? child.width : child.height;
+      });
+    }
+  }
+
+  /** The two areas of a split, as the layout pass computes them. */
+  private splitArea(
+    node: DwindleSplit,
+    area: Rect,
+    gap: number,
+    metrics: DwindleMetrics,
+  ): Rect[] {
+    const splitAxis = node.horizontal ? "x" : "y";
+    return LayoutUtils.splitAreaWeighted(
+      area,
+      [node.ratio, 1 - node.ratio],
+      gap,
+      node.horizontal,
+      [
+        this.minLength(node.first, splitAxis, gap, metrics),
+        this.minLength(node.second, splitAxis, gap, metrics),
+      ],
+    );
   }
 
   private hasPresent(node: DwindleNode, metrics: DwindleMetrics): boolean {
