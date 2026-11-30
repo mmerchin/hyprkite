@@ -79,27 +79,10 @@ tasks:
   kwin-pkg:
     deps: [build-ts]
     cmds:
-      - mkdir -p {{.KWINPKG_DIR}}/contents/ui
-      - mkdir -p {{.KWINPKG_DIR}}/contents/code
-      - mkdir -p {{.KWINPKG_DIR}}/contents/config
-      - task: meta-version
-      - cp res/main.qml {{.KWINPKG_DIR}}/contents/ui/main.qml
-      - cp res/config.ui {{.KWINPKG_DIR}}/contents/ui/config.ui
-      - cp res/popup.qml  {{.KWINPKG_DIR}}/contents/ui/popup.qml
-      - cp res/layoutchooser.qml {{.KWINPKG_DIR}}/contents/ui/layoutchooser.qml
-      - cp res/iconinstaller.qml {{.KWINPKG_DIR}}/contents/ui/iconinstaller.qml
-      - cp -r res/layouts {{.KWINPKG_DIR}}/contents/ui/
-      - cp -r res/appicon {{.KWINPKG_DIR}}/contents/ui/
-      - cp tools/install-icons.py {{.KWINPKG_DIR}}/contents/code/install-icons.py
-      - cp tools/collect-diagnostics.py {{.KWINPKG_DIR}}/contents/code/collect-diagnostics.py
-      - cp res/dragpreview.qml  {{.KWINPKG_DIR}}/contents/ui/dragpreview.qml
-      - cp res/shortcuts.qml  {{.KWINPKG_DIR}}/contents/ui/shortcuts.qml
-      - cp res/dbus.qml  {{.KWINPKG_DIR}}/contents/ui/dbus.qml
-      - cp {{.NODE_SCRIPT}} {{.KWINPKG_DIR}}/contents/code/script.js
-      - cp res/main.js   {{.KWINPKG_DIR}}/contents/code/main.js
-      - cp res/config.xml  {{.KWINPKG_DIR}}/contents/config/main.xml
-      - cp -r {{.LOCALE_DIR}} {{.KWINPKG_DIR}}/contents/
+      - sh tools/build-kwinscript.sh {{.KWINPKG_DIR}} "{{.PROJECT_VER}}" "{{.PROJECT_REV}}"
     sources:
+      - tools/build-kwinscript.sh
+      - res/metadata.json
       - res/main.qml
       - res/config.ui
       - res/popup.qml
@@ -131,11 +114,6 @@ tasks:
       - "{{.KWINPKG_DIR}}/contents/code/script.js"
       - "{{.KWINPKG_DIR}}/contents/code/main.js"
       - "{{.KWINPKG_DIR}}/contents/config/config.xml"
-
-  meta-version:
-    cmds:
-      - "touch {{.KWIN_META}}"
-      - 'sed "s/\$VER/{{.PROJECT_VER}}/" res/metadata.json | sed "s/\$REV/{{.PROJECT_REV}}/" > {{.KWIN_META}}'
 
   build-ts:
     deps:

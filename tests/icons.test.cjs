@@ -283,11 +283,12 @@ test('installs from the packaged contents/ui sources', () => {
   });
 });
 
-test('go-task packaging copies the icon installer, layout SVGs and app icon', () => {
+test('script packaging copies the icon installer, layout SVGs and app icon', () => {
   const taskfile = fs.readFileSync(path.join(ROOT, 'taskfile.yaml'), 'utf8');
-  assert.match(taskfile, /cp tools\/install-icons\.py \{\{\.KWINPKG_DIR\}\}\/contents\/code\/install-icons\.py/);
-  assert.match(taskfile, /cp -r res\/layouts \{\{\.KWINPKG_DIR\}\}\/contents\/ui\//);
-  assert.match(taskfile, /cp -r res\/appicon \{\{\.KWINPKG_DIR\}\}\/contents\/ui\//);
+  assert.match(taskfile, /sh tools\/build-kwinscript\.sh \{\{\.KWINPKG_DIR\}\}/);
+  const builder = fs.readFileSync(path.join(ROOT, 'tools/build-kwinscript.sh'), 'utf8');
+  assert.match(builder, /cp tools\/install-icons\.py tools\/collect-diagnostics\.py "\$out\/contents\/code\/"/);
+  assert.match(builder, /cp -r res\/layouts res\/appicon "\$out\/contents\/ui\/"/);
 });
 
 test('loads the Plasma5Support icon installer through an isolated Loader', () => {
