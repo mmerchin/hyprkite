@@ -20,6 +20,10 @@
 #include <effect/effecthandler.h>
 #include <effect/effectwindow.h>
 #include <core/renderviewport.h>
+#include <scene/borderradius.h>
+#include <window.h>
+
+#include <cmath>
 
 #include <QDBusConnection>
 #include <QHash>
@@ -78,10 +82,11 @@ public:
     }
 
     /*
-     * The decoration draws its outline and shadow outside the frame. Keep the
-     * left and top ones where they are, and move the right and bottom ones
-     * (and the corner between them) from the real frame edge to the cut edge,
-     * so the clipped window keeps a complete outline.
+     * The decoration draws its outline and shadow outside the frame, and KWin
+     * rounds the content only at the real frame corners. Keep the left and
+     * top edges as they are; round the corners at the cut like the real ones,
+     * and paint the right and bottom outline (with its rounded corners) moved
+     * from the real frame edge onto the cut edge.
      */
     bool paintWindow(const RenderTarget &renderTarget, const RenderViewport &viewport, EffectWindow *w, int mask,
                      const Region &deviceRegion, WindowPaintData &data) override
@@ -96,12 +101,39 @@ public:
         const qreal dy = frame.bottom() - clip->bottom();
         const qreal outerRight = expanded.right() - dx;
         const qreal outerBottom = expanded.bottom() - dy;
+        const BorderRadius radius = w->window() ? w->window()->borderRadius() : BorderRadius();
+        const bool cutX = dx > 0.5;
+        const bool cutY = dy > 0.5;
 
-        const auto paintPart = [&](const RectF &area, qreal tx, qreal ty) {
-            if (area.width() <= 0 || area.height() <= 0) {
-                return;
+        const auto device = [&](const RectF &area) {
+            return Region(viewport.mapToDeviceCoordinatesAligned(area));
+        };
+        /* The part of a corner square of the cut rectangle that lies outside
+         * its rounded corner; KWin leaves that part to the outline. */
+        const auto outsideCorner = [&](Qt::Corner corner, qreal logicalRadius) {
+            const int r = std::lround(logicalRadius * viewport.scale());
+            if (r <= 0) {
+                return Region();
             }
-            const Region part = deviceRegion & Region(viewport.mapToDeviceCoordinatesAligned(area));
+            const Rect cut = viewport.mapToDeviceCoordinatesAligned(*clip);
+            const bool right = corner == Qt::TopRightCorner || corner == Qt::BottomRightCorner;
+            const bool bottom = corner == Qt::BottomLeftCorner || corner == Qt::BottomRightCorner;
+            const int left = right ? cut.right() - r : cut.left();
+            const int top = bottom ? cut.bottom() - r : cut.top();
+            Region outside;
+            for (int row = 0; row < r; ++row) {
+                const qreal fromCenter = bottom ? row + 0.5 : r - row - 0.5;
+                const int inside = int(std::ceil(std::sqrt(std::max(0.0, qreal(r) * r - fromCenter * fromCenter))));
+                const int width = r - inside;
+                if (width > 0) {
+                    outside |= Rect(right ? left + inside : left, top + row, width, 1);
+                }
+            }
+            return outside;
+        };
+
+        const auto paintPart = [&](const Region &area, qreal tx, qreal ty) {
+            const Region part = deviceRegion & area;
             if (part.isEmpty()) {
                 return;
             }
@@ -110,14 +142,35 @@ public:
             effects->paintWindow(renderTarget, viewport, w, mask, part, moved);
         };
 
-        /* The window up to the cut, with the outline on its left and top. */
-        const RectF main(expanded.topLeft(), QPointF(clip->right(), clip->bottom()));
-        const Region mainRegion = deviceRegion & Region(viewport.mapToDeviceCoordinatesAligned(main));
-        const bool painted = effects->paintWindow(renderTarget, viewport, w, mask, mainRegion, data);
+        const Region topRight = cutX ? outsideCorner(Qt::TopRightCorner, radius.topRight()) : Region();
+        const Region bottomLeft = cutY ? outsideCorner(Qt::BottomLeftCorner, radius.bottomLeft()) : Region();
+        const Region bottomRight = outsideCorner(Qt::BottomRightCorner, radius.bottomRight());
+        /* Next to a cut corner the outline outside the frame curves too, so
+         * that band also comes from the real corner. */
+        const Region topRightBand = cutX
+            ? device(RectF(QPointF(clip->right() - radius.topRight(), expanded.top()), QPointF(clip->right(), frame.top())))
+            : Region();
+        const Region bottomLeftBand = cutY
+            ? device(RectF(QPointF(expanded.left(), clip->bottom() - radius.bottomLeft()), QPointF(frame.left(), clip->bottom())))
+            : Region();
+        const Region bottomRightBands = device(RectF(QPointF(clip->right() - radius.bottomRight(), clip->bottom()), QPointF(clip->right(), outerBottom)))
+            | device(RectF(QPointF(clip->right(), clip->bottom() - radius.bottomRight()), QPointF(outerRight, clip->bottom())));
 
-        paintPart(RectF(QPointF(clip->right(), expanded.top()), QPointF(outerRight, clip->bottom())), -dx, 0);
-        paintPart(RectF(QPointF(expanded.left(), clip->bottom()), QPointF(clip->right(), outerBottom)), 0, -dy);
-        paintPart(RectF(QPointF(clip->right(), clip->bottom()), QPointF(outerRight, outerBottom)), -dx, -dy);
+        /* The window up to the cut, with its left and top outline. */
+        const Region main = device(RectF(expanded.topLeft(), QPointF(clip->right(), clip->bottom())))
+                                .subtracted(topRight)
+                                .subtracted(bottomLeft)
+                                .subtracted(bottomRight)
+                                .subtracted(topRightBand)
+                                .subtracted(bottomLeftBand);
+        const bool painted = effects->paintWindow(renderTarget, viewport, w, mask, deviceRegion & main, data);
+
+        const Region rightEdge = device(RectF(QPointF(clip->right(), expanded.top()), QPointF(outerRight, clip->bottom())));
+        const Region bottomEdge = device(RectF(QPointF(expanded.left(), clip->bottom()), QPointF(clip->right(), outerBottom)));
+        const Region corner = device(RectF(QPointF(clip->right(), clip->bottom()), QPointF(outerRight, outerBottom)));
+        paintPart(rightEdge.subtracted(bottomRightBands) | topRight | topRightBand, -dx, 0);
+        paintPart(bottomEdge.subtracted(bottomRightBands) | bottomLeft | bottomLeftBand, 0, -dy);
+        paintPart(corner | bottomRight | bottomRightBands, -dx, -dy);
         return painted;
     }
 
