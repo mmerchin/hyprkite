@@ -2,6 +2,44 @@
 
 Hyprkite is a fork of [Krohnkite](https://codeberg.org/anametologin/Krohnkite), the dynamic tiling extension for KWin 6. It keeps Krohnkite's layouts and adds Hyprland-style tiling features on top. All credit for the original work goes to Eon S. Jeon and anametologin.
 
+## Installing Hyprkite
+
+Hyprkite ships as one package with two parts:
+
+- **The KWin script** (`/usr/share/kwin/scripts/hyprkite`): all layouts, shortcuts and settings. Written in TypeScript and compiled to JavaScript, so it works on any KWin 6.
+- **The Hyprkite Clip effect** (`/usr/lib/qt6/plugins/kwin/effects/plugins/hyprkiteclip.so`): a small native KWin effect that crops tiled windows larger than their tile, the way Hyprland does. It is optional. Without it, or when it was built for a different KWin version, the script falls back to Krohnkite's behaviour and leaves such windows at their minimum size.
+
+### Arch Linux (AUR)
+
+```
+yay -S hyprkite-git
+```
+
+Then enable **Hyprkite** in _System Settings_ > _Window Management_ > _KWin Scripts_ and log out and back in once so KWin loads the effect.
+
+The effect links against KWin's internal API, so it has to match the installed KWin exactly. After a KWin upgrade, rebuild the package (`yay -S hyprkite-git` again). Until then the effect stays disabled and the script keeps working.
+
+### Building the package yourself
+
+The AUR recipe is [packaging/aur/PKGBUILD](packaging/aur/PKGBUILD). It shows every build step:
+
+1. `npm ci && npm run tsc` compiles the script.
+2. [tools/build-kwinscript.sh](tools/build-kwinscript.sh) assembles the KWin script directory.
+3. CMake builds the effect in [effect/](effect/) against the installed KWin headers.
+
+To build and install it from a checkout on Arch:
+
+```
+cd packaging/aur
+makepkg -si
+```
+
+Build dependencies: `git npm cmake extra-cmake-modules` plus `kwin` and its development headers (part of the `kwin` package on Arch). On other distributions follow the same three steps; the effect also needs your distribution's KWin development package.
+
+### Script only
+
+To try the script without the effect, use `go-task install` (see _Installing from Git repository_ below) or install a `.kwinscript` file with `kpackagetool6`.
+
 The original Krohnkite README follows.
 
 ---
