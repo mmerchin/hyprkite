@@ -7,12 +7,12 @@
 /bin/
 
 /TODO.md
-/krohnkite.js
+/hyprkite.js
 
 /*.qml
 *.kwinscript
 *.bak
-krohnkite-diagnostics-*.txt
+hyprkite-diagnostics-*.txt
 
 config.py*
 pnpm-lock.yaml

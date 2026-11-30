@@ -15,281 +15,281 @@ Item {
     ShortcutHandler {
         id: focusNext;
 
-        name: "KrohnkiteFocusNext";
-        text: "Krohnkite: Focus Next";
+        name: "HyprkiteFocusNext";
+        text: "Hyprkite: Focus Next";
         sequence: "Meta+.";
     }
     ShortcutHandler {
         id: focusPrev;
 
-        name: "KrohnkiteFocusPrev";
-        text: "Krohnkite: Focus Previous";
+        name: "HyprkiteFocusPrev";
+        text: "Hyprkite: Focus Previous";
         sequence: "Meta+,";
     }
     ShortcutHandler {
         id: focusLeft;
 
-        name: "KrohnkiteFocusLeft";
-        text: "Krohnkite: Focus Left";
+        name: "HyprkiteFocusLeft";
+        text: "Hyprkite: Focus Left";
         sequence: "Meta+H";
     }
     ShortcutHandler {
         id: focusRight;
 
-        name: "KrohnkiteFocusRight";
-        text: "Krohnkite: Focus Right";
+        name: "HyprkiteFocusRight";
+        text: "Hyprkite: Focus Right";
         sequence: "Meta+L";
     }
     ShortcutHandler {
         id: toggleDock;
 
-        name: "KrohnkitetoggleDock";
-        text: "Krohnkite: Toggle Dock";
+        name: "HyprkitetoggleDock";
+        text: "Hyprkite: Toggle Dock";
         sequence: "";
     }
     ShortcutHandler {
         id: focusDown;
 
-        name: "KrohnkiteFocusDown";
-        text: "Krohnkite: Focus Down";
+        name: "HyprkiteFocusDown";
+        text: "Hyprkite: Focus Down";
         sequence: "Meta+J";
     }
     ShortcutHandler {
         id: focusUp;
 
-        name: "KrohnkiteFocusUp";
-        text: "Krohnkite: Focus Up";
+        name: "HyprkiteFocusUp";
+        text: "Hyprkite: Focus Up";
         sequence: "Meta+K";
     }
     ShortcutHandler {
         id: shiftDown;
 
-        name: "KrohnkiteShiftDown";
-        text: "Krohnkite: Move Down/Next";
+        name: "HyprkiteShiftDown";
+        text: "Hyprkite: Move Down/Next";
         sequence: "Meta+Shift+J";
     }
     ShortcutHandler {
         id: shiftUp;
 
-        name: "KrohnkiteShiftUp";
-        text: "Krohnkite: Move Up/Prev";
+        name: "HyprkiteShiftUp";
+        text: "Hyprkite: Move Up/Prev";
         sequence: "Meta+Shift+K";
     }
     ShortcutHandler {
         id: shiftLeft;
 
-        name: "KrohnkiteShiftLeft";
-        text: "Krohnkite: Move Left";
+        name: "HyprkiteShiftLeft";
+        text: "Hyprkite: Move Left";
         sequence: "Meta+Shift+H";
     }
     ShortcutHandler {
         id: shiftRight;
 
-        name: "KrohnkiteShiftRight";
-        text: "Krohnkite: Move Right";
+        name: "HyprkiteShiftRight";
+        text: "Hyprkite: Move Right";
         sequence: "Meta+Shift+L";
     }
     ShortcutHandler {
         id: growHeight;
 
-        name: "KrohnkiteGrowHeight";
-        text: "Krohnkite: Grow Height";
+        name: "HyprkiteGrowHeight";
+        text: "Hyprkite: Grow Height";
         sequence: "Meta+Ctrl+J";
     }
     ShortcutHandler {
         id: shrinkHeight;
 
-        name: "KrohnkiteShrinkHeight";
-        text: "Krohnkite: Shrink Height";
+        name: "HyprkiteShrinkHeight";
+        text: "Hyprkite: Shrink Height";
         sequence: "Meta+Ctrl+K";
     }
     ShortcutHandler {
         id: shrinkWidth;
 
-        name: "KrohnkiteShrinkWidth";
-        text: "Krohnkite: Shrink Width";
+        name: "HyprkiteShrinkWidth";
+        text: "Hyprkite: Shrink Width";
         sequence: "Meta+Ctrl+H";
     }
     ShortcutHandler {
         id: growWidth;
 
-        name: "KrohnkitegrowWidth";
-        text: "Krohnkite: Grow Width";
+        name: "HyprkitegrowWidth";
+        text: "Hyprkite: Grow Width";
         sequence: "Meta+Ctrl+L";
     }
     ShortcutHandler {
         id: increase;
 
-        name: "KrohnkiteIncrease";
-        text: "Krohnkite: Increase";
+        name: "HyprkiteIncrease";
+        text: "Hyprkite: Increase";
         sequence: "Meta+I";
     }
     ShortcutHandler {
         id: decrease;
 
-        name: "KrohnkiteDecrease";
-        text: "Krohnkite: Decrease";
+        name: "HyprkiteDecrease";
+        text: "Hyprkite: Decrease";
         sequence: "Meta+D";
     }
     ShortcutHandler {
         id: toggleFloat;
 
-        name: "KrohnkiteToggleFloat";
-        text: "Krohnkite: Toggle Float";
+        name: "HyprkiteToggleFloat";
+        text: "Hyprkite: Toggle Float";
         sequence: "Meta+F";
     }
     ShortcutHandler {
         id: floatAll;
 
-        name: "KrohnkiteFloatAll";
-        text: "Krohnkite: Toggle Float All";
+        name: "HyprkiteFloatAll";
+        text: "Hyprkite: Toggle Float All";
         sequence: "Meta+Shift+F";
     }
     ShortcutHandler {
         id: nextLayout;
 
-        name: "KrohnkiteNextLayout";
-        text: "Krohnkite: Next Layout";
+        name: "HyprkiteNextLayout";
+        text: "Hyprkite: Next Layout";
         sequence: "Meta+\\";
     }
     ShortcutHandler {
         id: previousLayout;
 
-        name: "KrohnkitePreviousLayout";
-        text: "Krohnkite: Previous Layout";
+        name: "HyprkitePreviousLayout";
+        text: "Hyprkite: Previous Layout";
         sequence: "Meta+|";
     }
     ShortcutHandler {
         id: layoutChooser;
 
-        name: "KrohnkiteLayoutChooser";
-        text: "Krohnkite: Layout Chooser";
+        name: "HyprkiteLayoutChooser";
+        text: "Hyprkite: Layout Chooser";
         sequence: "";
     }
     ShortcutHandler {
         id: rotate;
 
-        name: "KrohnkiteRotate";
-        text: "Krohnkite: Rotate";
+        name: "HyprkiteRotate";
+        text: "Hyprkite: Rotate";
         sequence: "Meta+R";
     }
     ShortcutHandler {
         id: rotatePart;
 
-        name: "KrohnkiteRotatePart";
-        text: "Krohnkite: Rotate Part";
+        name: "HyprkiteRotatePart";
+        text: "Hyprkite: Rotate Part";
         sequence: "Meta+Shift+R";
     }
     ShortcutHandler {
         id: setMaster;
 
-        name: "KrohnkiteSetMaster";
-        text: "Krohnkite: Set master";
+        name: "HyprkiteSetMaster";
+        text: "Hyprkite: Set master";
         sequence: "Meta+Return";
     }
     ShortcutHandler {
         id: raiseSurfaceCapacity;
 
-        name: "KrohnkiteRaiseSurfaceCapacity";
-        text: "Krohnkite: Raise Surface Capacity";
+        name: "HyprkiteRaiseSurfaceCapacity";
+        text: "Hyprkite: Raise Surface Capacity";
         sequence: "";
     }
     ShortcutHandler {
         id: lowerSurfaceCapacity;
 
-        name: "KrohnkiteLowerSurfaceCapacity";
-        text: "Krohnkite: Lower Surface Capacity";
+        name: "HyprkiteLowerSurfaceCapacity";
+        text: "Hyprkite: Lower Surface Capacity";
         sequence: "";
     }
     ShortcutHandler {
         id: alterRegister;
 
-        name: "KrohnkiteMeta";
-        text: "Krohnkite: Alter Register";
+        name: "HyprkiteMeta";
+        text: "Hyprkite: Alter Register";
         sequence: "";
     }
     ShortcutHandler {
         id: tileLayout;
 
-        name: "KrohnkiteTileLayout";
-        text: "Krohnkite: Select Layout - Tile";
+        name: "HyprkiteTileLayout";
+        text: "Hyprkite: Select Layout - Tile";
         sequence: "Meta+T";
     }
     ShortcutHandler {
         id: monocleLayout;
 
-        name: "KrohnkiteMonocleLayout";
-        text: "Krohnkite: Select Layout - Monocle";
+        name: "HyprkiteMonocleLayout";
+        text: "Hyprkite: Select Layout - Monocle";
         sequence: "Meta+M";
     }
     ShortcutHandler {
         id: treeColumnLayout;
 
-        name: "KrohnkiteTreeColumnLayout";
-        text: "Krohnkite: Select Layout -  Three Column";
+        name: "HyprkiteTreeColumnLayout";
+        text: "Hyprkite: Select Layout -  Three Column";
         sequence: "";
     }
     ShortcutHandler {
         id: spreadLayout;
 
-        name: "KrohnkiteSpreadLayout";
-        text: "Krohnkite: Select Layout - Spread";
+        name: "HyprkiteSpreadLayout";
+        text: "Hyprkite: Select Layout - Spread";
         sequence: "";
     }
     ShortcutHandler {
         id: stairLayout;
 
-        name: "KrohnkiteStairLayout";
-        text: "Krohnkite: Select Layout - Stair";
+        name: "HyprkiteStairLayout";
+        text: "Hyprkite: Select Layout - Stair";
         sequence: "";
     }
     ShortcutHandler {
         id: floatingLayout;
 
-        name: "KrohnkiteFloatingLayout";
-        text: "Krohnkite: Select Layout - Floating";
+        name: "HyprkiteFloatingLayout";
+        text: "Hyprkite: Select Layout - Floating";
         sequence: "";
     }
     ShortcutHandler {
         id: quarterLayout;
 
-        name: "KrohnkiteQuarterLayout";
-        text: "Krohnkite: Select Layout - Quarter";
+        name: "HyprkiteQuarterLayout";
+        text: "Hyprkite: Select Layout - Quarter";
         sequence: "";
     }
     ShortcutHandler {
         id: stackedLayout;
 
-        name: "KrohnkiteStackedLayout";
-        text: "Krohnkite: Select Layout - Stacked";
+        name: "HyprkiteStackedLayout";
+        text: "Hyprkite: Select Layout - Stacked";
         sequence: "";
     }
     ShortcutHandler {
         id: bTreeLayout;
 
-        name: "KrohnkiteBTreeLayout";
-        text: "Krohnkite: Select Layout - BTree";
+        name: "HyprkiteBTreeLayout";
+        text: "Hyprkite: Select Layout - BTree";
         sequence: "";
     }
     ShortcutHandler {
         id: spiralLayout;
 
-        name: "KrohnkiteSpiralLayout";
-        text: "Krohnkite: Select Layout - Spiral";
+        name: "HyprkiteSpiralLayout";
+        text: "Hyprkite: Select Layout - Spiral";
         sequence: "";
     }
     ShortcutHandler {
         id: columnsLayout;
 
-        name: "KrohnkiteColumnsLayout";
-        text: "Krohnkite: Select Layout - Columns";
+        name: "HyprkiteColumnsLayout";
+        text: "Hyprkite: Select Layout - Columns";
         sequence: "";
     }
     ShortcutHandler {
         id: cascadeLayout;
 
-        name: "KrohnkiteCascadeLayout";
-        text: "Krohnkite: Select Layout - Cascade";
+        name: "HyprkiteCascadeLayout";
+        text: "Hyprkite: Select Layout - Cascade";
         sequence: "";
     }
 

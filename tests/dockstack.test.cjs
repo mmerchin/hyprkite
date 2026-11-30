@@ -1,5 +1,5 @@
 /*
-    SPDX-FileCopyrightText: 2026 Krohnkite contributors
+    SPDX-FileCopyrightText: 2026 Hyprkite contributors
 
     SPDX-License-Identifier: MIT
 */
@@ -50,7 +50,7 @@ function buildDockScene(config = {}) {
     var CONFIG = __config;
     var WindowState = { Tiled: 'Tiled', Docked: 'Docked' };
     var RectParts = { Top: 0, Bottom: 1, Left: 2, Right: 3, Whole: 4 };
-    var KrohnkiteAction = {
+    var HyprkiteAction = {
       MoveLeft: 'MoveLeft',
       MoveUp: 'MoveUp',
       MoveRight: 'MoveRight',
@@ -93,7 +93,7 @@ function buildDockScene(config = {}) {
       DefaultDockCfg,
       Rect,
       DockPosition,
-      KrohnkiteAction,
+      HyprkiteAction,
     };`,
     context,
   );
@@ -528,7 +528,7 @@ test('shortcut reorder moves a docked window one position', () => {
   arrange(scene, entry, [a, b, c]);
 
   assert.equal(
-    entry.handleShortcut(a, scene.api.KrohnkiteAction.MoveDown),
+    entry.handleShortcut(a, scene.api.HyprkiteAction.MoveDown),
     true,
   );
   assert.deepEqual(Array.from(windowsOf(entry, 'left'), (w) => w.id), [
@@ -546,7 +546,7 @@ test('shortcut reorder at the edge moves the window to the next side', () => {
   arrange(scene, entry, [a, b]);
 
   assert.equal(
-    entry.handleShortcut(a, scene.api.KrohnkiteAction.MoveUp),
+    entry.handleShortcut(a, scene.api.HyprkiteAction.MoveUp),
     true,
   );
   assert.deepEqual(Array.from(windowsOf(entry, 'left'), (w) => w.id), ['b']);

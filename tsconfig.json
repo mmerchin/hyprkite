@@ -4,7 +4,7 @@
   "compileOnSave": true,
   "compilerOptions": {
     "target": "es6",
-    "outFile": "krohnkite.js",
+    "outFile": "hyprkite.js",
     "noEmitOnError": false,
     "removeComments": true,
     "lib": ["es6"],

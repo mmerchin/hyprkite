@@ -32,8 +32,8 @@ const LayoutOSDNames: { [id: string]: { name: string; icon: string } } = {
 type RunningShortcutSeq = {
   pressTime: number;
   seq: ShortcutSequence[];
-  finishAction: KrohnkiteAction | null | "empty";
-  actionCandidate: KrohnkiteAction | null;
+  finishAction: HyprkiteAction | null | "empty";
+  actionCandidate: HyprkiteAction | null;
 };
 
 function logProtectedError(e: any) {
@@ -754,22 +754,22 @@ class KWinDriver implements IDriverContext {
   }
   /* While the chooser is open, the focus shortcuts drive its selection instead
    * of moving focus between windows. Returns true when the action was consumed. */
-  public handleLayoutChooserShortcut(action: KrohnkiteAction): boolean {
+  public handleLayoutChooserShortcut(action: HyprkiteAction): boolean {
     if (!layoutChooserDialog.isOpen()) return false;
 
     switch (action) {
-      case KrohnkiteAction.DWMLeft:
-      case KrohnkiteAction.FocusLeft:
+      case HyprkiteAction.DWMLeft:
+      case HyprkiteAction.FocusLeft:
         layoutChooserDialog.navigate(-1, 0);
         return true;
-      case KrohnkiteAction.DWMRight:
-      case KrohnkiteAction.FocusRight:
+      case HyprkiteAction.DWMRight:
+      case HyprkiteAction.FocusRight:
         layoutChooserDialog.navigate(1, 0);
         return true;
-      case KrohnkiteAction.FocusUp:
+      case HyprkiteAction.FocusUp:
         layoutChooserDialog.navigate(0, -1);
         return true;
-      case KrohnkiteAction.FocusDown:
+      case HyprkiteAction.FocusDown:
         layoutChooserDialog.navigate(0, 1);
         return true;
       default:
@@ -831,7 +831,7 @@ class KWinDriver implements IDriverContext {
       timeout ?? CONFIG.notificationDuration + 5,
     );
   }
-  public alterRegisterHdl(action: KrohnkiteAction) {
+  public alterRegisterHdl(action: HyprkiteAction) {
     switch (action) {
       case "AlterRegister": {
         this._isRegister.state = !this._isRegister.state;
@@ -1490,7 +1490,7 @@ class KWinDriver implements IDriverContext {
   private _onShortcut(shortcut: Shortcut) {
     this._shortcutPressTime = getTime();
     const token = ++this._shortcutFinishToken;
-    const control = (action: KrohnkiteAction | null) => {
+    const control = (action: HyprkiteAction | null) => {
       if (shortcut.name) {
         LOG?.send("shortcut", "ControlFuncCall", `action:${action}`);
         this.control.onShortcut(this, action, "shortcutCB");
@@ -1613,9 +1613,9 @@ class KWinDriver implements IDriverContext {
     for (const shortcut of this._shortcuts.values()) {
       const action = shortcut.action;
       const registerAction = shortcut.registerAction;
-      const isRegisterAction = (a: KrohnkiteAction | null) =>
-        a === KrohnkiteAction.AlterRegister ||
-        a === KrohnkiteAction.ToggleRegister;
+      const isRegisterAction = (a: HyprkiteAction | null) =>
+        a === HyprkiteAction.AlterRegister ||
+        a === HyprkiteAction.ToggleRegister;
       if (isRegisterAction(action) || isRegisterAction(registerAction)) {
         if (action !== registerAction) {
           warning(
@@ -1743,7 +1743,7 @@ class KWinDriver implements IDriverContext {
       );
       if (client.active && window !== null) {
         this.control.onWindowFocused(this, window);
-        /* A new window takes focus without any Krohnkite shortcut. */
+        /* A new window takes focus without any Hyprkite shortcut. */
         this.requestPointerOnNewWindow(window);
       }
     });
@@ -1919,7 +1919,7 @@ class KWinDriver implements IDriverContext {
   }
 
   /* Whether window-list changes (open, close) may move the pointer. They are
-   * not Krohnkite shortcuts, so the shortcuts-only option applies. */
+   * not Hyprkite shortcuts, so the shortcuts-only option applies. */
   private _windowListPointerAllowed(): boolean {
     if (!CONFIG.movePointerOnFocus) return false;
     return (
@@ -1963,7 +1963,7 @@ class KWinDriver implements IDriverContext {
     if (!this._layoutPassActive) this._flushPointerRequest();
   }
 
-  /* A window opened without any Krohnkite shortcut. The move lands on the
+  /* A window opened without any Hyprkite shortcut. The move lands on the
    * window center, which is only known once the tiled geometry is applied;
    * _flushPointerRequest waits for it. */
   public requestPointerOnNewWindow(window: WindowClass): void {

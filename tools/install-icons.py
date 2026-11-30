@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2026 Krohnkite contributors
+# SPDX-FileCopyrightText: 2026 Hyprkite contributors
 # SPDX-License-Identifier: MIT
-"""Install Kröhnkite's shared SVGs as user-local hicolor theme icons."""
+"""Install Hyprkite's shared SVGs as user-local hicolor theme icons."""
 
 import argparse
 import os
@@ -10,14 +10,14 @@ import shutil
 import subprocess
 import sys
 
-APP_ICON = "krohnkite"
-LAYOUT_PREFIX = "krohnkite-layout-"
+APP_ICON = "hyprkite"
+LAYOUT_PREFIX = "hyprkite-layout-"
 LAYOUTS = ("tile", "monocle", "threecolumn", "spiral", "quarter", "stacked",
            "columns", "spread", "floating", "stair", "binarytree", "cascade")
 
-MARKER = ".krohnkite-icons.pending"
+MARKER = ".hyprkite-icons.pending"
 # Markers written by earlier releases; removed once the new marker is used.
-LEGACY_MARKERS = (".krohnkite-layout-icons.pending",)
+LEGACY_MARKERS = (".hyprkite-layout-icons.pending",)
 
 
 def layout_directory(data_home):
@@ -135,7 +135,7 @@ def main():
     configured = os.environ.get("XDG_DATA_HOME", "")
     data_home = Path(configured) if configured and Path(configured).is_absolute() else Path.home() / ".local/share"
     changed = uninstall_icons(data_home) if args.uninstall else install_icons(args.source, args.app_source, data_home)
-    print(f"Kröhnkite SVG theme icons: {changed} {'removed' if args.uninstall else 'updated'}")
+    print(f"Hyprkite SVG theme icons: {changed} {'removed' if args.uninstall else 'updated'}")
 
 
 if __name__ == "__main__":

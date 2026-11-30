@@ -1,5 +1,5 @@
 /*
-    SPDX-FileCopyrightText: 2026 Krohnkite contributors
+    SPDX-FileCopyrightText: 2026 Hyprkite contributors
 
     SPDX-License-Identifier: MIT
 */
@@ -19,7 +19,7 @@ function buildScene(space = 4) {
   const context = vm.createContext({
     KWINCONFIG: { spreadLayoutSpace: space },
     WindowState: { Tiled: 'Tiled' },
-    KrohnkiteAction: { Decrease: 'Decrease', Increase: 'Increase' },
+    HyprkiteAction: { Decrease: 'Decrease', Increase: 'Increase' },
     RectParts: { Top: 0, Bottom: 1, Left: 2, Right: 3, Whole: 4 },
     print: () => {},
   });

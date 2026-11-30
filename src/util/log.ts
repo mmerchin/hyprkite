@@ -91,7 +91,7 @@ class Logging implements ILogModules {
   private _print(module?: LogModule, action?: string, message?: string) {
     const timestamp = (getTime() - this._started) / 1000;
     print(
-      `Krohnkite.log [${timestamp}], ${
+      `Hyprkite.log [${timestamp}], ${
         module !== undefined ? `[${module}]` : ""
       } ${action !== undefined ? action : ""} ${
         message !== undefined ? message : ""

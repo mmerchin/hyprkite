@@ -1,3 +1,11 @@
+# Hyprkite
+
+Hyprkite is a fork of [Krohnkite](https://codeberg.org/anametologin/Krohnkite), the dynamic tiling extension for KWin 6. It keeps Krohnkite's layouts and adds Hyprland-style tiling features on top. All credit for the original work goes to Eon S. Jeon and anametologin.
+
+The original Krohnkite README follows.
+
+---
+
 # Kröhnkite
 
 [Documentation](https://codeberg.org/anametologin/Krohnkite/wiki) | [Tips](https://codeberg.org/anametologin/Krohnkite/wiki/Tips)

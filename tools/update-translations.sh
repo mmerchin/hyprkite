@@ -33,7 +33,7 @@ printf 'SOURCES = config.ui\n' > "$TMP_DIR/temp.pro"
 
 cp "$TMP_DIR/translations.po" "$TEMPLATE"
 
-for pair in ru:russian zh:chinese; do
+for pair in ru:russian zh:chinese tr:turkish; do
     lang="${pair%%:*}"
     name="${pair##*:}"
     pofile="$ROOT/translations/$name.po"
@@ -45,5 +45,5 @@ for pair in ru:russian zh:chinese; do
 
     mkdir -p "$LOCALE_DIR/$lang/LC_MESSAGES"
     msgfmt --check --statistics \
-        -o "$LOCALE_DIR/$lang/LC_MESSAGES/krohnkite.mo" "$pofile"
+        -o "$LOCALE_DIR/$lang/LC_MESSAGES/hyprkite.mo" "$pofile"
 done

@@ -296,7 +296,7 @@ interface IDriverContext {
     direction: Direction,
     winTypes: WinTypes,
   ): boolean;
-  alterRegisterHdl(action: KrohnkiteAction): void;
+  alterRegisterHdl(action: HyprkiteAction): void;
   moveWinToVDesktopByDirection(
     window: WindowClass,
     direction: Direction,
@@ -308,7 +308,7 @@ interface IDriverContext {
   onLayoutSettled(): void;
   /* The driver wrote a new frame geometry for this window. */
   onWindowSizeCommitted(client: KwinWindow): void;
-  /* Focus moved as part of a Krohnkite action; the move happens once the
+  /* Focus moved as part of a Hyprkite action; the move happens once the
    * layout settles. */
   requestPointerOnFocus(target: PointerTarget): void;
   setTimeout(func: () => void, timeout: number): void;
@@ -316,7 +316,7 @@ interface IDriverContext {
   showLayoutOSD(): void;
   showLayoutChooser(): void;
   /* Consume focus shortcuts while the layout chooser is open. */
-  handleLayoutChooserShortcut(action: KrohnkiteAction): boolean;
+  handleLayoutChooserShortcut(action: HyprkiteAction): boolean;
   showLayoutShortcut(id: string): void;
   showDragPreview(area: Rect, rect: Rect): void;
   hideDragPreview(): void;
@@ -348,7 +348,7 @@ interface ILayout {
     area: Rect,
     gap: number,
   ): void;
-  handleShortcut?(ctx: EngineContext, action: KrohnkiteAction): boolean;
+  handleShortcut?(ctx: EngineContext, action: HyprkiteAction): boolean;
   drag?(ctx: EngineContext, dragAction: DragAction): void;
 
   toString(): string;

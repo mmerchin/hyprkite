@@ -1,5 +1,5 @@
 /*
-    SPDX-FileCopyrightText: 2026 Krohnkite contributors
+    SPDX-FileCopyrightText: 2026 Hyprkite contributors
 
     SPDX-License-Identifier: MIT
 */
@@ -179,7 +179,7 @@ test('shortcuts-only drops the automatic window-list warp', () => {
   external.env.flush();
   assert.equal(external.env.toScreen + external.env.toWindow, 0);
 
-  /* A Krohnkite shortcut still moves the pointer. */
+  /* A Hyprkite shortcut still moves the pointer. */
   const shortcut = setup(shortcuts);
   shortcut.driver.requestPointerOnFocus("screen");
   shortcut.env.flush();

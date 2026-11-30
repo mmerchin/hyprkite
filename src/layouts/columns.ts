@@ -593,43 +593,43 @@ class ColumnsLayout implements ILayout {
     ctx.showNotification(notification);
   }
 
-  public handleShortcut(ctx: EngineContext, input: KrohnkiteAction) {
+  public handleShortcut(ctx: EngineContext, input: HyprkiteAction) {
     let isApply: boolean = false;
     switch (input) {
-      case KrohnkiteAction.MoveLeft:
+      case HyprkiteAction.MoveLeft:
         if (this.direction.north || this.direction.south) {
           isApply = this.toUpOrLeft(ctx);
         } else if (this.direction.east) {
           isApply = this.toColumnWithBiggerIndex(ctx);
         } else isApply = this.toColumnWithSmallerIndex(ctx);
         break;
-      case KrohnkiteAction.MoveRight:
+      case HyprkiteAction.MoveRight:
         if (this.direction.north || this.direction.south) {
           isApply = this.toBottomOrRight(ctx);
         } else if (this.direction.east) {
           isApply = this.toColumnWithSmallerIndex(ctx);
         } else isApply = this.toColumnWithBiggerIndex(ctx);
         break;
-      case KrohnkiteAction.MoveUp:
+      case HyprkiteAction.MoveUp:
         if (this.direction.north) {
           isApply = this.toColumnWithSmallerIndex(ctx);
         } else if (this.direction.south) {
           isApply = this.toColumnWithBiggerIndex(ctx);
         } else isApply = this.toUpOrLeft(ctx);
         break;
-      case KrohnkiteAction.MoveDown:
+      case HyprkiteAction.MoveDown:
         if (this.direction.north) {
           isApply = this.toColumnWithBiggerIndex(ctx);
         } else if (this.direction.south) {
           isApply = this.toColumnWithSmallerIndex(ctx);
         } else isApply = this.toBottomOrRight(ctx);
         break;
-      case KrohnkiteAction.Rotate:
+      case HyprkiteAction.Rotate:
         this.direction.cwRotation();
         this.showDirection(ctx);
         isApply = true;
         break;
-      case KrohnkiteAction.RotatePart:
+      case HyprkiteAction.RotatePart:
         this.direction.ccwRotation();
         this.showDirection(ctx);
         isApply = true;

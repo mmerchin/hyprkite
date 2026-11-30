@@ -1,4 +1,4 @@
-PROJECT_NAME = krohnkite
+PROJECT_NAME = hyprkite
 PROJECT_VER  = $(shell git describe --tags --abbrev=0)
 PROJECT_REV  = $(shell git rev-parse HEAD | cut -b-7)
 
@@ -37,9 +37,9 @@ package: $(KWINPKG_FILE) package_json
 test:
 	npm run check
 
-# run/stop load pkg under the krohnkite-test plugin name through a local
+# run/stop load pkg under the hyprkite-test plugin name through a local
 # bin/load-script.sh, which is not tracked; reload installs and reloads the real
-# krohnkite plugin instead.
+# hyprkite plugin instead.
 run: $(KWINPKG_DIR)
 	bin/load-script.sh "$(KWIN_QML)" "$(PROJECT_NAME)-test"
 	@find "$(KWINPKG_DIR)" '(' -name "*.qmlc" -o -name "*.jsc" ')' -delete

@@ -147,7 +147,7 @@ class DriverWindow implements IDriverWindow {
   private _floatGeometry: Rect | null;
   private _nativeFloatGeometry: Rect;
   /* A runtime reload replaces DriverWindow instances but keeps the native
-   * KWin windows alive. Remember properties Krohnkite overrides so dispose()
+   * KWin windows alive. Remember properties Hyprkite overrides so dispose()
    * can remove this runtime's effects before the replacement snapshots them. */
   private noBorderManaged: boolean;
   private noBorderOriginal: boolean;

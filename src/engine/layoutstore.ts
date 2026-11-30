@@ -24,7 +24,7 @@ class LayoutStoreEntry {
     let layouts = CONFIG.layoutOrder.map((layout) => layout.toLowerCase());
     let layouts_str = layouts.map((layout, i) => i + "." + layout + " ");
     print(
-      `Krohnkite: Screen(output):${outputName}, Desktop(name):${desktopName}(id):${desktopId}, Activity: ${activity}, layouts: ${layouts_str}`,
+      `Hyprkite: Screen(output):${outputName}, Desktop(name):${desktopName}(id):${desktopId}, Activity: ${activity}, layouts: ${layouts_str}`,
     );
     this.currentIndex = 0;
     this.currentID = CONFIG.layoutOrder[0];

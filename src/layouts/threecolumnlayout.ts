@@ -234,22 +234,22 @@ class ThreeColumnLayout implements ILayout {
     return other;
   }
 
-  public handleShortcut(ctx: EngineContext, input: KrohnkiteAction): boolean {
+  public handleShortcut(ctx: EngineContext, input: HyprkiteAction): boolean {
     switch (input) {
-      case KrohnkiteAction.Increase:
+      case HyprkiteAction.Increase:
         this.resizeMaster(ctx, +1);
         return true;
-      case KrohnkiteAction.Decrease:
+      case HyprkiteAction.Decrease:
         this.resizeMaster(ctx, -1);
         return true;
-      case KrohnkiteAction.DWMLeft:
+      case HyprkiteAction.DWMLeft:
         this.masterRatio = clip(
           slide(this.masterRatio, -0.05),
           ThreeColumnLayout.MIN_MASTER_RATIO,
           ThreeColumnLayout.MAX_MASTER_RATIO,
         );
         return true;
-      case KrohnkiteAction.DWMRight:
+      case HyprkiteAction.DWMRight:
         this.masterRatio = clip(
           slide(this.masterRatio, +0.05),
           ThreeColumnLayout.MIN_MASTER_RATIO,

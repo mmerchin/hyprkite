@@ -25,7 +25,7 @@ function escapeRegExp(value) {
 }
 
 function fixture({ withQdbus = true, withKscreen = true } = {}) {
-  const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'krohnkite diagnostics '));
+  const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'hyprkite diagnostics '));
   fixtures.push(directory);
 
   const home = path.join(directory, 'home');
@@ -35,7 +35,7 @@ function fixture({ withQdbus = true, withKscreen = true } = {}) {
   const bin = path.join(directory, 'bin');
   for (const directoryName of [
     config,
-    path.join(data, 'kwin/scripts/krohnkite'),
+    path.join(data, 'kwin/scripts/hyprkite'),
     path.join(data, 'kwin/scripts/huake'),
     out,
     bin,
@@ -51,11 +51,11 @@ function fixture({ withQdbus = true, withKscreen = true } = {}) {
   const privateEmail = 'user@example.com';
 
   const kwinrc = `[Plugins]
-krohnkiteEnabled=true
+hyprkiteEnabled=true
 huakeEnabled=true
 blurEnabled=true
 
-[Script-krohnkite]
+[Script-hyprkite]
 tileLayoutEnabled=true
 ignoreTitle=Top Secret Project
 floatConfig=secretapp:Top Secret Window
@@ -71,18 +71,18 @@ floatingTitle=Legacy Secret Caption
   fs.writeFileSync(path.join(config, 'kwinrc'), kwinrc);
 
   const shortcuts = String.raw`[kwin]
-KrohnkiteFocusNext=Meta+.\tMeta+Ctrl+F10,none,Krohnkite: Focus Next
-KrohnkiteFocusPrev=Meta+\\,\tMeta+Ctrl+F9,none,Krohnkite: Focus Previous
-KrohnkiteFocusDown=Meta+J,none,Krohnkite: Focus Down
+HyprkiteFocusNext=Meta+.\tMeta+Ctrl+F10,none,Hyprkite: Focus Next
+HyprkiteFocusPrev=Meta+\\,\tMeta+Ctrl+F9,none,Hyprkite: Focus Previous
+HyprkiteFocusDown=Meta+J,none,Hyprkite: Focus Down
 OtherFocus=Meta+J,none,Other: Focus
 `;
   fs.writeFileSync(path.join(config, 'kglobalshortcutsrc'), shortcuts);
 
   fs.writeFileSync(
-    path.join(data, 'kwin/scripts/krohnkite/metadata.json'),
+    path.join(data, 'kwin/scripts/hyprkite/metadata.json'),
     JSON.stringify({
       KPlugin: {
-        Name: 'Krohnkite',
+        Name: 'Hyprkite',
         Version: '0.9.11.0',
         Description: 'A dynamic tiling script for KWin (4197587)',
       },
@@ -119,7 +119,7 @@ OtherFocus=Meta+J,none,Other: Focus
   if (withKscreen) {
     writeExecutable(
       path.join(bin, 'kscreen-doctor'),
-      `#!/bin/sh\ncat <<'KROHNKITE_EOF'\n${kscreen}\nKROHNKITE_EOF\n`,
+      `#!/bin/sh\ncat <<'HYPRKITE_EOF'\n${kscreen}\nHYPRKITE_EOF\n`,
     );
   } else {
     writeExecutable(path.join(bin, 'kscreen-doctor'), "#!/bin/sh\nexit 1\n");
@@ -167,9 +167,9 @@ Refresh Rate: 59999
       `#!/bin/sh
 case "$*" in
   *supportInformation*)
-    cat <<'KROHNKITE_EOF'
+    cat <<'HYPRKITE_EOF'
 ${supportInfo}
-KROHNKITE_EOF
+HYPRKITE_EOF
     ;;
   *isScriptLoaded*)
     echo true
@@ -216,13 +216,13 @@ esac
   };
 }
 
-test('collects the environment and every Krohnkite setting without private data', () => {
+test('collects the environment and every Hyprkite setting without private data', () => {
   const current = fixture();
   const result = current.run(['--stdout']);
   assert.equal(result.status, 0, result.stderr);
   const output = result.stdout;
 
-  assert.match(output, /^Krohnkite diagnostics$/m);
+  assert.match(output, /^Hyprkite diagnostics$/m);
   assert.match(output, /^Package: user install$/m);
   assert.match(output, /^Version: 0\.9\.11\.0$/m);
   assert.match(output, /^Revision: 4197587$/m);
@@ -230,7 +230,7 @@ test('collects the environment and every Krohnkite setting without private data'
   assert.match(output, /^Loaded in KWin: yes$/m);
 
   assert.match(output, /huake 1\.0\.0 \(user\)/);
-  assert.match(output, /krohnkite 0\.9\.11\.0 \(user\)/);
+  assert.match(output, /hyprkite 0\.9\.11\.0 \(user\)/);
   assert.match(output, /Other enabled plugins\/effects:/);
   assert.match(output, /^  blur$/m);
 
@@ -246,11 +246,11 @@ test('collects the environment and every Krohnkite setting without private data'
   assert.doesNotMatch(output, /Loaded Effects:/);
 
   assert.ok(
-    output.includes('KrohnkiteFocusPrev = "Meta+,, Meta+Ctrl+F9"'),
+    output.includes('HyprkiteFocusPrev = "Meta+,, Meta+Ctrl+F9"'),
   );
-  assert.ok(output.includes('KrohnkiteFocusNext = "Meta+., Meta+Ctrl+F10"'));
+  assert.ok(output.includes('HyprkiteFocusNext = "Meta+., Meta+Ctrl+F10"'));
   assert.match(output, /Conflicts with other KWin shortcuts:/);
-  assert.match(output, /KrohnkiteFocusDown \(Krohnkite: Focus Down\)/);
+  assert.match(output, /HyprkiteFocusDown \(Hyprkite: Focus Down\)/);
   assert.match(output, /OtherFocus \(Other: Focus\)/);
 
   const configXml = fs.readFileSync(path.join(root, 'res/config.xml'), 'utf8');
@@ -300,7 +300,7 @@ test('collects the environment and every Krohnkite setting without private data'
   assert.match(output, /<email>/);
 
   assert.deepEqual(
-    fs.readdirSync(current.out).filter((name) => name.startsWith('krohnkite-diagnostics-')),
+    fs.readdirSync(current.out).filter((name) => name.startsWith('hyprkite-diagnostics-')),
     [],
   );
 });
@@ -340,11 +340,11 @@ test('writes a report file by default and honors --output', () => {
 
   const files = fs
     .readdirSync(current.out)
-    .filter((name) => name.startsWith('krohnkite-diagnostics-'));
+    .filter((name) => name.startsWith('hyprkite-diagnostics-'));
   assert.equal(files.length, 1);
   const content = fs.readFileSync(path.join(current.out, files[0]), 'utf8');
-  assert.match(content, /Krohnkite diagnostics/);
-  assert.match(content, /^Krohnkite configuration$/m);
+  assert.match(content, /Hyprkite diagnostics/);
+  assert.match(content, /^Hyprkite configuration$/m);
 
   const second = current.run(['-o', 'custom.txt']);
   assert.equal(second.status, 0, second.stderr);

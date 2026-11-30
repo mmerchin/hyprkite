@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Collect environment and Krohnkite configuration for a bug report.
+"""Collect environment and Hyprkite configuration for a bug report.
 
 The report is generated locally and is never uploaded anywhere. It intentionally
 omits host names, user names, home paths, network addresses, UUIDs, monitor
@@ -33,8 +33,8 @@ from functools import lru_cache
 from pathlib import Path
 
 COLLECTOR_VERSION = "1"
-PROGRAM = "krohnkite"
-CONFIG_GROUP = "Script-krohnkite"
+PROGRAM = "hyprkite"
+CONFIG_GROUP = "Script-hyprkite"
 KWINRC = "kwinrc"
 SHORTCUTSRC = "kglobalshortcutsrc"
 
@@ -289,7 +289,7 @@ def git_value(arguments, cwd):
     return run(["git"] + arguments, timeout=5, cwd=cwd)
 
 
-def find_krohnkite_metadata(script_dir):
+def find_hyprkite_metadata(script_dir):
     found = find_script_metadata(PROGRAM)
     if found is not None:
         path, scope = found
@@ -670,7 +670,7 @@ def shortcut_lines(groups, warnings):
             continue
         sequences, name = parsed
         all_actions.append((key, name, sequences))
-        if key.startswith("Krohnkite") or name.startswith("Krohnkite:"):
+        if key.startswith("Hyprkite") or name.startswith("Hyprkite:"):
             entries.append((key, name, sequences))
 
     lines = []
@@ -683,9 +683,9 @@ def shortcut_lines(groups, warnings):
             )
     else:
         lines.append(
-            "No Krohnkite shortcut overrides are stored in kglobalshortcutsrc."
+            "No Hyprkite shortcut overrides are stored in kglobalshortcutsrc."
         )
-        lines.append("Krohnkite may still use its built-in default shortcuts.")
+        lines.append("Hyprkite may still use its built-in default shortcuts.")
 
     by_sequence = {}
     for key, name, sequences in all_actions:
@@ -701,7 +701,7 @@ def shortcut_lines(groups, warnings):
                 continue
             seen.add((key, name))
             unique.append((key, name))
-        if len(unique) > 1 and any(key.startswith("Krohnkite") for key, _ in unique):
+        if len(unique) > 1 and any(key.startswith("Hyprkite") for key, _ in unique):
             conflicts.append((sequence, unique))
 
     if conflicts:
@@ -731,7 +731,7 @@ def format_setting(name, value, status, include_user_rules):
 def settings_lines(schema, values, include_user_rules):
     if not schema:
         lines = [
-            "Krohnkite config schema was not found; defaults are unavailable.",
+            "Hyprkite config schema was not found; defaults are unavailable.",
             "",
         ]
         for name in sorted(values):
@@ -754,7 +754,7 @@ def settings_lines(schema, values, include_user_rules):
     unknown = sorted(set(values) - known)
     if unknown:
         lines.append("")
-        lines.append("Unknown/legacy keys in [Script-krohnkite]:")
+        lines.append("Unknown/legacy keys in [Script-hyprkite]:")
         for name in unknown:
             lines.append(
                 format_setting(name, values[name], "unknown/legacy", include_user_rules)
@@ -864,7 +864,7 @@ def privacy_lines(include_user_rules):
 
 def default_filename():
     stamp = dt.datetime.now().strftime("%Y%m%d-%H%M%S")
-    return f"krohnkite-diagnostics-{stamp}.txt"
+    return f"hyprkite-diagnostics-{stamp}.txt"
 
 
 def unique_path(path):
@@ -899,7 +899,7 @@ def build_report(include_user_rules):
     script_dir = Path(__file__).resolve().parent
     warnings = []
 
-    lines = ["Krohnkite diagnostics", "=" * len("Krohnkite diagnostics")]
+    lines = ["Hyprkite diagnostics", "=" * len("Hyprkite diagnostics")]
     lines.append(f"Collector: {COLLECTOR_VERSION}")
     lines.append(
         f"Generated: {dt.datetime.now().astimezone().isoformat(timespec='seconds')}"
@@ -912,42 +912,42 @@ def build_report(include_user_rules):
     kwinrc_path = config_home() / KWINRC
     if not kwinrc_path.is_file():
         warnings.append(
-            "kwinrc was not found; Krohnkite settings are shown with their defaults."
+            "kwinrc was not found; Hyprkite settings are shown with their defaults."
         )
     kwinrc_groups = read_kconfig(kwinrc_path)
     plugins = kwinrc_groups.get("Plugins", {})
-    krohnkite_values = kwinrc_groups.get(CONFIG_GROUP, {})
+    hyprkite_values = kwinrc_groups.get(CONFIG_GROUP, {})
 
     schema_path = find_schema(script_dir)
     schema = parse_kcfg(schema_path) if schema_path is not None else []
 
-    metadata = find_krohnkite_metadata(script_dir)
+    metadata = find_hyprkite_metadata(script_dir)
     sections = support_information()
     loaded = loaded_state()
 
-    krohnkite_body = []
+    hyprkite_body = []
     if metadata is None:
-        warnings.append("Krohnkite package metadata was not found.")
-        krohnkite_body.append("Package: not found")
+        warnings.append("Hyprkite package metadata was not found.")
+        hyprkite_body.append("Package: not found")
     else:
         scope = {
             "user": "user install",
             "system": "system install",
             "source": "source checkout",
         }.get(metadata["scope"], metadata["scope"])
-        krohnkite_body.append(f"Package: {scope}")
-        krohnkite_body.append(f"Version: {metadata['version']}")
-        krohnkite_body.append(f"Revision: {metadata['revision']}")
+        hyprkite_body.append(f"Package: {scope}")
+        hyprkite_body.append(f"Version: {metadata['version']}")
+        hyprkite_body.append(f"Revision: {metadata['revision']}")
 
-    enabled_value = plugins.get("krohnkiteEnabled")
+    enabled_value = plugins.get("hyprkiteEnabled")
     if enabled_value is None:
-        krohnkite_body.append("Enabled in kwinrc: not set")
+        hyprkite_body.append("Enabled in kwinrc: not set")
     elif enabled_value.strip().lower() == "true":
-        krohnkite_body.append("Enabled in kwinrc: yes")
+        hyprkite_body.append("Enabled in kwinrc: yes")
     else:
-        krohnkite_body.append("Enabled in kwinrc: no")
-    krohnkite_body.append(f"Loaded in KWin: {loaded}")
-    append_section(lines, "Krohnkite", krohnkite_body)
+        hyprkite_body.append("Enabled in kwinrc: no")
+    hyprkite_body.append(f"Loaded in KWin: {loaded}")
+    append_section(lines, "Hyprkite", hyprkite_body)
 
     os_release = read_os_release()
     system_body = []
@@ -1022,8 +1022,8 @@ def build_report(include_user_rules):
         "Newlines and tabs are escaped in the displayed values.",
         "",
     ]
-    config_body.extend(settings_lines(schema, krohnkite_values, include_user_rules))
-    append_section(lines, "Krohnkite configuration", config_body)
+    config_body.extend(settings_lines(schema, hyprkite_values, include_user_rules))
+    append_section(lines, "Hyprkite configuration", config_body)
 
     shortcuts_path = config_home() / SHORTCUTSRC
     if not shortcuts_path.is_file():
@@ -1033,7 +1033,7 @@ def build_report(include_user_rules):
     shortcut_body = shortcut_lines(read_kconfig(shortcuts_path), warnings)
     append_section(
         lines,
-        "Krohnkite shortcuts",
+        "Hyprkite shortcuts",
         shortcut_body or ["(no shortcut information available)"],
     )
 

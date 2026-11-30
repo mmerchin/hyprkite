@@ -278,7 +278,7 @@ class DockEntry implements IDockEntry {
 
   public handleShortcut(
     window: WindowClass,
-    shortcut: KrohnkiteAction,
+    shortcut: HyprkiteAction,
   ): boolean {
     const found = this.findWindow(window);
     if (found === null) return false;
@@ -289,22 +289,22 @@ class DockEntry implements IDockEntry {
 
     if (isVertical) {
       switch (shortcut) {
-        case KrohnkiteAction.MoveUp:
-        case KrohnkiteAction.MoveDown: {
-          const delta = shortcut === KrohnkiteAction.MoveUp ? -1 : 1;
+        case HyprkiteAction.MoveUp:
+        case HyprkiteAction.MoveDown: {
+          const delta = shortcut === HyprkiteAction.MoveUp ? -1 : 1;
           if (this.moveWithinSlot(slot, index, delta)) return true;
           return this.moveToSide(
             window,
             slot,
-            shortcut === KrohnkiteAction.MoveUp
+            shortcut === HyprkiteAction.MoveUp
               ? DockPosition.top
               : DockPosition.bottom,
           );
         }
-        case KrohnkiteAction.MoveLeft:
+        case HyprkiteAction.MoveLeft:
           if (slot.position === DockPosition.left) return false;
           return this.moveToSide(window, slot, DockPosition.left);
-        case KrohnkiteAction.MoveRight:
+        case HyprkiteAction.MoveRight:
           if (slot.position === DockPosition.right) return false;
           return this.moveToSide(window, slot, DockPosition.right);
         default:
@@ -313,22 +313,22 @@ class DockEntry implements IDockEntry {
     }
 
     switch (shortcut) {
-      case KrohnkiteAction.MoveLeft:
-      case KrohnkiteAction.MoveRight: {
-        const delta = shortcut === KrohnkiteAction.MoveLeft ? -1 : 1;
+      case HyprkiteAction.MoveLeft:
+      case HyprkiteAction.MoveRight: {
+        const delta = shortcut === HyprkiteAction.MoveLeft ? -1 : 1;
         if (this.moveWithinSlot(slot, index, delta)) return true;
         return this.moveToSide(
           window,
           slot,
-          shortcut === KrohnkiteAction.MoveLeft
+          shortcut === HyprkiteAction.MoveLeft
             ? DockPosition.left
             : DockPosition.right,
         );
       }
-      case KrohnkiteAction.MoveUp:
+      case HyprkiteAction.MoveUp:
         if (slot.position === DockPosition.top) return false;
         return this.moveToSide(window, slot, DockPosition.top);
-      case KrohnkiteAction.MoveDown:
+      case HyprkiteAction.MoveDown:
         if (slot.position === DockPosition.bottom) return false;
         return this.moveToSide(window, slot, DockPosition.bottom);
       default:

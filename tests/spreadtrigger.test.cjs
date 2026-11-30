@@ -1,5 +1,5 @@
 /*
-    SPDX-FileCopyrightText: 2026 Krohnkite contributors
+    SPDX-FileCopyrightText: 2026 Hyprkite contributors
 
     SPDX-License-Identifier: MIT
 */
@@ -23,7 +23,7 @@ function buildController() {
   const context = vm.createContext({
     KWINCONFIG: { spreadLayoutSpace: 4 },
     WindowState: { Tiled: 'Tiled' },
-    KrohnkiteAction: new Proxy(
+    HyprkiteAction: new Proxy(
       {},
       { get: (_target, property) => String(property) },
     ),

@@ -1,0 +1,1902 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Hyprkite\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-29 16:22+0300\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: HyprkiteConfigForm%231
+msgid "Form"
+msgstr ""
+
+# Sekme İsimleri ve Ana Başlıklar
+#: HyprkiteConfigForm%232
+msgid "Layouts"
+msgstr "Düzenler"
+
+# Düzen Tipleri (Videonun başındaki kısımlar)
+#: HyprkiteConfigForm%233
+msgid "Tile Layout"
+msgstr "Döşeme Düzeni"
+
+#: HyprkiteConfigForm%234
+msgid "Tile Layout preview"
+msgstr ""
+
+#: HyprkiteConfigForm%235
+msgid "Capacity"
+msgstr ""
+
+#: HyprkiteConfigForm%236
+msgid "Order in layout rotation"
+msgstr ""
+
+#: HyprkiteConfigForm%237
+msgid "Order:"
+msgstr ""
+
+#: HyprkiteConfigForm%238
+msgid "<html><head/><body><p>0 - to disable</p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%239
+msgid "0"
+msgstr ""
+
+#: HyprkiteConfigForm%2310
+msgid "90"
+msgstr ""
+
+#: HyprkiteConfigForm%2311
+msgid "180"
+msgstr ""
+
+#: HyprkiteConfigForm%2312
+msgid "270"
+msgstr ""
+
+#: HyprkiteConfigForm%2313
+msgid "Initial rotation angle"
+msgstr ""
+
+#: HyprkiteConfigForm%2314
+msgid "Monocle Layout"
+msgstr "Tekli Odak Düzeni"
+
+#: HyprkiteConfigForm%2315
+msgid "Monocle Layout preview"
+msgstr ""
+
+#: HyprkiteConfigForm%2316
+msgid "All windows will be maximized in Monocle layout"
+msgstr ""
+
+#: HyprkiteConfigForm%2317
+msgid "Fully maximize windows (no borders, no gaps)"
+msgstr "Tamamen ekranı kapla (kenarlık ve boşluk olmadan)"
+
+#: HyprkiteConfigForm%2318
+msgid "Minimize unfocused windows (WIP)"
+msgstr "Odaklanılmayan pencereleri küçült (Geliştirme Aşamasında)"
+
+#: HyprkiteConfigForm%2319
+msgid "Three Column Layout"
+msgstr "Üç Sütunlu Düzen"
+
+#: HyprkiteConfigForm%2320
+msgid "Three Column Layout preview"
+msgstr ""
+
+#: HyprkiteConfigForm%2321
+msgid "Spiral Layout"
+msgstr "Sarmal Düzen"
+
+#: HyprkiteConfigForm%2322
+msgid "Spiral Layout preview"
+msgstr ""
+
+#: HyprkiteConfigForm%2323
+msgid "Quarter Layout"
+msgstr "Çeyrek Düzen"
+
+#: HyprkiteConfigForm%2324
+msgid "Quarter Layout preview"
+msgstr ""
+
+#: HyprkiteConfigForm%2325
+msgid "Reset Quarter layout after closing a window"
+msgstr ""
+
+#: HyprkiteConfigForm%2326
+msgid "Stacked Layout"
+msgstr "Yığın Düzeni"
+
+#: HyprkiteConfigForm%2327
+msgid "Stacked Layout preview"
+msgstr ""
+
+#: HyprkiteConfigForm%2328
+msgid "Columns Layout"
+msgstr "Sütun Düzeni"
+
+#: HyprkiteConfigForm%2329
+msgid "Columns Layout preview"
+msgstr ""
+
+#: HyprkiteConfigForm%2330
+msgid "Creating a new window in the shortest column"
+msgstr ""
+
+#: HyprkiteConfigForm%2331
+msgid "Balanced"
+msgstr ""
+
+#: HyprkiteConfigForm%2332
+msgid "Config"
+msgstr ""
+
+#: HyprkiteConfigForm%2333
+msgid ""
+"<html><head/><body><p>Comma-separated list "
+"OutputName:VirtualDesktopName:ActivityId:ColumnWeight:ColumnWeight:... "
+"OutputName value you will see if run KSystemLog and type hyprkite in filter "
+"string. The data will right under Krohenkite start string.If all weights are "
+"equal they will not be taken into account </p><p>Example: Any monitors 3 "
+"columns without weights:</p><p>:::1:1:1</p><p>Example with desktop name and "
+"activity id 3 columns the third one is twice as big as the first two:</"
+"p><p>HDMI-A-1:Desktop 1:99e10d31-e8f3-44aa-bbed-2a543f13fa54:1:1:2</p></"
+"body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%2334
+msgid "Apply the \"Config\" to newly added columns."
+msgstr ""
+
+#: HyprkiteConfigForm%2335
+msgid "Use config for new columns"
+msgstr ""
+
+#: HyprkiteConfigForm%2336
+msgid ""
+"Limit the maximum number of columns in the columns layout according to the "
+"\"Config\"."
+msgstr ""
+
+#: HyprkiteConfigForm%2337
+msgid "Limit columns"
+msgstr ""
+
+#: HyprkiteConfigForm%2338
+msgid "Spread Layout"
+msgstr "Yayılmış Düzen"
+
+#: HyprkiteConfigForm%2339
+msgid "Spread Layout preview"
+msgstr ""
+
+#: HyprkiteConfigForm%2340
+msgid "%"
+msgstr ""
+
+#: HyprkiteConfigForm%2341
+msgid "Space"
+msgstr ""
+
+#: HyprkiteConfigForm%2342
+msgid "Floating Layout"
+msgstr "Yüzen Düzen"
+
+#: HyprkiteConfigForm%2343
+msgid "Floating Layout preview"
+msgstr ""
+
+#: HyprkiteConfigForm%2344
+msgid "Stair Layout"
+msgstr "Merdiven Düzeni"
+
+#: HyprkiteConfigForm%2345
+msgid "Stair Layout preview"
+msgstr ""
+
+#: HyprkiteConfigForm%2346
+msgid "Reverse the stair layout's direction"
+msgstr ""
+
+#: HyprkiteConfigForm%2347
+msgid "Binary Tree Layout"
+msgstr ""
+
+#: HyprkiteConfigForm%2348
+msgid "Binary Tree Layout preview"
+msgstr ""
+
+#: HyprkiteConfigForm%2349
+msgid "Cascade Layout"
+msgstr ""
+
+#: HyprkiteConfigForm%2350
+msgid "Cascade Layout preview"
+msgstr ""
+
+#: HyprkiteConfigForm%2351
+msgid "Surfaces"
+msgstr ""
+
+#: HyprkiteConfigForm%2352
+msgid "Overcapacity windows configuration"
+msgstr ""
+
+#: HyprkiteConfigForm%2353
+msgid "move overcapacity windows to Screens"
+msgstr ""
+
+#: HyprkiteConfigForm%2354
+msgid "<html><head/><body><p>hv - short name</p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%2355
+msgid "Off"
+msgstr ""
+
+#: HyprkiteConfigForm%2356
+msgid "First"
+msgstr ""
+
+#: HyprkiteConfigForm%2357
+msgid "Second"
+msgstr ""
+
+#: HyprkiteConfigForm%2358
+msgid "Third"
+msgstr ""
+
+#: HyprkiteConfigForm%2359
+msgid "Fourth"
+msgstr ""
+
+#: HyprkiteConfigForm%2360
+msgid "Top"
+msgstr "Üst"
+
+#: HyprkiteConfigForm%2361
+msgid "Bottom"
+msgstr "Alt"
+
+#: HyprkiteConfigForm%2362
+msgid "Right"
+msgstr "Sağ"
+
+#: HyprkiteConfigForm%2363
+msgid "Left"
+msgstr "Sol"
+
+#: HyprkiteConfigForm%2364
+msgid "move overcapacity windows to Virtual Desktops"
+msgstr ""
+
+#: HyprkiteConfigForm%2365
+msgid "Overcapacity windows handling"
+msgstr ""
+
+#: HyprkiteConfigForm%2366
+msgid ""
+"<html><head/><body><p>Float: overcapacity windows<br/>become floating "
+"windows.</p><p>Minimize (default): hide the selected<br/>window and restore "
+"it when a slot is free.</p><p>Relocation to other screens or<br/>desktops "
+"still runs first.</p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%2367
+msgid "Float"
+msgstr ""
+
+#: HyprkiteConfigForm%2368
+msgid "Minimize"
+msgstr ""
+
+#: HyprkiteConfigForm%2369
+msgid "Evict windows by"
+msgstr ""
+
+#: HyprkiteConfigForm%2370
+msgid ""
+"<html><head/><body><p>last focused: evict the window that<br/>received focus "
+"most recently.</p><p>oldest windows (default): evict the<br/>window that "
+"appeared on the surface first.</p><p>Used in both Float and Minimize modes.</"
+"p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%2371
+msgid "last focused"
+msgstr ""
+
+#: HyprkiteConfigForm%2372
+msgid "oldest windows"
+msgstr ""
+
+#: HyprkiteConfigForm%2373
+msgid "The moved window stays; the overcapacity policy evicts another window."
+msgstr ""
+
+#: HyprkiteConfigForm%2374
+msgid "allow shortcut moves to a full surface"
+msgstr ""
+
+#: HyprkiteConfigForm%2375
+msgid "Defining Surfaces"
+msgstr ""
+
+#: HyprkiteConfigForm%2376
+msgid ""
+"<html><head/><body><p><span style=\" font-size:12pt;\">Surface is "
+"combination of three parameters: Screen(Output) name and optional "
+"VirtualDesktops and ActivityId. For example:</span></p><p><span style=\" "
+"font-size:12pt; font-weight:700;\">HDMI-A-1:Desktop 1:99e10d31-e8f3-44aa-"
+"bbed-2a543f13fa54- </span><span style=\" font-size:12pt;\">this uniquely "
+"defines one surface, another example defines group of surfaces: </span><span "
+"style=\" font-size:12pt; font-weight:700;\">DP-2 </span><span style=\" font-"
+"size:12pt;\">- this include all surfaces with any activities and virtual "
+"desktops on monitor DP-2. To define a surface for further use in program "
+"configuration use the next format: </span></p><p><span style=\" font-"
+"size:12pt; font-weight:700;\">label=&lt;outputName&gt;,&lt;outputName&gt;..."
+"[:&lt;virtualDesktop&gt;,&lt;virtualDesktop&gt;...[:&lt;activityId&gt;]] </"
+"span></p><p><span style=\" font-size:12pt;\">For example:</span><span "
+"style=\" font-size:12pt; font-weight:700;\"> allMonitors=: </span><span "
+"style=\" font-size:12pt;\">to make label for all monitors or</span><span "
+"style=\" font-size:12pt; font-weight:700;\"> mainScreen=HDMI-"
+"A-1,DP-2:Desktop 1 </span><span style=\" font-size:12pt;\">in another parts "
+"of Hyprkite config you can use </span><span style=\" font-size:12pt; font-"
+"weight:700;\">mainMonitor</span><span style=\" font-size:12pt;\"> as surface "
+"name(</span><span style=\" font-size:12pt; font-weight:700;\">All Case "
+"Sensitive)</span><span style=\" font-size:12pt;\">.Please note that there "
+"may be multiple monitor names, separated by commas as in the example, or "
+"there may be none. The first one has higher priority and if this monitor "
+"works in this moment the surface in example will belong ONLY him NOT "
+"BOTH.This can be useful if you apply monitor to your notebook for example "
+"and you want the monitor to have this config. </span></p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%2377
+msgid "Surfaces Configuration"
+msgstr ""
+
+#: HyprkiteConfigForm%2378
+msgid ""
+"<html><head/><body><p><span style=\" font-size:12pt;\">Overriding default "
+"parameters for every surface. Format: </span><span style=\" font-size:12pt; "
+"font-weight:700;\">SrfLabel:param=value,param=value... &lt;Enter&gt;</span></"
+"p><p><span style=\" font-size:12pt;\">Possible parameters(case insensetive): "
+"</span><span style=\" font-size:12pt; font-weight:700;\">capacity</"
+"span><span style=\" font-size:12pt;\"> or </span><span style=\" font-"
+"size:12pt; font-weight:700;\">cp; overcapacity </span><span style=\" font-"
+"size:12pt;\">or</span><span style=\" font-size:12pt; font-weight:700;\"> oc "
+"</span></p><p>For example: </p><p><span style=\" font-size:12pt; font-"
+"weight:700;\">primaryScreen:cp=6,oc=false</span></p><p><span style=\" font-"
+"size:12pt;\">Next example set capacity on surface(s)  with Label = "
+"primaryScreen  and disable overcapacity windows movement on them.</span></"
+"p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%2379
+msgid "Geometry"
+msgstr "Geometri"
+
+#: HyprkiteConfigForm%2380
+msgid "Default Gaps"
+msgstr "Varsayılan Boşluklar"
+
+#: HyprkiteConfigForm%2381
+msgid "px"
+msgstr ""
+
+#: HyprkiteConfigForm%2382
+msgid "Between tiles"
+msgstr "Pencereler arası"
+
+#: HyprkiteConfigForm%2383
+msgid "Override default gaps for a screen"
+msgstr ""
+
+#: HyprkiteConfigForm%2384
+msgid ""
+"<html><head/><body><p><span style=\" font-size:12pt;\">Overriding default "
+"gaps parameters for defined SurfaceLabel(see Surfaces tab). Format:</span></"
+"p><p><span style=\" font-size:12pt; font-"
+"weight:700;\">SurfaceLabel:&lt;left,right,top,bottom,between&gt;=number,...&lt;Enter&gt;"
+"</span></p><p><span style=\" font-size:12pt; font-"
+"weight:700;\">left,right,top,bottom,between</span><span style=\" font-"
+"size:12pt;\"> or you can use shortname</span><span style=\" font-size:12pt; "
+"font-weight:700;\"> l,r,t,b,e </span></p><p><span style=\" font-size:12pt;"
+"\">You can only write down the parameters you want to change. Examples:</"
+"span></p><p><span style=\" font-size:12pt;\">on your defined surface(see "
+"surfaces tab) with name: </span><span style=\" font-size:12pt; font-"
+"weight:700;\">myFirstMonitor</span><span style=\" font-size:12pt;\"> will "
+"override right gap to 10, left gap to 20 and between gap to 10</span></"
+"p><p><span style=\" font-size:12pt; font-"
+"weight:700;\">MyFirstMonitor:r=10,l=20,between=10</span></p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%2385
+msgid "SurfaceLabel:<left,right,top,bottom,between>=number,...<Enter>"
+msgstr ""
+
+#: HyprkiteConfigForm%2386
+msgid "Maximum Tile Width"
+msgstr ""
+
+#: HyprkiteConfigForm%2387
+msgid "Ratio of the max width to screen height "
+msgstr ""
+
+#: HyprkiteConfigForm%2388
+msgid ""
+"<html><head/><body><p>value 1.6 means the width of the tile can be 60% "
+"greater than  the height</p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%2389
+msgid "Limit the width of tiled windows"
+msgstr ""
+
+#: HyprkiteConfigForm%2390
+msgid "Shortcuts"
+msgstr ""
+
+#: HyprkiteConfigForm%2391
+msgid "Alter Register"
+msgstr ""
+
+#: HyprkiteConfigForm%2392
+msgid ""
+"<html><head/><body><p>Double push AlterRegisterSC to toggle on/off  the "
+"Register.</p><p>add shortcut sequence:</p><p><span style=\" font-"
+"weight:700;\">AlterRegisterSC,AlterRegisterSC:ma=ToggleRegister,ra=ToggleRegister</"
+"span></p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%2393
+msgid "Duration: "
+msgstr ""
+
+#: HyprkiteConfigForm%2394
+msgid ""
+"<html><head/><body><p>Push twice AlterRegisterSC shortcut to toggle Register "
+"Mode</p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%2395
+msgid "Push twice  to toggle"
+msgstr ""
+
+#: HyprkiteConfigForm%2396
+msgid ""
+"<html><head/><body><p>After this time the register state will return to its "
+"original state. Any shortcut will refresh this timer.</p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%2397
+msgid "ms"
+msgstr ""
+
+#: HyprkiteConfigForm%2398
+msgid ""
+"<html><head/><body><p>Alter Register shortcut will toggle register. Switch "
+"on/off without timeout.</p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%2399
+msgid "Push to toggle"
+msgstr ""
+
+#: HyprkiteConfigForm%23100
+msgid "Possible shortcuts and actions (for information only)"
+msgstr ""
+
+#: HyprkiteConfigForm%23101
+msgid "AlterRegister"
+msgstr ""
+
+#: HyprkiteConfigForm%23102
+msgid "Decrease"
+msgstr ""
+
+#: HyprkiteConfigForm%23103
+msgid "DWMLeft"
+msgstr ""
+
+#: HyprkiteConfigForm%23104
+msgid "DWMRight"
+msgstr ""
+
+#: HyprkiteConfigForm%23105
+msgid "FocusDown"
+msgstr ""
+
+#: HyprkiteConfigForm%23106
+msgid "FocusLeft"
+msgstr ""
+
+#: HyprkiteConfigForm%23107
+msgid "FocusNext"
+msgstr ""
+
+#: HyprkiteConfigForm%23108
+msgid "FocusPrev"
+msgstr ""
+
+#: HyprkiteConfigForm%23109
+msgid "FocusRight"
+msgstr ""
+
+#: HyprkiteConfigForm%23110
+msgid "FocusUp"
+msgstr ""
+
+#: HyprkiteConfigForm%23111
+msgid "GrowHeight"
+msgstr ""
+
+#: HyprkiteConfigForm%23112
+msgid "GrowWidth"
+msgstr ""
+
+#: HyprkiteConfigForm%23113
+msgid "Increase"
+msgstr ""
+
+#: HyprkiteConfigForm%23114
+msgid "LayoutChooser"
+msgstr ""
+
+#: HyprkiteConfigForm%23115
+msgid "LowerSurfaceCapacity"
+msgstr ""
+
+#: HyprkiteConfigForm%23116
+msgid "NextLayout"
+msgstr ""
+
+#: HyprkiteConfigForm%23117
+msgid "PreviousLayout"
+msgstr ""
+
+#: HyprkiteConfigForm%23118
+msgid "RaiseSurfaceCapacity"
+msgstr ""
+
+#: HyprkiteConfigForm%23119
+msgid "ResetSurfaceCapacity"
+msgstr ""
+
+#: HyprkiteConfigForm%23120
+msgid "Rotate"
+msgstr ""
+
+#: HyprkiteConfigForm%23121
+msgid "RotatePart"
+msgstr ""
+
+#: HyprkiteConfigForm%23122
+msgid "SetBinaryTreeLayout"
+msgstr ""
+
+#: HyprkiteConfigForm%23123
+msgid "SetCascadeLayout"
+msgstr ""
+
+#: HyprkiteConfigForm%23124
+msgid "SetColumnsLayout"
+msgstr ""
+
+#: HyprkiteConfigForm%23125
+msgid "SetFloatingLayout"
+msgstr ""
+
+#: HyprkiteConfigForm%23126
+msgid "SetMaster"
+msgstr ""
+
+#: HyprkiteConfigForm%23127
+msgid "SetMonocleLayout"
+msgstr ""
+
+#: HyprkiteConfigForm%23128
+msgid "SetQuarterLayout"
+msgstr ""
+
+#: HyprkiteConfigForm%23129
+msgid "SetSpiralLayout"
+msgstr ""
+
+#: HyprkiteConfigForm%23130
+msgid "SetSpreadLayout"
+msgstr ""
+
+#: HyprkiteConfigForm%23131
+msgid "SetStackedLayout"
+msgstr ""
+
+#: HyprkiteConfigForm%23132
+msgid "SetStairLayout"
+msgstr ""
+
+#: HyprkiteConfigForm%23133
+msgid "SetThreeColumnLayout"
+msgstr ""
+
+#: HyprkiteConfigForm%23134
+msgid "SetTileLayout"
+msgstr ""
+
+#: HyprkiteConfigForm%23135
+msgid "ShowCurrentCapacity"
+msgstr ""
+
+#: HyprkiteConfigForm%23136
+msgid "MoveDown"
+msgstr ""
+
+#: HyprkiteConfigForm%23137
+msgid "MoveLeft"
+msgstr ""
+
+#: HyprkiteConfigForm%23138
+msgid "MoveRight"
+msgstr ""
+
+#: HyprkiteConfigForm%23139
+msgid "MoveUp"
+msgstr ""
+
+#: HyprkiteConfigForm%23140
+msgid "ShrinkHeight"
+msgstr ""
+
+#: HyprkiteConfigForm%23141
+msgid "ShrinkWidth"
+msgstr ""
+
+#: HyprkiteConfigForm%23142
+msgid "SwapDown"
+msgstr ""
+
+#: HyprkiteConfigForm%23143
+msgid "SwapUp"
+msgstr ""
+
+#: HyprkiteConfigForm%23144
+msgid "ToggleDock"
+msgstr ""
+
+#: HyprkiteConfigForm%23145
+msgid "ToggleFloat"
+msgstr ""
+
+#: HyprkiteConfigForm%23146
+msgid "ToggleFloatAll"
+msgstr ""
+
+#: HyprkiteConfigForm%23147
+msgid "ToggleRegister"
+msgstr ""
+
+#: HyprkiteConfigForm%23148
+msgid "AlterRegisterSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23149
+msgid "DecreaseSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23150
+msgid "FocusDownSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23151
+msgid "FocusLeftSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23152
+msgid "FocusNextSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23153
+msgid "FocusPrevSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23154
+msgid "FocusRightSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23155
+msgid "FocusUpSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23156
+msgid "GrowHeightSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23157
+msgid "GrowWidthSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23158
+msgid "IncreaseSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23159
+msgid "LayoutChooserSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23160
+msgid "LowerSurfaceCapacitySC"
+msgstr ""
+
+#: HyprkiteConfigForm%23161
+msgid "NextLayoutSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23162
+msgid "PreviousLayoutSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23163
+msgid "RaiseSurfaceCapacitySC"
+msgstr ""
+
+#: HyprkiteConfigForm%23164
+msgid "RotateSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23165
+msgid "RotatePartSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23166
+msgid "SetBinaryTreeLayoutSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23167
+msgid "SetCascadeLayoutSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23168
+msgid "SetColumnsLayoutSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23169
+msgid "SetFloatingLayoutSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23170
+msgid "SetMasterSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23171
+msgid "SetMonocleLayoutSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23172
+msgid "SetQuarterLayoutSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23173
+msgid "SetSpiralLayoutSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23174
+msgid "SetSpreadLayoutSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23175
+msgid "SetStackedLayoutSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23176
+msgid "SetStairLayoutSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23177
+msgid "SetThreeColumnLayoutSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23178
+msgid "SetTileLayoutSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23179
+msgid "MoveDownSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23180
+msgid "MoveLeftSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23181
+msgid "MoveRightSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23182
+msgid "MoveUpSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23183
+msgid "ShrinkHeightSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23184
+msgid "ShrinkWidthSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23185
+msgid "ToggleDockSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23186
+msgid "ToggleFloatSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23187
+msgid "ToggleFloatAllSC"
+msgstr ""
+
+#: HyprkiteConfigForm%23188
+msgid "Actions"
+msgstr ""
+
+#: HyprkiteConfigForm%23189
+msgid "Default shortcuts override"
+msgstr ""
+
+#: HyprkiteConfigForm%23190
+msgid ""
+"<html><head/><body><p>Max waiting time the sequence of shortcuts. By default "
+"no sequences configured, but you can configure them by yourself below text "
+"field.</p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23191
+msgid "Sequence time"
+msgstr ""
+
+#: HyprkiteConfigForm%23192
+msgid ""
+"<html><head/><body><p><span style=\" font-size:10pt;\">One rule per line. "
+"Case insensitive. Format:</span></p><p><span style=\" font-size:10pt; font-"
+"weight:700;\">&lt;Shortcut&gt;"
+"[,&lt;Shortcut&gt;...]:&lt;flag&gt;=&lt;value&gt;"
+"[,&lt;flag&gt;=&lt;value&gt;...]</span></p><p><span style=\" font-size:10pt;"
+"\">A comma-separated list of shortcuts forms a key sequence that must be "
+"pressed in order. Shortcut and action names are listed above in "
+"&quot;Possible shortcuts and actions&quot;.</span></p><p><span style=\" font-"
+"size:10pt;\">Flags (at least one action flag is required):</span></"
+"p><p><span style=\" font-size:10pt; font-weight:700;\">mainaction|ma</"
+"span><span style=\" font-size:10pt;\"> — the action to perform "
+"(HyprkiteAction).</span></p><p><span style=\" font-size:10pt; font-"
+"weight:700;\">registeraction|ra</span><span style=\" font-size:10pt;\"> — "
+"the action to perform while the register (meta) mode is active "
+"(HyprkiteAction). Use null to clear it.</span></p><p><span style=\" font-"
+"size:10pt; font-weight:700;\">null</span><span style=\" font-size:10pt;\"> — "
+"clears an action: ma=null disables the normal action, ra=null makes register "
+"mode fall back to the main action.</span></p><p><span style=\" font-"
+"size:10pt; font-weight:700;\">sequencetime|st</span><span style=\" font-"
+"size:10pt;\"> — milliseconds, overrides the &quot;Sequence time&quot; "
+"setting for that rule.</span></p><p><span style=\" font-size:10pt;"
+"\">Examples:</span></p><p><span style=\" font-size:10pt; font-"
+"weight:700;\">MoveLeftSC:ra=swapleft</span><span style=\" font-size:10pt;\"> "
+"— assign SwapLeft action to MoveLeftSC shortcut when register is on. </"
+"span></p><p><span style=\" font-size:10pt; font-"
+"weight:700;\">MoveDownSC:ra=null</span><span style=\" font-size:10pt;\"> — "
+"do not override the main action: MoveDownSC keeps using MoveDown while "
+"register is on.</span></p><p><span style=\" font-size:10pt; font-"
+"weight:700;\">GrowWidthSC,ShrinkWidthSC:ma=resetSurfaceCapacity,st=500</"
+"span><span style=\" font-size:10pt;\"> — assign shortcut sequence with "
+"sequence time overriding to 500 ml with main action to reset srf capacity.</"
+"span></p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23193
+msgid "?"
+msgstr ""
+
+#: HyprkiteConfigForm%23194
+msgid "Behavior"
+msgstr "Davranış"
+
+#: HyprkiteConfigForm%23195
+msgid "Layout Adjustment"
+msgstr ""
+
+#: HyprkiteConfigForm%23196
+msgid ""
+"Resizing window will cause layout to be adjusted. The actual behaviour might "
+"differ based on layout in use."
+msgstr ""
+
+#: HyprkiteConfigForm%23197
+msgid "Adjust layout by resizing windows"
+msgstr ""
+
+#: HyprkiteConfigForm%23198
+msgid ""
+"If enabled, resizing window will immediately adjust layout. If disabled, "
+"layout will be adjusted *after* window resizing is over."
+msgstr ""
+
+#: HyprkiteConfigForm%23199
+msgid "Adjust layout in realtime as window is being resized"
+msgstr ""
+
+#: HyprkiteConfigForm%23200
+msgid "Focus/Move Keys"
+msgstr ""
+
+#: HyprkiteConfigForm%23201
+msgid "focusing/moving across Vdesktops"
+msgstr ""
+
+#: HyprkiteConfigForm%23202
+msgid "Register"
+msgstr ""
+
+#: HyprkiteConfigForm%23203
+msgid "focusing/moving across screens"
+msgstr ""
+
+#: HyprkiteConfigForm%23204
+msgid "Normal"
+msgstr ""
+
+#: HyprkiteConfigForm%23205
+msgid ""
+"<html><head/><body><p>What types of window can be focused/moved using "
+"Hyprkite's focus/move keys. </p><p><span style=\" font-"
+"weight:700;\">Special : focus up - </span>walk on screens. <span style=\" "
+"font-weight:700;\">focus down - </span>walk on all the windows, even those "
+"that are not managed and registered by Hyprkite. <span style=\" font-"
+"weight:700;\">focus left/right - </span>walk on Virtual Desktops.</p></"
+"body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23206
+msgid "Tiled+Docked+Float"
+msgstr ""
+
+#: HyprkiteConfigForm%23207
+msgid "Tiled"
+msgstr ""
+
+#: HyprkiteConfigForm%23208
+msgid "Docked"
+msgstr ""
+
+#: HyprkiteConfigForm%23209
+msgid "Tiled+Float"
+msgstr ""
+
+#: HyprkiteConfigForm%23210
+msgid "Tiled+Docked"
+msgstr ""
+
+#: HyprkiteConfigForm%23211
+msgid "Float+Docked"
+msgstr ""
+
+#: HyprkiteConfigForm%23212
+msgid "Special"
+msgstr ""
+
+#: HyprkiteConfigForm%23213
+msgid ""
+"<html><head/><body><p>What types of window can be focused/moved using "
+"Hyprkite's focus/move keys in meta Mode. </p><p>Meta shortcuts: <span "
+"style=\" font-weight:700;\">MetaFocusLeft</span>, <span style=\" font-"
+"weight:700;\">MetaFocusRight</span>, <span style=\" font-"
+"weight:700;\">MetaFocusUp</span>, <span style=\" font-"
+"weight:700;\">MetaFocusDown</span></p><p>These Meta Shortcuts have "
+"configured on the same Focus keys. Can be overridden in Hyprkite Meta Mode "
+"configuration settings (see wiki).</p><p><span style=\" font-"
+"weight:700;\">Special : focus up - </span>walk on screens. <span style=\" "
+"font-weight:700;\">focus down - </span>walk on all the windows, even those "
+"that are not managed and registered by Hyprkite. <span style=\" font-"
+"weight:700;\">focus left/right - </span>walk on Virtual Desktops.</p></"
+"body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23214
+msgid ""
+"Move mouse cursor to the center of a window/screen when it becomes focused"
+msgstr ""
+
+#: HyprkiteConfigForm%23215
+msgid "Move pointer to window/screen center on focus"
+msgstr ""
+
+#: HyprkiteConfigForm%23216
+msgid ""
+"Move the pointer only when focus changes through a Hyprkite shortcut, never "
+"when a new window takes focus on its own"
+msgstr ""
+
+#: HyprkiteConfigForm%23217
+msgid "Only on Hyprkite shortcuts"
+msgstr ""
+
+#: HyprkiteConfigForm%23218
+msgid ""
+"Move mouse cursor to the center of the focused window whenever its size "
+"changes (tiling, shortcuts). Moving or resizing a window with the mouse "
+"never moves the pointer."
+msgstr ""
+
+#: HyprkiteConfigForm%23219
+msgid "Also when the focused window is resized"
+msgstr ""
+
+#: HyprkiteConfigForm%23220
+msgid ""
+"Move mouse cursor to the center of a window that opens, or of the newly "
+"focused window when one closes. Only matters while \"Only on Hyprkite "
+"shortcuts\" is checked."
+msgstr ""
+
+#: HyprkiteConfigForm%23221
+msgid "Also when a window opens or closes"
+msgstr ""
+
+#: HyprkiteConfigForm%23222
+msgid "Position of the New Window"
+msgstr ""
+
+#: HyprkiteConfigForm%23223
+msgid "Last"
+msgstr ""
+
+#: HyprkiteConfigForm%23224
+msgid "Before Focus"
+msgstr ""
+
+#: HyprkiteConfigForm%23225
+msgid "After Focus"
+msgstr ""
+
+#: HyprkiteConfigForm%23226
+msgid "Rules"
+msgstr "Kurallar"
+
+#: HyprkiteConfigForm%23227
+msgid "Ignore Windows"
+msgstr "Yoksayılan Pencereler"
+
+#: HyprkiteConfigForm%23228
+msgid "By Title"
+msgstr "Başlığa Göre"
+
+#: HyprkiteConfigForm%23229
+msgid "By Class"
+msgstr "Sınıfa Göre"
+
+#: HyprkiteConfigForm%23230
+msgid ""
+"Comma-separated list of window classes. Matching windows will not be tiled. "
+"These classes are always ignored: krunner, yakuake, spectacle, kded5, "
+"xwaylandvideobridge, plasmashell, ksplashqml, org.kde.plasmashell, "
+"org.kde.polkit-kde-authentication-agent-1, org.kde.kruler, kruler, "
+"kwin_wayland, ksmserver-logout-greeter, org.hyprkite.configurator"
+msgstr ""
+
+#: HyprkiteConfigForm%23231
+msgid ""
+"Comma-separated list of keywords(or substrings). Any windows with matching "
+"title will not be tiled."
+msgstr ""
+
+#: HyprkiteConfigForm%23232
+msgid "By Role"
+msgstr "Role Göre"
+
+#: HyprkiteConfigForm%23233
+msgid "Also match resource name"
+msgstr ""
+
+#: HyprkiteConfigForm%23234
+msgid ""
+"Also match the resource name in class rules, both for ignoring and for "
+"floating windows: the WM_CLASS instance name on X11, or the executable file "
+"name on Wayland. On Wayland every window of an application shares the "
+"executable name, so an entry such as \"kitty\" matches all kitty windows "
+"even when its class (app id) is changed with --class."
+msgstr ""
+
+#: HyprkiteConfigForm%23235
+msgid "Disable Tiling"
+msgstr ""
+
+#: HyprkiteConfigForm%23236
+msgid ""
+"<html><head/><body><p>Comma-separated list of activity IDs. See Readme or "
+"Issue #125 to know IDs. Windows in corresponding activities will not be "
+"tiled.</p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23237
+msgid "On Activity (activityId)"
+msgstr ""
+
+#: HyprkiteConfigForm%23238
+msgid "On Screen (name)"
+msgstr ""
+
+#: HyprkiteConfigForm%23239
+msgid ""
+"Comma-separated list of screen names. Windows in corresponding screens will "
+"not be tiled."
+msgstr ""
+
+#: HyprkiteConfigForm%23240
+msgid "On Virtual Desktop"
+msgstr ""
+
+#: HyprkiteConfigForm%23241
+msgid ""
+"Comma-separated list of Virtual Desktops names. Windows corresponding to "
+"these will not be tiled."
+msgstr ""
+
+#: HyprkiteConfigForm%23242
+msgid "Always, except by class"
+msgstr ""
+
+#: HyprkiteConfigForm%23243
+msgid ""
+"Comma-separated list of window classes. Matching windows will become tiled "
+"automatically."
+msgstr ""
+
+#: HyprkiteConfigForm%23244
+msgid "Screen default layout"
+msgstr ""
+
+#: HyprkiteConfigForm%23245
+msgid ""
+"<html><head/><body><p>Comma-separated list OutputName:LayoutName. 'Layout' "
+"word can be omit. </p><p>2 monitors example: HDMI-A-1:spread,DP-2:tile</"
+"p><p>Example with desktop name: HDMI-A-1:Desktop 1:1,HDMI-A-1:Desktop "
+"2:columns</p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23246
+msgid "OutputName:LayoutName,..."
+msgstr ""
+
+#: HyprkiteConfigForm%23247
+msgid "Default floating windows settings"
+msgstr ""
+
+#: HyprkiteConfigForm%23248
+msgid "Height"
+msgstr ""
+
+#: HyprkiteConfigForm%23249
+msgid ""
+"<html><head/><body><p>Percentage of the range from the top of the screen to "
+"the window placed in the center of the screen.Determines the randomization "
+"spread.</p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23250
+msgid "Width "
+msgstr ""
+
+#: HyprkiteConfigForm%23251
+msgid ""
+"<html><head/><body><p>The initial width of a floating window in percent of "
+"the screen width.</p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23252
+msgid "Randomize initial position "
+msgstr ""
+
+#: HyprkiteConfigForm%23253
+msgid ""
+"<html><head/><body><p>The initial height of a floating window in percent of "
+"the screen height.</p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23254
+msgid "Override native float size"
+msgstr ""
+
+#: HyprkiteConfigForm%23255
+msgid "Float window resize step"
+msgstr ""
+
+#: HyprkiteConfigForm%23256
+msgid ""
+"<html><head/><body><p>Percentage of the range from the left border of the "
+"screen to the window placed in the center of the screen.Determines the "
+"randomization spread.</p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23257
+msgid ""
+"<html><head/><body><p>What percentage of the screen width will the floating "
+"window expand or contract by each time the keyboard shortcut is pressed?</"
+"p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23258
+msgid ""
+"<html><head/><body><p>What percentage of the screen height will the floating "
+"window expand or contract by each time the keyboard shortcut is pressed?</"
+"p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23259
+msgid ""
+"This is mainly for debugging purpose, but can also be used to meet some "
+"specific requirements."
+msgstr ""
+
+#: HyprkiteConfigForm%23260
+msgid "by default all new windows become floating"
+msgstr ""
+
+#: HyprkiteConfigForm%23261
+msgid "Float utility windows(applies to window type Dialog, Splash, Utility)"
+msgstr ""
+
+#: HyprkiteConfigForm%23262
+msgid "Override default floating window settings"
+msgstr ""
+
+#: HyprkiteConfigForm%23263
+msgid ""
+"<html><head/><body><p><span style=\" font-size:10pt;\">One rule per line. "
+"Format:</span></p><p><span style=\" font-size:10pt; font-"
+"weight:700;\">&lt;ClassName&gt;[,&lt;ClassName&gt;...]"
+"[:&lt;Title&gt;]:&lt;param&gt;=&lt;value&gt;"
+"[,&lt;param&gt;=&lt;value&gt;...]</span></p><p><span style=\" font-size:10pt;"
+"\">Wrap title in [brackets] for substring match, e.g. [Firefox] matches "
+"&quot;Mozilla Firefox&quot;.</span></p><p><span style=\" font-size:10pt;"
+"\">Without brackets the title is matched exactly.<br/></span></p><p><span "
+"style=\" font-size:10pt;\">Class names match the window class (app id on "
+"Wayland). Resource names are matched only when <i>Also match resource name</"
+"i> is enabled in the Rules tab.<br/></span></p><p><span style=\" font-"
+"size:10pt;\">Examples:</span></p><p><span style=\" font-size:10pt;\">Make "
+"Hyprkite settings float:</span></p><p><span style=\" font-size:10pt; font-"
+"weight:700;\">systemsettings:Configure — System Settings:auto=1</span></"
+"p><p><span style=\" font-size:10pt;\">Windows with windowClass </span><span "
+"style=\" font-size:10pt; font-weight:700;\">konsole,kate </span><span "
+"style=\" font-size:10pt;\">will always be floating with init size width/"
+"height=60% of init screen and with left indent 120 pixel and top indent 10% "
+"of init screen height. </span></p><p><span style=\" font-size:10pt; font-"
+"weight:700;\">konsole,kate:width=60,height=60,li=120px,ti=10%</span></"
+"p><p><span style=\" font-size:10pt;\">Windows with windowClass 'firefox' and "
+"title contain 'Firefox' word will have width: 60%,height: native and will "
+"float when open by could be tile later.</span></p><p><span style=\" font-"
+"size:10pt; font-weight:700;\">firefox:[Firefox]:w=60,f=false,auto=true</"
+"span></p><p><span style=\" font-size:10pt;\">window with any class and "
+"'gimp' title will have shoudFloat=true</span></p><p><span style=\" font-"
+"size:10pt; font-weight:700;\">:gimp: (all defaults) </span><span style=\" "
+"font-size:10pt;\"><br/></span></p><p><span style=\" font-size:10pt;\">Params "
+"could be omit:</span></p><p><span style=\" font-size:10pt;\">shoudFloat, f — "
+"makes window float forever. true or false (default: true)</span></p><p><span "
+"style=\" font-size:10pt;\">auto, a — open window float. true or false "
+"(default:  'by default all new windows become floating' flag value )</span></"
+"p><p><span style=\" font-size:10pt;\">width, w — 1-100 percent of screen "
+"(default: inherit global)</span></p><p><span style=\" font-size:10pt;"
+"\">height, h — 1-100 percent of screen (default: inherit global)</span></"
+"p><p><span style=\" font-size:10pt;\">leftIndent, left, li — offset from "
+"left in px (default) or % (e.g. 100, 50px, 20%). Default: inherit native</"
+"span></p><p><span style=\" font-size:10pt;\">topIndent, top, ti — offset "
+"from top in px (default) or % (e.g. 100, 50px, 20%). Default: inherit "
+"native</span></p><p><span style=\" font-size:10pt;\">stepWidth, sw — 0-100 "
+"percent of screen width by which the floating window move,expands/contracts "
+"per resize/move shortcut press (default: inherit global)</span></p><p><span "
+"style=\" font-size:10pt;\">stepHeight, sh — 0-100 percent of screen height "
+"by which the floating window move,expands/contracts per resize/move shortcut "
+"press (default: inherit global)</span></p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23264
+msgid "Dock"
+msgstr "Dock Ayarları"
+
+#: HyprkiteConfigForm%23265
+msgid "Order of docked windows"
+msgstr ""
+
+#: HyprkiteConfigForm%23266
+msgid "Surfaces configuration"
+msgstr ""
+
+#: HyprkiteConfigForm%23267
+msgid "Default settings for a docked window"
+msgstr ""
+
+#: HyprkiteConfigForm%23268
+msgid "Up/Bottom Dock"
+msgstr ""
+
+#: HyprkiteConfigForm%23269
+msgid "Horizontal Spacer 'horizontalSpacer_5', 40 x 20"
+msgstr ""
+
+#: HyprkiteConfigForm%23270
+msgid ""
+"<html><head/><body><p><span style=\" font-size:12pt;\">short name:</"
+"span><span style=\" font-weight:700;\">hh</span></p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23271
+msgid " %"
+msgstr ""
+
+#: HyprkiteConfigForm%23272
+msgid ""
+"<html><head/><body><p><span style=\" font-size:12pt;\">short name: </"
+"span><span style=\" font-weight:700;\">hw</span></p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23273
+msgid "<html><head/><body><p>vw - short name</p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23274
+msgid "Wide"
+msgstr ""
+
+# Geometri ve Boşluklar
+#: HyprkiteConfigForm%23275
+msgid "Gaps"
+msgstr "Boşluklar"
+
+#: HyprkiteConfigForm%23276
+msgid "Horizontal "
+msgstr ""
+
+#: HyprkiteConfigForm%23277
+msgid ""
+"<html><head/><body><p><span style=\" font-size:12pt;\">short name: </"
+"span><span style=\" font-weight:700;\">hgv</span></p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23278
+msgid " px"
+msgstr ""
+
+#: HyprkiteConfigForm%23279
+msgid ""
+"<html><head/><body><p><span style=\" font-size:12pt;\">short name:</"
+"span><span style=\" font-weight:700;\">hgh</span></p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23280
+msgid "Vertical"
+msgstr ""
+
+#: HyprkiteConfigForm%23281
+msgid "Alignment"
+msgstr ""
+
+#: HyprkiteConfigForm%23282
+msgid "Horizontal"
+msgstr ""
+
+#: HyprkiteConfigForm%23283
+msgid ""
+"<html><head/><body><p><span style=\" font-size:12pt;\">short name: </"
+"span><span style=\" font-weight:700;\">he</span></p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23284
+msgid "Outside"
+msgstr ""
+
+#: HyprkiteConfigForm%23285
+msgid "Middle"
+msgstr ""
+
+#: HyprkiteConfigForm%23286
+msgid "Inside"
+msgstr ""
+
+#: HyprkiteConfigForm%23287
+msgid ""
+"<html><head/><body><p><span style=\" font-size:12pt;\">short name:</"
+"span><span style=\" font-weight:700;\">ha</span></p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23288
+msgid "Center"
+msgstr ""
+
+#: HyprkiteConfigForm%23289
+msgid "Left/Right Dock"
+msgstr ""
+
+#: HyprkiteConfigForm%23290
+msgid ""
+"<html><head/><body><p><span style=\" font-size:12pt;\">short name: </"
+"span><span style=\" font-weight:700;\">vh</span></p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23291
+msgid "Horizontal Spacer 'horizontalSpacer_4', 40 x 20"
+msgstr ""
+
+#: HyprkiteConfigForm%23292
+msgid ""
+"<html><head/><body><p><span style=\" font-size:12pt;\">short name: </"
+"span><span style=\" font-weight:700;\">vw</span></p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23293
+msgid ""
+"<html><head/><body><p><span style=\" font-size:12pt;\">short name:</"
+"span><span style=\" font-weight:700;\">vgh</span></p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23294
+msgid ""
+"<html><head/><body><p><span style=\" font-size:12pt;\">short name:</"
+"span><span style=\" font-weight:700;\">vgv</span></p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23295
+msgid ""
+"<html><head/><body><p><span style=\" font-size:12pt;\">short name: </"
+"span><span style=\" font-weight:700;\">va</span></p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23296
+msgid ""
+"<html><head/><body><p><span style=\" font-size:12pt;\">short name: </"
+"span><span style=\" font-weight:700;\">ve</span></p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23297
+msgid "Window class configuration"
+msgstr ""
+
+#: HyprkiteConfigForm%23298
+msgid ""
+"<html><head/><body><p>Overriding default parameters for the specified "
+"WindowClass. Format:</p><p><span style=\" font-weight:700;\">WindowClass</"
+"span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" "
+"font-weight:700;\">SpecialFlag,SpecialFlag...</span><span style=\" font-"
+"weight:700; color:#ff0000;\">:</span><span style=\" font-"
+"weight:700;\">shortname=value,shortname=value...&lt;Enter&gt;</span></"
+"p><p>format with specified titlе, you can specify only part of the title by "
+"writing it in square brackets:</p><p><span style=\" font-"
+"weight:700;\">WindowClass</span><span style=\" font-weight:700; "
+"color:#ff0000;\">:</span><span style=\" font-weight:700;\">Title</span><span "
+"style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" font-"
+"weight:700;\">SpecialFlag,SpecialFlag...</span><span style=\" font-"
+"weight:700; color:#ff0000;\">:</span><span style=\" font-"
+"weight:700;\">shortname=value,shortname=value...&lt;Enter&gt;</span></"
+"p><p><span style=\" font-weight:700;\">pin - </span>docked window with this "
+"flag will displace another if their positions are equal.</p><p><span "
+"style=\" font-weight:700;\">left,right,top,bottom</span> - you can use one "
+"them to explicitly set the initial position.</p><p><span style=\" font-"
+"weight:700;\">auto</span> - automatically makes a window docked. Hyprkite "
+"version &gt;=0.9.9.1</p><p>You can only write down the parameters you want "
+"to change. You can see the short name of the parameter if you hover over any "
+"default parameter above.</p><p>Examples:</p><p>1. if Elisa switches to dock "
+"it will have higher priority, top dock position and 10% of screen height </"
+"p><p>org.kde.elisa<span style=\" font-weight:700;\">:pin,top:hh=10</span></"
+"p><p>2. Conky automatic docking:     <span style=\" font-family:'Hack'; font-"
+"weight:700;\">Conky</span><span style=\" font-weight:700; color:#ff0000;\">:"
+"</span><span style=\" font-family:'Hack'; font-weight:700;\">auto</"
+"span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" "
+"font-family:'Hack'; font-weight:700;\"/></p><p><span style=\" font-"
+"family:'Hack';\">3.With title specified: </span><span style=\" font-"
+"weight:700;\">com.obsproject.Studio</span><span style=\" font-weight:700; "
+"color:#ff0000;\">:</span><span style=\" font-weight:700;\">Scripts</"
+"span><span style=\" font-weight:700; color:#ff0000;\">:</span><span style=\" "
+"font-weight:700;\">auto,left</span><span style=\" font-weight:700; "
+"color:#ff0000;\">:</span><span style=\" font-weight:700;\">vw=50</span></p></"
+"body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23299
+msgid ""
+"<html><head/><body><p><span style=\" font-size:12pt;\">Overriding default "
+"parameters for every surface. Format: </span><span style=\" font-size:12pt; "
+"font-"
+"weight:700;\">OuputName:ActivityId:VirtualDesktopName:shortname=value,shortname=value... "
+"&lt;Enter&gt;</span></p><p><span style=\" font-size:12pt;\">You can only "
+"write down parameters you want to change. You can see the short name of the "
+"parameter if you hover over any default parameter above.</span></p><p><span "
+"style=\" font-size:12pt;\">Next example override three params on all "
+"surfaces with OutputName=HDMI-A-1 </span></p><p><span style=\" font-"
+"size:12pt; font-weight:700;\">HDMI-A-1:::hh=80,vw=80,ha=left</span></"
+"p><p><span style=\" font-size:12pt;\">this one, will override two params "
+"only for defined display, virtual desktop and activity</span></p><p><span "
+"style=\" font-size:12pt; font-weight:700;\">HDMI-A-1:99e10d31-e8f3-44aa-"
+"bbed-2a543f13fa54:Desktop 1:vg=5,va=2</span></p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23300
+msgid "Dragging settings"
+msgstr ""
+
+#: HyprkiteConfigForm%23301
+msgid "Border"
+msgstr ""
+
+#: HyprkiteConfigForm%23302
+msgid ""
+"<html><head/><body><p>Fill color of the rectangle shown while dragging a "
+"window over a dock slot. <span style=\" font-weight:700; text-decoration: "
+"underline;\">Default value</span>: Red:<span style=\" font-weight:700;\">61</"
+"span>, Green:<span style=\" font-weight:700;\">135</span>, Blue:<span "
+"style=\" font-weight:700;\">240</span>, Alpha:<span style=\" font-"
+"weight:700;\">77</span></p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23303
+msgid ""
+"<html><head/><body><p>Thickness in pixels of the bottom screen edge that "
+"docks a dragged window. Set to 0 to disable docking to the bottom edge.</p></"
+"body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23304
+msgid "Top "
+msgstr ""
+
+#: HyprkiteConfigForm%23305
+msgid ""
+"<html><head/><body><p>Thickness in pixels of the right screen edge that "
+"docks a dragged window. Set to 0 to disable docking to the right edge.</p></"
+"body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23306
+msgid ""
+"<html><head/><body><p>Thickness in pixels of the top screen edge that docks "
+"a dragged window. Set to 0 to disable docking to the top edge.</p></body></"
+"html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23307
+msgid ""
+"<html><head/><body><p>Thickness in pixels of the left screen edge that docks "
+"a dragged window. Set to 0 to disable docking to the left edge.</p></body></"
+"html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23308
+msgid "Frame"
+msgstr ""
+
+#: HyprkiteConfigForm%23309
+msgid ""
+"<html><head/><body><p>Border color of the rectangle shown while dragging a "
+"window over a dock slot. <span style=\" font-weight:700; text-decoration: "
+"underline;\">Default value</span>: Red:<span style=\" font-weight:700;\">61</"
+"span>, Green:<span style=\" font-weight:700;\">135</span>, Blue:<span "
+"style=\" font-weight:700;\">240</span>, Alpha:<span style=\" font-"
+"weight:700;\">230</span></p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23310
+msgid "Options"
+msgstr "Seçenekler"
+
+#: HyprkiteConfigForm%23311
+msgid "Window Layer"
+msgstr ""
+
+#: HyprkiteConfigForm%23312
+msgid "Above"
+msgstr ""
+
+#: HyprkiteConfigForm%23313
+msgid "Float  "
+msgstr ""
+
+#: HyprkiteConfigForm%23314
+msgid "The Sole Window properties"
+msgstr ""
+
+#: HyprkiteConfigForm%23315
+msgid "No Borders"
+msgstr ""
+
+#: HyprkiteConfigForm%23316
+msgid "No Gaps"
+msgstr ""
+
+#: HyprkiteConfigForm%23317
+msgid "Output Override"
+msgstr ""
+
+#: HyprkiteConfigForm%23318
+msgid ""
+"<html><head/><body><p>Comma-separated list to override the default Sole "
+"Window properties parameters: OutputName:Width:Height:NoBorders:NoGaps. "
+"Width and Height in % and can be from 1 to 100, NoBorders and NoGaps can be "
+"0 or 1. You can omit parameters for example <span style=\" font-"
+"weight:700;\">DP-1:50</span> means you override only width to 50% on <span "
+"style=\" font-weight:700;\">DP-1</span> monitor. </p><p>Note. If you enable "
+"the No Gap option, this means that width and height no longer matter.</"
+"p><p><br/>Two monitors example:<span style=\" font-weight:700;\"> "
+"DP-1:::1:1,DP-2:80:70</span></p><p>on<span style=\" font-weight:700;\"> DP-1 "
+"</span>no Borders nor Gaps, on DP-2: 80% Width and 70% Height</p></body></"
+"html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23319
+msgid "OutputName:Width:Height,NoBorders,NoGaps,..."
+msgstr ""
+
+#: HyprkiteConfigForm%23320
+msgid "Unfitted Windows"
+msgstr ""
+
+#: HyprkiteConfigForm%23321
+msgid ""
+"If enable make all windows floating if the maximum size to small for tile"
+msgstr ""
+
+#: HyprkiteConfigForm%23322
+msgid "make floating if  max. size of window less than Tile size "
+msgstr ""
+
+#: HyprkiteConfigForm%23323
+msgid ""
+"If enable make all windows floating if they minimum size to large for tile"
+msgstr ""
+
+#: HyprkiteConfigForm%23324
+msgid ""
+"(Experimental)make floating if  min. size of window greater than Tile size "
+msgstr ""
+
+#: HyprkiteConfigForm%23325
+msgid "Notifications"
+msgstr ""
+
+#: HyprkiteConfigForm%23326
+msgid ""
+"<html><head/><body><p>Set the time (in milliseconds) for how long a pop-up "
+"notification will remain visible before it automatically disappears. A value "
+"of 0 will disable notifications.</p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23327
+msgid " ms"
+msgstr ""
+
+#: HyprkiteConfigForm%23328
+msgid "Duration  "
+msgstr ""
+
+#: HyprkiteConfigForm%23329
+msgid ""
+"All tiled windows will have no borders. Borders will be added back if window "
+"become float."
+msgstr ""
+
+#: HyprkiteConfigForm%23330
+msgid "Use separate layouts and window split ratios for each Activity"
+msgstr ""
+
+#: HyprkiteConfigForm%23331
+msgid "Use separate layouts and window split ratios for each Desktop"
+msgstr ""
+
+#: HyprkiteConfigForm%23332
+msgid "Remove borders of tiled windows"
+msgstr ""
+
+#: HyprkiteConfigForm%23333
+msgid "Virtual Keyboard support"
+msgstr ""
+
+#: HyprkiteConfigForm%23334
+msgid "Always preserve the tiling status of a window upon dragging"
+msgstr ""
+
+#: HyprkiteConfigForm%23335
+msgid ""
+"Keep a newly opened window invisible until the compositor has applied its "
+"tiled position. Prevents a window from being shown at the default position "
+"first, which is noticeable on slower systems."
+msgstr ""
+
+#: HyprkiteConfigForm%23336
+msgid "Hide new windows until Hyprkite has placed them"
+msgstr ""
+
+#: HyprkiteConfigForm%23337
+msgid ""
+"Draw a translucent rectangle at the dock slot a dragged window will occupy "
+"when the drag is over."
+msgstr ""
+
+#: HyprkiteConfigForm%23338
+msgid "Show a preview rectangle when dragging a window over a dock slot"
+msgstr ""
+
+#: HyprkiteConfigForm%23339
+msgid "Prevent windows from minimizing (experimental)"
+msgstr ""
+
+#: HyprkiteConfigForm%23340
+msgid "Prevent window from protruding from its screen"
+msgstr ""
+
+#: HyprkiteConfigForm%23341
+msgid ""
+"<html><head/><body><p>If enabled, all windows with property skipPager=true "
+"become floating. You can create KDE Window Rule and force  skipPager=true.</"
+"p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23342
+msgid "Make the window float if its property: skipPager=true (HACK)"
+msgstr ""
+
+#: HyprkiteConfigForm%23343
+msgid "Log"
+msgstr "Günlük"
+
+#: HyprkiteConfigForm%23344
+msgid "Use this option to debug the script or submit detailed bug report."
+msgstr ""
+
+#: HyprkiteConfigForm%23345
+msgid "Logging"
+msgstr ""
+
+#: HyprkiteConfigForm%23346
+msgid ""
+"<html><head/><body><p><span style=\" font-size:12pt;\">logs all windows that "
+"Hyprkite indexes and manages</span></p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23347
+msgid "Added new windows"
+msgstr ""
+
+#: HyprkiteConfigForm%23348
+msgid ""
+"<html><head/><body><p><span style=\" font-size:12pt;\">logs all windows that "
+"Hyprkite does not manage for many reasons: service, dialog, etc.</span></p></"
+"body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23349
+msgid "Filtered new windows"
+msgstr ""
+
+#: HyprkiteConfigForm%23350
+msgid ""
+"<html><head/><body><p><span style=\" font-size:12pt;\">logs all windows that "
+"Krohkite could manage if not for the filters in the configuration</span></"
+"p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23351
+msgid "Unmanaged new windows"
+msgstr ""
+
+#: HyprkiteConfigForm%23352
+msgid ""
+"<html><head/><body><h4 style=\" margin-top:12px; margin-bottom:12px; margin-"
+"left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span "
+"style=\" font-size:medium; font-weight:700;\">Filtering log modules</span></"
+"h4><p>the group of the log modules checkbox enables the entire group of log "
+"modules at once and in order to include only certain modules there is a line-"
+"edit nearby. Examples:</p><ul style=\"margin-top: 0px; margin-bottom: 0px; "
+"margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;\"><li style=\" "
+"margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-"
+"block-indent:0; text-indent:0px;\"><span style=\" font-family:'Hack';\">1,4-"
+"</span> - enable only the first and from the fourth to the last module</"
+"li><li style=\" margin-top:0px; margin-bottom:12px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"family:'Hack';\">!1,4-6</span> - the exclamation mark at the beginning turns "
+"on the exclude mode, so this line will enable all modules except 1 and from "
+"4 to 6. <span style=\" font-family:'Hack';\">!</span> - the exclamation mark "
+"you can use only once in the beginning, to enable the exclude mode.</li></"
+"ul></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23353
+msgid "filter log modules popup tooltip <<<hover me>>>"
+msgstr ""
+
+#: HyprkiteConfigForm%23354
+msgid ""
+"<html><head/><body><h5 style=\" margin-top:12px; margin-bottom:4px; margin-"
+"left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span "
+"style=\" font-size:11pt; font-weight:700;\">Workspace signals log modules</"
+"span></h5><p><span style=\" font-size:11pt;\">1. screensChanged</span></"
+"p><p><span style=\" font-size:11pt;\">2. virtualScreenGeometryChanged</"
+"span></p><p><span style=\" font-size:11pt;\">3. currentActivityChanged</"
+"span></p><p><span style=\" font-size:11pt;\">4. currentDesktopChanged</"
+"span></p><p><span style=\" font-size:11pt;\">5. windowAdded</span></"
+"p><p><span style=\" font-size:11pt;\">6. windowActivated</span></p><p><span "
+"style=\" font-size:11pt;\">7. windowRemoved</span></p><p><span style=\" font-"
+"size:11pt;\">8. surfaceChanged</span></p><p><br/></p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23355
+msgid ""
+"<html><head/><body><p><span style=\" font-size:11pt; font-weight:700;\">All "
+"other log modules</span></p><p><span style=\" font-size:11pt;\">1. shortcut</"
+"span></p><p><span style=\" font-size:11pt;\">2. arrangeScreen</span></"
+"p><p><span style=\" font-size:11pt;\">3. printConfig</span></p><p><span "
+"style=\" font-size:11pt;\">4. setTimeout</span></p><p><span style=\" font-"
+"size:11pt;\">5. window</span></p><p><span style=\" font-size:11pt;\">6. "
+"dbus</span></p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23356
+msgid "Workspace signals"
+msgstr ""
+
+#: HyprkiteConfigForm%23357
+msgid "Window signals     "
+msgstr ""
+
+#: HyprkiteConfigForm%23358
+msgid ""
+"<html><head/><body><h5 style=\" margin-top:12px; margin-bottom:4px; margin-"
+"left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span "
+"style=\" font-size:11pt; font-weight:700;\">Window signals log modules</"
+"span></h5><p><span style=\" font-size:11pt;\">1. activitiesChanged</span></"
+"p><p><span style=\" font-size:11pt;\">2. bufferGeometryChanged</span></"
+"p><p><span style=\" font-size:11pt;\">3. desktopsChanged</span></p><p><span "
+"style=\" font-size:11pt;\">4. fullScreenChanged</span></p><p><span style=\" "
+"font-size:11pt;\">5. interactiveMoveResizeStepped</span></p><p><span "
+"style=\" font-size:11pt;\">6. maximizedAboutToChange</span></p><p><span "
+"style=\" font-size:11pt;\">7. minimizedChanged</span></p><p><span style=\" "
+"font-size:11pt;\">8. moveResizedChanged</span></p><p><span style=\" font-"
+"size:11pt;\">9. outputChanged</span></p><p><span style=\" font-size:11pt;"
+"\">10. stackingOrderChanged</span></p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23359
+msgid "Other                       "
+msgstr ""
+
+#: HyprkiteConfigForm%23360
+msgid ""
+"<html><head/><body><p><span style=\" font-size:11pt;\">Also, in addition to "
+"the fact that you can include only the modules you need, you can enable </"
+"span><span style=\" font-family:'Hack'; font-size:11pt;\">Filter</span><span "
+"style=\" font-size:11pt;\"> checkbox and use other filters in filter line "
+"edit:</span></p><p><span style=\" font-size:11pt;\">- </span><span style=\" "
+"font-size:11pt; font-weight:700;\">winclass</span></p><p><span style=\" font-"
+"size:11pt;\">Examples:</span></p><p><span style=\" font-family:'Hack'; font-"
+"size:11pt;\">- </span><span style=\" font-family:'Hack'; font-size:11pt; "
+"font-weight:700;\">winclass=[konsole]</span><span style=\" font-size:11pt; "
+"font-weight:700;\"/><span style=\" font-size:11pt;\">- some modules may be "
+"filtered by a window class, so this logs modules will show only windows with "
+"class that contains </span><span style=\" font-family:'Hack'; font-size:11pt;"
+"\">konsole</span><span style=\" font-size:11pt;\"> word.</span></p><p><span "
+"style=\" font-family:'Hack'; font-size:11pt;\">- </span><span style=\" font-"
+"family:'Hack'; font-size:11pt; font-weight:700;\">!"
+"winclass=org.kde.elisa:org.kde.ruler</span><span style=\" font-size:11pt;\"> "
+"-Exclude Elisa and Kruler from log output</span></p></body></html>"
+msgstr ""
+
+#: HyprkiteConfigForm%23361
+msgid "Filter"
+msgstr ""
+
+# Davranış ve Kurallar
+#~ msgid "Maximize Windows"
+#~ msgstr "Pencereleri Tam Ekran Yap"
+
+#~ msgid "Float Windows"
+#~ msgstr "Yüzen Pencereler"
