@@ -229,6 +229,7 @@ const ConfigVariables = {
   soleWindowOutputOverride: "soleWindowOutputOverride",
   unfitGreater: "unfitGreater",
   learnRefusedMinSize: "learnRefusedMinSize",
+  clipOversizedWindows: "clipOversizedWindows",
   unfitLess: "unfitLess",
   notificationDuration: "notificationDuration",
   layoutPerActivity: "layoutPerActivity",

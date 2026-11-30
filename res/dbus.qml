@@ -66,6 +66,32 @@ Item {
 
     }
 
+    function getDBusClipEffectLoaded() {
+        return clipEffectLoadedCall;
+    }
+    DBusCall {
+        id: clipEffectLoadedCall;
+
+        service: "org.kde.KWin";
+        path: "/Effects";
+        dbusInterface: "org.kde.kwin.Effects";
+        method: "isEffectLoaded";
+        arguments: ["hyprkiteclip",];
+    }
+
+    /* The method and arguments are set for each call. */
+    function getDBusClip() {
+        return clipCall;
+    }
+    DBusCall {
+        id: clipCall;
+
+        service: "org.kde.KWin";
+        path: "/HyprkiteClip";
+        dbusInterface: "org.hyprkite.Clip";
+        method: "clearClip";
+    }
+
     function getDBusVirtualKeyboardVisible() {
         return virtualKeyboardVisibleCall;
     }

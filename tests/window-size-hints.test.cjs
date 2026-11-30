@@ -22,7 +22,7 @@ const compiled = ts.transpileModule(source, {
 const WindowClass = vm.runInNewContext(`${compiled}\nWindowClass;`, {
   Dock: class { constructor() {} },
   DefaultDockCfg: { instance: {} },
-  WindowState: { Unmanaged: 'unmanaged' },
+  WindowState: { Unmanaged: 'unmanaged', Tiled: 'tiled', Floating: 'floating' },
 });
 
 function createWindow() {
@@ -34,10 +34,11 @@ function createWindow() {
     id: 'window-1',
     geometry: { x: 0, y: 0, width: 900, height: 700 },
     shouldFloat: false,
+    canClip: false,
     get minSize() { return hints.minSize; },
     get maxSize() { return hints.maxSize; },
   };
-  return { window: new WindowClass(driver), hints };
+  return { window: new WindowClass(driver), hints, driver };
 }
 
 test('minimum size follows changes reported by the driver', () => {
@@ -76,5 +77,22 @@ test('a learned minimum size raises the reported one on each axis', () => {
 
   window.forgetLearnedMinSize();
   hints.minSize = { width: 637, height: 492 };
+  assert.equal(window.minSize.width, 637);
+});
+
+test('a tiled window that can be clipped has no minimum size', () => {
+  const { window, driver } = createWindow();
+  driver.canClip = true;
+  window.internalState = 'tiled';
+  assert.equal(window.minSize.width, 0);
+  assert.equal(window.minSize.height, 0);
+
+  /* A floating window keeps it. */
+  window.internalState = 'floating';
+  assert.equal(window.minSize.width, 637);
+
+  /* So does a tiled one when clipping is not available. */
+  window.internalState = 'tiled';
+  driver.canClip = false;
   assert.equal(window.minSize.width, 637);
 });

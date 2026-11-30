@@ -1139,6 +1139,7 @@ class TilingEngine {
      * geometry legitimately differs from the last layout rect. Enforcing the
      * old rect here would undo the relocation. */
     if (window.isRelocationPending || window.isSendingToOutput) return;
+    if (window.window.canClip) this.restackClipped(window.surface);
     if (window.isTiled && !window.actualGeometry.equals(window.geometry)) {
       /* The deferred commit is meant to undo application-driven geometry
        * changes on the current surface. If the window moves to another
@@ -1156,7 +1157,36 @@ class TilingEngine {
         )
           window.commit(ctx);
       }, 10);
-      if (CONFIG.learnRefusedMinSize) this.watchRefusedSize(ctx, window);
+      if (CONFIG.learnRefusedMinSize && !window.window.canClip)
+        this.watchRefusedSize(ctx, window);
+    }
+  }
+
+  /**
+   * A clipped window that stays larger than its tile still takes input over
+   * the part that is cut off. Keep each such window below the tiled
+   * neighbours that part covers, so clicks there reach the neighbour.
+   */
+  private restackClipped(srf: ISurface) {
+    const tiles = this.windows.getVisibleTiles(srf);
+    for (const window of tiles) {
+      const tile = window.geometry;
+      const frame = window.actualGeometry;
+      const overflows =
+        window.state === WindowState.Tiled &&
+        (frame.width > tile.width + 1 || frame.height > tile.height + 1);
+      window.window.stackBelow?.(
+        overflows
+          ? tiles
+              .filter(
+                (other) =>
+                  other !== window &&
+                  other.geometry.intersects(frame) &&
+                  !other.geometry.intersects(tile),
+              )
+              .map((other) => other.window)
+          : [],
+      );
     }
   }
 

@@ -18,6 +18,8 @@ interface IDBusQml {
   getDBusMoveMouseToCenter(): DBusCall;
   getDBusMoveMouseToScreenCenter(): DBusCall;
   getDBusVirtualKeyboardVisible(): DBusCall;
+  getDBusClipEffectLoaded(): DBusCall;
+  getDBusClip(): DBusCall;
 }
 
 interface IDBus {
@@ -25,6 +27,8 @@ interface IDBus {
   moveMouseToCenter(timeout?: number): void;
   moveMouseToScreenCenter(timeout?: number): void;
   checkVirtualKeyboardVisible(callback: (isVisible: boolean) => void): void;
+  checkClipEffect(callback: (loaded: boolean) => void): void;
+  clip(method: "setClip" | "clearClip", args: any[]): void;
   dispose(): void;
 }
 
@@ -155,6 +159,7 @@ interface IConfig {
   unfitLess: boolean;
   unfitGreater: boolean;
   learnRefusedMinSize: boolean;
+  clipOversizedWindows: boolean;
 
   notificationDuration: number;
 
@@ -216,6 +221,12 @@ interface IDriverWindow {
   reveal(): void;
   isGeometryApplied(): boolean;
   isAlive(): boolean;
+  /** Whether a tiled window larger than its tile can be clipped to it. */
+  readonly canClip?: boolean;
+  /** Clip the window to the given size, or stop clipping it with null. */
+  setClip?(size: ISize | null): void;
+  /** Keep the window below the given windows, and below no other. */
+  stackBelow?(windows: IDriverWindow[]): void;
 }
 
 interface IWindowClass {

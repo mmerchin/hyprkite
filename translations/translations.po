@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 00:48+0300\n"
+"POT-Creation-Date: 2026-12-01 01:08+0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1970,144 +1970,155 @@ msgstr ""
 
 #: HyprkiteConfigForm%23399
 msgid ""
-"If enable make all windows floating if they minimum size to large for tile"
+"Tiles ignore the minimum size of windows, and the part of a window that "
+"stays larger than its tile is cut off, as in Hyprland. Needs the Hyprkite "
+"Clip desktop effect; without it the window keeps its minimum size."
 msgstr ""
 
 #: HyprkiteConfigForm%23400
+msgid "Cut off windows that do not fit their tile (Hyprland style)"
+msgstr ""
+
+#: HyprkiteConfigForm%23401
+msgid ""
+"If enable make all windows floating if they minimum size to large for tile"
+msgstr ""
+
+#: HyprkiteConfigForm%23402
 msgid ""
 "(Experimental)make floating if  min. size of window greater than Tile size "
 msgstr ""
 
-#: HyprkiteConfigForm%23401
+#: HyprkiteConfigForm%23403
 msgid "Notifications"
 msgstr ""
 
-#: HyprkiteConfigForm%23402
+#: HyprkiteConfigForm%23404
 msgid ""
 "<html><head/><body><p>Set the time (in milliseconds) for how long a pop-up "
 "notification will remain visible before it automatically disappears. A value "
 "of 0 will disable notifications.</p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23403
+#: HyprkiteConfigForm%23405
 msgid " ms"
 msgstr ""
 
-#: HyprkiteConfigForm%23404
+#: HyprkiteConfigForm%23406
 msgid "Duration  "
 msgstr ""
 
-#: HyprkiteConfigForm%23405
+#: HyprkiteConfigForm%23407
 msgid ""
 "All tiled windows will have no borders. Borders will be added back if window "
 "become float."
 msgstr ""
 
-#: HyprkiteConfigForm%23406
+#: HyprkiteConfigForm%23408
 msgid "Use separate layouts and window split ratios for each Activity"
 msgstr ""
 
-#: HyprkiteConfigForm%23407
+#: HyprkiteConfigForm%23409
 msgid "Use separate layouts and window split ratios for each Desktop"
 msgstr ""
 
-#: HyprkiteConfigForm%23408
+#: HyprkiteConfigForm%23410
 msgid "Remove borders of tiled windows"
 msgstr ""
 
-#: HyprkiteConfigForm%23409
+#: HyprkiteConfigForm%23411
 msgid "Virtual Keyboard support"
 msgstr ""
 
-#: HyprkiteConfigForm%23410
+#: HyprkiteConfigForm%23412
 msgid "Always preserve the tiling status of a window upon dragging"
 msgstr ""
 
-#: HyprkiteConfigForm%23411
+#: HyprkiteConfigForm%23413
 msgid ""
 "Keep a newly opened window invisible until the compositor has applied its "
 "tiled position. Prevents a window from being shown at the default position "
 "first, which is noticeable on slower systems."
 msgstr ""
 
-#: HyprkiteConfigForm%23412
+#: HyprkiteConfigForm%23414
 msgid "Hide new windows until Hyprkite has placed them"
 msgstr ""
 
-#: HyprkiteConfigForm%23413
+#: HyprkiteConfigForm%23415
 msgid ""
 "Draw a translucent rectangle at the dock slot a dragged window will occupy "
 "when the drag is over."
 msgstr ""
 
-#: HyprkiteConfigForm%23414
+#: HyprkiteConfigForm%23416
 msgid "Show a preview rectangle when dragging a window over a dock slot"
 msgstr ""
 
-#: HyprkiteConfigForm%23415
+#: HyprkiteConfigForm%23417
 msgid "Prevent windows from minimizing (experimental)"
 msgstr ""
 
-#: HyprkiteConfigForm%23416
+#: HyprkiteConfigForm%23418
 msgid "Prevent window from protruding from its screen"
 msgstr ""
 
-#: HyprkiteConfigForm%23417
+#: HyprkiteConfigForm%23419
 msgid ""
 "<html><head/><body><p>If enabled, all windows with property skipPager=true "
 "become floating. You can create KDE Window Rule and force  skipPager=true.</"
 "p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23418
+#: HyprkiteConfigForm%23420
 msgid "Make the window float if its property: skipPager=true (HACK)"
 msgstr ""
 
-#: HyprkiteConfigForm%23419
+#: HyprkiteConfigForm%23421
 msgid "Log"
 msgstr ""
 
-#: HyprkiteConfigForm%23420
+#: HyprkiteConfigForm%23422
 msgid "Use this option to debug the script or submit detailed bug report."
 msgstr ""
 
-#: HyprkiteConfigForm%23421
+#: HyprkiteConfigForm%23423
 msgid "Logging"
 msgstr ""
 
-#: HyprkiteConfigForm%23422
+#: HyprkiteConfigForm%23424
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">logs all windows that "
 "Hyprkite indexes and manages</span></p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23423
+#: HyprkiteConfigForm%23425
 msgid "Added new windows"
 msgstr ""
 
-#: HyprkiteConfigForm%23424
+#: HyprkiteConfigForm%23426
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">logs all windows that "
 "Hyprkite does not manage for many reasons: service, dialog, etc.</span></p></"
 "body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23425
+#: HyprkiteConfigForm%23427
 msgid "Filtered new windows"
 msgstr ""
 
-#: HyprkiteConfigForm%23426
+#: HyprkiteConfigForm%23428
 msgid ""
 "<html><head/><body><p><span style=\" font-size:12pt;\">logs all windows that "
 "Krohkite could manage if not for the filters in the configuration</span></p>"
 "</body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23427
+#: HyprkiteConfigForm%23429
 msgid "Unmanaged new windows"
 msgstr ""
 
-#: HyprkiteConfigForm%23428
+#: HyprkiteConfigForm%23430
 msgid ""
 "<html><head/><body><h4 style=\" margin-top:12px; margin-bottom:12px; margin-"
 "left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span "
@@ -2128,11 +2139,11 @@ msgid ""
 "</body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23429
+#: HyprkiteConfigForm%23431
 msgid "filter log modules popup tooltip <<<hover me>>>"
 msgstr ""
 
-#: HyprkiteConfigForm%23430
+#: HyprkiteConfigForm%23432
 msgid ""
 "<html><head/><body><h5 style=\" margin-top:12px; margin-bottom:4px; margin-"
 "left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span "
@@ -2147,7 +2158,7 @@ msgid ""
 "8. surfaceChanged</span></p><p><br/></p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23431
+#: HyprkiteConfigForm%23433
 msgid ""
 "<html><head/><body><p><span style=\" font-size:11pt; font-weight:700;\">All "
 "other log modules</span></p><p><span style=\" font-size:11pt;\">1. shortcut</"
@@ -2158,15 +2169,15 @@ msgid ""
 "dbus</span></p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23432
+#: HyprkiteConfigForm%23434
 msgid "Workspace signals"
 msgstr ""
 
-#: HyprkiteConfigForm%23433
+#: HyprkiteConfigForm%23435
 msgid "Window signals     "
 msgstr ""
 
-#: HyprkiteConfigForm%23434
+#: HyprkiteConfigForm%23436
 msgid ""
 "<html><head/><body><h5 style=\" margin-top:12px; margin-bottom:4px; margin-"
 "left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span "
@@ -2183,11 +2194,11 @@ msgid ""
 "10. stackingOrderChanged</span></p></body></html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23435
+#: HyprkiteConfigForm%23437
 msgid "Other                       "
 msgstr ""
 
-#: HyprkiteConfigForm%23436
+#: HyprkiteConfigForm%23438
 msgid ""
 "<html><head/><body><p><span style=\" font-size:11pt;\">Also, in addition to "
 "the fact that you can include only the modules you need, you can enable </"
@@ -2209,6 +2220,6 @@ msgid ""
 "html>"
 msgstr ""
 
-#: HyprkiteConfigForm%23437
+#: HyprkiteConfigForm%23439
 msgid "Filter"
 msgstr ""

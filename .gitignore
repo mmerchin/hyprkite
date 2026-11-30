@@ -16,3 +16,4 @@ hyprkite-diagnostics-*.txt
 
 config.py*
 pnpm-lock.yaml
+/effect/build/

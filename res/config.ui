@@ -7673,6 +7673,19 @@
            </widget>
           </item>
           <item>
+           <widget class="QCheckBox" name="kcfg_clipOversizedWindows">
+            <property name="toolTip">
+             <string>Tiles ignore the minimum size of windows, and the part of a window that stays larger than its tile is cut off, as in Hyprland. Needs the Hyprkite Clip desktop effect; without it the window keeps its minimum size.</string>
+            </property>
+            <property name="text">
+             <string>Cut off windows that do not fit their tile (Hyprland style)</string>
+            </property>
+            <property name="checked">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
            <widget class="QCheckBox" name="kcfg_unfitGreater">
             <property name="toolTip">
              <string>If enable make all windows floating if they minimum size to large for tile</string>

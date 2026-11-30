@@ -1,0 +1,12 @@
+# Rebuilds the Hyprkite Clip effect after a KWin update. The effect refuses to
+# load into a KWin version it was not built for, so until this ran it is off.
+[Trigger]
+Operation = Install
+Operation = Upgrade
+Type = Package
+Target = kwin
+
+[Action]
+Description = Rebuilding the Hyprkite Clip KWin effect...
+When = PostTransaction
+Exec = /bin/sh -c 'runuser -u @USER@ -- sh -c "cmake -B \"@SOURCE_DIR@/build\" -S \"@SOURCE_DIR@\" && cmake --build \"@SOURCE_DIR@/build\"" && install -Dm644 "@SOURCE_DIR@/build/bin/kwin/effects/plugins/hyprkiteclip.so" /usr/lib/qt6/plugins/kwin/effects/plugins/hyprkiteclip.so'

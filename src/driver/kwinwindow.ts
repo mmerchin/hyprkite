@@ -4,6 +4,10 @@
 
     SPDX-License-Identifier: MIT
 */
+/* Whether KWin has loaded the Hyprkite Clip effect (effect/), which cuts a
+ * tiled window down to its tile; the driver checks this when it starts. */
+let CLIP_EFFECT_LOADED = false;
+
 type DriverFloatConfig = NonNullableProps<
   PartialWithRequired<
     IFloatWindow,
@@ -163,6 +167,9 @@ class DriverWindow implements IDriverWindow {
   /* The geometry last requested from KWin. Null before the first request, and
    * empty while KWin owns the size, so the next request counts as a resize. */
   private lastRequestedGeometry: Rect | null;
+  /* The clip last sent to the effect, so unchanged clips are not resent. */
+  private lastClip: string;
+  private stackedBelow: KwinWindow[];
 
   constructor(
     window: KwinWindow,
@@ -188,6 +195,8 @@ class DriverWindow implements IDriverWindow {
     this.revealPending = false;
     this.opacityOriginal = 1;
     this.lastRequestedGeometry = null;
+    this.lastClip = "";
+    this.stackedBelow = [];
     this.floatConfig = this._getFloatConfig(window);
     this.isIgnoredByConfig =
       DriverWindow.isIgnoredByClass(
@@ -212,6 +221,45 @@ class DriverWindow implements IDriverWindow {
     } catch (_) {
       return false;
     }
+  }
+  public get canClip(): boolean {
+    return CLIP_EFFECT_LOADED && KWINCONFIG.clipOversizedWindows;
+  }
+  /* Like Hyprland, a tiled window that keeps a larger buffer than its tile is
+   * drawn cut to the tile instead of covering its neighbours. */
+  public setClip(size: ISize | null): void {
+    if (!CLIP_EFFECT_LOADED || !this.isAlive()) return;
+    if (!KWINCONFIG.clipOversizedWindows) size = null;
+    const key = size === null ? "" : `${size.width}x${size.height}`;
+    if (key === this.lastClip) return;
+    this.lastClip = key;
+    const id = this.window.internalId.toString();
+    if (size === null) DBUS.clip("clearClip", [id]);
+    else
+      DBUS.clip("setClip", [
+        id,
+        Math.round(size.width),
+        Math.round(size.height),
+      ]);
+  }
+  /* Input still follows the whole frame, so the part of a clipped window
+   * that is cut off must sit below the neighbours it covers. */
+  public stackBelow(windows: IDriverWindow[]): void {
+    if (!this.isAlive()) return;
+    const above = windows
+      .map((w) => (w as DriverWindow).window)
+      .filter((w) => w !== this.window);
+    try {
+      for (const w of this.stackedBelow)
+        if (above.indexOf(w) < 0 && !w.deleted)
+          this.workspace.unconstrain(this.window, w);
+      for (const w of above)
+        if (this.stackedBelow.indexOf(w) < 0)
+          this.workspace.constrain(this.window, w);
+    } catch (_) {
+      /* A neighbour may be destroyed in between. */
+    }
+    this.stackedBelow = above;
   }
   public commit(
     ctx: IDriverContext,
@@ -426,6 +474,8 @@ class DriverWindow implements IDriverWindow {
       }
       if (this.minimizedManaged) this.window.minimized = this.minimizedOriginal;
       if (this.revealPending) this.window.opacity = this.opacityOriginal;
+      this.stackBelow([]);
+      this.setClip(null);
     } catch (_) {
       /* The KWin window may be destroyed while the runtime is reloading. */
     }

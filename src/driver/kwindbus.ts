@@ -14,6 +14,8 @@ class DBusManager implements IDBus {
   private _vkVisibleCall: DBusCall;
   private _vkCallbacks: Array<(isVisible: boolean) => void> = [];
   private _vkCallInFlight: boolean = false;
+  private _clipLoadedCall: DBusCall;
+  private _clipCall: DBusCall;
   private _entered: boolean = false;
   private _disposed: boolean = false;
   private _connections: Array<{ signal: Signal<any>; callback: any }> = [];
@@ -39,6 +41,9 @@ class DBusManager implements IDBus {
       this._connect(this._existsCall.finished, this._dBusIsOn.bind(this));
       this._connect(this._existsCall.failed, this._checkDBusConn.bind(this));
       this._existsCall.call();
+
+      this._clipLoadedCall = dBusQml.getDBusClipEffectLoaded();
+      this._clipCall = dBusQml.getDBusClip();
 
       this._vkVisibleCall = dBusQml.getDBusVirtualKeyboardVisible();
       this._connect(this._vkVisibleCall.finished, this._onVKResult.bind(this));
@@ -128,6 +133,33 @@ class DBusManager implements IDBus {
 
   private setTimeout(func: () => void, timeout: number) {
     KWinSetTimeout(() => this._enter(func), timeout);
+  }
+
+  /* Asks KWin whether the Hyprkite Clip effect is loaded. Works before the
+   * connection check finishes, since KWin answers its own calls. */
+  public checkClipEffect(callback: (loaded: boolean) => void): void {
+    if (this._disposed) return;
+    let done = false;
+    const onResult = (result: any[]) => finish(!!result[0]);
+    const onFailed = () => finish(false);
+    const finish = (loaded: boolean) => {
+      if (done) return;
+      done = true;
+      this._clipLoadedCall.finished.disconnect(onResult);
+      this._clipLoadedCall.failed.disconnect(onFailed);
+      if (!this._disposed) callback(loaded);
+    };
+    this._clipLoadedCall.finished.connect(onResult);
+    this._clipLoadedCall.failed.connect(onFailed);
+    this._clipLoadedCall.call();
+  }
+
+  /* call() sends the message right away, so one object serves every clip. */
+  public clip(method: "setClip" | "clearClip", args: any[]): void {
+    if (this._disposed) return;
+    this._clipCall.method = method;
+    this._clipCall.arguments = args;
+    this._clipCall.call();
   }
 
   public dispose(): void {
