@@ -1767,3 +1767,23 @@ msgstr "<html><head/><body><p><span style=\" font-size:11pt;\">除了只包含�
 #: PlasmyrConfigForm%23439
 msgid "Filter"
 msgstr "筛选"
+
+#: PlasmyrConfigForm%23440
+msgid "Support"
+msgstr "支持"
+
+#: PlasmyrConfigForm%23441
+msgid "<html><head/><body><p><span style=\" font-size:14pt; font-weight:700;\">Support Plasmyr Development</span></p></body></html>"
+msgstr "<html><head/><body><p><span style=\" font-size:14pt; font-weight:700;\">支持 Plasmyr 开发</span></p></body></html>"
+
+#: PlasmyrConfigForm%23442
+msgid "If you found this tool useful and want me to continue developing it, you can buy me a coffee!"
+msgstr "如果你觉得这个工具有用并希望我继续开发，可以请我喝杯咖啡！"
+
+#: PlasmyrConfigForm%23443
+msgid "<html><head/><body><p><a href=\"https://buymeacoffee.com/merchin\"><span style=\" font-size:12pt; font-weight:700;\">☕ Buy Me a Coffee</span></a></p></body></html>"
+msgstr "<html><head/><body><p><a href=\"https://buymeacoffee.com/merchin\"><span style=\" font-size:12pt; font-weight:700;\">☕ 请我喝杯咖啡</span></a></p></body></html>"
+
+#: PlasmyrConfigForm%23444
+msgid "Scan the code with your phone to open the page."
+msgstr "用手机扫描二维码打开页面。"

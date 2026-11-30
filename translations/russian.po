@@ -1767,3 +1767,23 @@ msgstr "<html><head/><body><p><span style=\" font-size:11pt;\">Помимо вы
 #: PlasmyrConfigForm%23439
 msgid "Filter"
 msgstr "Фильтр"
+
+#: PlasmyrConfigForm%23440
+msgid "Support"
+msgstr "Поддержка"
+
+#: PlasmyrConfigForm%23441
+msgid "<html><head/><body><p><span style=\" font-size:14pt; font-weight:700;\">Support Plasmyr Development</span></p></body></html>"
+msgstr "<html><head/><body><p><span style=\" font-size:14pt; font-weight:700;\">Поддержать разработку Plasmyr</span></p></body></html>"
+
+#: PlasmyrConfigForm%23442
+msgid "If you found this tool useful and want me to continue developing it, you can buy me a coffee!"
+msgstr "Если этот инструмент оказался полезным и вы хотите, чтобы я продолжал его развивать, можете угостить меня кофе!"
+
+#: PlasmyrConfigForm%23443
+msgid "<html><head/><body><p><a href=\"https://buymeacoffee.com/merchin\"><span style=\" font-size:12pt; font-weight:700;\">☕ Buy Me a Coffee</span></a></p></body></html>"
+msgstr "<html><head/><body><p><a href=\"https://buymeacoffee.com/merchin\"><span style=\" font-size:12pt; font-weight:700;\">☕ Угостить кофе</span></a></p></body></html>"
+
+#: PlasmyrConfigForm%23444
+msgid "Scan the code with your phone to open the page."
+msgstr "Отсканируйте код телефоном, чтобы открыть страницу."
