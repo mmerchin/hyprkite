@@ -153,6 +153,7 @@ class KWinConfig implements IConfig {
   public binaryTreeSplitWidthMultiplier: number;
   public binaryTreeForceSplit: "position" | "pointer" | "first" | "second";
   public binaryTreeSmartSplit: boolean;
+  public binaryTreeSplitUnderPointer: boolean;
   public binaryTreePreserveSplit: boolean;
   public binaryTreeSmartResizing: boolean;
   public binaryTreePermanentDirectionOverride: boolean;
@@ -375,6 +376,10 @@ class KWinConfig implements IConfig {
         )
       ] ?? "position";
     this.binaryTreeSmartSplit = readConfig("binaryTreeSmartSplit", false);
+    this.binaryTreeSplitUnderPointer = readConfig(
+      "binaryTreeSplitUnderPointer",
+      false,
+    );
     this.binaryTreePreserveSplit = readConfig("binaryTreePreserveSplit", false);
     this.binaryTreeSmartResizing = readConfig(
       "binaryTreeSmartResizing",

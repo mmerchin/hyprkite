@@ -199,6 +199,10 @@
 	    <label>Choose the binary tree split direction and side from the pointer position inside the split window</label>
         <default>false</default>
     </entry>
+    <entry name="binaryTreeSplitUnderPointer" type="Bool">
+	    <label>Split the binary tree window under the pointer instead of the focused window</label>
+        <default>false</default>
+    </entry>
     <entry name="binaryTreePreserveSplit" type="Bool">
 	    <label>Binary tree splits keep their direction when their area changes shape</label>
         <default>false</default>

@@ -2753,6 +2753,24 @@
            </widget>
           </item>
           <item>
+           <widget class="QCheckBox" name="kcfg_binaryTreeSplitUnderPointer">
+            <property name="font">
+             <font>
+              <family>Noto Sans</family>
+              <pointsize>12</pointsize>
+              <italic>false</italic>
+              <bold>false</bold>
+             </font>
+            </property>
+            <property name="toolTip">
+             <string>A new window splits the window under the pointer instead of the focused window.</string>
+            </property>
+            <property name="text">
+             <string>Split the window under the pointer</string>
+            </property>
+           </widget>
+          </item>
+          <item>
            <widget class="QCheckBox" name="kcfg_binaryTreePreserveSplit">
             <property name="font">
              <font>
