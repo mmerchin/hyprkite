@@ -102,7 +102,7 @@ Item {
         console.log("HYPRKITE: starting the script");
         const api = {
             "workspace": Workspace,
-            // "options": Options,
+            "options": Options,
             "kwin": KWin,
             "shortcuts": shortcutsLoader.item.shortcutList,
             "dbus": dbusCallLoader.item

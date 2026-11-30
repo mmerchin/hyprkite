@@ -17,6 +17,11 @@ interface Api {
   kwin: KWin;
   shortcuts: ShortcutsQml;
   dbus: IDBusQml;
+  options?: KWinOptions;
+}
+/* The subset of KWin's Options object the script reads. */
+interface KWinOptions {
+  nextFocusPrefersMouse: boolean;
 }
 declare var KWINCONFIG: KWinConfig;
 /* QML objects */
