@@ -183,6 +183,34 @@
 	    <label>How many tiles can a layout contain before windows start floating or moving to another screen</label>
         <default>0</default>
     </entry>
+    <entry name="binaryTreeDefaultSplitRatio" type="Double">
+	    <label>Share of the first (left/top) window when a binary tree split is created</label>
+        <default>0.5</default>
+    </entry>
+    <entry name="binaryTreeSplitWidthMultiplier" type="Double">
+	    <label>A binary tree area is split side by side when its width is at least its height times this value</label>
+        <default>1.0</default>
+    </entry>
+    <entry name="binaryTreeForceSplit" type="Int">
+	    <label>Side a new window takes in the binary tree: 0 new window position, 1 pointer side, 2 first, 3 second</label>
+        <default>0</default>
+    </entry>
+    <entry name="binaryTreeSmartSplit" type="Bool">
+	    <label>Choose the binary tree split direction and side from the pointer position inside the split window</label>
+        <default>false</default>
+    </entry>
+    <entry name="binaryTreePreserveSplit" type="Bool">
+	    <label>Binary tree splits keep their direction when their area changes shape</label>
+        <default>false</default>
+    </entry>
+    <entry name="binaryTreeSmartResizing" type="Bool">
+	    <label>Resizing a binary tree window moves only the grabbed edge</label>
+        <default>false</default>
+    </entry>
+    <entry name="binaryTreePermanentDirectionOverride" type="Bool">
+	    <label>A binary tree preselected direction stays until it is cleared</label>
+        <default>false</default>
+    </entry>
 
     <entry name="cascadeLayoutEnabled" type="Bool">
         <label>Enable Cascade layout</label>

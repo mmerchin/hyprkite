@@ -2514,6 +2514,302 @@
         </widget>
        </item>
        <item>
+        <widget class="QGroupBox" name="GB_b_binaryTreeLayoutSettings">
+         <property name="sizePolicy">
+          <sizepolicy hsizetype="Preferred" vsizetype="Maximum">
+           <horstretch>0</horstretch>
+           <verstretch>0</verstretch>
+          </sizepolicy>
+         </property>
+         <property name="title">
+          <string/>
+         </property>
+         <property name="flat">
+          <bool>true</bool>
+         </property>
+         <layout class="QVBoxLayout" name="binaryTreeSettingsLayout">
+          <property name="spacing">
+           <number>0</number>
+          </property>
+          <property name="leftMargin">
+           <number>25</number>
+          </property>
+          <property name="topMargin">
+           <number>0</number>
+          </property>
+          <property name="bottomMargin">
+           <number>0</number>
+          </property>
+          <item>
+           <layout class="QHBoxLayout" name="binaryTreeDefaultSplitRatioRow">
+            <item>
+             <widget class="QLabel" name="binaryTreeDefaultSplitRatioLabel">
+              <property name="font">
+               <font>
+                <family>Noto Sans</family>
+                <pointsize>12</pointsize>
+                <italic>false</italic>
+                <bold>false</bold>
+               </font>
+              </property>
+              <property name="text">
+               <string>Default split ratio</string>
+              </property>
+              <property name="buddy">
+               <cstring>kcfg_binaryTreeDefaultSplitRatio</cstring>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QDoubleSpinBox" name="kcfg_binaryTreeDefaultSplitRatio">
+              <property name="font">
+               <font>
+                <family>Noto Sans</family>
+                <pointsize>12</pointsize>
+                <italic>false</italic>
+                <bold>false</bold>
+               </font>
+              </property>
+              <property name="toolTip">
+               <string>Share of the first (left/top) window in a new split. 0.5 splits evenly.</string>
+              </property>
+              <property name="minimum">
+               <double>0.050000000000000</double>
+              </property>
+              <property name="maximum">
+               <double>0.950000000000000</double>
+              </property>
+              <property name="singleStep">
+               <double>0.050000000000000</double>
+              </property>
+              <property name="value">
+               <double>0.500000000000000</double>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <spacer name="binaryTreeDefaultSplitRatioSpacer">
+              <property name="orientation">
+               <enum>Qt::Orientation::Horizontal</enum>
+              </property>
+              <property name="sizeHint" stdset="0">
+               <size>
+                <width>40</width>
+                <height>20</height>
+               </size>
+              </property>
+             </spacer>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <layout class="QHBoxLayout" name="binaryTreeSplitWidthMultiplierRow">
+            <item>
+             <widget class="QLabel" name="binaryTreeSplitWidthMultiplierLabel">
+              <property name="font">
+               <font>
+                <family>Noto Sans</family>
+                <pointsize>12</pointsize>
+                <italic>false</italic>
+                <bold>false</bold>
+               </font>
+              </property>
+              <property name="text">
+               <string>Split width multiplier</string>
+              </property>
+              <property name="buddy">
+               <cstring>kcfg_binaryTreeSplitWidthMultiplier</cstring>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QDoubleSpinBox" name="kcfg_binaryTreeSplitWidthMultiplier">
+              <property name="font">
+               <font>
+                <family>Noto Sans</family>
+                <pointsize>12</pointsize>
+                <italic>false</italic>
+                <bold>false</bold>
+               </font>
+              </property>
+              <property name="toolTip">
+               <string>An area is split side by side when its width is at least its height times this value. Larger values prefer stacking.</string>
+              </property>
+              <property name="minimum">
+               <double>0.100000000000000</double>
+              </property>
+              <property name="maximum">
+               <double>3.000000000000000</double>
+              </property>
+              <property name="singleStep">
+               <double>0.100000000000000</double>
+              </property>
+              <property name="value">
+               <double>1.000000000000000</double>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <spacer name="binaryTreeSplitWidthMultiplierSpacer">
+              <property name="orientation">
+               <enum>Qt::Orientation::Horizontal</enum>
+              </property>
+              <property name="sizeHint" stdset="0">
+               <size>
+                <width>40</width>
+                <height>20</height>
+               </size>
+              </property>
+             </spacer>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <layout class="QHBoxLayout" name="binaryTreeForceSplitRow">
+            <item>
+             <widget class="QLabel" name="binaryTreeForceSplitLabel">
+              <property name="font">
+               <font>
+                <family>Noto Sans</family>
+                <pointsize>12</pointsize>
+                <italic>false</italic>
+                <bold>false</bold>
+               </font>
+              </property>
+              <property name="text">
+               <string>New window side</string>
+              </property>
+              <property name="buddy">
+               <cstring>kcfg_binaryTreeForceSplit</cstring>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QComboBox" name="kcfg_binaryTreeForceSplit">
+              <property name="font">
+               <font>
+                <family>Noto Sans</family>
+                <pointsize>12</pointsize>
+                <italic>false</italic>
+                <bold>false</bold>
+               </font>
+              </property>
+              <property name="toolTip">
+               <string>Which half of the split window a new window takes. "New window position" follows the Behavior option of that name.</string>
+              </property>
+              <item>
+               <property name="text">
+                <string>New window position</string>
+               </property>
+              </item>
+              <item>
+               <property name="text">
+                <string>Pointer side</string>
+               </property>
+              </item>
+              <item>
+               <property name="text">
+                <string>First (left/top)</string>
+               </property>
+              </item>
+              <item>
+               <property name="text">
+                <string>Second (right/bottom)</string>
+               </property>
+              </item>
+             </widget>
+            </item>
+            <item>
+             <spacer name="binaryTreeForceSplitSpacer">
+              <property name="orientation">
+               <enum>Qt::Orientation::Horizontal</enum>
+              </property>
+              <property name="sizeHint" stdset="0">
+               <size>
+                <width>40</width>
+                <height>20</height>
+               </size>
+              </property>
+             </spacer>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <widget class="QCheckBox" name="kcfg_binaryTreeSmartSplit">
+            <property name="font">
+             <font>
+              <family>Noto Sans</family>
+              <pointsize>12</pointsize>
+              <italic>false</italic>
+              <bold>false</bold>
+             </font>
+            </property>
+            <property name="toolTip">
+             <string>The pointer position inside the split window chooses both the direction and the side of the new window.</string>
+            </property>
+            <property name="text">
+             <string>Split by pointer position</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QCheckBox" name="kcfg_binaryTreePreserveSplit">
+            <property name="font">
+             <font>
+              <family>Noto Sans</family>
+              <pointsize>12</pointsize>
+              <italic>false</italic>
+              <bold>false</bold>
+             </font>
+            </property>
+            <property name="toolTip">
+             <string>Splits keep the direction they were created with when their area changes shape.</string>
+            </property>
+            <property name="text">
+             <string>Preserve split direction</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QCheckBox" name="kcfg_binaryTreeSmartResizing">
+            <property name="font">
+             <font>
+              <family>Noto Sans</family>
+              <pointsize>12</pointsize>
+              <italic>false</italic>
+              <bold>false</bold>
+             </font>
+            </property>
+            <property name="toolTip">
+             <string>Resizing moves only the grabbed edge of the window.</string>
+            </property>
+            <property name="text">
+             <string>Smart resizing</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QCheckBox" name="kcfg_binaryTreePermanentDirectionOverride">
+            <property name="font">
+             <font>
+              <family>Noto Sans</family>
+              <pointsize>12</pointsize>
+              <italic>false</italic>
+              <bold>false</bold>
+             </font>
+            </property>
+            <property name="toolTip">
+             <string>A preselected direction applies to every new window until it is cleared.</string>
+            </property>
+            <property name="text">
+             <string>Keep preselected direction</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
         <widget class="QGroupBox" name="GB_c_cascadeLayout">
          <property name="sizePolicy">
           <sizepolicy hsizetype="Preferred" vsizetype="Maximum">
@@ -4317,7 +4613,17 @@
             </item>
             <item>
              <property name="text">
+              <string>IncreaseSplitRatio</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
               <string>ScrollingConsumeOrExpelLeft</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>DecreaseSplitRatio</string>
              </property>
             </item>
             <item>
@@ -4327,7 +4633,17 @@
             </item>
             <item>
              <property name="text">
+              <string>PreselectLeft</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
               <string>ScrollingFitActive</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>PreselectRight</string>
              </property>
             </item>
             <item>
@@ -4337,7 +4653,17 @@
             </item>
             <item>
              <property name="text">
+              <string>PreselectUp</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
               <string>ScrollingFitVisible</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>PreselectDown</string>
              </property>
             </item>
             <item>
@@ -4347,12 +4673,32 @@
             </item>
             <item>
              <property name="text">
+              <string>PreselectClear</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
               <string>ScrollingSwapColumnLeft</string>
              </property>
             </item>
             <item>
              <property name="text">
+              <string>SwapSplit</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
               <string>ScrollingSwapColumnRight</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>MoveToRoot</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>TogglePseudotile</string>
              </property>
             </item>
             <item>
@@ -4604,7 +4950,17 @@
             </item>
             <item>
              <property name="text">
+              <string>IncreaseSplitRatioSC</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
               <string>ScrollingConsumeOrExpelLeftSC</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>DecreaseSplitRatioSC</string>
              </property>
             </item>
             <item>
@@ -4614,7 +4970,17 @@
             </item>
             <item>
              <property name="text">
+              <string>PreselectLeftSC</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
               <string>ScrollingFitActiveSC</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>PreselectRightSC</string>
              </property>
             </item>
             <item>
@@ -4624,7 +4990,17 @@
             </item>
             <item>
              <property name="text">
+              <string>PreselectUpSC</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
               <string>ScrollingFitVisibleSC</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>PreselectDownSC</string>
              </property>
             </item>
             <item>
@@ -4634,12 +5010,32 @@
             </item>
             <item>
              <property name="text">
+              <string>PreselectClearSC</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
               <string>ScrollingSwapColumnLeftSC</string>
              </property>
             </item>
             <item>
              <property name="text">
+              <string>SwapSplitSC</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
               <string>ScrollingSwapColumnRightSC</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>MoveToRootSC</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>TogglePseudotileSC</string>
              </property>
             </item>
             <item>

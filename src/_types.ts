@@ -78,6 +78,13 @@ const ConfigVariables = {
   scrollingExplicitColumnWidths: "scrollingExplicitColumnWidths",
   scrollingWrapFocus: "scrollingWrapFocus",
   scrollingWrapSwapColumn: "scrollingWrapSwapColumn",
+  binaryTreeDefaultSplitRatio: "binaryTreeDefaultSplitRatio",
+  binaryTreeSplitWidthMultiplier: "binaryTreeSplitWidthMultiplier",
+  binaryTreeForceSplit: "binaryTreeForceSplit",
+  binaryTreeSmartSplit: "binaryTreeSmartSplit",
+  binaryTreePreserveSplit: "binaryTreePreserveSplit",
+  binaryTreeSmartResizing: "binaryTreeSmartResizing",
+  binaryTreePermanentDirectionOverride: "binaryTreePermanentDirectionOverride",
   /* Layout enabled */
   tileLayoutEnabled: "tileLayoutEnabled",
   monocleLayoutEnabled: "monocleLayoutEnabled",
@@ -316,6 +323,18 @@ const HyprkiteAction = {
 
   Rotate: "Rotate",
   RotatePart: "RotatePart",
+
+  /* Dwindle (BTree) */
+  IncreaseSplitRatio: "IncreaseSplitRatio",
+  DecreaseSplitRatio: "DecreaseSplitRatio",
+  PreselectLeft: "PreselectLeft",
+  PreselectRight: "PreselectRight",
+  PreselectUp: "PreselectUp",
+  PreselectDown: "PreselectDown",
+  PreselectClear: "PreselectClear",
+  SwapSplit: "SwapSplit",
+  MoveToRoot: "MoveToRoot",
+  TogglePseudotile: "TogglePseudotile",
 
   ToggleDock: "ToggleDock",
 

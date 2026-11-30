@@ -105,6 +105,46 @@ const Shortcuts = {
     defaultAction: HyprkiteAction.RotatePart,
     defaultRegisterAction: HyprkiteAction.Rotate,
   },
+  IncreaseSplitRatioSC: {
+    defaultAction: HyprkiteAction.IncreaseSplitRatio,
+    defaultRegisterAction: null,
+  },
+  DecreaseSplitRatioSC: {
+    defaultAction: HyprkiteAction.DecreaseSplitRatio,
+    defaultRegisterAction: null,
+  },
+  PreselectLeftSC: {
+    defaultAction: HyprkiteAction.PreselectLeft,
+    defaultRegisterAction: null,
+  },
+  PreselectRightSC: {
+    defaultAction: HyprkiteAction.PreselectRight,
+    defaultRegisterAction: null,
+  },
+  PreselectUpSC: {
+    defaultAction: HyprkiteAction.PreselectUp,
+    defaultRegisterAction: null,
+  },
+  PreselectDownSC: {
+    defaultAction: HyprkiteAction.PreselectDown,
+    defaultRegisterAction: null,
+  },
+  PreselectClearSC: {
+    defaultAction: HyprkiteAction.PreselectClear,
+    defaultRegisterAction: null,
+  },
+  SwapSplitSC: {
+    defaultAction: HyprkiteAction.SwapSplit,
+    defaultRegisterAction: null,
+  },
+  MoveToRootSC: {
+    defaultAction: HyprkiteAction.MoveToRoot,
+    defaultRegisterAction: null,
+  },
+  TogglePseudotileSC: {
+    defaultAction: HyprkiteAction.TogglePseudotile,
+    defaultRegisterAction: null,
+  },
   SetMasterSC: {
     defaultAction: HyprkiteAction.SetMaster,
     defaultRegisterAction: null,
