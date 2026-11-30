@@ -2,6 +2,14 @@
 
 Plasmyr is a fork of [Krohnkite](https://codeberg.org/anametologin/Krohnkite), the dynamic tiling extension for KWin 6. It keeps Krohnkite's layouts and adds Hyprland-style tiling features on top. All credit for the original work goes to Eon S. Jeon and anametologin.
 
+## Support
+
+If you found Plasmyr useful and want me to keep developing it, you can buy me a coffee. The same link and QR code are on the **Support** tab of the settings.
+
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/merchin)
+
+<img src="res/support/buymeacoffee-qr.png" alt="QR code for buymeacoffee.com/merchin" width="132">
+
 ## Installing Plasmyr
 
 Plasmyr ships as one package with three parts:

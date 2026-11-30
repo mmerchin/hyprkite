@@ -310,7 +310,10 @@ test('loads the Plasma5Support icon installer through an isolated Loader', () =>
 
 test('settings use SVG theme references for every layout pictogram', () => {
   const source = fs.readFileSync(path.join(ROOT, 'res/config.ui'), 'utf8');
-  assert.doesNotMatch(source, /data:image\//);
+  // Only the donation QR code on the Support tab is an embedded image.
+  const withoutQrCode = source.replace(/<widget class="QLabel" name="supportQrCode">[\s\S]*?<\/widget>/, '');
+  assert.notEqual(withoutQrCode, source, 'supportQrCode label missing');
+  assert.doesNotMatch(withoutQrCode, /data:image\//);
   const accessibleNames = [];
   for (const name of LAYOUTS) {
     const widget = source.match(new RegExp(`<widget\\b(?=[^>]*\\bname="${name}LayoutPictogram")[^>]*>([\\s\\S]*?)<\\/widget>`));

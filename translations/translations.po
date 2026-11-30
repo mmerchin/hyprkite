@@ -2223,3 +2223,23 @@ msgstr ""
 #: PlasmyrConfigForm%23439
 msgid "Filter"
 msgstr ""
+
+#: PlasmyrConfigForm%23440
+msgid "Support"
+msgstr ""
+
+#: PlasmyrConfigForm%23441
+msgid "<html><head/><body><p><span style=\" font-size:14pt; font-weight:700;\">Support Plasmyr Development</span></p></body></html>"
+msgstr ""
+
+#: PlasmyrConfigForm%23442
+msgid "If you found this tool useful and want me to continue developing it, you can buy me a coffee!"
+msgstr ""
+
+#: PlasmyrConfigForm%23443
+msgid "<html><head/><body><p><a href=\"https://buymeacoffee.com/merchin\"><span style=\" font-size:12pt; font-weight:700;\">☕ Buy Me a Coffee</span></a></p></body></html>"
+msgstr ""
+
+#: PlasmyrConfigForm%23444
+msgid "Scan the code with your phone to open the page."
+msgstr ""

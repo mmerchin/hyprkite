@@ -250,3 +250,12 @@ test('the dwindle shortcuts are registered without a default key', () => {
     assert.match(ui, new RegExp(`<string>${action}SC</string>`), action);
   }
 });
+
+test('Support tab links to Buy Me a Coffee and shows its QR code', () => {
+  const ui = fs.readFileSync(path.join(ROOT, 'res/config.ui'), 'utf8');
+  const tab = ui.match(/<widget class="QWidget" name="_9_supportTab">[\s\S]*?<\/layout>\s*<\/widget>/);
+  assert.ok(tab, 'support tab missing');
+  assert.match(tab[0], /href=&quot;https:\/\/buymeacoffee\.com\/merchin&quot;/);
+  assert.match(tab[0], /<property name="openExternalLinks">\s*<bool>true<\/bool>/);
+  assert.match(tab[0], /name="supportQrCode">[\s\S]*?<string notr="true">[^<]*data:image\/png;base64,/);
+});

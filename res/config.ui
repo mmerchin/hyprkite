@@ -8166,6 +8166,101 @@
        </item>
       </layout>
      </widget>
+     <widget class="QWidget" name="_9_supportTab">
+      <attribute name="title">
+       <string>Support</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="supportTabLayout">
+        <item>
+         <spacer name="supportTopSpacer">
+          <property name="orientation">
+           <enum>Qt::Orientation::Vertical</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>20</width>
+            <height>40</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+        <item>
+         <widget class="QLabel" name="supportTitle">
+          <property name="text">
+           <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:14pt; font-weight:700;&quot;&gt;Support Plasmyr Development&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignmentFlag::AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="supportText">
+          <property name="text">
+           <string>If you found this tool useful and want me to continue developing it, you can buy me a coffee!</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignmentFlag::AlignCenter</set>
+          </property>
+          <property name="wordWrap">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="supportLink">
+          <property name="text">
+           <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;a href=&quot;https://buymeacoffee.com/merchin&quot;&gt;&lt;span style=&quot; font-size:12pt; font-weight:700;&quot;&gt;☕ Buy Me a Coffee&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignmentFlag::AlignCenter</set>
+          </property>
+          <property name="openExternalLinks">
+           <bool>true</bool>
+          </property>
+          <property name="textInteractionFlags">
+           <set>Qt::TextInteractionFlag::TextBrowserInteraction</set>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="supportQrCode">
+          <property name="text">
+           <string notr="true">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;img src=&quot;data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKUAAAClAQMAAAAH5a+ZAAAABlBMVEUAAAD///+l2Z/dAAAAAnRSTlP//8i138cAAAAJcEhZcwAACxIAAAsSAdLdfvwAAAFnSURBVEiJ3ZYxroQwDEQHUaTMEXKT5WJIIOViyU04QkoKlPkaw/7/V9oSb7EuKB5IsZ3xGPBd4EtoARDIvLFgJAAkR1pJhoKFGBpSIA9X2pBCjytC5ZpCwexO2WZgaiM/Qqslgg9QkoFcQaP/u877aZF2apuVyJxeFFXvpxYdy3YWa+FHq47vMRMPHV+ZPSkb0j41JEzkFnq0/rpRTUOP3KiHjaIrzdsOzGl/qZg+tLZlwyB9lnhA058cKbkme7UPNHp40hJXYGAmBmkUZw5+NOv4rLlA2hGtv15UJWKycY8H8DhzcKNSjFwMD7vN0z29aG0jbQBZ9WrQ5frRjvlKRH5mXuNIa1tsM+giD6mIntSiYNHfimb+6TB0oUV7SAIKKjuUay7gQ6t2bMe4STuymbO/dKJNJ+M5F+ZszpTMPIu9+utKC8ZfhzlcKfVv1K49ZD7qSIu0oxW0I6766E9R5X76Lr6D/gBxI97y+s2vtwAAAABJRU5ErkJggg==&quot;/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignmentFlag::AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="supportQrHint">
+          <property name="text">
+           <string>Scan the code with your phone to open the page.</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignmentFlag::AlignCenter</set>
+          </property>
+          <property name="wordWrap">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <spacer name="supportBottomSpacer">
+          <property name="orientation">
+           <enum>Qt::Orientation::Vertical</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>20</width>
+            <height>40</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+      </layout>
+     </widget>
     </widget>
    </item>
   </layout>
