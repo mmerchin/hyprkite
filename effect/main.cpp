@@ -77,6 +77,12 @@ public:
         effects->prePaintWindow(view, w, data);
     }
 
+    /*
+     * The decoration draws its outline and shadow outside the frame. Keep the
+     * left and top ones where they are, and move the right and bottom ones
+     * (and the corner between them) from the real frame edge to the cut edge,
+     * so the clipped window keeps a complete outline.
+     */
     bool paintWindow(const RenderTarget &renderTarget, const RenderViewport &viewport, EffectWindow *w, int mask,
                      const Region &deviceRegion, WindowPaintData &data) override
     {
@@ -84,8 +90,35 @@ public:
         if (!clip.has_value()) {
             return effects->paintWindow(renderTarget, viewport, w, mask, deviceRegion, data);
         }
-        const Region clipped = deviceRegion & Region(viewport.mapToDeviceCoordinatesAligned(*clip));
-        return effects->paintWindow(renderTarget, viewport, w, mask, clipped, data);
+        const RectF frame = w->frameGeometry();
+        const RectF expanded = w->expandedGeometry();
+        const qreal dx = frame.right() - clip->right();
+        const qreal dy = frame.bottom() - clip->bottom();
+        const qreal outerRight = expanded.right() - dx;
+        const qreal outerBottom = expanded.bottom() - dy;
+
+        const auto paintPart = [&](const RectF &area, qreal tx, qreal ty) {
+            if (area.width() <= 0 || area.height() <= 0) {
+                return;
+            }
+            const Region part = deviceRegion & Region(viewport.mapToDeviceCoordinatesAligned(area));
+            if (part.isEmpty()) {
+                return;
+            }
+            WindowPaintData moved(data);
+            moved.translate(tx, ty);
+            effects->paintWindow(renderTarget, viewport, w, mask, part, moved);
+        };
+
+        /* The window up to the cut, with the outline on its left and top. */
+        const RectF main(expanded.topLeft(), QPointF(clip->right(), clip->bottom()));
+        const Region mainRegion = deviceRegion & Region(viewport.mapToDeviceCoordinatesAligned(main));
+        const bool painted = effects->paintWindow(renderTarget, viewport, w, mask, mainRegion, data);
+
+        paintPart(RectF(QPointF(clip->right(), expanded.top()), QPointF(outerRight, clip->bottom())), -dx, 0);
+        paintPart(RectF(QPointF(expanded.left(), clip->bottom()), QPointF(clip->right(), outerBottom)), 0, -dy);
+        paintPart(RectF(QPointF(clip->right(), clip->bottom()), QPointF(outerRight, outerBottom)), -dx, -dy);
+        return painted;
     }
 
 public Q_SLOTS:

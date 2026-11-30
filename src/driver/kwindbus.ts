@@ -135,12 +135,13 @@ class DBusManager implements IDBus {
     KWinSetTimeout(() => this._enter(func), timeout);
   }
 
-  /* Asks KWin whether the Hyprkite Clip effect is loaded. Works before the
-   * connection check finishes, since KWin answers its own calls. */
+  /* Asks KWin whether the Hyprkite Clip effect is loaded by calling its D-Bus
+   * object. Works before the connection check finishes, since KWin
+   * answers its own calls. */
   public checkClipEffect(callback: (loaded: boolean) => void): void {
     if (this._disposed) return;
     let done = false;
-    const onResult = (result: any[]) => finish(!!result[0]);
+    const onResult = () => finish(true);
     const onFailed = () => finish(false);
     const finish = (loaded: boolean) => {
       if (done) return;
