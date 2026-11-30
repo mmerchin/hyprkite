@@ -1,5 +1,5 @@
 /*
-    SPDX-FileCopyrightText: 2026 Hyprkite contributors
+    SPDX-FileCopyrightText: 2026 Krohnkite contributors
 
     SPDX-License-Identifier: MIT
 */
