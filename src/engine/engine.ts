@@ -1618,6 +1618,21 @@ class TilingEngine {
   }
 
   /**
+   * Make the window fill its surface inside the screen gaps, or put it back.
+   */
+  public toggleFill(window: WindowClass) {
+    const gaps = this.getGaps(window.surface);
+    window.toggleFill(
+      window.surface.workingArea.gap(
+        gaps.left,
+        gaps.right,
+        gaps.top,
+        gaps.bottom,
+      ),
+    );
+  }
+
+  /**
    * Toggle float on all windows on the given surface.
    *
    * The behaviours of this operation depends on the number of floating

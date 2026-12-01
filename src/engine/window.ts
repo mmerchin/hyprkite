@@ -170,6 +170,36 @@ class WindowClass implements IWindowClass {
     if (!this.isFloating) this.floatGeometry = this.actualGeometry.clone();
     this.state = WindowState.Floating;
   }
+  /**
+   * Float the window over `area`, or undo the previous fill.
+   *
+   * A tiled or docked window is tiled or docked again on undo, a floating one
+   * goes back to where it was. A fill is forgotten once the window leaves the
+   * floating state some other way. Returns whether anything changed.
+   */
+  public toggleFill(area: Rect): boolean {
+    const fill = this.fillRestore;
+    this.fillRestore = null;
+    if (fill !== null && this.state === WindowState.Floating) {
+      this.state = fill.state;
+      this.floatGeometry = fill.floatGeometry;
+      if (fill.state === WindowState.Floating) this.shouldCommitFloat = true;
+      return true;
+    }
+    const state = this.state;
+    if (!WindowClass.isToggleableState(state)) return false;
+    this.fillRestore = {
+      state,
+      floatGeometry:
+        state === WindowState.Floating
+          ? this.actualGeometry.clone()
+          : this.floatGeometry,
+    };
+    this.state = WindowState.Floating;
+    this.floatGeometry = area;
+    this.shouldCommitFloat = true;
+    return true;
+  }
   public get surface(): ISurface {
     return this.window.surface;
   }
@@ -234,6 +264,10 @@ class WindowClass implements IWindowClass {
 
   private internalState: WindowState;
   private shouldCommitFloat: boolean;
+  private fillRestore: {
+    state: ToggleableState;
+    floatGeometry: Rect;
+  } | null = null;
   private learnedMinSize: ISize | null = null;
   private weightMap: { [key: string]: number };
   private _dock: Dock | null;

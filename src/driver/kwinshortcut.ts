@@ -85,6 +85,10 @@ const Shortcuts = {
     defaultAction: PlasmyrAction.ToggleFloatAll,
     defaultRegisterAction: null,
   },
+  ToggleFillSC: {
+    defaultAction: PlasmyrAction.ToggleFill,
+    defaultRegisterAction: null,
+  },
   NextLayoutSC: {
     defaultAction: PlasmyrAction.NextLayout,
     defaultRegisterAction: null,

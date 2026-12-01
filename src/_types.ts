@@ -306,6 +306,7 @@ const PlasmyrAction = {
 
   ToggleFloat: "ToggleFloat",
   ToggleFloatAll: "ToggleFloatAll",
+  ToggleFill: "ToggleFill",
   SetMaster: "SetMaster",
   NextLayout: "NextLayout",
   PreviousLayout: "PreviousLayout",
