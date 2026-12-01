@@ -30,9 +30,9 @@ Plasmyr ships as one package with four parts:
 yay -S plasmyr-git
 ```
 
-Then open **Plasmyr Settings** from the application menu, switch on the parts you want on its Overview page, and log out and back in once so KWin loads the effect.
+Then open **Plasmyr Settings** from the application menu and switch on the parts you want on its Overview page. They load into the running KWin at once; there is no need to log out.
 
-The effect links against KWin's internal API, so it has to match the installed KWin exactly. After a KWin upgrade, rebuild the package (`yay -S plasmyr-git` again). Until then the effect stays disabled and the script keeps working.
+The effect links against KWin's internal API, so it has to match the installed KWin exactly. After a KWin upgrade, rebuild the package (`yay -S plasmyr-git` again); until then the effect stays disabled and the script keeps working. KWin never unloads a library it has loaded, so after updating the package the new effect takes over in the next session; the one already running keeps working until then.
 
 ### Building the package yourself
 

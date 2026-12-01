@@ -349,6 +349,22 @@ void Backend::applyNow()
         } else if (file == QLatin1String("kdeglobals")) {
             // KGlobalSettings::StyleChanged
             signal(QStringLiteral("/KGlobalSettings"), QStringLiteral("org.kde.KGlobalSettings"), QStringLiteral("notifyChange"), {2, 0});
+        } else if (file == kwinrc && group == QLatin1String("Plugins")) {
+            // Switch the script and the effect on and off in the running KWin
+            // right away, so neither needs a new session. A freshly installed
+            // effect loads like this too; only an updated one waits for the
+            // next session, as KWin never unloads a library it has loaded.
+            const KConfigGroup plugins(KSharedConfig::openConfig(kwinrc, KConfig::NoGlobals), group);
+            if (plugins.readEntry("plasmyrEnabled", false)) {
+                call(QStringLiteral("/Scripting"), QStringLiteral("org.kde.kwin.Scripting"), QStringLiteral("start"));
+            } else {
+                call(QStringLiteral("/Scripting"), QStringLiteral("org.kde.kwin.Scripting"), QStringLiteral("unloadScript"), {QStringLiteral("plasmyr")});
+            }
+            call(QStringLiteral("/Effects"),
+                 QStringLiteral("org.kde.kwin.Effects"),
+                 plugins.readEntry("plasmyrclipEnabled", true) ? QStringLiteral("loadEffect") : QStringLiteral("unloadEffect"),
+                 {QStringLiteral("plasmyrclip")});
+            reconfigure = true;
         } else if (file == kwinrc) {
             reconfigure = true;
         }
