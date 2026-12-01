@@ -1,0 +1,1977 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: plasmyr-settings\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: zh_CN\n"
+
+msgid "Reset to default"
+msgstr "重置为默认值"
+
+msgid "Plasmyr Settings"
+msgstr "Plasmyr 设置"
+
+msgid "Overview"
+msgstr "概览"
+
+msgid "Tiling"
+msgstr "平铺"
+
+msgid "Window Decoration"
+msgstr "窗口装饰"
+
+msgid "Application Style"
+msgstr "应用程序风格"
+
+msgid "Shortcuts"
+msgstr "快捷键"
+
+msgid "Support"
+msgstr "支持"
+
+msgid "Binary Tree (Dwindle) layout"
+msgstr "二分树（Dwindle）布局"
+
+msgid "Scrolling layout"
+msgstr "滚动布局"
+
+msgid "Tile layout"
+msgstr "平铺布局"
+
+msgid "Monocle layout"
+msgstr "单页布局"
+
+msgid "Three Column layout"
+msgstr "三列布局"
+
+msgid "Spiral layout"
+msgstr "螺旋布局"
+
+msgid "Quarter layout"
+msgstr "四分布局"
+
+msgid "Stacked layout"
+msgstr "堆叠布局"
+
+msgid "Columns layout"
+msgstr "列式布局"
+
+msgid "Spread layout"
+msgstr "展开布局"
+
+msgid "Stair layout"
+msgstr "阶梯布局"
+
+msgid "Cascade layout"
+msgstr "层叠布局"
+
+msgid "Floating layout"
+msgstr "浮动布局"
+
+msgid "Gaps and window size"
+msgstr "间隙和窗口尺寸"
+
+msgid "Screens and desktops"
+msgstr "屏幕和桌面"
+
+msgid "Focus and pointer"
+msgstr "焦点和指针"
+
+msgid "Window rules"
+msgstr "窗口规则"
+
+msgid "Floating windows"
+msgstr "浮动窗口"
+
+msgid "Dock"
+msgstr "停靠"
+
+msgid "Shortcut behaviour"
+msgstr "快捷键行为"
+
+msgid "Logging"
+msgstr "日志"
+
+msgid "Other"
+msgstr "其他"
+
+msgid "General"
+msgstr "常规"
+
+msgid "Title bar and buttons"
+msgstr "标题栏和按钮"
+
+msgid "System icons"
+msgstr "系统图标"
+
+msgid "Button size and spacing"
+msgstr "按钮尺寸和间距"
+
+msgid "Button colors"
+msgstr "按钮颜色"
+
+msgid "Button behaviour"
+msgstr "按钮行为"
+
+msgid "Title bar spacing"
+msgstr "标题栏间距"
+
+msgid "Title bar opacity"
+msgstr "标题栏不透明度"
+
+msgid "Window outline"
+msgstr "窗口轮廓线"
+
+msgid "Shadow"
+msgstr "阴影"
+
+msgid "Per-application exceptions and presets have their own editor."
+msgstr "各应用程序的例外和预设有单独的编辑器。"
+
+msgid "Exceptions and Presets…"
+msgstr "例外和预设…"
+
+msgid "Language"
+msgstr "语言"
+
+msgid "Language:"
+msgstr "语言："
+
+msgid "System default"
+msgstr "系统默认"
+
+msgid "The new language is used after a restart."
+msgstr "新语言将在重启后生效。"
+
+msgid "Restart Now"
+msgstr "立即重启"
+
+msgid "Components"
+msgstr "组件"
+
+msgid "Arranges windows automatically, like Hyprland."
+msgstr "像 Hyprland 一样自动排列窗口。"
+
+msgid "Clip effect"
+msgstr "裁剪效果"
+
+msgid "Lets tiles crop windows that will not shrink to fit, instead of leaving them larger than their tile."
+msgstr "允许平铺区域裁剪无法缩小到合适尺寸的窗口，而不是让窗口超出其平铺区域。"
+
+msgid "Plasmyr window decoration"
+msgstr "Plasmyr 窗口装饰"
+
+msgid "Title bars, borders, rounded corners and the window outline. Off: Breeze."
+msgstr "标题栏、边框、圆角和窗口轮廓线。关闭时使用 Breeze。"
+
+msgid "Plasmyr application style"
+msgstr "Plasmyr 应用程序风格"
+
+msgid "Buttons, scroll bars and frames inside applications. Takes effect in newly started applications. Off: Breeze."
+msgstr "应用程序内的按钮、滚动条和框架。对新启动的应用程序生效。关闭时使用 Breeze。"
+
+msgid "Common settings"
+msgstr "通用设置"
+
+msgid "Every other option is on the Tiling, Window Decoration and Application Style pages. Changes apply at once."
+msgstr "其他所有选项都位于“平铺”、“窗口装饰”和“应用程序风格”页面。更改会立即生效。"
+
+msgid "Search %1 settings"
+msgstr "搜索 %1 设置"
+
+msgid "This component is not installed"
+msgstr "此组件未安装"
+
+msgid "Could not find %1. Reinstall the Plasmyr package."
+msgstr "找不到 %1。请重新安装 Plasmyr 软件包。"
+
+msgid "No setting matches the search"
+msgstr "没有与搜索匹配的设置"
+
+msgid "Search %1 shortcuts"
+msgstr "搜索 %1 快捷键"
+
+msgid "Edit Shortcuts…"
+msgstr "编辑快捷键…"
+
+msgid "Refresh"
+msgstr "刷新"
+
+msgid "No Plasmyr shortcuts yet"
+msgstr "尚无 Plasmyr 快捷键"
+
+msgid "They appear after tiling has been switched on once."
+msgstr "开启过一次平铺后，快捷键会显示在这里。"
+
+msgid "Not set"
+msgstr "未设置"
+
+msgid "Support Plasmyr Development"
+msgstr "支持 Plasmyr 开发"
+
+msgid "If you found this tool useful and want me to continue developing it, you can buy me a coffee!"
+msgstr "如果你觉得这个工具有用并希望我继续开发，可以请我喝杯咖啡！"
+
+msgid "☕ Buy Me a Coffee"
+msgstr "☕ 请我喝杯咖啡"
+
+msgid "Scan the code with your phone to open the page."
+msgstr "用手机扫描二维码打开页面。"
+
+msgid "Plasmyr is built on <a href=\"https://codeberg.org/anametologin/Krohnkite\">Krohnkite</a> by Eon S. Jeon and anametologin (MIT) and <a href=\"https://github.com/paulmcauley/klassy\">Klassy</a> by Paul A McAuley (GPL). Thank you!"
+msgstr "Plasmyr 基于 Eon S. Jeon 和 anametologin 的 <a href=\"https://codeberg.org/anametologin/Krohnkite\">Krohnkite</a>（MIT）以及 Paul A McAuley 的 <a href=\"https://github.com/paulmcauley/klassy\">Klassy</a>（GPL）构建。谢谢！"
+
+msgid "Tiling, window decoration, application style and shortcuts in one place"
+msgstr "平铺、窗口装饰、应用程序风格和快捷键集于一处"
+
+msgid "Based on Krohnkite and Klassy"
+msgstr "基于 Krohnkite 和 Klassy"
+
+msgid "Enable Tile layout"
+msgstr "启用平铺布局"
+
+msgid "Tile layout order"
+msgstr "平铺布局顺序"
+
+msgid "How many tiles can a layout contain before windows start floating or moving to another screen"
+msgstr "布局在窗口开始浮动或移至其他屏幕之前最多可容纳多少个平铺窗口"
+
+msgid "Tile layout initial rotation angle"
+msgstr "平铺布局初始旋转角度"
+
+msgid "Enable Monocle layout"
+msgstr "启用单页布局"
+
+msgid "Monocle layout order"
+msgstr "单页布局顺序"
+
+msgid "Always maximize windows in Monocle layout"
+msgstr "在单页布局中始终最大化窗口"
+
+msgid "Minimize other tiles than the current one in Monocle layout"
+msgstr "在单页布局中最小化当前窗口以外的其他平铺窗口"
+
+msgid "Enable Three Column layout"
+msgstr "启用三列布局"
+
+msgid "Three Column layout order"
+msgstr "三列布局顺序"
+
+msgid "Enable Spiral layout"
+msgstr "启用螺旋布局"
+
+msgid "Spiral layout order"
+msgstr "螺旋布局顺序"
+
+msgid "Enable Quarter layout"
+msgstr "启用四分布局"
+
+msgid "Quarter layout order"
+msgstr "四分布局顺序"
+
+msgid "Reset Quarter layout after closing a window"
+msgstr "在关闭窗口后重置四分布局"
+
+msgid "Enable Stacked layout"
+msgstr "启用堆叠布局"
+
+msgid "Stacked layout order"
+msgstr "堆叠布局顺序"
+
+msgid "Enable Columns layout"
+msgstr "启用列式布局"
+
+msgid "Columns layout order"
+msgstr "列式布局顺序"
+
+msgid "Columns layout initial rotation angle"
+msgstr "列式布局初始旋转角度"
+
+msgid "Enable/disable creating a new window in the shortest column"
+msgstr "启用/禁用在最短列中创建新窗口"
+
+msgid "Columns layout default configuration."
+msgstr "列式布局默认配置。"
+
+msgid "Apply the \"Config\" to newly added columns."
+msgstr "将“Config”应用于新增列。"
+
+msgid "Limit the maximum number of columns in the columns layout according to the \"Config\"."
+msgstr "根据“Config”限制列式布局中的最大列数。"
+
+msgid "Enable Spread layout"
+msgstr "启用展开布局"
+
+msgid "Spread layout order"
+msgstr "展开布局顺序"
+
+msgid "Spread layout space between tiles (percent)"
+msgstr "展开布局中平铺窗口之间的间距（百分比）"
+
+msgid "Enable Floating layout"
+msgstr "启用浮动布局"
+
+msgid "Floating layout order"
+msgstr "浮动布局顺序"
+
+msgid "Enable Stair layout"
+msgstr "启用阶梯布局"
+
+msgid "Stair layout order"
+msgstr "阶梯布局顺序"
+
+msgid "Reverse the stair layout's orientation"
+msgstr "反转阶梯布局方向"
+
+msgid "Enable Binary Tree layout"
+msgstr "启用二分树布局"
+
+msgid "BTree layout order"
+msgstr "二分树布局顺序"
+
+msgid "Share of the first (left/top) window when a binary tree split is created"
+msgstr "创建二分树分割时第一个（左/上）窗口所占的比例"
+
+msgid "A binary tree area is split side by side when its width is at least its height times this value"
+msgstr "当二分树区域的宽度不小于其高度乘以此值时，左右并排分割"
+
+msgid "Side a new window takes in the binary tree: 0 new window position, 1 pointer side, 2 first, 3 second"
+msgstr "新窗口在二分树中所占的一侧：0 新窗口位置，1 指针所在侧，2 第一个，3 第二个"
+
+msgid "Choose the binary tree split direction and side from the pointer position inside the split window"
+msgstr "根据指针在被分割窗口内的位置选择二分树的分割方向和一侧"
+
+msgid "Split the binary tree window under the pointer instead of the focused window"
+msgstr "分割指针下方的二分树窗口，而不是焦点窗口"
+
+msgid "Binary tree splits keep their direction when their area changes shape"
+msgstr "二分树区域形状改变时，分割保持原有方向"
+
+msgid "Resizing a binary tree window moves only the grabbed edge"
+msgstr "调整二分树窗口大小时只移动所拖动的边缘"
+
+msgid "A binary tree preselected direction stays until it is cleared"
+msgstr "二分树预选方向保持有效，直到被清除"
+
+msgid "Enable Cascade layout"
+msgstr "启用层叠布局"
+
+msgid "Cascade layout order"
+msgstr "层叠布局顺序"
+
+msgid "Enable Scrolling layout"
+msgstr "启用滚动布局"
+
+msgid "Scrolling layout order"
+msgstr "滚动布局顺序"
+
+msgid "Width of a new scrolling column as a fraction of the screen (0.05 - 1)"
+msgstr "新滚动列的宽度，以占屏幕的比例表示（0.05 - 1）"
+
+msgid "A lone scrolling column fills the screen"
+msgstr "单独的滚动列填满屏幕"
+
+msgid "How the view follows the focused column: 0 - center, 1 - fit, 2 - clamped center"
+msgstr "视图跟随焦点列的方式：0 - 居中，1 - 适应，2 - 限位居中"
+
+msgid "Column width presets cycled by Increase and Decrease"
+msgstr "通过“增大”和“减小”循环切换的列宽预设"
+
+msgid "Column focus wraps around the ends of the tape"
+msgstr "列焦点在列带两端循环"
+
+msgid "Column swaps wrap around the ends of the tape"
+msgstr "列交换在列带两端循环"
+
+msgid "Move windows to next screen if surface(or layout) capacity is exceeded"
+msgstr "如果超出表面（或布局）容量，将窗口移动到下一个屏幕"
+
+msgid "The order of the left screen to move exceeded windows"
+msgstr "将超出窗口移动到左侧屏幕的顺序"
+
+msgid "The order of the Top screen to move exceeded windows"
+msgstr "将超出窗口移动到顶部屏幕的顺序"
+
+msgid "The order of the Right screen to move exceeded windows"
+msgstr "将超出窗口移动到右侧屏幕的顺序"
+
+msgid "The order of the Bottom screen to move exceeded windows"
+msgstr "将超出窗口移动到底部屏幕的顺序"
+
+msgid "The order of the left Virtual Desktop to move exceeded windows"
+msgstr "将超出窗口移动到左侧虚拟桌面的顺序"
+
+msgid "The order of the Top Virtual Desktop to move exceeded windows"
+msgstr "将超出窗口移动到顶部虚拟桌面的顺序"
+
+msgid "The order of the Right Virtual Desktop to move exceeded windows"
+msgstr "将超出窗口移动到右侧虚拟桌面的顺序"
+
+msgid "The order of the Bottom Virtual Desktop to move exceeded windows"
+msgstr "将超出窗口移动到底部虚拟桌面的顺序"
+
+msgid "Which overcapacity windows to evict: 0 - last focused, 1 - oldest"
+msgstr "驱逐哪些超容量窗口：0 - 最后焦点，1 - 最旧"
+
+msgid "How to handle overcapacity windows: 0 - float, 1 - minimize"
+msgstr "如何处理超容量窗口：0 - 浮动，1 - 最小化"
+
+msgid "Allow shortcut moves to a full surface"
+msgstr "允许快捷键移动到已满的表面"
+
+msgid "Define surfaces with user lable. Surface=userLabel"
+msgstr "用用户标签定义表面。Surface=userLabel"
+
+msgid "Surfaces settings change the default parameters for the surface"
+msgstr "表面设置会更改表面的默认参数"
+
+msgid "Gap between tiles and screen borders (Left)"
+msgstr "平铺窗口与屏幕边缘之间的间隙（左）"
+
+msgid "Gap between tiles and screen borders (Right)"
+msgstr "平铺窗口与屏幕边缘之间的间隙（右）"
+
+msgid "Gap between tiles and screen borders (Top)"
+msgstr "平铺窗口与屏幕边缘之间的间隙（上）"
+
+msgid "Gap between tiles and screen borders (Bottom)"
+msgstr "平铺窗口与屏幕边缘之间的间隙（下）"
+
+msgid "Gap between tiles in Tile layout"
+msgstr "平铺布局中平铺窗口之间的间隙"
+
+msgid "Override default screen gaps"
+msgstr "覆盖默认屏幕间隙"
+
+msgid "Limit the width of tiles"
+msgstr "限制平铺窗口宽度"
+
+msgid "Ratio of maximum tile width to the height of screen"
+msgstr "最大平铺宽度与屏幕高度的比例"
+
+msgid "Time Duration in milliseconds for alter register"
+msgstr "切换暂存的持续时间（毫秒）"
+
+msgid "Plasmyr alter register shorcut works as a switcher"
+msgstr "Plasmyr 切换暂存快捷键作为开关使用"
+
+msgid "Push twice the alter register shortcut to enable/disable the register"
+msgstr "连按两次切换暂存快捷键以启用/禁用暂存"
+
+msgid "Max waiting time the sequence of shortcuts."
+msgstr "快捷键序列的最长等待时间。"
+
+msgid "Case Insensitive. Redefining the default keybindings (see the wiki for details)"
+msgstr "不区分大小写。重新定义默认按键绑定（详见 wiki）"
+
+msgid "Adjust layout with mouse"
+msgstr "使用鼠标调整布局"
+
+msgid "Adjust as window is being resized"
+msgstr "调整窗口大小时实时调整布局"
+
+msgid "What types of window can be focused using Plasmyr's focus keys."
+msgstr "可以使用 Plasmyr 焦点键聚焦的窗口类型。"
+
+msgid "What types of window can be focused using Plasmyr's meta focus shortcuts."
+msgstr "可以使用 Plasmyr Meta 焦点快捷键聚焦的窗口类型。"
+
+msgid "Focusing/moving windows across screens in normal shortcut mode"
+msgstr "普通快捷键模式下在屏幕之间聚焦/移动窗口"
+
+msgid "Focusing/moving windows across VDesktops in normal shortcut mode"
+msgstr "普通快捷键模式下在虚拟桌面之间聚焦/移动窗口"
+
+msgid "Focusing/moving windows across screens in meta shortcut mode"
+msgstr "Meta 快捷键模式下在屏幕之间聚焦/移动窗口"
+
+msgid "Focusing/moving windows across VDesktops in meta shortcut mode"
+msgstr "Meta 快捷键模式下在虚拟桌面之间聚焦/移动窗口"
+
+msgid "Move mouse cursor to the center of a window/screen when it becomes focused"
+msgstr "聚焦时将鼠标指针移到窗口/屏幕中心"
+
+msgid "Move the pointer on focus only when focus changes through a Plasmyr shortcut"
+msgstr "仅当焦点通过 Plasmyr 快捷键改变时才在聚焦时移动指针"
+
+msgid "Move mouse cursor to the center of the focused window when it is resized"
+msgstr "焦点窗口大小改变时将鼠标指针移到其中心"
+
+msgid "Move mouse cursor to the center of a window that opens, or of the newly focused window when one closes"
+msgstr "窗口打开时将鼠标指针移到该窗口中心，窗口关闭时移到新的焦点窗口中心"
+
+msgid "The position every new window in the screen window array"
+msgstr "每个新窗口在屏幕窗口列表中的位置"
+
+msgid "Ignore windows with certain classes(comma-separated list)"
+msgstr "忽略特定类的窗口（逗号分隔列表）"
+
+msgid "Class rules also match the resource name (instance or executable name)"
+msgstr "类规则同时匹配资源名（实例名或可执行文件名）"
+
+msgid "Ignore windows with certain string in title(comma-separated list)"
+msgstr "忽略标题中包含特定字符串的窗口（逗号分隔列表）"
+
+msgid "Ignore windows with specific role(comma-separated list)"
+msgstr "忽略特定角色的窗口（逗号分隔列表）"
+
+msgid "Do not apply tiling on some activities(comma-separated list of activity names)"
+msgstr "不在某些活动上应用平铺（逗号分隔的活动名称列表）"
+
+msgid "Do not apply tiling on some screens(comma-separated list of screen names)"
+msgstr "不在某些屏幕上应用平铺（逗号分隔的屏幕名称列表）"
+
+msgid "Do not apply tiling on some virtual desktops(comma-separated list of virtual desktops names)"
+msgstr "不在某些虚拟桌面上应用平铺（逗号分隔的虚拟桌面名称列表）"
+
+msgid "Don't tile any windows by default"
+msgstr "默认不平铺任何窗口"
+
+msgid "Tile windows with certain classes(comma-separated list)"
+msgstr "平铺特定类的窗口（逗号分隔列表）"
+
+msgid "Assigning number of layout to screen(output) by default"
+msgstr "默认为屏幕（输出）分配布局编号"
+
+msgid "Will Plasmyr override native window float size"
+msgstr "Plasmyr 是否覆盖原生浮动窗口尺寸"
+
+msgid "The initial width of a floating window in percent of the screen width."
+msgstr "浮动窗口的初始宽度，以屏幕宽度的百分比表示。"
+
+msgid "The initial height of a floating window in percent of the screen height."
+msgstr "浮动窗口的初始高度，以屏幕高度的百分比表示。"
+
+msgid "Randomize the initial position of floating window."
+msgstr "随机化浮动窗口的初始位置。"
+
+msgid "Percentage of the range from the left border of the screen to the window placed in the center of the screen.Determines the randomization spread."
+msgstr "从屏幕左边缘到屏幕中央窗口的距离百分比。决定随机分布的范围。"
+
+msgid "Percentage of the range from the top of the screen to the window placed in the center of the screen.Determines the randomization spread."
+msgstr "从屏幕顶部到屏幕中央窗口的距离百分比。决定随机分布的范围。"
+
+msgid "What percentage of the screen width will the floating window expand or contract by each time the keyboard shortcut is pressed?"
+msgstr "每次按下快捷键时，浮动窗口按屏幕宽度的百分之几扩大或缩小？"
+
+msgid "What percentage of the screen height will the floating window expand or contract by each time the keyboard shortcut is pressed?"
+msgstr "每次按下快捷键时，浮动窗口按屏幕高度的百分之几扩大或缩小？"
+
+msgid "by default all new windows become floating"
+msgstr "默认情况下所有新窗口都会变为浮动"
+
+msgid "Automatically float utility windows (Dialog, Splash, Utility)"
+msgstr "自动浮动工具窗口（Dialog、Splash、Utility）"
+
+msgid "The order of the docked window in the dock"
+msgstr "停靠窗口在停靠区中的顺序"
+
+msgid "The default height of a horizontal docked window in percent"
+msgstr "水平停靠窗口的默认高度（百分比）"
+
+msgid "The default width of a horizontal docked window in percent"
+msgstr "水平停靠窗口的默认宽度（百分比）"
+
+msgid "The default Gap of a horizontal docked window in pixels"
+msgstr "水平停靠窗口的默认间隙（像素）"
+
+msgid "The default Vertical Gap of a horizontal docked window in pixels"
+msgstr "水平停靠窗口的默认垂直间隙（像素）"
+
+msgid "The default Alignment of a horizontal docked window which can be Center , Left, Right"
+msgstr "水平停靠窗口的默认对齐方式，可为居中、左侧、右侧"
+
+msgid "The default vertical Alignment of a horizontal docked window which can be Edge Screen, Middle, Center Screen"
+msgstr "水平停靠窗口的默认垂直对齐方式，可为屏幕边缘、中间、屏幕中央"
+
+msgid "The default height of a vertical docked window in percent"
+msgstr "垂直停靠窗口的默认高度（百分比）"
+
+msgid "The default width of a vertical docked window in percent"
+msgstr "垂直停靠窗口的默认宽度（百分比）"
+
+msgid "The default horizontal Gap of a vertical docked window in pixels"
+msgstr "垂直停靠窗口的默认水平间隙（像素）"
+
+msgid "The default Gap of a vertical docked window in pixels"
+msgstr "垂直停靠窗口的默认间隙（像素）"
+
+msgid "The default horizontal Alignment of a vertical docked window which can be Edge Screen, Middle or Center Screen"
+msgstr "垂直停靠窗口的默认水平对齐方式，可为屏幕边缘、中间或屏幕中央"
+
+msgid "The default vertical Alignment of a vertical docked window which can be Center, Top, Bottom"
+msgstr "垂直停靠窗口的默认垂直对齐方式，可为居中、顶部、底部"
+
+msgid "Dock settings change the default parameters for the surface"
+msgstr "停靠设置会更改表面的默认参数"
+
+msgid "Dock default settings for WindowClass which with high priority."
+msgstr "按窗口类设置的停靠默认值，优先级较高。"
+
+msgid "What layer will have tiled windows"
+msgstr "平铺窗口所在的层"
+
+msgid "What layer will have floated windows"
+msgstr "浮动窗口所在的层"
+
+msgid "The sole window width in percent."
+msgstr "单个窗口的宽度（百分比）。"
+
+msgid "The sole window height in percent."
+msgstr "单个窗口的高度（百分比）。"
+
+msgid "Do not draw borders around sole window"
+msgstr "不在单个窗口周围绘制边框"
+
+msgid "Do not draw gaps around sole window"
+msgstr "不在单个窗口周围留出间隙"
+
+msgid "Override sole the window size by output"
+msgstr "按输出覆盖单个窗口的尺寸"
+
+msgid "Treat the size a tiled window keeps when it refuses a smaller tile as its minimum size"
+msgstr "将平铺窗口拒绝缩小时保持的尺寸视为其最小尺寸"
+
+msgid "Clip tiled windows that stay larger than their tile, as Hyprland does"
+msgstr "像 Hyprland 一样裁剪大于其平铺区域的平铺窗口"
+
+msgid "(Experimental)If enable make all windows floating if they minimum size to large for tile"
+msgstr "（实验性）如果启用，当窗口的最小尺寸大于平铺尺寸时，将所有窗口设为浮动"
+
+msgid "If enable make all windows floating if the maximum size to small for tile"
+msgstr "如果启用，当窗口的最大尺寸小于平铺尺寸时，将所有窗口设为浮动"
+
+msgid "Duration of pop-up notifications"
+msgstr "弹出通知的持续时间"
+
+msgid "Use separate layouts and window split ratios per activity."
+msgstr "为每个活动使用单独的布局和窗口分割比例。"
+
+msgid "Use separate layouts and window split ratios per desktop."
+msgstr "为每个桌面使用单独的布局和窗口分割比例。"
+
+msgid "Remove borders of tiled windows"
+msgstr "移除平铺窗口的边框"
+
+msgid "Enable Virtual Keyboard support. 5DBus request when window becomes active."
+msgstr "启用虚拟键盘支持。窗口变为活动时发送 DBus 请求。"
+
+msgid "Always preserve the tiling status of a window upon dragging"
+msgstr "在窗口拖拽期间始终维持平铺状态"
+
+msgid "Hide new windows until Plasmyr has placed them"
+msgstr "在 Plasmyr 放置好新窗口之前将其隐藏"
+
+msgid "Show a preview rectangle when dragging a window over a dock slot"
+msgstr "将窗口拖到停靠槽上方时显示预览矩形"
+
+msgid "Fill color of the drag preview rectangle"
+msgstr "拖动预览矩形的填充颜色"
+
+msgid "Border color of the drag preview rectangle"
+msgstr "拖动预览矩形的边框颜色"
+
+msgid "Top drag zone thickness in pixels"
+msgstr "顶部拖动区域厚度（像素）"
+
+msgid "Bottom drag zone thickness in pixels"
+msgstr "底部拖动区域厚度（像素）"
+
+msgid "Left drag zone thickness in pixels"
+msgstr "左侧拖动区域厚度（像素）"
+
+msgid "Right drag zone thickness in pixels"
+msgstr "右侧拖动区域厚度（像素）"
+
+msgid "Prevent windows from minimizing"
+msgstr "防止窗口最小化"
+
+msgid "Prevent windows from protruding out of screen"
+msgstr "防止窗口超出屏幕"
+
+msgid "Make the window float if its property: skipPager=true (HACK)"
+msgstr "如果窗口属性 skipPager=true，则使其浮动（HACK）"
+
+msgid "Enable logging"
+msgstr "启用日志"
+
+msgid "Log new windows"
+msgstr "记录新窗口"
+
+msgid "Log filtered windows"
+msgstr "记录已筛选的窗口"
+
+msgid "Log unmanaged windows"
+msgstr "记录未管理的窗口"
+
+msgid "Log signals from workspace"
+msgstr "记录来自工作区的信号"
+
+msgid "Specify a comma separated list of numbers workspace signals submodules"
+msgstr "指定工作区信号子模块编号的逗号分隔列表"
+
+msgid "Log signals from windows"
+msgstr "记录来自窗口的信号"
+
+msgid "Specify a comma separated list of numbers window signals submodules"
+msgstr "指定窗口信号子模块编号的逗号分隔列表"
+
+msgid "Log all other modules"
+msgstr "记录所有其他模块"
+
+msgid "Specify a comma separated list of numbers all other submodules"
+msgstr "指定所有其他子模块编号的逗号分隔列表"
+
+msgid "Enable log filters"
+msgstr "启用日志筛选器"
+
+msgid "Specify a comma separated list of filters"
+msgstr "指定逗号分隔的筛选器列表"
+
+msgid "Look and feel set"
+msgstr "外观风格集"
+
+msgid "Global"
+msgstr "全局"
+
+msgid "Button icon style"
+msgstr "按钮图标样式"
+
+msgid "Style system icon theme"
+msgstr "系统图标主题"
+
+msgid "Style material dynamic"
+msgstr "Material（动态）"
+
+msgid "Style material centered"
+msgstr "Material（居中）"
+
+msgid "Style material"
+msgstr "Material"
+
+msgid "Style oxygen"
+msgstr "Oxygen"
+
+msgid "Style kite dynamic"
+msgstr "Kite（动态）"
+
+msgid "Style kite"
+msgstr "Kite"
+
+msgid "Style traditional dynamic"
+msgstr "传统（动态）"
+
+msgid "Style traditional"
+msgstr "传统"
+
+msgid "Style metro"
+msgstr "Metro"
+
+msgid "Style fluent"
+msgstr "Fluent"
+
+msgid "Style ark"
+msgstr "Ark"
+
+msgid "Style kisweet dynamic"
+msgstr "KiSweet（动态）"
+
+msgid "Style kisweet"
+msgstr "KiSweet"
+
+msgid "Icon size"
+msgstr "图标大小"
+
+msgid "Icon tiny"
+msgstr "微小"
+
+msgid "Icon very small"
+msgstr "很小"
+
+msgid "Icon small"
+msgstr "小"
+
+msgid "Icon small medium"
+msgstr "中小"
+
+msgid "Icon medium"
+msgstr "中"
+
+msgid "Icon large medium"
+msgstr "中大"
+
+msgid "Icon large"
+msgstr "大"
+
+msgid "Icon very large"
+msgstr "很大"
+
+msgid "Icon giant"
+msgstr "巨型"
+
+msgid "Icon humongous"
+msgstr "特大"
+
+msgid "System icon size"
+msgstr "系统图标大小"
+
+msgid "System icon 8"
+msgstr "8 像素"
+
+msgid "System icon 12"
+msgstr "12 像素"
+
+msgid "System icon 14"
+msgstr "14 像素"
+
+msgid "System icon 16"
+msgstr "16 像素"
+
+msgid "System icon 18"
+msgstr "18 像素"
+
+msgid "System icon 20"
+msgstr "20 像素"
+
+msgid "System icon 22"
+msgstr "22 像素"
+
+msgid "System icon 24"
+msgstr "24 像素"
+
+msgid "System icon 32"
+msgstr "32 像素"
+
+msgid "System icon 48"
+msgstr "48 像素"
+
+msgid "Force colorize system icons"
+msgstr "强制为系统图标着色"
+
+msgid "Bold button icons"
+msgstr "粗体按钮图标"
+
+msgid "Bold icons bold"
+msgstr "粗体"
+
+msgid "Bold icons fine"
+msgstr "细体"
+
+msgid "Bold icons hi dpi only"
+msgstr "仅在高 DPI 下加粗"
+
+msgid "Bold icons active"
+msgstr "仅活动窗口加粗"
+
+msgid "Bold icons active hi dpi"
+msgstr "仅活动窗口在高 DPI 下加粗"
+
+msgid "Button shape"
+msgstr "按钮形状"
+
+msgid "Shape full height rectangle"
+msgstr "全高矩形"
+
+msgid "Shape full height rounded rectangle"
+msgstr "全高圆角矩形"
+
+msgid "Shape integrated rounded rectangle"
+msgstr "集成圆角矩形"
+
+msgid "Shape integrated rounded rectangle grouped"
+msgstr "集成圆角矩形（分组）"
+
+msgid "Shape small circle"
+msgstr "小圆形"
+
+msgid "Shape small square"
+msgstr "小方形"
+
+msgid "Shape small rounded square"
+msgstr "小圆角方形"
+
+msgid "Match title bar to application color"
+msgstr "标题栏匹配应用程序颜色"
+
+msgid "Draw background gradient"
+msgstr "绘制背景渐变"
+
+msgid "Draw title bar separator"
+msgstr "绘制标题栏分隔线"
+
+msgid "Bold title"
+msgstr "粗体标题"
+
+msgid "Underline title"
+msgstr "标题下划线"
+
+msgid "Window corner radius"
+msgstr "窗口圆角半径"
+
+msgid "Round all corners when no borders"
+msgstr "无边框时所有角均为圆角"
+
+msgid "Use title bar color for all borders"
+msgstr "所有边框使用标题栏颜色"
+
+msgid "Draw border on maximized windows"
+msgstr "在最大化窗口上绘制边框"
+
+msgid "Colorize window outline with button"
+msgstr "用按钮颜色为窗口轮廓线着色"
+
+msgid "Animations enabled"
+msgstr "启用动画"
+
+msgid "Animations speed relative system"
+msgstr "动画速度（相对于系统）"
+
+msgid "Windeco"
+msgstr "窗口装饰"
+
+msgid "Plasmyr icon theme inherits"
+msgstr "Plasmyr 图标主题继承自"
+
+msgid "Plasmyr dark icon theme inherits"
+msgstr "Plasmyr 深色图标主题继承自"
+
+msgid "System icon generation"
+msgstr "系统图标生成方式"
+
+msgid "Scale background percent"
+msgstr "背景缩放百分比"
+
+msgid "Button spacing left"
+msgstr "按钮左间距"
+
+msgid "Button spacing right"
+msgstr "按钮右间距"
+
+msgid "Lock button spacing left right"
+msgstr "锁定按钮左右间距"
+
+msgid "Full height button width margin left"
+msgstr "全高按钮左侧宽度边距"
+
+msgid "Full height button width margin right"
+msgstr "全高按钮右侧宽度边距"
+
+msgid "Close full height button width margin relative"
+msgstr "关闭按钮全高宽度边距（相对）"
+
+msgid "Lock full height button width margins"
+msgstr "锁定全高按钮宽度边距"
+
+msgid "Full height button spacing left"
+msgstr "全高按钮左间距"
+
+msgid "Full height button spacing right"
+msgstr "全高按钮右间距"
+
+msgid "Lock full height button spacing left right"
+msgstr "锁定全高按钮左右间距"
+
+msgid "Button corner radius"
+msgstr "按钮圆角半径"
+
+msgid "Same as window"
+msgstr "与窗口相同"
+
+msgid "Custom"
+msgstr "自定义"
+
+msgid "Button custom corner radius"
+msgstr "按钮自定义圆角半径"
+
+msgid "Integrated rounded rectangle bottom padding"
+msgstr "集成圆角矩形底部内边距"
+
+msgid "Spacer button width relative"
+msgstr "间隔按钮相对宽度"
+
+msgid "Button sizing"
+msgstr "按钮尺寸"
+
+msgid "Lock button colors active inactive"
+msgstr "锁定活动/非活动窗口的按钮颜色"
+
+msgid "Button colors inactive same hover press"
+msgstr "非活动窗口悬停/按下时按钮颜色相同"
+
+msgid "Button icon colors inactive"
+msgstr "按钮图标颜色（非活动窗口）"
+
+msgid "Title bar text"
+msgstr "标题栏文字"
+
+msgid "Title bar text negative close"
+msgstr "标题栏文字（关闭按钮用负面色）"
+
+msgid "Accent"
+msgstr "强调色"
+
+msgid "Accent negative close"
+msgstr "强调色（关闭按钮用负面色）"
+
+msgid "Accent traffic lights"
+msgstr "强调色（交通灯）"
+
+msgid "Button icon colors active"
+msgstr "按钮图标颜色（活动窗口）"
+
+msgid "Close button icon color inactive"
+msgstr "关闭按钮图标颜色（非活动窗口）"
+
+msgid "As selected"
+msgstr "同选中状态"
+
+msgid "Negative when hover press"
+msgstr "悬停/按下时为负面色"
+
+msgid "White"
+msgstr "白色"
+
+msgid "White when hover press"
+msgstr "悬停/按下时为白色"
+
+msgid "Close button icon color active"
+msgstr "关闭按钮图标颜色（活动窗口）"
+
+msgid "On poor icon contrast inactive"
+msgstr "图标对比度不足时（非活动窗口）"
+
+msgid "Nothing"
+msgstr "无"
+
+msgid "Black white"
+msgstr "黑/白"
+
+msgid "Title bar background"
+msgstr "标题栏背景"
+
+msgid "On poor icon contrast active"
+msgstr "图标对比度不足时（活动窗口）"
+
+msgid "Poor icon contrast threshold inactive"
+msgstr "图标对比度不足阈值（非活动窗口）"
+
+msgid "Poor icon contrast threshold active"
+msgstr "图标对比度不足阈值（活动窗口）"
+
+msgid "Button background colors inactive"
+msgstr "按钮背景颜色（非活动窗口）"
+
+msgid "Button background colors active"
+msgstr "按钮背景颜色（活动窗口）"
+
+msgid "Negative close background hover press inactive"
+msgstr "关闭按钮悬停/按下时使用负面色背景（非活动窗口）"
+
+msgid "Negative close background hover press active"
+msgstr "关闭按钮悬停/按下时使用负面色背景（活动窗口）"
+
+msgid "Use hover accent inactive"
+msgstr "悬停时使用强调色（非活动窗口）"
+
+msgid "Use hover accent active"
+msgstr "悬停时使用强调色（活动窗口）"
+
+msgid "Adjust background color on poor contrast inactive"
+msgstr "对比度不足时调整背景颜色（非活动窗口）"
+
+msgid "Adjust background color on poor contrast active"
+msgstr "对比度不足时调整背景颜色（活动窗口）"
+
+msgid "Poor background contrast threshold inactive"
+msgstr "背景对比度不足阈值（非活动窗口）"
+
+msgid "Poor background contrast threshold active"
+msgstr "背景对比度不足阈值（活动窗口）"
+
+msgid "Button icon opacity inactive"
+msgstr "按钮图标不透明度（非活动窗口）"
+
+msgid "Button icon opacity active"
+msgstr "按钮图标不透明度（活动窗口）"
+
+msgid "Button background opacity inactive"
+msgstr "按钮背景不透明度（非活动窗口）"
+
+msgid "Button background opacity active"
+msgstr "按钮背景不透明度（活动窗口）"
+
+msgid "Button override colors active menu"
+msgstr "覆盖按钮颜色（活动窗口）：菜单"
+
+msgid "Button override colors active application menu"
+msgstr "覆盖按钮颜色（活动窗口）：应用程序菜单"
+
+msgid "Button override colors active on all desktops"
+msgstr "覆盖按钮颜色（活动窗口）：在所有桌面上"
+
+msgid "Button override colors active minimize"
+msgstr "覆盖按钮颜色（活动窗口）：最小化"
+
+msgid "Button override colors active maximize"
+msgstr "覆盖按钮颜色（活动窗口）：最大化"
+
+msgid "Button override colors active close"
+msgstr "覆盖按钮颜色（活动窗口）：关闭"
+
+msgid "Button override colors active context help"
+msgstr "覆盖按钮颜色（活动窗口）：上下文帮助"
+
+msgid "Button override colors active shade"
+msgstr "覆盖按钮颜色（活动窗口）：卷起"
+
+msgid "Button override colors active keep below"
+msgstr "覆盖按钮颜色（活动窗口）：保持在其他窗口之下"
+
+msgid "Button override colors active keep above"
+msgstr "覆盖按钮颜色（活动窗口）：保持在其他窗口之上"
+
+msgid "Button override colors active exclude from capture"
+msgstr "覆盖按钮颜色（活动窗口）：从屏幕捕获中排除"
+
+msgid "Button override colors inactive menu"
+msgstr "覆盖按钮颜色（非活动窗口）：菜单"
+
+msgid "Button override colors inactive application menu"
+msgstr "覆盖按钮颜色（非活动窗口）：应用程序菜单"
+
+msgid "Button override colors inactive on all desktops"
+msgstr "覆盖按钮颜色（非活动窗口）：在所有桌面上"
+
+msgid "Button override colors inactive minimize"
+msgstr "覆盖按钮颜色（非活动窗口）：最小化"
+
+msgid "Button override colors inactive maximize"
+msgstr "覆盖按钮颜色（非活动窗口）：最大化"
+
+msgid "Button override colors inactive close"
+msgstr "覆盖按钮颜色（非活动窗口）：关闭"
+
+msgid "Button override colors inactive context help"
+msgstr "覆盖按钮颜色（非活动窗口）：上下文帮助"
+
+msgid "Button override colors inactive shade"
+msgstr "覆盖按钮颜色（非活动窗口）：卷起"
+
+msgid "Button override colors inactive keep below"
+msgstr "覆盖按钮颜色（非活动窗口）：保持在其他窗口之下"
+
+msgid "Button override colors inactive keep above"
+msgstr "覆盖按钮颜色（非活动窗口）：保持在其他窗口之上"
+
+msgid "Button override colors inactive exclude from capture"
+msgstr "覆盖按钮颜色（非活动窗口）：从屏幕捕获中排除"
+
+msgid "Button override colors lock states inactive"
+msgstr "锁定覆盖按钮颜色的状态（非活动窗口）"
+
+msgid "Button override colors lock states active"
+msgstr "锁定覆盖按钮颜色的状态（活动窗口）"
+
+msgid "Show icon on press inactive"
+msgstr "按下时显示图标（非活动窗口）"
+
+msgid "Show icon on press active"
+msgstr "按下时显示图标（活动窗口）"
+
+msgid "Show background on press inactive"
+msgstr "按下时显示背景（非活动窗口）"
+
+msgid "Show background on press active"
+msgstr "按下时显示背景（活动窗口）"
+
+msgid "Show outline on press inactive"
+msgstr "按下时显示轮廓（非活动窗口）"
+
+msgid "Show outline on press active"
+msgstr "按下时显示轮廓（活动窗口）"
+
+msgid "Show icon on hover inactive"
+msgstr "悬停时显示图标（非活动窗口）"
+
+msgid "Show icon on hover active"
+msgstr "悬停时显示图标（活动窗口）"
+
+msgid "Show background on hover inactive"
+msgstr "悬停时显示背景（非活动窗口）"
+
+msgid "Show background on hover active"
+msgstr "悬停时显示背景（活动窗口）"
+
+msgid "Show outline on hover inactive"
+msgstr "悬停时显示轮廓（非活动窗口）"
+
+msgid "Show outline on hover active"
+msgstr "悬停时显示轮廓（活动窗口）"
+
+msgid "Show icon normally inactive"
+msgstr "正常状态下显示图标（非活动窗口）"
+
+msgid "Show icon normally active"
+msgstr "正常状态下显示图标（活动窗口）"
+
+msgid "Show background normally inactive"
+msgstr "正常状态下显示背景（非活动窗口）"
+
+msgid "Show background normally active"
+msgstr "正常状态下显示背景（活动窗口）"
+
+msgid "Show outline normally inactive"
+msgstr "正常状态下显示轮廓（非活动窗口）"
+
+msgid "Show outline normally active"
+msgstr "正常状态下显示轮廓（活动窗口）"
+
+msgid "Vary color icon inactive"
+msgstr "图标颜色变化（非活动窗口）"
+
+msgid "No"
+msgstr "不变化"
+
+msgid "Opaque"
+msgstr "不透明"
+
+msgid "Most opaque hover"
+msgstr "悬停时最不透明"
+
+msgid "Transparent"
+msgstr "透明"
+
+msgid "Most transparent hover"
+msgstr "悬停时最透明"
+
+msgid "Light"
+msgstr "更亮"
+
+msgid "Lightest hover"
+msgstr "悬停时最亮"
+
+msgid "Dark"
+msgstr "更暗"
+
+msgid "Darkest hover"
+msgstr "悬停时最暗"
+
+msgid "More title bar"
+msgstr "更接近标题栏"
+
+msgid "Most title bar hover"
+msgstr "悬停时最接近标题栏"
+
+msgid "Less title bar"
+msgstr "更远离标题栏"
+
+msgid "Least title bar hover"
+msgstr "悬停时最远离标题栏"
+
+msgid "Vary color icon active"
+msgstr "图标颜色变化（活动窗口）"
+
+msgid "Vary color background inactive"
+msgstr "背景颜色变化（非活动窗口）"
+
+msgid "Vary color background active"
+msgstr "背景颜色变化（活动窗口）"
+
+msgid "Vary color outline inactive"
+msgstr "轮廓颜色变化（非活动窗口）"
+
+msgid "Vary color outline active"
+msgstr "轮廓颜色变化（活动窗口）"
+
+msgid "Button state checked inactive"
+msgstr "按钮选中状态（非活动窗口）"
+
+msgid "Hover"
+msgstr "悬停"
+
+msgid "Press"
+msgstr "按下"
+
+msgid "Button state checked active"
+msgstr "按钮选中状态（活动窗口）"
+
+msgid "Show close icon on press inactive"
+msgstr "按下时显示关闭图标（非活动窗口）"
+
+msgid "Show close icon on press active"
+msgstr "按下时显示关闭图标（活动窗口）"
+
+msgid "Show close background on press inactive"
+msgstr "按下时显示关闭按钮背景（非活动窗口）"
+
+msgid "Show close background on press active"
+msgstr "按下时显示关闭按钮背景（活动窗口）"
+
+msgid "Show close outline on press inactive"
+msgstr "按下时显示关闭按钮轮廓（非活动窗口）"
+
+msgid "Show close outline on press active"
+msgstr "按下时显示关闭按钮轮廓（活动窗口）"
+
+msgid "Show close icon on hover inactive"
+msgstr "悬停时显示关闭图标（非活动窗口）"
+
+msgid "Show close icon on hover active"
+msgstr "悬停时显示关闭图标（活动窗口）"
+
+msgid "Show close background on hover inactive"
+msgstr "悬停时显示关闭按钮背景（非活动窗口）"
+
+msgid "Show close background on hover active"
+msgstr "悬停时显示关闭按钮背景（活动窗口）"
+
+msgid "Show close outline on hover inactive"
+msgstr "悬停时显示关闭按钮轮廓（非活动窗口）"
+
+msgid "Show close outline on hover active"
+msgstr "悬停时显示关闭按钮轮廓（活动窗口）"
+
+msgid "Show close icon normally inactive"
+msgstr "正常状态下显示关闭图标（非活动窗口）"
+
+msgid "Show close icon normally active"
+msgstr "正常状态下显示关闭图标（活动窗口）"
+
+msgid "Show close background normally inactive"
+msgstr "正常状态下显示关闭按钮背景（非活动窗口）"
+
+msgid "Show close background normally active"
+msgstr "正常状态下显示关闭按钮背景（活动窗口）"
+
+msgid "Show close outline normally inactive"
+msgstr "正常状态下显示关闭按钮轮廓（非活动窗口）"
+
+msgid "Show close outline normally active"
+msgstr "正常状态下显示关闭按钮轮廓（活动窗口）"
+
+msgid "Vary color close icon inactive"
+msgstr "关闭图标颜色变化（非活动窗口）"
+
+msgid "Vary color close icon active"
+msgstr "关闭图标颜色变化（活动窗口）"
+
+msgid "Vary color close background inactive"
+msgstr "关闭按钮背景颜色变化（非活动窗口）"
+
+msgid "Vary color close background active"
+msgstr "关闭按钮背景颜色变化（活动窗口）"
+
+msgid "Vary color close outline inactive"
+msgstr "关闭按钮轮廓颜色变化（非活动窗口）"
+
+msgid "Vary color close outline active"
+msgstr "关闭按钮轮廓颜色变化（活动窗口）"
+
+msgid "Lock close button behaviour inactive"
+msgstr "锁定关闭按钮行为（非活动窗口）"
+
+msgid "Lock close button behaviour active"
+msgstr "锁定关闭按钮行为（活动窗口）"
+
+msgid "Lock button behaviour active inactive"
+msgstr "锁定活动/非活动窗口的按钮行为"
+
+msgid "Unison hovering"
+msgstr "同步悬停"
+
+msgid "Title bar top margin"
+msgstr "标题栏上边距"
+
+msgid "Title bar bottom margin"
+msgstr "标题栏下边距"
+
+msgid "Lock title bar top bottom margins"
+msgstr "锁定标题栏上下边距"
+
+msgid "Title bar left margin"
+msgstr "标题栏左边距"
+
+msgid "Title bar right margin"
+msgstr "标题栏右边距"
+
+msgid "Lock title bar left right margins"
+msgstr "锁定标题栏左右边距"
+
+msgid "Title alignment"
+msgstr "标题对齐"
+
+msgid "Align left"
+msgstr "左对齐"
+
+msgid "Align center"
+msgstr "居中"
+
+msgid "Align center full width"
+msgstr "全宽居中"
+
+msgid "Align right"
+msgstr "右对齐"
+
+msgid "Title side padding"
+msgstr "标题两侧内边距"
+
+msgid "Percent maximized top bottom margins"
+msgstr "最大化时上下边距百分比"
+
+msgid "Title bar opacity active"
+msgstr "标题栏不透明度（活动窗口）"
+
+msgid "Title bar opacity inactive"
+msgstr "标题栏不透明度（非活动窗口）"
+
+msgid "Opaque maximized title bars"
+msgstr "最大化时标题栏不透明"
+
+msgid "Blur transparent title bars"
+msgstr "模糊透明标题栏"
+
+msgid "Apply opacity to header"
+msgstr "对头部区域应用不透明度"
+
+msgid "Override title bar opacity active"
+msgstr "覆盖标题栏不透明度（活动窗口）"
+
+msgid "Override title bar opacity inactive"
+msgstr "覆盖标题栏不透明度（非活动窗口）"
+
+msgid "Window outline thickness"
+msgstr "窗口轮廓线粗细"
+
+msgid "Window outline style inactive"
+msgstr "窗口轮廓线样式（非活动窗口）"
+
+msgid "Window outline none"
+msgstr "无轮廓线"
+
+msgid "Window outline shadow color"
+msgstr "阴影颜色"
+
+msgid "Window outline contrast"
+msgstr "对比色"
+
+msgid "Window outline accent color"
+msgstr "强调色"
+
+msgid "Window outline accent with contrast"
+msgstr "强调色加对比"
+
+msgid "Window outline custom color"
+msgstr "自定义颜色"
+
+msgid "Window outline custom with contrast"
+msgstr "自定义颜色加对比"
+
+msgid "Window outline style active"
+msgstr "窗口轮廓线样式（活动窗口）"
+
+msgid "Lock window outline style active inactive"
+msgstr "锁定活动/非活动窗口的轮廓线样式"
+
+msgid "Window outline custom color inactive"
+msgstr "窗口轮廓线自定义颜色（非活动窗口）"
+
+msgid "Window outline custom color active"
+msgstr "窗口轮廓线自定义颜色（活动窗口）"
+
+msgid "Lock window outline custom color active inactive"
+msgstr "锁定活动/非活动窗口的轮廓线自定义颜色"
+
+msgid "Window outline shadow color opacity"
+msgstr "窗口轮廓线阴影颜色不透明度"
+
+msgid "Window outline contrast from color scheme inactive"
+msgstr "窗口轮廓线对比色取自配色方案（非活动窗口）"
+
+msgid "Window outline contrast from color scheme active"
+msgstr "窗口轮廓线对比色取自配色方案（活动窗口）"
+
+msgid "Window outline contrast opacity inactive"
+msgstr "窗口轮廓线对比色不透明度（非活动窗口）"
+
+msgid "Window outline contrast opacity active"
+msgstr "窗口轮廓线对比色不透明度（活动窗口）"
+
+msgid "Window outline accent color opacity inactive"
+msgstr "窗口轮廓线强调色不透明度（非活动窗口）"
+
+msgid "Window outline accent color opacity active"
+msgstr "窗口轮廓线强调色不透明度（活动窗口）"
+
+msgid "Window outline accent with contrast opacity inactive"
+msgstr "窗口轮廓线强调色加对比不透明度（非活动窗口）"
+
+msgid "Window outline accent with contrast opacity active"
+msgstr "窗口轮廓线强调色加对比不透明度（活动窗口）"
+
+msgid "Window outline custom color opacity inactive"
+msgstr "窗口轮廓线自定义颜色不透明度（非活动窗口）"
+
+msgid "Window outline custom color opacity active"
+msgstr "窗口轮廓线自定义颜色不透明度（活动窗口）"
+
+msgid "Window outline custom with contrast opacity inactive"
+msgstr "窗口轮廓线自定义颜色加对比不透明度（非活动窗口）"
+
+msgid "Window outline custom with contrast opacity active"
+msgstr "窗口轮廓线自定义颜色加对比不透明度（活动窗口）"
+
+msgid "Window outline style"
+msgstr "窗口轮廓线样式"
+
+msgid "Shadow strength inactive"
+msgstr "阴影强度（非活动窗口）"
+
+msgid "Shadow strength active"
+msgstr "阴影强度（活动窗口）"
+
+msgid "Shadow size inactive"
+msgstr "阴影大小（非活动窗口）"
+
+msgid "Shadow none"
+msgstr "无阴影"
+
+msgid "Shadow small"
+msgstr "小"
+
+msgid "Shadow medium"
+msgstr "中"
+
+msgid "Shadow large"
+msgstr "大"
+
+msgid "Shadow very large"
+msgstr "很大"
+
+msgid "Shadow size active"
+msgstr "阴影大小（活动窗口）"
+
+msgid "Shadow color inactive"
+msgstr "阴影颜色（非活动窗口）"
+
+msgid "Shadow color active"
+msgstr "阴影颜色（活动窗口）"
+
+msgid "Shadow style"
+msgstr "阴影样式"
+
+msgid "Hide title bar"
+msgstr "隐藏标题栏"
+
+msgid "Never"
+msgstr "从不"
+
+msgid "Always"
+msgstr "始终"
+
+msgid "Maximized"
+msgstr "最大化时"
+
+msgid "Any maximization"
+msgstr "任意方向最大化时"
+
+msgid "Kept behind"
+msgstr "保持在其他窗口之下时"
+
+msgid "Any maximization or kept behind"
+msgstr "任意方向最大化或保持在其他窗口之下时"
+
+msgid "Opaque title bar"
+msgstr "不透明标题栏"
+
+msgid "Exception match title bar to application color"
+msgstr "例外：标题栏匹配应用程序颜色"
+
+msgid "Prevent apply opacity to header"
+msgstr "不对头部区域应用不透明度"
+
+msgid "Exception program name pattern"
+msgstr "例外：程序名称模式"
+
+msgid "Exception window property type"
+msgstr "例外：窗口属性类型"
+
+msgid "Exception window class name"
+msgstr "例外：窗口类名"
+
+msgid "Exception window title"
+msgstr "例外：窗口标题"
+
+msgid "Exception window property pattern"
+msgstr "例外：窗口属性模式"
+
+msgid "Exception windows behind only"
+msgstr "例外：仅限保持在其他窗口之下的窗口"
+
+msgid "Enabled"
+msgstr "已启用"
+
+msgid "Exception border"
+msgstr "例外：边框"
+
+msgid "Border size"
+msgstr "边框大小"
+
+msgid "None"
+msgstr "无"
+
+msgid "No sides"
+msgstr "无侧边框"
+
+msgid "Tiny"
+msgstr "微小"
+
+msgid "Normal"
+msgstr "普通"
+
+msgid "Large"
+msgstr "大"
+
+msgid "Very large"
+msgstr "很大"
+
+msgid "Huge"
+msgstr "巨大"
+
+msgid "Very huge"
+msgstr "极大"
+
+msgid "Oversized"
+msgstr "超大"
+
+msgid "Exception preset"
+msgstr "例外预设"
+
+msgid "Exceptions"
+msgstr "例外"
+
+msgid "Frame corner radius"
+msgstr "框架圆角半径"
+
+msgid "FCR_ derived from window"
+msgstr "取自窗口"
+
+msgid "FCR_ custom"
+msgstr "自定义"
+
+msgid "Frame custom corner radius"
+msgstr "框架自定义圆角半径"
+
+msgid "Animation steps"
+msgstr "动画步数"
+
+msgid "Animations duration"
+msgstr "动画时长"
+
+msgid "Stacked widget transitions enabled"
+msgstr "启用堆叠部件过渡动画"
+
+msgid "Progress bar animated"
+msgstr "进度条动画"
+
+msgid "Progress bar busy step duration"
+msgstr "进度条忙碌状态步进时长"
+
+msgid "Scroll bar separator"
+msgstr "滚动条分隔线"
+
+msgid "Scroll bar top bottom margins"
+msgstr "滚动条上下边距"
+
+msgid "Scroll bar add line buttons"
+msgstr "滚动条前进箭头按钮"
+
+msgid "Scroll bar sub line buttons"
+msgstr "滚动条后退箭头按钮"
+
+msgid "Scroll bar top one button spacing"
+msgstr "滚动条顶部单按钮间距"
+
+msgid "Scroll bar bottom one button spacing"
+msgstr "滚动条底部单按钮间距"
+
+msgid "Scroll bar top two button spacing"
+msgstr "滚动条顶部双按钮间距"
+
+msgid "Scroll bar bottom two button spacing"
+msgstr "滚动条底部双按钮间距"
+
+msgid "Scroll bar auto hide arrows"
+msgstr "滚动条自动隐藏箭头"
+
+msgid "Scroll bar slider thickness mouse over"
+msgstr "鼠标悬停时滚动条滑块粗细"
+
+msgid "Scroll bar slider thickness mouse not over percent"
+msgstr "鼠标未悬停时滚动条滑块粗细百分比"
+
+msgid "Scroll bar slider padding"
+msgstr "滚动条滑块内边距"
+
+msgid "Scroll bar min slider height"
+msgstr "滚动条滑块最小高度"
+
+msgid "Mnemonics mode"
+msgstr "助记键显示模式"
+
+msgid "MN_NEVER"
+msgstr "从不显示"
+
+msgid "MN_AUTO"
+msgstr "自动"
+
+msgid "MN_ALWAYS"
+msgstr "始终显示"
+
+msgid "Tool bar draw item separator"
+msgstr "工具栏绘制项目分隔线"
+
+msgid "View draw focus indicator"
+msgstr "视图绘制焦点指示器"
+
+msgid "Slider draw tick marks"
+msgstr "滑块绘制刻度线"
+
+msgid "View draw tree branch lines"
+msgstr "视图绘制树状分支线"
+
+msgid "View invert sort indicator"
+msgstr "视图反转排序指示器"
+
+msgid "Tab bar draw centered tabs"
+msgstr "标签栏标签居中"
+
+msgid "Button gradient"
+msgstr "按钮渐变"
+
+msgid "Dock widget draw frame"
+msgstr "停靠部件绘制边框"
+
+msgid "Side panel draw frame"
+msgstr "侧边面板绘制边框"
+
+msgid "Menu item draw strong focus"
+msgstr "菜单项绘制强焦点"
+
+msgid "Window drag mode"
+msgstr "窗口拖动模式"
+
+msgid "WD_NONE"
+msgstr "不允许拖动"
+
+msgid "WD_MINIMAL"
+msgstr "仅标题栏、菜单栏和工具栏"
+
+msgid "WD_FULL"
+msgstr "所有空白区域"
+
+msgid "Window drag white list"
+msgstr "窗口拖动白名单"
+
+msgid "Window drag black list"
+msgstr "窗口拖动黑名单"
+
+msgid "Splitter proxy enabled"
+msgstr "启用分隔条代理"
+
+msgid "Splitter proxy width"
+msgstr "分隔条代理宽度"
+
+msgid "Widget explorer enabled"
+msgstr "启用部件浏览器"
+
+msgid "Draw widget rects"
+msgstr "绘制部件矩形"
+
+msgid "Menu opacity"
+msgstr "菜单不透明度"
+
+msgid "Style"
+msgstr "风格"
+
+msgid "Select Layout - BTree"
+msgstr "选择布局 - 二分树"
+
+msgid "Select Layout - Cascade"
+msgstr "选择布局 - 层叠"
+
+msgid "Select Layout - Columns"
+msgstr "选择布局 - 列式"
+
+msgid "Decrease"
+msgstr "减小"
+
+msgid "BTree: Decrease Split Ratio"
+msgstr "二分树：减小分割比例"
+
+msgid "Toggle Float All"
+msgstr "切换全部浮动"
+
+msgid "Select Layout - Floating"
+msgstr "选择布局 - 浮动"
+
+msgid "Focus Down"
+msgstr "向下聚焦"
+
+msgid "Focus Left"
+msgstr "向左聚焦"
+
+msgid "Focus Next"
+msgstr "聚焦下一个"
+
+msgid "Focus Previous"
+msgstr "聚焦上一个"
+
+msgid "Focus Right"
+msgstr "向右聚焦"
+
+msgid "Focus Up"
+msgstr "向上聚焦"
+
+msgid "Grow Height"
+msgstr "增加高度"
+
+msgid "Increase"
+msgstr "增大"
+
+msgid "BTree: Increase Split Ratio"
+msgstr "二分树：增大分割比例"
+
+msgid "Layout Chooser"
+msgstr "布局选择器"
+
+msgid "Lower Surface Capacity"
+msgstr "降低表面容量"
+
+msgid "Alter Register"
+msgstr "切换暂存"
+
+msgid "Select Layout - Monocle"
+msgstr "选择布局 - 单页"
+
+msgid "BTree: Move To Root"
+msgstr "二分树：移至根节点"
+
+msgid "Next Layout"
+msgstr "下一个布局"
+
+msgid "BTree: Clear Preselection"
+msgstr "二分树：清除预选"
+
+msgid "BTree: Preselect Down"
+msgstr "二分树：向下预选"
+
+msgid "BTree: Preselect Left"
+msgstr "二分树：向左预选"
+
+msgid "BTree: Preselect Right"
+msgstr "二分树：向右预选"
+
+msgid "BTree: Preselect Up"
+msgstr "二分树：向上预选"
+
+msgid "Previous Layout"
+msgstr "上一个布局"
+
+msgid "Select Layout - Quarter"
+msgstr "选择布局 - 四分"
+
+msgid "Raise Surface Capacity"
+msgstr "提高表面容量"
+
+msgid "Rotate"
+msgstr "旋转"
+
+msgid "Rotate Part"
+msgstr "局部旋转"
+
+msgid "Scrolling - Center Column"
+msgstr "滚动 - 居中列"
+
+msgid "Scrolling - Consume or Expel Left"
+msgstr "滚动 - 向左合并或移出"
+
+msgid "Scrolling - Consume or Expel Right"
+msgstr "滚动 - 向右合并或移出"
+
+msgid "Scrolling - Fit Active Column"
+msgstr "滚动 - 适应活动列"
+
+msgid "Scrolling - Fit All Columns"
+msgstr "滚动 - 适应所有列"
+
+msgid "Scrolling - Fit Visible Columns"
+msgstr "滚动 - 适应可见列"
+
+msgid "Select Layout - Scrolling"
+msgstr "选择布局 - 滚动"
+
+msgid "Scrolling - Promote Window to Column"
+msgstr "滚动 - 将窗口提升为列"
+
+msgid "Scrolling - Swap Column Left"
+msgstr "滚动 - 向左交换列"
+
+msgid "Scrolling - Swap Column Right"
+msgstr "滚动 - 向右交换列"
+
+msgid "Set master"
+msgstr "设为主窗口"
+
+msgid "Move Down/Next"
+msgstr "向下/向后移动"
+
+msgid "Move Left"
+msgstr "向左移动"
+
+msgid "Move Right"
+msgstr "向右移动"
+
+msgid "Move Up/Prev"
+msgstr "向上/向前移动"
+
+msgid "Shrink Height"
+msgstr "减少高度"
+
+msgid "Shrink Width"
+msgstr "减少宽度"
+
+msgid "Select Layout - Spiral"
+msgstr "选择布局 - 螺旋"
+
+msgid "Select Layout - Spread"
+msgstr "选择布局 - 展开"
+
+msgid "Select Layout - Stacked"
+msgstr "选择布局 - 堆叠"
+
+msgid "Select Layout - Stair"
+msgstr "选择布局 - 阶梯"
+
+msgid "BTree: Swap Split"
+msgstr "二分树：交换分割"
+
+msgid "Select Layout - Tile"
+msgstr "选择布局 - 平铺"
+
+msgid "Toggle Float"
+msgstr "切换浮动"
+
+msgid "BTree: Toggle Pseudotile"
+msgstr "二分树：切换伪平铺"
+
+msgid "Select Layout -  Three Column"
+msgstr "选择布局 - 三列"
+
+msgid "Grow Width"
+msgstr "增加宽度"
+
+msgid "Toggle Dock"
+msgstr "切换停靠"

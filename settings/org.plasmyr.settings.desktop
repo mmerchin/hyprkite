@@ -1,9 +1,23 @@
 [Desktop Entry]
 Type=Application
 Name=Plasmyr Settings
+Name[de]=Plasmyr-Einstellungen
+Name[es]=Ajustes de Plasmyr
+Name[fr]=Paramètres de Plasmyr
+Name[ja]=Plasmyr 設定
+Name[pt_BR]=Configurações do Plasmyr
+Name[ru]=Настройки Plasmyr
 Name[tr]=Plasmyr Ayarları
+Name[zh_CN]=Plasmyr 设置
 Comment=Tiling, window decoration, application style and shortcuts in one place
+Comment[de]=Kachelung, Fensterdekoration, Anwendungsstil und Kurzbefehle an einem Ort
+Comment[es]=Mosaico, decoración de ventanas, estilo de las aplicaciones y atajos en un solo lugar
+Comment[fr]=Pavage, décoration de fenêtre, style d'application et raccourcis réunis en un seul endroit
+Comment[ja]=タイル表示、ウィンドウの飾り、アプリケーションのスタイル、ショートカットをひとつの場所で
+Comment[pt_BR]=Lado a lado, decoração de janelas, estilo dos aplicativos e atalhos em um só lugar
+Comment[ru]=Мозаичное размещение, оформление окон, стиль приложений и комбинации клавиш в одном месте
 Comment[tr]=Döşeme, pencere dekorasyonu, uygulama stili ve kısayollar tek yerde
+Comment[zh_CN]=平铺、窗口装饰、应用程序风格和快捷键集于一处
 Exec=plasmyr
 Icon=plasmyr
 Categories=Qt;KDE;Settings;DesktopSettings;

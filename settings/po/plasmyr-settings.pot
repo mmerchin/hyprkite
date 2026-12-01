@@ -1,0 +1,1974 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: plasmyr-settings\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Reset to default"
+msgstr ""
+
+msgid "Plasmyr Settings"
+msgstr ""
+
+msgid "Overview"
+msgstr ""
+
+msgid "Tiling"
+msgstr ""
+
+msgid "Window Decoration"
+msgstr ""
+
+msgid "Application Style"
+msgstr ""
+
+msgid "Shortcuts"
+msgstr ""
+
+msgid "Support"
+msgstr ""
+
+msgid "Binary Tree (Dwindle) layout"
+msgstr ""
+
+msgid "Scrolling layout"
+msgstr ""
+
+msgid "Tile layout"
+msgstr ""
+
+msgid "Monocle layout"
+msgstr ""
+
+msgid "Three Column layout"
+msgstr ""
+
+msgid "Spiral layout"
+msgstr ""
+
+msgid "Quarter layout"
+msgstr ""
+
+msgid "Stacked layout"
+msgstr ""
+
+msgid "Columns layout"
+msgstr ""
+
+msgid "Spread layout"
+msgstr ""
+
+msgid "Stair layout"
+msgstr ""
+
+msgid "Cascade layout"
+msgstr ""
+
+msgid "Floating layout"
+msgstr ""
+
+msgid "Gaps and window size"
+msgstr ""
+
+msgid "Screens and desktops"
+msgstr ""
+
+msgid "Focus and pointer"
+msgstr ""
+
+msgid "Window rules"
+msgstr ""
+
+msgid "Floating windows"
+msgstr ""
+
+msgid "Dock"
+msgstr ""
+
+msgid "Shortcut behaviour"
+msgstr ""
+
+msgid "Logging"
+msgstr ""
+
+msgid "Other"
+msgstr ""
+
+msgid "General"
+msgstr ""
+
+msgid "Title bar and buttons"
+msgstr ""
+
+msgid "System icons"
+msgstr ""
+
+msgid "Button size and spacing"
+msgstr ""
+
+msgid "Button colors"
+msgstr ""
+
+msgid "Button behaviour"
+msgstr ""
+
+msgid "Title bar spacing"
+msgstr ""
+
+msgid "Title bar opacity"
+msgstr ""
+
+msgid "Window outline"
+msgstr ""
+
+msgid "Shadow"
+msgstr ""
+
+msgid "Per-application exceptions and presets have their own editor."
+msgstr ""
+
+msgid "Exceptions and Presets…"
+msgstr ""
+
+msgid "Language"
+msgstr ""
+
+msgid "Language:"
+msgstr ""
+
+msgid "System default"
+msgstr ""
+
+msgid "The new language is used after a restart."
+msgstr ""
+
+msgid "Restart Now"
+msgstr ""
+
+msgid "Components"
+msgstr ""
+
+msgid "Arranges windows automatically, like Hyprland."
+msgstr ""
+
+msgid "Clip effect"
+msgstr ""
+
+msgid "Lets tiles crop windows that will not shrink to fit, instead of leaving them larger than their tile."
+msgstr ""
+
+msgid "Plasmyr window decoration"
+msgstr ""
+
+msgid "Title bars, borders, rounded corners and the window outline. Off: Breeze."
+msgstr ""
+
+msgid "Plasmyr application style"
+msgstr ""
+
+msgid "Buttons, scroll bars and frames inside applications. Takes effect in newly started applications. Off: Breeze."
+msgstr ""
+
+msgid "Common settings"
+msgstr ""
+
+msgid "Every other option is on the Tiling, Window Decoration and Application Style pages. Changes apply at once."
+msgstr ""
+
+msgid "Search %1 settings"
+msgstr ""
+
+msgid "This component is not installed"
+msgstr ""
+
+msgid "Could not find %1. Reinstall the Plasmyr package."
+msgstr ""
+
+msgid "No setting matches the search"
+msgstr ""
+
+msgid "Search %1 shortcuts"
+msgstr ""
+
+msgid "Edit Shortcuts…"
+msgstr ""
+
+msgid "Refresh"
+msgstr ""
+
+msgid "No Plasmyr shortcuts yet"
+msgstr ""
+
+msgid "They appear after tiling has been switched on once."
+msgstr ""
+
+msgid "Not set"
+msgstr ""
+
+msgid "Support Plasmyr Development"
+msgstr ""
+
+msgid "If you found this tool useful and want me to continue developing it, you can buy me a coffee!"
+msgstr ""
+
+msgid "☕ Buy Me a Coffee"
+msgstr ""
+
+msgid "Scan the code with your phone to open the page."
+msgstr ""
+
+msgid "Plasmyr is built on <a href=\"https://codeberg.org/anametologin/Krohnkite\">Krohnkite</a> by Eon S. Jeon and anametologin (MIT) and <a href=\"https://github.com/paulmcauley/klassy\">Klassy</a> by Paul A McAuley (GPL). Thank you!"
+msgstr ""
+
+msgid "Tiling, window decoration, application style and shortcuts in one place"
+msgstr ""
+
+msgid "Based on Krohnkite and Klassy"
+msgstr ""
+
+msgid "Enable Tile layout"
+msgstr ""
+
+msgid "Tile layout order"
+msgstr ""
+
+msgid "How many tiles can a layout contain before windows start floating or moving to another screen"
+msgstr ""
+
+msgid "Tile layout initial rotation angle"
+msgstr ""
+
+msgid "Enable Monocle layout"
+msgstr ""
+
+msgid "Monocle layout order"
+msgstr ""
+
+msgid "Always maximize windows in Monocle layout"
+msgstr ""
+
+msgid "Minimize other tiles than the current one in Monocle layout"
+msgstr ""
+
+msgid "Enable Three Column layout"
+msgstr ""
+
+msgid "Three Column layout order"
+msgstr ""
+
+msgid "Enable Spiral layout"
+msgstr ""
+
+msgid "Spiral layout order"
+msgstr ""
+
+msgid "Enable Quarter layout"
+msgstr ""
+
+msgid "Quarter layout order"
+msgstr ""
+
+msgid "Reset Quarter layout after closing a window"
+msgstr ""
+
+msgid "Enable Stacked layout"
+msgstr ""
+
+msgid "Stacked layout order"
+msgstr ""
+
+msgid "Enable Columns layout"
+msgstr ""
+
+msgid "Columns layout order"
+msgstr ""
+
+msgid "Columns layout initial rotation angle"
+msgstr ""
+
+msgid "Enable/disable creating a new window in the shortest column"
+msgstr ""
+
+msgid "Columns layout default configuration."
+msgstr ""
+
+msgid "Apply the \"Config\" to newly added columns."
+msgstr ""
+
+msgid "Limit the maximum number of columns in the columns layout according to the \"Config\"."
+msgstr ""
+
+msgid "Enable Spread layout"
+msgstr ""
+
+msgid "Spread layout order"
+msgstr ""
+
+msgid "Spread layout space between tiles (percent)"
+msgstr ""
+
+msgid "Enable Floating layout"
+msgstr ""
+
+msgid "Floating layout order"
+msgstr ""
+
+msgid "Enable Stair layout"
+msgstr ""
+
+msgid "Stair layout order"
+msgstr ""
+
+msgid "Reverse the stair layout's orientation"
+msgstr ""
+
+msgid "Enable Binary Tree layout"
+msgstr ""
+
+msgid "BTree layout order"
+msgstr ""
+
+msgid "Share of the first (left/top) window when a binary tree split is created"
+msgstr ""
+
+msgid "A binary tree area is split side by side when its width is at least its height times this value"
+msgstr ""
+
+msgid "Side a new window takes in the binary tree: 0 new window position, 1 pointer side, 2 first, 3 second"
+msgstr ""
+
+msgid "Choose the binary tree split direction and side from the pointer position inside the split window"
+msgstr ""
+
+msgid "Split the binary tree window under the pointer instead of the focused window"
+msgstr ""
+
+msgid "Binary tree splits keep their direction when their area changes shape"
+msgstr ""
+
+msgid "Resizing a binary tree window moves only the grabbed edge"
+msgstr ""
+
+msgid "A binary tree preselected direction stays until it is cleared"
+msgstr ""
+
+msgid "Enable Cascade layout"
+msgstr ""
+
+msgid "Cascade layout order"
+msgstr ""
+
+msgid "Enable Scrolling layout"
+msgstr ""
+
+msgid "Scrolling layout order"
+msgstr ""
+
+msgid "Width of a new scrolling column as a fraction of the screen (0.05 - 1)"
+msgstr ""
+
+msgid "A lone scrolling column fills the screen"
+msgstr ""
+
+msgid "How the view follows the focused column: 0 - center, 1 - fit, 2 - clamped center"
+msgstr ""
+
+msgid "Column width presets cycled by Increase and Decrease"
+msgstr ""
+
+msgid "Column focus wraps around the ends of the tape"
+msgstr ""
+
+msgid "Column swaps wrap around the ends of the tape"
+msgstr ""
+
+msgid "Move windows to next screen if surface(or layout) capacity is exceeded"
+msgstr ""
+
+msgid "The order of the left screen to move exceeded windows"
+msgstr ""
+
+msgid "The order of the Top screen to move exceeded windows"
+msgstr ""
+
+msgid "The order of the Right screen to move exceeded windows"
+msgstr ""
+
+msgid "The order of the Bottom screen to move exceeded windows"
+msgstr ""
+
+msgid "The order of the left Virtual Desktop to move exceeded windows"
+msgstr ""
+
+msgid "The order of the Top Virtual Desktop to move exceeded windows"
+msgstr ""
+
+msgid "The order of the Right Virtual Desktop to move exceeded windows"
+msgstr ""
+
+msgid "The order of the Bottom Virtual Desktop to move exceeded windows"
+msgstr ""
+
+msgid "Which overcapacity windows to evict: 0 - last focused, 1 - oldest"
+msgstr ""
+
+msgid "How to handle overcapacity windows: 0 - float, 1 - minimize"
+msgstr ""
+
+msgid "Allow shortcut moves to a full surface"
+msgstr ""
+
+msgid "Define surfaces with user lable. Surface=userLabel"
+msgstr ""
+
+msgid "Surfaces settings change the default parameters for the surface"
+msgstr ""
+
+msgid "Gap between tiles and screen borders (Left)"
+msgstr ""
+
+msgid "Gap between tiles and screen borders (Right)"
+msgstr ""
+
+msgid "Gap between tiles and screen borders (Top)"
+msgstr ""
+
+msgid "Gap between tiles and screen borders (Bottom)"
+msgstr ""
+
+msgid "Gap between tiles in Tile layout"
+msgstr ""
+
+msgid "Override default screen gaps"
+msgstr ""
+
+msgid "Limit the width of tiles"
+msgstr ""
+
+msgid "Ratio of maximum tile width to the height of screen"
+msgstr ""
+
+msgid "Time Duration in milliseconds for alter register"
+msgstr ""
+
+msgid "Plasmyr alter register shorcut works as a switcher"
+msgstr ""
+
+msgid "Push twice the alter register shortcut to enable/disable the register"
+msgstr ""
+
+msgid "Max waiting time the sequence of shortcuts."
+msgstr ""
+
+msgid "Case Insensitive. Redefining the default keybindings (see the wiki for details)"
+msgstr ""
+
+msgid "Adjust layout with mouse"
+msgstr ""
+
+msgid "Adjust as window is being resized"
+msgstr ""
+
+msgid "What types of window can be focused using Plasmyr's focus keys."
+msgstr ""
+
+msgid "What types of window can be focused using Plasmyr's meta focus shortcuts."
+msgstr ""
+
+msgid "Focusing/moving windows across screens in normal shortcut mode"
+msgstr ""
+
+msgid "Focusing/moving windows across VDesktops in normal shortcut mode"
+msgstr ""
+
+msgid "Focusing/moving windows across screens in meta shortcut mode"
+msgstr ""
+
+msgid "Focusing/moving windows across VDesktops in meta shortcut mode"
+msgstr ""
+
+msgid "Move mouse cursor to the center of a window/screen when it becomes focused"
+msgstr ""
+
+msgid "Move the pointer on focus only when focus changes through a Plasmyr shortcut"
+msgstr ""
+
+msgid "Move mouse cursor to the center of the focused window when it is resized"
+msgstr ""
+
+msgid "Move mouse cursor to the center of a window that opens, or of the newly focused window when one closes"
+msgstr ""
+
+msgid "The position every new window in the screen window array"
+msgstr ""
+
+msgid "Ignore windows with certain classes(comma-separated list)"
+msgstr ""
+
+msgid "Class rules also match the resource name (instance or executable name)"
+msgstr ""
+
+msgid "Ignore windows with certain string in title(comma-separated list)"
+msgstr ""
+
+msgid "Ignore windows with specific role(comma-separated list)"
+msgstr ""
+
+msgid "Do not apply tiling on some activities(comma-separated list of activity names)"
+msgstr ""
+
+msgid "Do not apply tiling on some screens(comma-separated list of screen names)"
+msgstr ""
+
+msgid "Do not apply tiling on some virtual desktops(comma-separated list of virtual desktops names)"
+msgstr ""
+
+msgid "Don't tile any windows by default"
+msgstr ""
+
+msgid "Tile windows with certain classes(comma-separated list)"
+msgstr ""
+
+msgid "Assigning number of layout to screen(output) by default"
+msgstr ""
+
+msgid "Will Plasmyr override native window float size"
+msgstr ""
+
+msgid "The initial width of a floating window in percent of the screen width."
+msgstr ""
+
+msgid "The initial height of a floating window in percent of the screen height."
+msgstr ""
+
+msgid "Randomize the initial position of floating window."
+msgstr ""
+
+msgid "Percentage of the range from the left border of the screen to the window placed in the center of the screen.Determines the randomization spread."
+msgstr ""
+
+msgid "Percentage of the range from the top of the screen to the window placed in the center of the screen.Determines the randomization spread."
+msgstr ""
+
+msgid "What percentage of the screen width will the floating window expand or contract by each time the keyboard shortcut is pressed?"
+msgstr ""
+
+msgid "What percentage of the screen height will the floating window expand or contract by each time the keyboard shortcut is pressed?"
+msgstr ""
+
+msgid "by default all new windows become floating"
+msgstr ""
+
+msgid "Automatically float utility windows (Dialog, Splash, Utility)"
+msgstr ""
+
+msgid "The order of the docked window in the dock"
+msgstr ""
+
+msgid "The default height of a horizontal docked window in percent"
+msgstr ""
+
+msgid "The default width of a horizontal docked window in percent"
+msgstr ""
+
+msgid "The default Gap of a horizontal docked window in pixels"
+msgstr ""
+
+msgid "The default Vertical Gap of a horizontal docked window in pixels"
+msgstr ""
+
+msgid "The default Alignment of a horizontal docked window which can be Center , Left, Right"
+msgstr ""
+
+msgid "The default vertical Alignment of a horizontal docked window which can be Edge Screen, Middle, Center Screen"
+msgstr ""
+
+msgid "The default height of a vertical docked window in percent"
+msgstr ""
+
+msgid "The default width of a vertical docked window in percent"
+msgstr ""
+
+msgid "The default horizontal Gap of a vertical docked window in pixels"
+msgstr ""
+
+msgid "The default Gap of a vertical docked window in pixels"
+msgstr ""
+
+msgid "The default horizontal Alignment of a vertical docked window which can be Edge Screen, Middle or Center Screen"
+msgstr ""
+
+msgid "The default vertical Alignment of a vertical docked window which can be Center, Top, Bottom"
+msgstr ""
+
+msgid "Dock settings change the default parameters for the surface"
+msgstr ""
+
+msgid "Dock default settings for WindowClass which with high priority."
+msgstr ""
+
+msgid "What layer will have tiled windows"
+msgstr ""
+
+msgid "What layer will have floated windows"
+msgstr ""
+
+msgid "The sole window width in percent."
+msgstr ""
+
+msgid "The sole window height in percent."
+msgstr ""
+
+msgid "Do not draw borders around sole window"
+msgstr ""
+
+msgid "Do not draw gaps around sole window"
+msgstr ""
+
+msgid "Override sole the window size by output"
+msgstr ""
+
+msgid "Treat the size a tiled window keeps when it refuses a smaller tile as its minimum size"
+msgstr ""
+
+msgid "Clip tiled windows that stay larger than their tile, as Hyprland does"
+msgstr ""
+
+msgid "(Experimental)If enable make all windows floating if they minimum size to large for tile"
+msgstr ""
+
+msgid "If enable make all windows floating if the maximum size to small for tile"
+msgstr ""
+
+msgid "Duration of pop-up notifications"
+msgstr ""
+
+msgid "Use separate layouts and window split ratios per activity."
+msgstr ""
+
+msgid "Use separate layouts and window split ratios per desktop."
+msgstr ""
+
+msgid "Remove borders of tiled windows"
+msgstr ""
+
+msgid "Enable Virtual Keyboard support. 5DBus request when window becomes active."
+msgstr ""
+
+msgid "Always preserve the tiling status of a window upon dragging"
+msgstr ""
+
+msgid "Hide new windows until Plasmyr has placed them"
+msgstr ""
+
+msgid "Show a preview rectangle when dragging a window over a dock slot"
+msgstr ""
+
+msgid "Fill color of the drag preview rectangle"
+msgstr ""
+
+msgid "Border color of the drag preview rectangle"
+msgstr ""
+
+msgid "Top drag zone thickness in pixels"
+msgstr ""
+
+msgid "Bottom drag zone thickness in pixels"
+msgstr ""
+
+msgid "Left drag zone thickness in pixels"
+msgstr ""
+
+msgid "Right drag zone thickness in pixels"
+msgstr ""
+
+msgid "Prevent windows from minimizing"
+msgstr ""
+
+msgid "Prevent windows from protruding out of screen"
+msgstr ""
+
+msgid "Make the window float if its property: skipPager=true (HACK)"
+msgstr ""
+
+msgid "Enable logging"
+msgstr ""
+
+msgid "Log new windows"
+msgstr ""
+
+msgid "Log filtered windows"
+msgstr ""
+
+msgid "Log unmanaged windows"
+msgstr ""
+
+msgid "Log signals from workspace"
+msgstr ""
+
+msgid "Specify a comma separated list of numbers workspace signals submodules"
+msgstr ""
+
+msgid "Log signals from windows"
+msgstr ""
+
+msgid "Specify a comma separated list of numbers window signals submodules"
+msgstr ""
+
+msgid "Log all other modules"
+msgstr ""
+
+msgid "Specify a comma separated list of numbers all other submodules"
+msgstr ""
+
+msgid "Enable log filters"
+msgstr ""
+
+msgid "Specify a comma separated list of filters"
+msgstr ""
+
+msgid "Look and feel set"
+msgstr ""
+
+msgid "Global"
+msgstr ""
+
+msgid "Button icon style"
+msgstr ""
+
+msgid "Style system icon theme"
+msgstr ""
+
+msgid "Style material dynamic"
+msgstr ""
+
+msgid "Style material centered"
+msgstr ""
+
+msgid "Style material"
+msgstr ""
+
+msgid "Style oxygen"
+msgstr ""
+
+msgid "Style kite dynamic"
+msgstr ""
+
+msgid "Style kite"
+msgstr ""
+
+msgid "Style traditional dynamic"
+msgstr ""
+
+msgid "Style traditional"
+msgstr ""
+
+msgid "Style metro"
+msgstr ""
+
+msgid "Style fluent"
+msgstr ""
+
+msgid "Style ark"
+msgstr ""
+
+msgid "Style kisweet dynamic"
+msgstr ""
+
+msgid "Style kisweet"
+msgstr ""
+
+msgid "Icon size"
+msgstr ""
+
+msgid "Icon tiny"
+msgstr ""
+
+msgid "Icon very small"
+msgstr ""
+
+msgid "Icon small"
+msgstr ""
+
+msgid "Icon small medium"
+msgstr ""
+
+msgid "Icon medium"
+msgstr ""
+
+msgid "Icon large medium"
+msgstr ""
+
+msgid "Icon large"
+msgstr ""
+
+msgid "Icon very large"
+msgstr ""
+
+msgid "Icon giant"
+msgstr ""
+
+msgid "Icon humongous"
+msgstr ""
+
+msgid "System icon size"
+msgstr ""
+
+msgid "System icon 8"
+msgstr ""
+
+msgid "System icon 12"
+msgstr ""
+
+msgid "System icon 14"
+msgstr ""
+
+msgid "System icon 16"
+msgstr ""
+
+msgid "System icon 18"
+msgstr ""
+
+msgid "System icon 20"
+msgstr ""
+
+msgid "System icon 22"
+msgstr ""
+
+msgid "System icon 24"
+msgstr ""
+
+msgid "System icon 32"
+msgstr ""
+
+msgid "System icon 48"
+msgstr ""
+
+msgid "Force colorize system icons"
+msgstr ""
+
+msgid "Bold button icons"
+msgstr ""
+
+msgid "Bold icons bold"
+msgstr ""
+
+msgid "Bold icons fine"
+msgstr ""
+
+msgid "Bold icons hi dpi only"
+msgstr ""
+
+msgid "Bold icons active"
+msgstr ""
+
+msgid "Bold icons active hi dpi"
+msgstr ""
+
+msgid "Button shape"
+msgstr ""
+
+msgid "Shape full height rectangle"
+msgstr ""
+
+msgid "Shape full height rounded rectangle"
+msgstr ""
+
+msgid "Shape integrated rounded rectangle"
+msgstr ""
+
+msgid "Shape integrated rounded rectangle grouped"
+msgstr ""
+
+msgid "Shape small circle"
+msgstr ""
+
+msgid "Shape small square"
+msgstr ""
+
+msgid "Shape small rounded square"
+msgstr ""
+
+msgid "Match title bar to application color"
+msgstr ""
+
+msgid "Draw background gradient"
+msgstr ""
+
+msgid "Draw title bar separator"
+msgstr ""
+
+msgid "Bold title"
+msgstr ""
+
+msgid "Underline title"
+msgstr ""
+
+msgid "Window corner radius"
+msgstr ""
+
+msgid "Round all corners when no borders"
+msgstr ""
+
+msgid "Use title bar color for all borders"
+msgstr ""
+
+msgid "Draw border on maximized windows"
+msgstr ""
+
+msgid "Colorize window outline with button"
+msgstr ""
+
+msgid "Animations enabled"
+msgstr ""
+
+msgid "Animations speed relative system"
+msgstr ""
+
+msgid "Windeco"
+msgstr ""
+
+msgid "Plasmyr icon theme inherits"
+msgstr ""
+
+msgid "Plasmyr dark icon theme inherits"
+msgstr ""
+
+msgid "System icon generation"
+msgstr ""
+
+msgid "Scale background percent"
+msgstr ""
+
+msgid "Button spacing left"
+msgstr ""
+
+msgid "Button spacing right"
+msgstr ""
+
+msgid "Lock button spacing left right"
+msgstr ""
+
+msgid "Full height button width margin left"
+msgstr ""
+
+msgid "Full height button width margin right"
+msgstr ""
+
+msgid "Close full height button width margin relative"
+msgstr ""
+
+msgid "Lock full height button width margins"
+msgstr ""
+
+msgid "Full height button spacing left"
+msgstr ""
+
+msgid "Full height button spacing right"
+msgstr ""
+
+msgid "Lock full height button spacing left right"
+msgstr ""
+
+msgid "Button corner radius"
+msgstr ""
+
+msgid "Same as window"
+msgstr ""
+
+msgid "Custom"
+msgstr ""
+
+msgid "Button custom corner radius"
+msgstr ""
+
+msgid "Integrated rounded rectangle bottom padding"
+msgstr ""
+
+msgid "Spacer button width relative"
+msgstr ""
+
+msgid "Button sizing"
+msgstr ""
+
+msgid "Lock button colors active inactive"
+msgstr ""
+
+msgid "Button colors inactive same hover press"
+msgstr ""
+
+msgid "Button icon colors inactive"
+msgstr ""
+
+msgid "Title bar text"
+msgstr ""
+
+msgid "Title bar text negative close"
+msgstr ""
+
+msgid "Accent"
+msgstr ""
+
+msgid "Accent negative close"
+msgstr ""
+
+msgid "Accent traffic lights"
+msgstr ""
+
+msgid "Button icon colors active"
+msgstr ""
+
+msgid "Close button icon color inactive"
+msgstr ""
+
+msgid "As selected"
+msgstr ""
+
+msgid "Negative when hover press"
+msgstr ""
+
+msgid "White"
+msgstr ""
+
+msgid "White when hover press"
+msgstr ""
+
+msgid "Close button icon color active"
+msgstr ""
+
+msgid "On poor icon contrast inactive"
+msgstr ""
+
+msgid "Nothing"
+msgstr ""
+
+msgid "Black white"
+msgstr ""
+
+msgid "Title bar background"
+msgstr ""
+
+msgid "On poor icon contrast active"
+msgstr ""
+
+msgid "Poor icon contrast threshold inactive"
+msgstr ""
+
+msgid "Poor icon contrast threshold active"
+msgstr ""
+
+msgid "Button background colors inactive"
+msgstr ""
+
+msgid "Button background colors active"
+msgstr ""
+
+msgid "Negative close background hover press inactive"
+msgstr ""
+
+msgid "Negative close background hover press active"
+msgstr ""
+
+msgid "Use hover accent inactive"
+msgstr ""
+
+msgid "Use hover accent active"
+msgstr ""
+
+msgid "Adjust background color on poor contrast inactive"
+msgstr ""
+
+msgid "Adjust background color on poor contrast active"
+msgstr ""
+
+msgid "Poor background contrast threshold inactive"
+msgstr ""
+
+msgid "Poor background contrast threshold active"
+msgstr ""
+
+msgid "Button icon opacity inactive"
+msgstr ""
+
+msgid "Button icon opacity active"
+msgstr ""
+
+msgid "Button background opacity inactive"
+msgstr ""
+
+msgid "Button background opacity active"
+msgstr ""
+
+msgid "Button override colors active menu"
+msgstr ""
+
+msgid "Button override colors active application menu"
+msgstr ""
+
+msgid "Button override colors active on all desktops"
+msgstr ""
+
+msgid "Button override colors active minimize"
+msgstr ""
+
+msgid "Button override colors active maximize"
+msgstr ""
+
+msgid "Button override colors active close"
+msgstr ""
+
+msgid "Button override colors active context help"
+msgstr ""
+
+msgid "Button override colors active shade"
+msgstr ""
+
+msgid "Button override colors active keep below"
+msgstr ""
+
+msgid "Button override colors active keep above"
+msgstr ""
+
+msgid "Button override colors active exclude from capture"
+msgstr ""
+
+msgid "Button override colors inactive menu"
+msgstr ""
+
+msgid "Button override colors inactive application menu"
+msgstr ""
+
+msgid "Button override colors inactive on all desktops"
+msgstr ""
+
+msgid "Button override colors inactive minimize"
+msgstr ""
+
+msgid "Button override colors inactive maximize"
+msgstr ""
+
+msgid "Button override colors inactive close"
+msgstr ""
+
+msgid "Button override colors inactive context help"
+msgstr ""
+
+msgid "Button override colors inactive shade"
+msgstr ""
+
+msgid "Button override colors inactive keep below"
+msgstr ""
+
+msgid "Button override colors inactive keep above"
+msgstr ""
+
+msgid "Button override colors inactive exclude from capture"
+msgstr ""
+
+msgid "Button override colors lock states inactive"
+msgstr ""
+
+msgid "Button override colors lock states active"
+msgstr ""
+
+msgid "Show icon on press inactive"
+msgstr ""
+
+msgid "Show icon on press active"
+msgstr ""
+
+msgid "Show background on press inactive"
+msgstr ""
+
+msgid "Show background on press active"
+msgstr ""
+
+msgid "Show outline on press inactive"
+msgstr ""
+
+msgid "Show outline on press active"
+msgstr ""
+
+msgid "Show icon on hover inactive"
+msgstr ""
+
+msgid "Show icon on hover active"
+msgstr ""
+
+msgid "Show background on hover inactive"
+msgstr ""
+
+msgid "Show background on hover active"
+msgstr ""
+
+msgid "Show outline on hover inactive"
+msgstr ""
+
+msgid "Show outline on hover active"
+msgstr ""
+
+msgid "Show icon normally inactive"
+msgstr ""
+
+msgid "Show icon normally active"
+msgstr ""
+
+msgid "Show background normally inactive"
+msgstr ""
+
+msgid "Show background normally active"
+msgstr ""
+
+msgid "Show outline normally inactive"
+msgstr ""
+
+msgid "Show outline normally active"
+msgstr ""
+
+msgid "Vary color icon inactive"
+msgstr ""
+
+msgid "No"
+msgstr ""
+
+msgid "Opaque"
+msgstr ""
+
+msgid "Most opaque hover"
+msgstr ""
+
+msgid "Transparent"
+msgstr ""
+
+msgid "Most transparent hover"
+msgstr ""
+
+msgid "Light"
+msgstr ""
+
+msgid "Lightest hover"
+msgstr ""
+
+msgid "Dark"
+msgstr ""
+
+msgid "Darkest hover"
+msgstr ""
+
+msgid "More title bar"
+msgstr ""
+
+msgid "Most title bar hover"
+msgstr ""
+
+msgid "Less title bar"
+msgstr ""
+
+msgid "Least title bar hover"
+msgstr ""
+
+msgid "Vary color icon active"
+msgstr ""
+
+msgid "Vary color background inactive"
+msgstr ""
+
+msgid "Vary color background active"
+msgstr ""
+
+msgid "Vary color outline inactive"
+msgstr ""
+
+msgid "Vary color outline active"
+msgstr ""
+
+msgid "Button state checked inactive"
+msgstr ""
+
+msgid "Hover"
+msgstr ""
+
+msgid "Press"
+msgstr ""
+
+msgid "Button state checked active"
+msgstr ""
+
+msgid "Show close icon on press inactive"
+msgstr ""
+
+msgid "Show close icon on press active"
+msgstr ""
+
+msgid "Show close background on press inactive"
+msgstr ""
+
+msgid "Show close background on press active"
+msgstr ""
+
+msgid "Show close outline on press inactive"
+msgstr ""
+
+msgid "Show close outline on press active"
+msgstr ""
+
+msgid "Show close icon on hover inactive"
+msgstr ""
+
+msgid "Show close icon on hover active"
+msgstr ""
+
+msgid "Show close background on hover inactive"
+msgstr ""
+
+msgid "Show close background on hover active"
+msgstr ""
+
+msgid "Show close outline on hover inactive"
+msgstr ""
+
+msgid "Show close outline on hover active"
+msgstr ""
+
+msgid "Show close icon normally inactive"
+msgstr ""
+
+msgid "Show close icon normally active"
+msgstr ""
+
+msgid "Show close background normally inactive"
+msgstr ""
+
+msgid "Show close background normally active"
+msgstr ""
+
+msgid "Show close outline normally inactive"
+msgstr ""
+
+msgid "Show close outline normally active"
+msgstr ""
+
+msgid "Vary color close icon inactive"
+msgstr ""
+
+msgid "Vary color close icon active"
+msgstr ""
+
+msgid "Vary color close background inactive"
+msgstr ""
+
+msgid "Vary color close background active"
+msgstr ""
+
+msgid "Vary color close outline inactive"
+msgstr ""
+
+msgid "Vary color close outline active"
+msgstr ""
+
+msgid "Lock close button behaviour inactive"
+msgstr ""
+
+msgid "Lock close button behaviour active"
+msgstr ""
+
+msgid "Lock button behaviour active inactive"
+msgstr ""
+
+msgid "Unison hovering"
+msgstr ""
+
+msgid "Title bar top margin"
+msgstr ""
+
+msgid "Title bar bottom margin"
+msgstr ""
+
+msgid "Lock title bar top bottom margins"
+msgstr ""
+
+msgid "Title bar left margin"
+msgstr ""
+
+msgid "Title bar right margin"
+msgstr ""
+
+msgid "Lock title bar left right margins"
+msgstr ""
+
+msgid "Title alignment"
+msgstr ""
+
+msgid "Align left"
+msgstr ""
+
+msgid "Align center"
+msgstr ""
+
+msgid "Align center full width"
+msgstr ""
+
+msgid "Align right"
+msgstr ""
+
+msgid "Title side padding"
+msgstr ""
+
+msgid "Percent maximized top bottom margins"
+msgstr ""
+
+msgid "Title bar opacity active"
+msgstr ""
+
+msgid "Title bar opacity inactive"
+msgstr ""
+
+msgid "Opaque maximized title bars"
+msgstr ""
+
+msgid "Blur transparent title bars"
+msgstr ""
+
+msgid "Apply opacity to header"
+msgstr ""
+
+msgid "Override title bar opacity active"
+msgstr ""
+
+msgid "Override title bar opacity inactive"
+msgstr ""
+
+msgid "Window outline thickness"
+msgstr ""
+
+msgid "Window outline style inactive"
+msgstr ""
+
+msgid "Window outline none"
+msgstr ""
+
+msgid "Window outline shadow color"
+msgstr ""
+
+msgid "Window outline contrast"
+msgstr ""
+
+msgid "Window outline accent color"
+msgstr ""
+
+msgid "Window outline accent with contrast"
+msgstr ""
+
+msgid "Window outline custom color"
+msgstr ""
+
+msgid "Window outline custom with contrast"
+msgstr ""
+
+msgid "Window outline style active"
+msgstr ""
+
+msgid "Lock window outline style active inactive"
+msgstr ""
+
+msgid "Window outline custom color inactive"
+msgstr ""
+
+msgid "Window outline custom color active"
+msgstr ""
+
+msgid "Lock window outline custom color active inactive"
+msgstr ""
+
+msgid "Window outline shadow color opacity"
+msgstr ""
+
+msgid "Window outline contrast from color scheme inactive"
+msgstr ""
+
+msgid "Window outline contrast from color scheme active"
+msgstr ""
+
+msgid "Window outline contrast opacity inactive"
+msgstr ""
+
+msgid "Window outline contrast opacity active"
+msgstr ""
+
+msgid "Window outline accent color opacity inactive"
+msgstr ""
+
+msgid "Window outline accent color opacity active"
+msgstr ""
+
+msgid "Window outline accent with contrast opacity inactive"
+msgstr ""
+
+msgid "Window outline accent with contrast opacity active"
+msgstr ""
+
+msgid "Window outline custom color opacity inactive"
+msgstr ""
+
+msgid "Window outline custom color opacity active"
+msgstr ""
+
+msgid "Window outline custom with contrast opacity inactive"
+msgstr ""
+
+msgid "Window outline custom with contrast opacity active"
+msgstr ""
+
+msgid "Window outline style"
+msgstr ""
+
+msgid "Shadow strength inactive"
+msgstr ""
+
+msgid "Shadow strength active"
+msgstr ""
+
+msgid "Shadow size inactive"
+msgstr ""
+
+msgid "Shadow none"
+msgstr ""
+
+msgid "Shadow small"
+msgstr ""
+
+msgid "Shadow medium"
+msgstr ""
+
+msgid "Shadow large"
+msgstr ""
+
+msgid "Shadow very large"
+msgstr ""
+
+msgid "Shadow size active"
+msgstr ""
+
+msgid "Shadow color inactive"
+msgstr ""
+
+msgid "Shadow color active"
+msgstr ""
+
+msgid "Shadow style"
+msgstr ""
+
+msgid "Hide title bar"
+msgstr ""
+
+msgid "Never"
+msgstr ""
+
+msgid "Always"
+msgstr ""
+
+msgid "Maximized"
+msgstr ""
+
+msgid "Any maximization"
+msgstr ""
+
+msgid "Kept behind"
+msgstr ""
+
+msgid "Any maximization or kept behind"
+msgstr ""
+
+msgid "Opaque title bar"
+msgstr ""
+
+msgid "Exception match title bar to application color"
+msgstr ""
+
+msgid "Prevent apply opacity to header"
+msgstr ""
+
+msgid "Exception program name pattern"
+msgstr ""
+
+msgid "Exception window property type"
+msgstr ""
+
+msgid "Exception window class name"
+msgstr ""
+
+msgid "Exception window title"
+msgstr ""
+
+msgid "Exception window property pattern"
+msgstr ""
+
+msgid "Exception windows behind only"
+msgstr ""
+
+msgid "Enabled"
+msgstr ""
+
+msgid "Exception border"
+msgstr ""
+
+msgid "Border size"
+msgstr ""
+
+msgid "None"
+msgstr ""
+
+msgid "No sides"
+msgstr ""
+
+msgid "Tiny"
+msgstr ""
+
+msgid "Normal"
+msgstr ""
+
+msgid "Large"
+msgstr ""
+
+msgid "Very large"
+msgstr ""
+
+msgid "Huge"
+msgstr ""
+
+msgid "Very huge"
+msgstr ""
+
+msgid "Oversized"
+msgstr ""
+
+msgid "Exception preset"
+msgstr ""
+
+msgid "Exceptions"
+msgstr ""
+
+msgid "Frame corner radius"
+msgstr ""
+
+msgid "FCR_ derived from window"
+msgstr ""
+
+msgid "FCR_ custom"
+msgstr ""
+
+msgid "Frame custom corner radius"
+msgstr ""
+
+msgid "Animation steps"
+msgstr ""
+
+msgid "Animations duration"
+msgstr ""
+
+msgid "Stacked widget transitions enabled"
+msgstr ""
+
+msgid "Progress bar animated"
+msgstr ""
+
+msgid "Progress bar busy step duration"
+msgstr ""
+
+msgid "Scroll bar separator"
+msgstr ""
+
+msgid "Scroll bar top bottom margins"
+msgstr ""
+
+msgid "Scroll bar add line buttons"
+msgstr ""
+
+msgid "Scroll bar sub line buttons"
+msgstr ""
+
+msgid "Scroll bar top one button spacing"
+msgstr ""
+
+msgid "Scroll bar bottom one button spacing"
+msgstr ""
+
+msgid "Scroll bar top two button spacing"
+msgstr ""
+
+msgid "Scroll bar bottom two button spacing"
+msgstr ""
+
+msgid "Scroll bar auto hide arrows"
+msgstr ""
+
+msgid "Scroll bar slider thickness mouse over"
+msgstr ""
+
+msgid "Scroll bar slider thickness mouse not over percent"
+msgstr ""
+
+msgid "Scroll bar slider padding"
+msgstr ""
+
+msgid "Scroll bar min slider height"
+msgstr ""
+
+msgid "Mnemonics mode"
+msgstr ""
+
+msgid "MN_NEVER"
+msgstr ""
+
+msgid "MN_AUTO"
+msgstr ""
+
+msgid "MN_ALWAYS"
+msgstr ""
+
+msgid "Tool bar draw item separator"
+msgstr ""
+
+msgid "View draw focus indicator"
+msgstr ""
+
+msgid "Slider draw tick marks"
+msgstr ""
+
+msgid "View draw tree branch lines"
+msgstr ""
+
+msgid "View invert sort indicator"
+msgstr ""
+
+msgid "Tab bar draw centered tabs"
+msgstr ""
+
+msgid "Button gradient"
+msgstr ""
+
+msgid "Dock widget draw frame"
+msgstr ""
+
+msgid "Side panel draw frame"
+msgstr ""
+
+msgid "Menu item draw strong focus"
+msgstr ""
+
+msgid "Window drag mode"
+msgstr ""
+
+msgid "WD_NONE"
+msgstr ""
+
+msgid "WD_MINIMAL"
+msgstr ""
+
+msgid "WD_FULL"
+msgstr ""
+
+msgid "Window drag white list"
+msgstr ""
+
+msgid "Window drag black list"
+msgstr ""
+
+msgid "Splitter proxy enabled"
+msgstr ""
+
+msgid "Splitter proxy width"
+msgstr ""
+
+msgid "Widget explorer enabled"
+msgstr ""
+
+msgid "Draw widget rects"
+msgstr ""
+
+msgid "Menu opacity"
+msgstr ""
+
+msgid "Style"
+msgstr ""
+
+msgid "Select Layout - BTree"
+msgstr ""
+
+msgid "Select Layout - Cascade"
+msgstr ""
+
+msgid "Select Layout - Columns"
+msgstr ""
+
+msgid "Decrease"
+msgstr ""
+
+msgid "BTree: Decrease Split Ratio"
+msgstr ""
+
+msgid "Toggle Float All"
+msgstr ""
+
+msgid "Select Layout - Floating"
+msgstr ""
+
+msgid "Focus Down"
+msgstr ""
+
+msgid "Focus Left"
+msgstr ""
+
+msgid "Focus Next"
+msgstr ""
+
+msgid "Focus Previous"
+msgstr ""
+
+msgid "Focus Right"
+msgstr ""
+
+msgid "Focus Up"
+msgstr ""
+
+msgid "Grow Height"
+msgstr ""
+
+msgid "Increase"
+msgstr ""
+
+msgid "BTree: Increase Split Ratio"
+msgstr ""
+
+msgid "Layout Chooser"
+msgstr ""
+
+msgid "Lower Surface Capacity"
+msgstr ""
+
+msgid "Alter Register"
+msgstr ""
+
+msgid "Select Layout - Monocle"
+msgstr ""
+
+msgid "BTree: Move To Root"
+msgstr ""
+
+msgid "Next Layout"
+msgstr ""
+
+msgid "BTree: Clear Preselection"
+msgstr ""
+
+msgid "BTree: Preselect Down"
+msgstr ""
+
+msgid "BTree: Preselect Left"
+msgstr ""
+
+msgid "BTree: Preselect Right"
+msgstr ""
+
+msgid "BTree: Preselect Up"
+msgstr ""
+
+msgid "Previous Layout"
+msgstr ""
+
+msgid "Select Layout - Quarter"
+msgstr ""
+
+msgid "Raise Surface Capacity"
+msgstr ""
+
+msgid "Rotate"
+msgstr ""
+
+msgid "Rotate Part"
+msgstr ""
+
+msgid "Scrolling - Center Column"
+msgstr ""
+
+msgid "Scrolling - Consume or Expel Left"
+msgstr ""
+
+msgid "Scrolling - Consume or Expel Right"
+msgstr ""
+
+msgid "Scrolling - Fit Active Column"
+msgstr ""
+
+msgid "Scrolling - Fit All Columns"
+msgstr ""
+
+msgid "Scrolling - Fit Visible Columns"
+msgstr ""
+
+msgid "Select Layout - Scrolling"
+msgstr ""
+
+msgid "Scrolling - Promote Window to Column"
+msgstr ""
+
+msgid "Scrolling - Swap Column Left"
+msgstr ""
+
+msgid "Scrolling - Swap Column Right"
+msgstr ""
+
+msgid "Set master"
+msgstr ""
+
+msgid "Move Down/Next"
+msgstr ""
+
+msgid "Move Left"
+msgstr ""
+
+msgid "Move Right"
+msgstr ""
+
+msgid "Move Up/Prev"
+msgstr ""
+
+msgid "Shrink Height"
+msgstr ""
+
+msgid "Shrink Width"
+msgstr ""
+
+msgid "Select Layout - Spiral"
+msgstr ""
+
+msgid "Select Layout - Spread"
+msgstr ""
+
+msgid "Select Layout - Stacked"
+msgstr ""
+
+msgid "Select Layout - Stair"
+msgstr ""
+
+msgid "BTree: Swap Split"
+msgstr ""
+
+msgid "Select Layout - Tile"
+msgstr ""
+
+msgid "Toggle Float"
+msgstr ""
+
+msgid "BTree: Toggle Pseudotile"
+msgstr ""
+
+msgid "Select Layout -  Three Column"
+msgstr ""
+
+msgid "Grow Width"
+msgstr ""
+
+msgid "Toggle Dock"
+msgstr ""

@@ -8,9 +8,11 @@
 
 #include <KConfig>
 #include <KConfigGroup>
+#include <KLocalizedString>
 #include <KSharedConfig>
 
 #include <QColor>
+#include <QCoreApplication>
 #include <QDBusConnection>
 #include <QDBusMessage>
 #include <QDomDocument>
@@ -24,6 +26,26 @@ namespace
 const QString kwinrc = QStringLiteral("kwinrc");
 const QString scriptGroup = QStringLiteral("Script-plasmyr");
 const QString decorationFile = QStringLiteral("plasmyr/plasmyrrc");
+
+// While set, translated() collects the strings it is asked for instead of
+// translating them; Backend::translatableStrings() uses this.
+QStringList *collected = nullptr;
+
+/* The texts in the schemas are English and not part of any catalog of their
+ * owners that this app could use, so they are translated in the app's own
+ * catalog like its other strings. */
+QString translated(const QString &text)
+{
+    if (text.isEmpty()) {
+        return text;
+    }
+    if (collected) {
+        collected->append(text);
+        return text;
+    }
+    const QByteArray utf8 = text.toUtf8();
+    return ki18nd("plasmyr-settings", utf8.constData()).toString();
+}
 
 /* "WindowOutlineThickness" -> "Window outline thickness" */
 QString humanize(const QString &key)
@@ -88,9 +110,9 @@ QVariantMap readEntry(const QDomElement &element, const QString &key, const QStr
     entry[QStringLiteral("key")] = key;
     entry[QStringLiteral("type")] = element.attribute(QStringLiteral("type")).trimmed().toLower();
     const QString label = childText(element, QStringLiteral("label"));
-    entry[QStringLiteral("label")] = label.isEmpty() ? humanize(key) : label;
+    entry[QStringLiteral("label")] = translated(label.isEmpty() ? humanize(key) : label);
     const QString tooltip = childText(element, QStringLiteral("tooltip"));
-    entry[QStringLiteral("tooltip")] = tooltip.isEmpty() ? childText(element, QStringLiteral("whatsthis")) : tooltip;
+    entry[QStringLiteral("tooltip")] = translated(tooltip.isEmpty() ? childText(element, QStringLiteral("whatsthis")) : tooltip);
 
     QString defaultText;
     for (QDomElement d = element.firstChildElement(QStringLiteral("default")); !d.isNull(); d = d.nextSiblingElement(QStringLiteral("default"))) {
@@ -117,7 +139,7 @@ QVariantMap readEntry(const QDomElement &element, const QString &key, const QStr
     for (QDomElement c = choicesElement.firstChildElement(QStringLiteral("choice")); !c.isNull(); c = c.nextSiblingElement(QStringLiteral("choice"))) {
         const QString name = c.attribute(QStringLiteral("name"));
         const QString choiceLabel = childText(c, QStringLiteral("label"));
-        choices.append(QVariantMap{{QStringLiteral("name"), name}, {QStringLiteral("label"), choiceLabel.isEmpty() ? humanize(name) : choiceLabel}});
+        choices.append(QVariantMap{{QStringLiteral("name"), name}, {QStringLiteral("label"), translated(choiceLabel.isEmpty() ? humanize(name) : choiceLabel)}});
     }
     entry[QStringLiteral("choices")] = choices;
     entry[QStringLiteral("defaultValue")] = typedDefault(entry);
@@ -164,7 +186,7 @@ QVariantList Backend::schema(const QString &dataPath, const QStringList &skipGro
                 entries.append(readEntry(e, expanded, v.text().trimmed()));
             }
         }
-        groups.append(QVariantMap{{QStringLiteral("name"), groupName}, {QStringLiteral("label"), humanize(groupName)}, {QStringLiteral("entries"), entries}});
+        groups.append(QVariantMap{{QStringLiteral("name"), groupName}, {QStringLiteral("label"), translated(humanize(groupName))}, {QStringLiteral("entries"), entries}});
     }
     return groups;
 }
@@ -295,6 +317,7 @@ QVariantList Backend::shortcuts() const
         }
         QString label = second < 0 ? name : raw.mid(second + 1);
         label.remove(QRegularExpression(QStringLiteral("^Plasmyr:\\s*")));
+        label = translated(label);
         list.append(QVariantMap{{QStringLiteral("name"), name}, {QStringLiteral("keys"), active.replace(QLatin1Char('\t'), QStringLiteral(", "))}, {QStringLiteral("label"), label}});
     }
     std::sort(list.begin(), list.end(), [](const QVariant &a, const QVariant &b) {
@@ -372,4 +395,24 @@ void Backend::applyNow()
     if (reconfigure) {
         call(QStringLiteral("/KWin"), QStringLiteral("org.kde.KWin"), QStringLiteral("reconfigure"));
     }
+}
+
+QStringList Backend::translatableStrings(const QStringList &schemaPaths)
+{
+    QStringList out;
+    collected = &out;
+    Backend backend;
+    for (const QString &path : schemaPaths) {
+        backend.schema(path);
+    }
+    backend.shortcuts();
+    collected = nullptr;
+    out.removeDuplicates();
+    return out;
+}
+
+void Backend::restart() const
+{
+    QProcess::startDetached(QCoreApplication::applicationFilePath(), QCoreApplication::arguments().mid(1));
+    QCoreApplication::quit();
 }

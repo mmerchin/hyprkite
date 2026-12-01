@@ -1,0 +1,1978 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: plasmyr-settings\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Reset to default"
+msgstr "Сбросить по умолчанию"
+
+msgid "Plasmyr Settings"
+msgstr "Настройки Plasmyr"
+
+msgid "Overview"
+msgstr "Обзор"
+
+msgid "Tiling"
+msgstr "Мозаичное размещение"
+
+msgid "Window Decoration"
+msgstr "Оформление окон"
+
+msgid "Application Style"
+msgstr "Стиль приложений"
+
+msgid "Shortcuts"
+msgstr "Комбинации клавиш"
+
+msgid "Support"
+msgstr "Поддержка"
+
+msgid "Binary Tree (Dwindle) layout"
+msgstr "Схема «Двоичное дерево» (Dwindle)"
+
+msgid "Scrolling layout"
+msgstr "Схема «Прокрутка»"
+
+msgid "Tile layout"
+msgstr "Схема «Плитка»"
+
+msgid "Monocle layout"
+msgstr "Схема «Монокль»"
+
+msgid "Three Column layout"
+msgstr "Схема «Три колонки»"
+
+msgid "Spiral layout"
+msgstr "Схема «Спираль»"
+
+msgid "Quarter layout"
+msgstr "Схема «Четверти»"
+
+msgid "Stacked layout"
+msgstr "Схема «Стопка»"
+
+msgid "Columns layout"
+msgstr "Схема «Колонки»"
+
+msgid "Spread layout"
+msgstr "Схема «Распределение»"
+
+msgid "Stair layout"
+msgstr "Схема «Лестница»"
+
+msgid "Cascade layout"
+msgstr "Схема «Каскад»"
+
+msgid "Floating layout"
+msgstr "Схема «Плавающие окна»"
+
+msgid "Gaps and window size"
+msgstr "Отступы и размер окон"
+
+msgid "Screens and desktops"
+msgstr "Экраны и рабочие столы"
+
+msgid "Focus and pointer"
+msgstr "Фокус и указатель"
+
+msgid "Window rules"
+msgstr "Правила для окон"
+
+msgid "Floating windows"
+msgstr "Плавающие окна"
+
+msgid "Dock"
+msgstr "Док"
+
+msgid "Shortcut behaviour"
+msgstr "Поведение комбинаций клавиш"
+
+msgid "Logging"
+msgstr "Журналирование"
+
+msgid "Other"
+msgstr "Прочее"
+
+msgid "General"
+msgstr "Общие"
+
+msgid "Title bar and buttons"
+msgstr "Заголовок окна и кнопки"
+
+msgid "System icons"
+msgstr "Системные значки"
+
+msgid "Button size and spacing"
+msgstr "Размер кнопок и отступы"
+
+msgid "Button colors"
+msgstr "Цвета кнопок"
+
+msgid "Button behaviour"
+msgstr "Поведение кнопок"
+
+msgid "Title bar spacing"
+msgstr "Отступы заголовка окна"
+
+msgid "Title bar opacity"
+msgstr "Непрозрачность заголовка окна"
+
+msgid "Window outline"
+msgstr "Контур окна"
+
+msgid "Shadow"
+msgstr "Тень"
+
+msgid "Per-application exceptions and presets have their own editor."
+msgstr "Для исключений и предустановок для отдельных приложений есть собственный редактор."
+
+msgid "Exceptions and Presets…"
+msgstr "Исключения и предустановки…"
+
+msgid "Language"
+msgstr "Язык"
+
+msgid "Language:"
+msgstr "Язык:"
+
+msgid "System default"
+msgstr "Системный по умолчанию"
+
+msgid "The new language is used after a restart."
+msgstr "Новый язык будет использоваться после перезапуска."
+
+msgid "Restart Now"
+msgstr "Перезапустить"
+
+msgid "Components"
+msgstr "Компоненты"
+
+msgid "Arranges windows automatically, like Hyprland."
+msgstr "Автоматически упорядочивает окна, как в Hyprland."
+
+msgid "Clip effect"
+msgstr "Эффект обрезки"
+
+msgid "Lets tiles crop windows that will not shrink to fit, instead of leaving them larger than their tile."
+msgstr "Позволяет плиткам обрезать окна, которые не уменьшаются до нужного размера, вместо того чтобы оставлять их больше плитки."
+
+msgid "Plasmyr window decoration"
+msgstr "Оформление окон Plasmyr"
+
+msgid "Title bars, borders, rounded corners and the window outline. Off: Breeze."
+msgstr "Заголовки окон, рамки, скруглённые углы и контур окна. Если выключено — Breeze."
+
+msgid "Plasmyr application style"
+msgstr "Стиль приложений Plasmyr"
+
+msgid "Buttons, scroll bars and frames inside applications. Takes effect in newly started applications. Off: Breeze."
+msgstr "Кнопки, полосы прокрутки и рамки внутри приложений. Применяется к вновь запущенным приложениям. Если выключено — Breeze."
+
+msgid "Common settings"
+msgstr "Общие параметры"
+
+msgid "Every other option is on the Tiling, Window Decoration and Application Style pages. Changes apply at once."
+msgstr "Все остальные параметры находятся на страницах «Мозаичное размещение», «Оформление окон» и «Стиль приложений». Изменения применяются сразу."
+
+msgid "Search %1 settings"
+msgstr "Поиск параметров: %1"
+
+msgid "This component is not installed"
+msgstr "Этот компонент не установлен"
+
+msgid "Could not find %1. Reinstall the Plasmyr package."
+msgstr "Не удалось найти %1. Переустановите пакет Plasmyr."
+
+msgid "No setting matches the search"
+msgstr "Нет параметров, соответствующих запросу"
+
+msgid "Search %1 shortcuts"
+msgstr "Поиск комбинаций клавиш: %1"
+
+msgid "Edit Shortcuts…"
+msgstr "Изменить комбинации клавиш…"
+
+msgid "Refresh"
+msgstr "Обновить"
+
+msgid "No Plasmyr shortcuts yet"
+msgstr "Комбинаций клавиш Plasmyr пока нет"
+
+msgid "They appear after tiling has been switched on once."
+msgstr "Они появятся после первого включения мозаичного размещения."
+
+msgid "Not set"
+msgstr "Не задано"
+
+msgid "Support Plasmyr Development"
+msgstr "Поддержать разработку Plasmyr"
+
+msgid "If you found this tool useful and want me to continue developing it, you can buy me a coffee!"
+msgstr "Если этот инструмент оказался полезным и вы хотите, чтобы я продолжал его развивать, можете угостить меня кофе!"
+
+msgid "☕ Buy Me a Coffee"
+msgstr "☕ Угостить кофе"
+
+msgid "Scan the code with your phone to open the page."
+msgstr "Отсканируйте код телефоном, чтобы открыть страницу."
+
+msgid "Plasmyr is built on <a href=\"https://codeberg.org/anametologin/Krohnkite\">Krohnkite</a> by Eon S. Jeon and anametologin (MIT) and <a href=\"https://github.com/paulmcauley/klassy\">Klassy</a> by Paul A McAuley (GPL). Thank you!"
+msgstr "Plasmyr основан на <a href=\"https://codeberg.org/anametologin/Krohnkite\">Krohnkite</a> от Eon S. Jeon и anametologin (MIT) и <a href=\"https://github.com/paulmcauley/klassy\">Klassy</a> от Paul A McAuley (GPL). Спасибо!"
+
+msgid "Tiling, window decoration, application style and shortcuts in one place"
+msgstr "Мозаичное размещение, оформление окон, стиль приложений и комбинации клавиш в одном месте"
+
+msgid "Based on Krohnkite and Klassy"
+msgstr "Основано на Krohnkite и Klassy"
+
+msgid "Enable Tile layout"
+msgstr "Включить схему «Плитка»"
+
+msgid "Tile layout order"
+msgstr "Порядок схемы «Плитка»"
+
+msgid "How many tiles can a layout contain before windows start floating or moving to another screen"
+msgstr "Сколько плиток может содержать схема, прежде чем окна станут плавающими или переместятся на другой экран"
+
+msgid "Tile layout initial rotation angle"
+msgstr "Начальный угол поворота схемы «Плитка»"
+
+msgid "Enable Monocle layout"
+msgstr "Включить схему «Монокль»"
+
+msgid "Monocle layout order"
+msgstr "Порядок схемы «Монокль»"
+
+msgid "Always maximize windows in Monocle layout"
+msgstr "Всегда разворачивать окна в схеме «Монокль»"
+
+msgid "Minimize other tiles than the current one in Monocle layout"
+msgstr "Сворачивать все плитки, кроме текущей, в схеме «Монокль»"
+
+msgid "Enable Three Column layout"
+msgstr "Включить схему «Три колонки»"
+
+msgid "Three Column layout order"
+msgstr "Порядок схемы «Три колонки»"
+
+msgid "Enable Spiral layout"
+msgstr "Включить схему «Спираль»"
+
+msgid "Spiral layout order"
+msgstr "Порядок схемы «Спираль»"
+
+msgid "Enable Quarter layout"
+msgstr "Включить схему «Четверти»"
+
+msgid "Quarter layout order"
+msgstr "Порядок схемы «Четверти»"
+
+msgid "Reset Quarter layout after closing a window"
+msgstr "Сбрасывать схему «Четверти» после закрытия окна"
+
+msgid "Enable Stacked layout"
+msgstr "Включить схему «Стопка»"
+
+msgid "Stacked layout order"
+msgstr "Порядок схемы «Стопка»"
+
+msgid "Enable Columns layout"
+msgstr "Включить схему «Колонки»"
+
+msgid "Columns layout order"
+msgstr "Порядок схемы «Колонки»"
+
+msgid "Columns layout initial rotation angle"
+msgstr "Начальный угол поворота схемы «Колонки»"
+
+msgid "Enable/disable creating a new window in the shortest column"
+msgstr "Включить/выключить создание нового окна в самой короткой колонке"
+
+msgid "Columns layout default configuration."
+msgstr "Конфигурация схемы «Колонки» по умолчанию."
+
+msgid "Apply the \"Config\" to newly added columns."
+msgstr "Применять «Config» к новым колонкам."
+
+msgid "Limit the maximum number of columns in the columns layout according to the \"Config\"."
+msgstr "Ограничивать максимальное число колонок в схеме «Колонки» согласно «Config»."
+
+msgid "Enable Spread layout"
+msgstr "Включить схему «Распределение»"
+
+msgid "Spread layout order"
+msgstr "Порядок схемы «Распределение»"
+
+msgid "Spread layout space between tiles (percent)"
+msgstr "Промежуток между плитками в схеме «Распределение» (в процентах)"
+
+msgid "Enable Floating layout"
+msgstr "Включить схему «Плавающие окна»"
+
+msgid "Floating layout order"
+msgstr "Порядок схемы «Плавающие окна»"
+
+msgid "Enable Stair layout"
+msgstr "Включить схему «Лестница»"
+
+msgid "Stair layout order"
+msgstr "Порядок схемы «Лестница»"
+
+msgid "Reverse the stair layout's orientation"
+msgstr "Изменить направление схемы «Лестница» на обратное"
+
+msgid "Enable Binary Tree layout"
+msgstr "Включить схему «Двоичное дерево»"
+
+msgid "BTree layout order"
+msgstr "Порядок схемы «Двоичное дерево»"
+
+msgid "Share of the first (left/top) window when a binary tree split is created"
+msgstr "Доля первого (левого/верхнего) окна при создании разделения двоичного дерева"
+
+msgid "A binary tree area is split side by side when its width is at least its height times this value"
+msgstr "Область двоичного дерева делится по горизонтали, если её ширина не меньше высоты, умноженной на это значение"
+
+msgid "Side a new window takes in the binary tree: 0 new window position, 1 pointer side, 2 first, 3 second"
+msgstr "Сторона, которую занимает новое окно в двоичном дереве: 0 — позиция нового окна, 1 — сторона указателя, 2 — первая, 3 — вторая"
+
+msgid "Choose the binary tree split direction and side from the pointer position inside the split window"
+msgstr "Выбирать направление и сторону разделения двоичного дерева по положению указателя внутри разделяемого окна"
+
+msgid "Split the binary tree window under the pointer instead of the focused window"
+msgstr "Разделять окно двоичного дерева под указателем, а не окно в фокусе"
+
+msgid "Binary tree splits keep their direction when their area changes shape"
+msgstr "Разделения двоичного дерева сохраняют направление при изменении формы области"
+
+msgid "Resizing a binary tree window moves only the grabbed edge"
+msgstr "При изменении размера окна двоичного дерева двигается только захваченный край"
+
+msgid "A binary tree preselected direction stays until it is cleared"
+msgstr "Предварительно выбранное направление в двоичном дереве сохраняется до сброса"
+
+msgid "Enable Cascade layout"
+msgstr "Включить схему «Каскад»"
+
+msgid "Cascade layout order"
+msgstr "Порядок схемы «Каскад»"
+
+msgid "Enable Scrolling layout"
+msgstr "Включить схему «Прокрутка»"
+
+msgid "Scrolling layout order"
+msgstr "Порядок схемы «Прокрутка»"
+
+msgid "Width of a new scrolling column as a fraction of the screen (0.05 - 1)"
+msgstr "Ширина новой колонки прокрутки как доля экрана (0.05 - 1)"
+
+msgid "A lone scrolling column fills the screen"
+msgstr "Единственная колонка прокрутки заполняет экран"
+
+msgid "How the view follows the focused column: 0 - center, 1 - fit, 2 - clamped center"
+msgstr "Как вид следует за колонкой в фокусе: 0 — по центру, 1 — вписать, 2 — по центру с ограничением"
+
+msgid "Column width presets cycled by Increase and Decrease"
+msgstr "Предустановки ширины колонки, перебираемые действиями «Увеличить» и «Уменьшить»"
+
+msgid "Column focus wraps around the ends of the tape"
+msgstr "Фокус колонок переходит через концы ленты"
+
+msgid "Column swaps wrap around the ends of the tape"
+msgstr "Обмен колонок переходит через концы ленты"
+
+msgid "Move windows to next screen if surface(or layout) capacity is exceeded"
+msgstr "Перемещать окна на следующий экран при превышении вместимости поверхности (или схемы)"
+
+msgid "The order of the left screen to move exceeded windows"
+msgstr "Очерёдность левого экрана для перемещения лишних окон"
+
+msgid "The order of the Top screen to move exceeded windows"
+msgstr "Очерёдность верхнего экрана для перемещения лишних окон"
+
+msgid "The order of the Right screen to move exceeded windows"
+msgstr "Очерёдность правого экрана для перемещения лишних окон"
+
+msgid "The order of the Bottom screen to move exceeded windows"
+msgstr "Очерёдность нижнего экрана для перемещения лишних окон"
+
+msgid "The order of the left Virtual Desktop to move exceeded windows"
+msgstr "Очерёдность левого виртуального рабочего стола для перемещения лишних окон"
+
+msgid "The order of the Top Virtual Desktop to move exceeded windows"
+msgstr "Очерёдность верхнего виртуального рабочего стола для перемещения лишних окон"
+
+msgid "The order of the Right Virtual Desktop to move exceeded windows"
+msgstr "Очерёдность правого виртуального рабочего стола для перемещения лишних окон"
+
+msgid "The order of the Bottom Virtual Desktop to move exceeded windows"
+msgstr "Очерёдность нижнего виртуального рабочего стола для перемещения лишних окон"
+
+msgid "Which overcapacity windows to evict: 0 - last focused, 1 - oldest"
+msgstr "Какие окна сверх вместимости вытеснять: 0 — последнее в фокусе, 1 — самое старое"
+
+msgid "How to handle overcapacity windows: 0 - float, 1 - minimize"
+msgstr "Что делать с окнами сверх вместимости: 0 — сделать плавающими, 1 — свернуть"
+
+msgid "Allow shortcut moves to a full surface"
+msgstr "Разрешить перемещение комбинациями клавиш на заполненную поверхность"
+
+msgid "Define surfaces with user lable. Surface=userLabel"
+msgstr "Определение поверхностей с пользовательскими метками. Поверхность=метка"
+
+msgid "Surfaces settings change the default parameters for the surface"
+msgstr "Параметры поверхностей изменяют параметры поверхности по умолчанию"
+
+msgid "Gap between tiles and screen borders (Left)"
+msgstr "Отступ между плитками и краями экрана (слева)"
+
+msgid "Gap between tiles and screen borders (Right)"
+msgstr "Отступ между плитками и краями экрана (справа)"
+
+msgid "Gap between tiles and screen borders (Top)"
+msgstr "Отступ между плитками и краями экрана (сверху)"
+
+msgid "Gap between tiles and screen borders (Bottom)"
+msgstr "Отступ между плитками и краями экрана (снизу)"
+
+msgid "Gap between tiles in Tile layout"
+msgstr "Отступ между плитками в схеме «Плитка»"
+
+msgid "Override default screen gaps"
+msgstr "Переопределить отступы экрана по умолчанию"
+
+msgid "Limit the width of tiles"
+msgstr "Ограничивать ширину плиток"
+
+msgid "Ratio of maximum tile width to the height of screen"
+msgstr "Отношение максимальной ширины плитки к высоте экрана"
+
+msgid "Time Duration in milliseconds for alter register"
+msgstr "Длительность переключения регистра в миллисекундах"
+
+msgid "Plasmyr alter register shorcut works as a switcher"
+msgstr "Комбинация клавиш переключения регистра Plasmyr работает как переключатель"
+
+msgid "Push twice the alter register shortcut to enable/disable the register"
+msgstr "Дважды нажмите комбинацию клавиш переключения регистра, чтобы включить/выключить регистр"
+
+msgid "Max waiting time the sequence of shortcuts."
+msgstr "Максимальное время ожидания последовательности комбинаций клавиш."
+
+msgid "Case Insensitive. Redefining the default keybindings (see the wiki for details)"
+msgstr "Без учёта регистра. Переопределение комбинаций клавиш по умолчанию (подробнее см. в wiki)"
+
+msgid "Adjust layout with mouse"
+msgstr "Изменять схему мышью"
+
+msgid "Adjust as window is being resized"
+msgstr "Изменять во время изменения размера окна"
+
+msgid "What types of window can be focused using Plasmyr's focus keys."
+msgstr "Какие типы окон можно фокусировать клавишами фокуса Plasmyr."
+
+msgid "What types of window can be focused using Plasmyr's meta focus shortcuts."
+msgstr "Какие типы окон можно фокусировать meta-комбинациями клавиш фокуса Plasmyr."
+
+msgid "Focusing/moving windows across screens in normal shortcut mode"
+msgstr "Фокусировка/перемещение окон между экранами в обычном режиме комбинаций клавиш"
+
+msgid "Focusing/moving windows across VDesktops in normal shortcut mode"
+msgstr "Фокусировка/перемещение окон между виртуальными рабочими столами в обычном режиме комбинаций клавиш"
+
+msgid "Focusing/moving windows across screens in meta shortcut mode"
+msgstr "Фокусировка/перемещение окон между экранами в meta-режиме комбинаций клавиш"
+
+msgid "Focusing/moving windows across VDesktops in meta shortcut mode"
+msgstr "Фокусировка/перемещение окон между виртуальными рабочими столами в meta-режиме комбинаций клавиш"
+
+msgid "Move mouse cursor to the center of a window/screen when it becomes focused"
+msgstr "Перемещать курсор мыши в центр окна/экрана при получении фокуса"
+
+msgid "Move the pointer on focus only when focus changes through a Plasmyr shortcut"
+msgstr "Перемещать указатель при смене фокуса только если фокус сменён комбинацией клавиш Plasmyr"
+
+msgid "Move mouse cursor to the center of the focused window when it is resized"
+msgstr "Перемещать курсор мыши в центр окна в фокусе при изменении его размера"
+
+msgid "Move mouse cursor to the center of a window that opens, or of the newly focused window when one closes"
+msgstr "Перемещать курсор мыши в центр открывшегося окна или окна, получившего фокус после закрытия другого"
+
+msgid "The position every new window in the screen window array"
+msgstr "Позиция каждого нового окна в списке окон экрана"
+
+msgid "Ignore windows with certain classes(comma-separated list)"
+msgstr "Игнорировать окна с указанными классами (список через запятую)"
+
+msgid "Class rules also match the resource name (instance or executable name)"
+msgstr "Правила по классу также сопоставляются с именем ресурса (имя экземпляра или исполняемого файла)"
+
+msgid "Ignore windows with certain string in title(comma-separated list)"
+msgstr "Игнорировать окна с указанной строкой в заголовке (список через запятую)"
+
+msgid "Ignore windows with specific role(comma-separated list)"
+msgstr "Игнорировать окна с указанной ролью (список через запятую)"
+
+msgid "Do not apply tiling on some activities(comma-separated list of activity names)"
+msgstr "Не применять мозаичное размещение в некоторых комнатах (список названий комнат через запятую)"
+
+msgid "Do not apply tiling on some screens(comma-separated list of screen names)"
+msgstr "Не применять мозаичное размещение на некоторых экранах (список названий экранов через запятую)"
+
+msgid "Do not apply tiling on some virtual desktops(comma-separated list of virtual desktops names)"
+msgstr "Не применять мозаичное размещение на некоторых виртуальных рабочих столах (список названий рабочих столов через запятую)"
+
+msgid "Don't tile any windows by default"
+msgstr "По умолчанию не размещать окна мозаикой"
+
+msgid "Tile windows with certain classes(comma-separated list)"
+msgstr "Размещать мозаикой окна с указанными классами (список через запятую)"
+
+msgid "Assigning number of layout to screen(output) by default"
+msgstr "Назначение номера схемы экрану (выходу) по умолчанию"
+
+msgid "Will Plasmyr override native window float size"
+msgstr "Переопределять ли Plasmyr собственный размер плавающего окна"
+
+msgid "The initial width of a floating window in percent of the screen width."
+msgstr "Начальная ширина плавающего окна в процентах от ширины экрана."
+
+msgid "The initial height of a floating window in percent of the screen height."
+msgstr "Начальная высота плавающего окна в процентах от высоты экрана."
+
+msgid "Randomize the initial position of floating window."
+msgstr "Случайная начальная позиция плавающего окна."
+
+msgid "Percentage of the range from the left border of the screen to the window placed in the center of the screen.Determines the randomization spread."
+msgstr "Процент диапазона от левого края экрана до окна, размещённого в центре экрана. Определяет разброс случайного позиционирования."
+
+msgid "Percentage of the range from the top of the screen to the window placed in the center of the screen.Determines the randomization spread."
+msgstr "Процент диапазона от верхнего края экрана до окна, размещённого в центре экрана. Определяет разброс случайного позиционирования."
+
+msgid "What percentage of the screen width will the floating window expand or contract by each time the keyboard shortcut is pressed?"
+msgstr "На сколько процентов ширины экрана плавающее окно расширяется или сужается при каждом нажатии комбинации клавиш?"
+
+msgid "What percentage of the screen height will the floating window expand or contract by each time the keyboard shortcut is pressed?"
+msgstr "На сколько процентов высоты экрана плавающее окно расширяется или сужается при каждом нажатии комбинации клавиш?"
+
+msgid "by default all new windows become floating"
+msgstr "по умолчанию все новые окна становятся плавающими"
+
+msgid "Automatically float utility windows (Dialog, Splash, Utility)"
+msgstr "Автоматически делать плавающими служебные окна (Dialog, Splash, Utility)"
+
+msgid "The order of the docked window in the dock"
+msgstr "Очерёдность пристыкованного окна в доке"
+
+msgid "The default height of a horizontal docked window in percent"
+msgstr "Высота горизонтального пристыкованного окна по умолчанию, в процентах"
+
+msgid "The default width of a horizontal docked window in percent"
+msgstr "Ширина горизонтального пристыкованного окна по умолчанию, в процентах"
+
+msgid "The default Gap of a horizontal docked window in pixels"
+msgstr "Отступ горизонтального пристыкованного окна по умолчанию, в пикселях"
+
+msgid "The default Vertical Gap of a horizontal docked window in pixels"
+msgstr "Вертикальный отступ горизонтального пристыкованного окна по умолчанию, в пикселях"
+
+msgid "The default Alignment of a horizontal docked window which can be Center , Left, Right"
+msgstr "Выравнивание горизонтального пристыкованного окна по умолчанию: по центру, слева, справа"
+
+msgid "The default vertical Alignment of a horizontal docked window which can be Edge Screen, Middle, Center Screen"
+msgstr "Вертикальное выравнивание горизонтального пристыкованного окна по умолчанию: у края экрана, посередине, по центру экрана"
+
+msgid "The default height of a vertical docked window in percent"
+msgstr "Высота вертикального пристыкованного окна по умолчанию, в процентах"
+
+msgid "The default width of a vertical docked window in percent"
+msgstr "Ширина вертикального пристыкованного окна по умолчанию, в процентах"
+
+msgid "The default horizontal Gap of a vertical docked window in pixels"
+msgstr "Горизонтальный отступ вертикального пристыкованного окна по умолчанию, в пикселях"
+
+msgid "The default Gap of a vertical docked window in pixels"
+msgstr "Отступ вертикального пристыкованного окна по умолчанию, в пикселях"
+
+msgid "The default horizontal Alignment of a vertical docked window which can be Edge Screen, Middle or Center Screen"
+msgstr "Горизонтальное выравнивание вертикального пристыкованного окна по умолчанию: у края экрана, посередине или по центру экрана"
+
+msgid "The default vertical Alignment of a vertical docked window which can be Center, Top, Bottom"
+msgstr "Вертикальное выравнивание вертикального пристыкованного окна по умолчанию: по центру, сверху, снизу"
+
+msgid "Dock settings change the default parameters for the surface"
+msgstr "Параметры дока изменяют параметры поверхности по умолчанию"
+
+msgid "Dock default settings for WindowClass which with high priority."
+msgstr "Параметры дока по умолчанию для классов окон (с высоким приоритетом)."
+
+msgid "What layer will have tiled windows"
+msgstr "На каком слое находятся окна мозаики"
+
+msgid "What layer will have floated windows"
+msgstr "На каком слое находятся плавающие окна"
+
+msgid "The sole window width in percent."
+msgstr "Ширина единственного окна в процентах."
+
+msgid "The sole window height in percent."
+msgstr "Высота единственного окна в процентах."
+
+msgid "Do not draw borders around sole window"
+msgstr "Не рисовать рамки вокруг единственного окна"
+
+msgid "Do not draw gaps around sole window"
+msgstr "Не делать отступы вокруг единственного окна"
+
+msgid "Override sole the window size by output"
+msgstr "Переопределять размер единственного окна для отдельных выходов"
+
+msgid "Treat the size a tiled window keeps when it refuses a smaller tile as its minimum size"
+msgstr "Считать размер, который окно мозаики сохраняет, отказываясь от меньшей плитки, его минимальным размером"
+
+msgid "Clip tiled windows that stay larger than their tile, as Hyprland does"
+msgstr "Обрезать окна мозаики, остающиеся больше своей плитки, как это делает Hyprland"
+
+msgid "(Experimental)If enable make all windows floating if they minimum size to large for tile"
+msgstr "(Экспериментально) Если включено, делать плавающими все окна, минимальный размер которых слишком велик для плитки"
+
+msgid "If enable make all windows floating if the maximum size to small for tile"
+msgstr "Если включено, делать плавающими все окна, максимальный размер которых слишком мал для плитки"
+
+msgid "Duration of pop-up notifications"
+msgstr "Длительность всплывающих уведомлений"
+
+msgid "Use separate layouts and window split ratios per activity."
+msgstr "Отдельные схемы и пропорции разделения окон для каждой комнаты."
+
+msgid "Use separate layouts and window split ratios per desktop."
+msgstr "Отдельные схемы и пропорции разделения окон для каждого рабочего стола."
+
+msgid "Remove borders of tiled windows"
+msgstr "Удалять рамки у окон мозаики"
+
+msgid "Enable Virtual Keyboard support. 5DBus request when window becomes active."
+msgstr "Включить поддержку виртуальной клавиатуры. Запрос DBus при активации окна."
+
+msgid "Always preserve the tiling status of a window upon dragging"
+msgstr "Всегда сохранять мозаичное состояние окна при перетаскивании"
+
+msgid "Hide new windows until Plasmyr has placed them"
+msgstr "Скрывать новые окна, пока Plasmyr их не разместит"
+
+msgid "Show a preview rectangle when dragging a window over a dock slot"
+msgstr "Показывать прямоугольник предпросмотра при перетаскивании окна над слотом дока"
+
+msgid "Fill color of the drag preview rectangle"
+msgstr "Цвет заливки прямоугольника предпросмотра перетаскивания"
+
+msgid "Border color of the drag preview rectangle"
+msgstr "Цвет рамки прямоугольника предпросмотра перетаскивания"
+
+msgid "Top drag zone thickness in pixels"
+msgstr "Толщина верхней зоны перетаскивания в пикселях"
+
+msgid "Bottom drag zone thickness in pixels"
+msgstr "Толщина нижней зоны перетаскивания в пикселях"
+
+msgid "Left drag zone thickness in pixels"
+msgstr "Толщина левой зоны перетаскивания в пикселях"
+
+msgid "Right drag zone thickness in pixels"
+msgstr "Толщина правой зоны перетаскивания в пикселях"
+
+msgid "Prevent windows from minimizing"
+msgstr "Запретить сворачивание окон"
+
+msgid "Prevent windows from protruding out of screen"
+msgstr "Не допускать выхода окон за пределы экрана"
+
+msgid "Make the window float if its property: skipPager=true (HACK)"
+msgstr "Делать окно плавающим, если у него свойство skipPager=true (HACK)"
+
+msgid "Enable logging"
+msgstr "Включить журналирование"
+
+msgid "Log new windows"
+msgstr "Записывать новые окна"
+
+msgid "Log filtered windows"
+msgstr "Записывать отфильтрованные окна"
+
+msgid "Log unmanaged windows"
+msgstr "Записывать неуправляемые окна"
+
+msgid "Log signals from workspace"
+msgstr "Записывать сигналы рабочей области"
+
+msgid "Specify a comma separated list of numbers workspace signals submodules"
+msgstr "Список номеров подмодулей сигналов рабочей области через запятую"
+
+msgid "Log signals from windows"
+msgstr "Записывать сигналы окон"
+
+msgid "Specify a comma separated list of numbers window signals submodules"
+msgstr "Список номеров подмодулей сигналов окон через запятую"
+
+msgid "Log all other modules"
+msgstr "Записывать все остальные модули"
+
+msgid "Specify a comma separated list of numbers all other submodules"
+msgstr "Список номеров всех остальных подмодулей через запятую"
+
+msgid "Enable log filters"
+msgstr "Включить фильтры журнала"
+
+msgid "Specify a comma separated list of filters"
+msgstr "Список фильтров через запятую"
+
+msgid "Look and feel set"
+msgstr "Набор оформления"
+
+msgid "Global"
+msgstr "Глобальные"
+
+msgid "Button icon style"
+msgstr "Стиль значков кнопок"
+
+msgid "Style system icon theme"
+msgstr "Тема значков системы"
+
+msgid "Style material dynamic"
+msgstr "Material (динамический)"
+
+msgid "Style material centered"
+msgstr "Material (по центру)"
+
+msgid "Style material"
+msgstr "Material"
+
+msgid "Style oxygen"
+msgstr "Oxygen"
+
+msgid "Style kite dynamic"
+msgstr "Kite (динамический)"
+
+msgid "Style kite"
+msgstr "Kite"
+
+msgid "Style traditional dynamic"
+msgstr "Традиционный (динамический)"
+
+msgid "Style traditional"
+msgstr "Традиционный"
+
+msgid "Style metro"
+msgstr "Metro"
+
+msgid "Style fluent"
+msgstr "Fluent"
+
+msgid "Style ark"
+msgstr "Ark"
+
+msgid "Style kisweet dynamic"
+msgstr "KiSweet (динамический)"
+
+msgid "Style kisweet"
+msgstr "KiSweet"
+
+msgid "Icon size"
+msgstr "Размер значков"
+
+msgid "Icon tiny"
+msgstr "Крошечные"
+
+msgid "Icon very small"
+msgstr "Очень маленькие"
+
+msgid "Icon small"
+msgstr "Маленькие"
+
+msgid "Icon small medium"
+msgstr "Меньше среднего"
+
+msgid "Icon medium"
+msgstr "Средние"
+
+msgid "Icon large medium"
+msgstr "Больше среднего"
+
+msgid "Icon large"
+msgstr "Большие"
+
+msgid "Icon very large"
+msgstr "Очень большие"
+
+msgid "Icon giant"
+msgstr "Гигантские"
+
+msgid "Icon humongous"
+msgstr "Огромные"
+
+msgid "System icon size"
+msgstr "Размер системных значков"
+
+msgid "System icon 8"
+msgstr "8 пикс."
+
+msgid "System icon 12"
+msgstr "12 пикс."
+
+msgid "System icon 14"
+msgstr "14 пикс."
+
+msgid "System icon 16"
+msgstr "16 пикс."
+
+msgid "System icon 18"
+msgstr "18 пикс."
+
+msgid "System icon 20"
+msgstr "20 пикс."
+
+msgid "System icon 22"
+msgstr "22 пикс."
+
+msgid "System icon 24"
+msgstr "24 пикс."
+
+msgid "System icon 32"
+msgstr "32 пикс."
+
+msgid "System icon 48"
+msgstr "48 пикс."
+
+msgid "Force colorize system icons"
+msgstr "Принудительно раскрашивать системные значки"
+
+msgid "Bold button icons"
+msgstr "Жирные значки кнопок"
+
+msgid "Bold icons bold"
+msgstr "Жирные"
+
+msgid "Bold icons fine"
+msgstr "Тонкие"
+
+msgid "Bold icons hi dpi only"
+msgstr "Жирные только при высоком DPI"
+
+msgid "Bold icons active"
+msgstr "Жирные в активном окне"
+
+msgid "Bold icons active hi dpi"
+msgstr "Жирные в активном окне при высоком DPI"
+
+msgid "Button shape"
+msgstr "Форма кнопок"
+
+msgid "Shape full height rectangle"
+msgstr "Прямоугольник во всю высоту"
+
+msgid "Shape full height rounded rectangle"
+msgstr "Скруглённый прямоугольник во всю высоту"
+
+msgid "Shape integrated rounded rectangle"
+msgstr "Встроенный скруглённый прямоугольник"
+
+msgid "Shape integrated rounded rectangle grouped"
+msgstr "Встроенный скруглённый прямоугольник, сгруппированный"
+
+msgid "Shape small circle"
+msgstr "Маленький круг"
+
+msgid "Shape small square"
+msgstr "Маленький квадрат"
+
+msgid "Shape small rounded square"
+msgstr "Маленький скруглённый квадрат"
+
+msgid "Match title bar to application color"
+msgstr "Цвет заголовка окна как у приложения"
+
+msgid "Draw background gradient"
+msgstr "Градиент фона"
+
+msgid "Draw title bar separator"
+msgstr "Разделитель под заголовком окна"
+
+msgid "Bold title"
+msgstr "Жирный заголовок"
+
+msgid "Underline title"
+msgstr "Подчёркнутый заголовок"
+
+msgid "Window corner radius"
+msgstr "Радиус скругления углов окна"
+
+msgid "Round all corners when no borders"
+msgstr "Скруглять все углы, когда нет рамок"
+
+msgid "Use title bar color for all borders"
+msgstr "Цвет заголовка окна для всех рамок"
+
+msgid "Draw border on maximized windows"
+msgstr "Рамка у развёрнутых окон"
+
+msgid "Colorize window outline with button"
+msgstr "Окрашивать контур окна как кнопки"
+
+msgid "Animations enabled"
+msgstr "Анимация включена"
+
+msgid "Animations speed relative system"
+msgstr "Скорость анимации относительно системной"
+
+msgid "Windeco"
+msgstr "Оформление окон"
+
+msgid "Plasmyr icon theme inherits"
+msgstr "Родительская тема значков Plasmyr"
+
+msgid "Plasmyr dark icon theme inherits"
+msgstr "Родительская тёмная тема значков Plasmyr"
+
+msgid "System icon generation"
+msgstr "Создание системных значков"
+
+msgid "Scale background percent"
+msgstr "Масштаб фона, %"
+
+msgid "Button spacing left"
+msgstr "Отступ между кнопками слева"
+
+msgid "Button spacing right"
+msgstr "Отступ между кнопками справа"
+
+msgid "Lock button spacing left right"
+msgstr "Связать отступы между кнопками слева и справа"
+
+msgid "Full height button width margin left"
+msgstr "Поле по ширине кнопок во всю высоту слева"
+
+msgid "Full height button width margin right"
+msgstr "Поле по ширине кнопок во всю высоту справа"
+
+msgid "Close full height button width margin relative"
+msgstr "Относительное поле по ширине кнопки закрытия во всю высоту"
+
+msgid "Lock full height button width margins"
+msgstr "Связать поля по ширине кнопок во всю высоту"
+
+msgid "Full height button spacing left"
+msgstr "Отступ между кнопками во всю высоту слева"
+
+msgid "Full height button spacing right"
+msgstr "Отступ между кнопками во всю высоту справа"
+
+msgid "Lock full height button spacing left right"
+msgstr "Связать отступы между кнопками во всю высоту слева и справа"
+
+msgid "Button corner radius"
+msgstr "Радиус скругления кнопок"
+
+msgid "Same as window"
+msgstr "Как у окна"
+
+msgid "Custom"
+msgstr "Свой"
+
+msgid "Button custom corner radius"
+msgstr "Свой радиус скругления кнопок"
+
+msgid "Integrated rounded rectangle bottom padding"
+msgstr "Нижний отступ встроенного скруглённого прямоугольника"
+
+msgid "Spacer button width relative"
+msgstr "Относительная ширина разделителя кнопок"
+
+msgid "Button sizing"
+msgstr "Размер кнопок"
+
+msgid "Lock button colors active inactive"
+msgstr "Связать цвета кнопок активного и неактивного окна"
+
+msgid "Button colors inactive same hover press"
+msgstr "Одинаковые цвета кнопок неактивного окна при наведении и нажатии"
+
+msgid "Button icon colors inactive"
+msgstr "Цвета значков кнопок (неактивное окно)"
+
+msgid "Title bar text"
+msgstr "Текст заголовка"
+
+msgid "Title bar text negative close"
+msgstr "Текст заголовка, закрытие — отрицательный"
+
+msgid "Accent"
+msgstr "Акцентный"
+
+msgid "Accent negative close"
+msgstr "Акцентный, закрытие — отрицательный"
+
+msgid "Accent traffic lights"
+msgstr "Акцентный, светофор"
+
+msgid "Button icon colors active"
+msgstr "Цвета значков кнопок (активное окно)"
+
+msgid "Close button icon color inactive"
+msgstr "Цвет значка кнопки закрытия (неактивное окно)"
+
+msgid "As selected"
+msgstr "Как выделение"
+
+msgid "Negative when hover press"
+msgstr "Отрицательный при наведении/нажатии"
+
+msgid "White"
+msgstr "Белый"
+
+msgid "White when hover press"
+msgstr "Белый при наведении/нажатии"
+
+msgid "Close button icon color active"
+msgstr "Цвет значка кнопки закрытия (активное окно)"
+
+msgid "On poor icon contrast inactive"
+msgstr "При слабом контрасте значка (неактивное окно)"
+
+msgid "Nothing"
+msgstr "Ничего"
+
+msgid "Black white"
+msgstr "Чёрный/белый"
+
+msgid "Title bar background"
+msgstr "Фон заголовка окна"
+
+msgid "On poor icon contrast active"
+msgstr "При слабом контрасте значка (активное окно)"
+
+msgid "Poor icon contrast threshold inactive"
+msgstr "Порог слабого контраста значка (неактивное окно)"
+
+msgid "Poor icon contrast threshold active"
+msgstr "Порог слабого контраста значка (активное окно)"
+
+msgid "Button background colors inactive"
+msgstr "Цвета фона кнопок (неактивное окно)"
+
+msgid "Button background colors active"
+msgstr "Цвета фона кнопок (активное окно)"
+
+msgid "Negative close background hover press inactive"
+msgstr "Отрицательный фон кнопки закрытия при наведении/нажатии (неактивное окно)"
+
+msgid "Negative close background hover press active"
+msgstr "Отрицательный фон кнопки закрытия при наведении/нажатии (активное окно)"
+
+msgid "Use hover accent inactive"
+msgstr "Акцентный цвет при наведении (неактивное окно)"
+
+msgid "Use hover accent active"
+msgstr "Акцентный цвет при наведении (активное окно)"
+
+msgid "Adjust background color on poor contrast inactive"
+msgstr "Корректировать цвет фона при слабом контрасте (неактивное окно)"
+
+msgid "Adjust background color on poor contrast active"
+msgstr "Корректировать цвет фона при слабом контрасте (активное окно)"
+
+msgid "Poor background contrast threshold inactive"
+msgstr "Порог слабого контраста фона (неактивное окно)"
+
+msgid "Poor background contrast threshold active"
+msgstr "Порог слабого контраста фона (активное окно)"
+
+msgid "Button icon opacity inactive"
+msgstr "Непрозрачность значков кнопок (неактивное окно)"
+
+msgid "Button icon opacity active"
+msgstr "Непрозрачность значков кнопок (активное окно)"
+
+msgid "Button background opacity inactive"
+msgstr "Непрозрачность фона кнопок (неактивное окно)"
+
+msgid "Button background opacity active"
+msgstr "Непрозрачность фона кнопок (активное окно)"
+
+msgid "Button override colors active menu"
+msgstr "Особые цвета кнопки «Меню» (активное окно)"
+
+msgid "Button override colors active application menu"
+msgstr "Особые цвета кнопки «Меню приложения» (активное окно)"
+
+msgid "Button override colors active on all desktops"
+msgstr "Особые цвета кнопки «На всех рабочих столах» (активное окно)"
+
+msgid "Button override colors active minimize"
+msgstr "Особые цвета кнопки «Свернуть» (активное окно)"
+
+msgid "Button override colors active maximize"
+msgstr "Особые цвета кнопки «Развернуть» (активное окно)"
+
+msgid "Button override colors active close"
+msgstr "Особые цвета кнопки «Закрыть» (активное окно)"
+
+msgid "Button override colors active context help"
+msgstr "Особые цвета кнопки «Контекстная справка» (активное окно)"
+
+msgid "Button override colors active shade"
+msgstr "Особые цвета кнопки «Свернуть в заголовок» (активное окно)"
+
+msgid "Button override colors active keep below"
+msgstr "Особые цвета кнопки «Держать позади других» (активное окно)"
+
+msgid "Button override colors active keep above"
+msgstr "Особые цвета кнопки «Держать поверх других» (активное окно)"
+
+msgid "Button override colors active exclude from capture"
+msgstr "Особые цвета кнопки «Исключить из захвата экрана» (активное окно)"
+
+msgid "Button override colors inactive menu"
+msgstr "Особые цвета кнопки «Меню» (неактивное окно)"
+
+msgid "Button override colors inactive application menu"
+msgstr "Особые цвета кнопки «Меню приложения» (неактивное окно)"
+
+msgid "Button override colors inactive on all desktops"
+msgstr "Особые цвета кнопки «На всех рабочих столах» (неактивное окно)"
+
+msgid "Button override colors inactive minimize"
+msgstr "Особые цвета кнопки «Свернуть» (неактивное окно)"
+
+msgid "Button override colors inactive maximize"
+msgstr "Особые цвета кнопки «Развернуть» (неактивное окно)"
+
+msgid "Button override colors inactive close"
+msgstr "Особые цвета кнопки «Закрыть» (неактивное окно)"
+
+msgid "Button override colors inactive context help"
+msgstr "Особые цвета кнопки «Контекстная справка» (неактивное окно)"
+
+msgid "Button override colors inactive shade"
+msgstr "Особые цвета кнопки «Свернуть в заголовок» (неактивное окно)"
+
+msgid "Button override colors inactive keep below"
+msgstr "Особые цвета кнопки «Держать позади других» (неактивное окно)"
+
+msgid "Button override colors inactive keep above"
+msgstr "Особые цвета кнопки «Держать поверх других» (неактивное окно)"
+
+msgid "Button override colors inactive exclude from capture"
+msgstr "Особые цвета кнопки «Исключить из захвата экрана» (неактивное окно)"
+
+msgid "Button override colors lock states inactive"
+msgstr "Связать особые цвета для всех состояний (неактивное окно)"
+
+msgid "Button override colors lock states active"
+msgstr "Связать особые цвета для всех состояний (активное окно)"
+
+msgid "Show icon on press inactive"
+msgstr "Показывать значок при нажатии (неактивное окно)"
+
+msgid "Show icon on press active"
+msgstr "Показывать значок при нажатии (активное окно)"
+
+msgid "Show background on press inactive"
+msgstr "Показывать фон при нажатии (неактивное окно)"
+
+msgid "Show background on press active"
+msgstr "Показывать фон при нажатии (активное окно)"
+
+msgid "Show outline on press inactive"
+msgstr "Показывать контур при нажатии (неактивное окно)"
+
+msgid "Show outline on press active"
+msgstr "Показывать контур при нажатии (активное окно)"
+
+msgid "Show icon on hover inactive"
+msgstr "Показывать значок при наведении (неактивное окно)"
+
+msgid "Show icon on hover active"
+msgstr "Показывать значок при наведении (активное окно)"
+
+msgid "Show background on hover inactive"
+msgstr "Показывать фон при наведении (неактивное окно)"
+
+msgid "Show background on hover active"
+msgstr "Показывать фон при наведении (активное окно)"
+
+msgid "Show outline on hover inactive"
+msgstr "Показывать контур при наведении (неактивное окно)"
+
+msgid "Show outline on hover active"
+msgstr "Показывать контур при наведении (активное окно)"
+
+msgid "Show icon normally inactive"
+msgstr "Показывать значок в обычном состоянии (неактивное окно)"
+
+msgid "Show icon normally active"
+msgstr "Показывать значок в обычном состоянии (активное окно)"
+
+msgid "Show background normally inactive"
+msgstr "Показывать фон в обычном состоянии (неактивное окно)"
+
+msgid "Show background normally active"
+msgstr "Показывать фон в обычном состоянии (активное окно)"
+
+msgid "Show outline normally inactive"
+msgstr "Показывать контур в обычном состоянии (неактивное окно)"
+
+msgid "Show outline normally active"
+msgstr "Показывать контур в обычном состоянии (активное окно)"
+
+msgid "Vary color icon inactive"
+msgstr "Изменение цвета значка (неактивное окно)"
+
+msgid "No"
+msgstr "Нет"
+
+msgid "Opaque"
+msgstr "Непрозрачнее"
+
+msgid "Most opaque hover"
+msgstr "Максимально непрозрачный при наведении"
+
+msgid "Transparent"
+msgstr "Прозрачнее"
+
+msgid "Most transparent hover"
+msgstr "Максимально прозрачный при наведении"
+
+msgid "Light"
+msgstr "Светлее"
+
+msgid "Lightest hover"
+msgstr "Максимально светлый при наведении"
+
+msgid "Dark"
+msgstr "Темнее"
+
+msgid "Darkest hover"
+msgstr "Максимально тёмный при наведении"
+
+msgid "More title bar"
+msgstr "Ближе к заголовку окна"
+
+msgid "Most title bar hover"
+msgstr "Максимально близко к заголовку окна при наведении"
+
+msgid "Less title bar"
+msgstr "Дальше от заголовка окна"
+
+msgid "Least title bar hover"
+msgstr "Максимально далеко от заголовка окна при наведении"
+
+msgid "Vary color icon active"
+msgstr "Изменение цвета значка (активное окно)"
+
+msgid "Vary color background inactive"
+msgstr "Изменение цвета фона (неактивное окно)"
+
+msgid "Vary color background active"
+msgstr "Изменение цвета фона (активное окно)"
+
+msgid "Vary color outline inactive"
+msgstr "Изменение цвета контура (неактивное окно)"
+
+msgid "Vary color outline active"
+msgstr "Изменение цвета контура (активное окно)"
+
+msgid "Button state checked inactive"
+msgstr "Включённое состояние кнопки (неактивное окно)"
+
+msgid "Hover"
+msgstr "Наведение"
+
+msgid "Press"
+msgstr "Нажатие"
+
+msgid "Button state checked active"
+msgstr "Включённое состояние кнопки (активное окно)"
+
+msgid "Show close icon on press inactive"
+msgstr "Показывать значок закрытия при нажатии (неактивное окно)"
+
+msgid "Show close icon on press active"
+msgstr "Показывать значок закрытия при нажатии (активное окно)"
+
+msgid "Show close background on press inactive"
+msgstr "Показывать фон закрытия при нажатии (неактивное окно)"
+
+msgid "Show close background on press active"
+msgstr "Показывать фон закрытия при нажатии (активное окно)"
+
+msgid "Show close outline on press inactive"
+msgstr "Показывать контур закрытия при нажатии (неактивное окно)"
+
+msgid "Show close outline on press active"
+msgstr "Показывать контур закрытия при нажатии (активное окно)"
+
+msgid "Show close icon on hover inactive"
+msgstr "Показывать значок закрытия при наведении (неактивное окно)"
+
+msgid "Show close icon on hover active"
+msgstr "Показывать значок закрытия при наведении (активное окно)"
+
+msgid "Show close background on hover inactive"
+msgstr "Показывать фон закрытия при наведении (неактивное окно)"
+
+msgid "Show close background on hover active"
+msgstr "Показывать фон закрытия при наведении (активное окно)"
+
+msgid "Show close outline on hover inactive"
+msgstr "Показывать контур закрытия при наведении (неактивное окно)"
+
+msgid "Show close outline on hover active"
+msgstr "Показывать контур закрытия при наведении (активное окно)"
+
+msgid "Show close icon normally inactive"
+msgstr "Показывать значок закрытия в обычном состоянии (неактивное окно)"
+
+msgid "Show close icon normally active"
+msgstr "Показывать значок закрытия в обычном состоянии (активное окно)"
+
+msgid "Show close background normally inactive"
+msgstr "Показывать фон закрытия в обычном состоянии (неактивное окно)"
+
+msgid "Show close background normally active"
+msgstr "Показывать фон закрытия в обычном состоянии (активное окно)"
+
+msgid "Show close outline normally inactive"
+msgstr "Показывать контур закрытия в обычном состоянии (неактивное окно)"
+
+msgid "Show close outline normally active"
+msgstr "Показывать контур закрытия в обычном состоянии (активное окно)"
+
+msgid "Vary color close icon inactive"
+msgstr "Изменение цвета значка закрытия (неактивное окно)"
+
+msgid "Vary color close icon active"
+msgstr "Изменение цвета значка закрытия (активное окно)"
+
+msgid "Vary color close background inactive"
+msgstr "Изменение цвета фона закрытия (неактивное окно)"
+
+msgid "Vary color close background active"
+msgstr "Изменение цвета фона закрытия (активное окно)"
+
+msgid "Vary color close outline inactive"
+msgstr "Изменение цвета контура закрытия (неактивное окно)"
+
+msgid "Vary color close outline active"
+msgstr "Изменение цвета контура закрытия (активное окно)"
+
+msgid "Lock close button behaviour inactive"
+msgstr "Кнопка закрытия ведёт себя как остальные (неактивное окно)"
+
+msgid "Lock close button behaviour active"
+msgstr "Кнопка закрытия ведёт себя как остальные (активное окно)"
+
+msgid "Lock button behaviour active inactive"
+msgstr "Связать поведение кнопок активного и неактивного окна"
+
+msgid "Unison hovering"
+msgstr "Одновременная подсветка при наведении"
+
+msgid "Title bar top margin"
+msgstr "Верхнее поле заголовка окна"
+
+msgid "Title bar bottom margin"
+msgstr "Нижнее поле заголовка окна"
+
+msgid "Lock title bar top bottom margins"
+msgstr "Связать верхнее и нижнее поля заголовка окна"
+
+msgid "Title bar left margin"
+msgstr "Левое поле заголовка окна"
+
+msgid "Title bar right margin"
+msgstr "Правое поле заголовка окна"
+
+msgid "Lock title bar left right margins"
+msgstr "Связать левое и правое поля заголовка окна"
+
+msgid "Title alignment"
+msgstr "Выравнивание заголовка"
+
+msgid "Align left"
+msgstr "По левому краю"
+
+msgid "Align center"
+msgstr "По центру"
+
+msgid "Align center full width"
+msgstr "По центру всей ширины"
+
+msgid "Align right"
+msgstr "По правому краю"
+
+msgid "Title side padding"
+msgstr "Боковой отступ заголовка"
+
+msgid "Percent maximized top bottom margins"
+msgstr "Верхнее и нижнее поля у развёрнутых окон, %"
+
+msgid "Title bar opacity active"
+msgstr "Непрозрачность заголовка окна (активное окно)"
+
+msgid "Title bar opacity inactive"
+msgstr "Непрозрачность заголовка окна (неактивное окно)"
+
+msgid "Opaque maximized title bars"
+msgstr "Непрозрачные заголовки у развёрнутых окон"
+
+msgid "Blur transparent title bars"
+msgstr "Размывать прозрачные заголовки окон"
+
+msgid "Apply opacity to header"
+msgstr "Применять непрозрачность к шапке приложения"
+
+msgid "Override title bar opacity active"
+msgstr "Переопределить непрозрачность заголовка окна (активное окно)"
+
+msgid "Override title bar opacity inactive"
+msgstr "Переопределить непрозрачность заголовка окна (неактивное окно)"
+
+msgid "Window outline thickness"
+msgstr "Толщина контура окна"
+
+msgid "Window outline style inactive"
+msgstr "Стиль контура окна (неактивное окно)"
+
+msgid "Window outline none"
+msgstr "Без контура"
+
+msgid "Window outline shadow color"
+msgstr "Цвет тени"
+
+msgid "Window outline contrast"
+msgstr "Контрастный"
+
+msgid "Window outline accent color"
+msgstr "Акцентный цвет"
+
+msgid "Window outline accent with contrast"
+msgstr "Акцентный с контрастом"
+
+msgid "Window outline custom color"
+msgstr "Свой цвет"
+
+msgid "Window outline custom with contrast"
+msgstr "Свой с контрастом"
+
+msgid "Window outline style active"
+msgstr "Стиль контура окна (активное окно)"
+
+msgid "Lock window outline style active inactive"
+msgstr "Связать стиль контура активного и неактивного окна"
+
+msgid "Window outline custom color inactive"
+msgstr "Свой цвет контура окна (неактивное окно)"
+
+msgid "Window outline custom color active"
+msgstr "Свой цвет контура окна (активное окно)"
+
+msgid "Lock window outline custom color active inactive"
+msgstr "Связать свой цвет контура активного и неактивного окна"
+
+msgid "Window outline shadow color opacity"
+msgstr "Непрозрачность цвета тени контура"
+
+msgid "Window outline contrast from color scheme inactive"
+msgstr "Контраст контура из цветовой схемы (неактивное окно)"
+
+msgid "Window outline contrast from color scheme active"
+msgstr "Контраст контура из цветовой схемы (активное окно)"
+
+msgid "Window outline contrast opacity inactive"
+msgstr "Непрозрачность контрастного контура (неактивное окно)"
+
+msgid "Window outline contrast opacity active"
+msgstr "Непрозрачность контрастного контура (активное окно)"
+
+msgid "Window outline accent color opacity inactive"
+msgstr "Непрозрачность акцентного контура (неактивное окно)"
+
+msgid "Window outline accent color opacity active"
+msgstr "Непрозрачность акцентного контура (активное окно)"
+
+msgid "Window outline accent with contrast opacity inactive"
+msgstr "Непрозрачность акцентного контура с контрастом (неактивное окно)"
+
+msgid "Window outline accent with contrast opacity active"
+msgstr "Непрозрачность акцентного контура с контрастом (активное окно)"
+
+msgid "Window outline custom color opacity inactive"
+msgstr "Непрозрачность своего цвета контура (неактивное окно)"
+
+msgid "Window outline custom color opacity active"
+msgstr "Непрозрачность своего цвета контура (активное окно)"
+
+msgid "Window outline custom with contrast opacity inactive"
+msgstr "Непрозрачность своего контура с контрастом (неактивное окно)"
+
+msgid "Window outline custom with contrast opacity active"
+msgstr "Непрозрачность своего контура с контрастом (активное окно)"
+
+msgid "Window outline style"
+msgstr "Стиль контура окна"
+
+msgid "Shadow strength inactive"
+msgstr "Интенсивность тени (неактивное окно)"
+
+msgid "Shadow strength active"
+msgstr "Интенсивность тени (активное окно)"
+
+msgid "Shadow size inactive"
+msgstr "Размер тени (неактивное окно)"
+
+msgid "Shadow none"
+msgstr "Нет"
+
+msgid "Shadow small"
+msgstr "Маленькая"
+
+msgid "Shadow medium"
+msgstr "Средняя"
+
+msgid "Shadow large"
+msgstr "Большая"
+
+msgid "Shadow very large"
+msgstr "Очень большая"
+
+msgid "Shadow size active"
+msgstr "Размер тени (активное окно)"
+
+msgid "Shadow color inactive"
+msgstr "Цвет тени (неактивное окно)"
+
+msgid "Shadow color active"
+msgstr "Цвет тени (активное окно)"
+
+msgid "Shadow style"
+msgstr "Стиль тени"
+
+msgid "Hide title bar"
+msgstr "Скрывать заголовок окна"
+
+msgid "Never"
+msgstr "Никогда"
+
+msgid "Always"
+msgstr "Всегда"
+
+msgid "Maximized"
+msgstr "Развёрнутые"
+
+msgid "Any maximization"
+msgstr "Любое развёртывание"
+
+msgid "Kept behind"
+msgstr "Удерживаемые позади"
+
+msgid "Any maximization or kept behind"
+msgstr "Любое развёртывание или удерживаемые позади"
+
+msgid "Opaque title bar"
+msgstr "Непрозрачный заголовок окна"
+
+msgid "Exception match title bar to application color"
+msgstr "Исключение: цвет заголовка окна как у приложения"
+
+msgid "Prevent apply opacity to header"
+msgstr "Не применять непрозрачность к шапке приложения"
+
+msgid "Exception program name pattern"
+msgstr "Исключение: шаблон имени программы"
+
+msgid "Exception window property type"
+msgstr "Исключение: тип свойства окна"
+
+msgid "Exception window class name"
+msgstr "Исключение: класс окна"
+
+msgid "Exception window title"
+msgstr "Исключение: заголовок окна"
+
+msgid "Exception window property pattern"
+msgstr "Исключение: шаблон свойства окна"
+
+msgid "Exception windows behind only"
+msgstr "Исключение: только окна позади других"
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "Exception border"
+msgstr "Исключение: рамка"
+
+msgid "Border size"
+msgstr "Размер рамки"
+
+msgid "None"
+msgstr "Нет"
+
+msgid "No sides"
+msgstr "Без боковых"
+
+msgid "Tiny"
+msgstr "Крошечный"
+
+msgid "Normal"
+msgstr "Обычный"
+
+msgid "Large"
+msgstr "Большой"
+
+msgid "Very large"
+msgstr "Очень большой"
+
+msgid "Huge"
+msgstr "Огромный"
+
+msgid "Very huge"
+msgstr "Громадный"
+
+msgid "Oversized"
+msgstr "Сверхбольшой"
+
+msgid "Exception preset"
+msgstr "Исключение: предустановка"
+
+msgid "Exceptions"
+msgstr "Исключения"
+
+msgid "Frame corner radius"
+msgstr "Радиус скругления рамок"
+
+msgid "FCR_ derived from window"
+msgstr "Как у окна"
+
+msgid "FCR_ custom"
+msgstr "Свой"
+
+msgid "Frame custom corner radius"
+msgstr "Свой радиус скругления рамок"
+
+msgid "Animation steps"
+msgstr "Шаги анимации"
+
+msgid "Animations duration"
+msgstr "Длительность анимации"
+
+msgid "Stacked widget transitions enabled"
+msgstr "Анимированные переходы в стеках виджетов"
+
+msgid "Progress bar animated"
+msgstr "Анимированный индикатор выполнения"
+
+msgid "Progress bar busy step duration"
+msgstr "Длительность шага индикатора занятости"
+
+msgid "Scroll bar separator"
+msgstr "Разделитель полосы прокрутки"
+
+msgid "Scroll bar top bottom margins"
+msgstr "Верхнее и нижнее поля полосы прокрутки"
+
+msgid "Scroll bar add line buttons"
+msgstr "Кнопки прокрутки вниз"
+
+msgid "Scroll bar sub line buttons"
+msgstr "Кнопки прокрутки вверх"
+
+msgid "Scroll bar top one button spacing"
+msgstr "Отступ сверху при одной кнопке полосы прокрутки"
+
+msgid "Scroll bar bottom one button spacing"
+msgstr "Отступ снизу при одной кнопке полосы прокрутки"
+
+msgid "Scroll bar top two button spacing"
+msgstr "Отступ сверху при двух кнопках полосы прокрутки"
+
+msgid "Scroll bar bottom two button spacing"
+msgstr "Отступ снизу при двух кнопках полосы прокрутки"
+
+msgid "Scroll bar auto hide arrows"
+msgstr "Автоматически скрывать стрелки полосы прокрутки"
+
+msgid "Scroll bar slider thickness mouse over"
+msgstr "Толщина ползунка полосы прокрутки при наведении мыши"
+
+msgid "Scroll bar slider thickness mouse not over percent"
+msgstr "Толщина ползунка полосы прокрутки без наведения мыши, %"
+
+msgid "Scroll bar slider padding"
+msgstr "Отступ ползунка полосы прокрутки"
+
+msgid "Scroll bar min slider height"
+msgstr "Минимальная высота ползунка полосы прокрутки"
+
+msgid "Mnemonics mode"
+msgstr "Подчёркивание клавиш быстрого доступа"
+
+msgid "MN_NEVER"
+msgstr "Никогда"
+
+msgid "MN_AUTO"
+msgstr "Автоматически"
+
+msgid "MN_ALWAYS"
+msgstr "Всегда"
+
+msgid "Tool bar draw item separator"
+msgstr "Разделители элементов панели инструментов"
+
+msgid "View draw focus indicator"
+msgstr "Индикатор фокуса в списках"
+
+msgid "Slider draw tick marks"
+msgstr "Деления на ползунках"
+
+msgid "View draw tree branch lines"
+msgstr "Линии ветвей дерева в списках"
+
+msgid "View invert sort indicator"
+msgstr "Обратный индикатор сортировки"
+
+msgid "Tab bar draw centered tabs"
+msgstr "Вкладки по центру панели вкладок"
+
+msgid "Button gradient"
+msgstr "Градиент на кнопках"
+
+msgid "Dock widget draw frame"
+msgstr "Рамка у закрепляемых панелей"
+
+msgid "Side panel draw frame"
+msgstr "Рамка у боковых панелей"
+
+msgid "Menu item draw strong focus"
+msgstr "Выраженный фокус пунктов меню"
+
+msgid "Window drag mode"
+msgstr "Перетаскивание окон"
+
+msgid "WD_NONE"
+msgstr "Нет"
+
+msgid "WD_MINIMAL"
+msgstr "За заголовок, меню и панели инструментов"
+
+msgid "WD_FULL"
+msgstr "За любые пустые области"
+
+msgid "Window drag white list"
+msgstr "Белый список перетаскивания окон"
+
+msgid "Window drag black list"
+msgstr "Чёрный список перетаскивания окон"
+
+msgid "Splitter proxy enabled"
+msgstr "Расширенная область разделителей"
+
+msgid "Splitter proxy width"
+msgstr "Ширина расширенной области разделителей"
+
+msgid "Widget explorer enabled"
+msgstr "Обозреватель виджетов"
+
+msgid "Draw widget rects"
+msgstr "Рисовать границы виджетов"
+
+msgid "Menu opacity"
+msgstr "Непрозрачность меню"
+
+msgid "Style"
+msgstr "Стиль"
+
+msgid "Select Layout - BTree"
+msgstr "Выбрать схему — «Двоичное дерево»"
+
+msgid "Select Layout - Cascade"
+msgstr "Выбрать схему — «Каскад»"
+
+msgid "Select Layout - Columns"
+msgstr "Выбрать схему — «Колонки»"
+
+msgid "Decrease"
+msgstr "Уменьшить"
+
+msgid "BTree: Decrease Split Ratio"
+msgstr "Двоичное дерево: уменьшить долю разделения"
+
+msgid "Toggle Float All"
+msgstr "Переключить плавающий режим для всех окон"
+
+msgid "Select Layout - Floating"
+msgstr "Выбрать схему — «Плавающие окна»"
+
+msgid "Focus Down"
+msgstr "Фокус вниз"
+
+msgid "Focus Left"
+msgstr "Фокус влево"
+
+msgid "Focus Next"
+msgstr "Фокус на следующее окно"
+
+msgid "Focus Previous"
+msgstr "Фокус на предыдущее окно"
+
+msgid "Focus Right"
+msgstr "Фокус вправо"
+
+msgid "Focus Up"
+msgstr "Фокус вверх"
+
+msgid "Grow Height"
+msgstr "Увеличить высоту"
+
+msgid "Increase"
+msgstr "Увеличить"
+
+msgid "BTree: Increase Split Ratio"
+msgstr "Двоичное дерево: увеличить долю разделения"
+
+msgid "Layout Chooser"
+msgstr "Выбор схемы"
+
+msgid "Lower Surface Capacity"
+msgstr "Уменьшить вместимость поверхности"
+
+msgid "Alter Register"
+msgstr "Переключение регистра"
+
+msgid "Select Layout - Monocle"
+msgstr "Выбрать схему — «Монокль»"
+
+msgid "BTree: Move To Root"
+msgstr "Двоичное дерево: переместить в корень"
+
+msgid "Next Layout"
+msgstr "Следующая схема"
+
+msgid "BTree: Clear Preselection"
+msgstr "Двоичное дерево: сбросить предвыбор"
+
+msgid "BTree: Preselect Down"
+msgstr "Двоичное дерево: предвыбор вниз"
+
+msgid "BTree: Preselect Left"
+msgstr "Двоичное дерево: предвыбор влево"
+
+msgid "BTree: Preselect Right"
+msgstr "Двоичное дерево: предвыбор вправо"
+
+msgid "BTree: Preselect Up"
+msgstr "Двоичное дерево: предвыбор вверх"
+
+msgid "Previous Layout"
+msgstr "Предыдущая схема"
+
+msgid "Select Layout - Quarter"
+msgstr "Выбрать схему — «Четверти»"
+
+msgid "Raise Surface Capacity"
+msgstr "Увеличить вместимость поверхности"
+
+msgid "Rotate"
+msgstr "Повернуть"
+
+msgid "Rotate Part"
+msgstr "Повернуть часть"
+
+msgid "Scrolling - Center Column"
+msgstr "Прокрутка: центрировать колонку"
+
+msgid "Scrolling - Consume or Expel Left"
+msgstr "Прокрутка: забрать или вытолкнуть влево"
+
+msgid "Scrolling - Consume or Expel Right"
+msgstr "Прокрутка: забрать или вытолкнуть вправо"
+
+msgid "Scrolling - Fit Active Column"
+msgstr "Прокрутка: вписать активную колонку"
+
+msgid "Scrolling - Fit All Columns"
+msgstr "Прокрутка: вписать все колонки"
+
+msgid "Scrolling - Fit Visible Columns"
+msgstr "Прокрутка: вписать видимые колонки"
+
+msgid "Select Layout - Scrolling"
+msgstr "Выбрать схему — «Прокрутка»"
+
+msgid "Scrolling - Promote Window to Column"
+msgstr "Прокрутка: выделить окно в колонку"
+
+msgid "Scrolling - Swap Column Left"
+msgstr "Прокрутка: поменять колонку с левой"
+
+msgid "Scrolling - Swap Column Right"
+msgstr "Прокрутка: поменять колонку с правой"
+
+msgid "Set master"
+msgstr "Сделать главным"
+
+msgid "Move Down/Next"
+msgstr "Переместить вниз/к следующему"
+
+msgid "Move Left"
+msgstr "Переместить влево"
+
+msgid "Move Right"
+msgstr "Переместить вправо"
+
+msgid "Move Up/Prev"
+msgstr "Переместить вверх/к предыдущему"
+
+msgid "Shrink Height"
+msgstr "Уменьшить высоту"
+
+msgid "Shrink Width"
+msgstr "Уменьшить ширину"
+
+msgid "Select Layout - Spiral"
+msgstr "Выбрать схему — «Спираль»"
+
+msgid "Select Layout - Spread"
+msgstr "Выбрать схему — «Распределение»"
+
+msgid "Select Layout - Stacked"
+msgstr "Выбрать схему — «Стопка»"
+
+msgid "Select Layout - Stair"
+msgstr "Выбрать схему — «Лестница»"
+
+msgid "BTree: Swap Split"
+msgstr "Двоичное дерево: поменять стороны разделения"
+
+msgid "Select Layout - Tile"
+msgstr "Выбрать схему — «Плитка»"
+
+msgid "Toggle Float"
+msgstr "Переключить плавающий режим"
+
+msgid "BTree: Toggle Pseudotile"
+msgstr "Двоичное дерево: переключить псевдоплитку"
+
+msgid "Select Layout -  Three Column"
+msgstr "Выбрать схему — «Три колонки»"
+
+msgid "Grow Width"
+msgstr "Увеличить ширину"
+
+msgid "Toggle Dock"
+msgstr "Переключить док"

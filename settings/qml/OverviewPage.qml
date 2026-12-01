@@ -70,7 +70,57 @@ Kirigami.ScrollablePage {
             Layout.alignment: Qt.AlignHCenter
             spacing: Kirigami.Units.smallSpacing
 
-            EntryRow { section: i18n("Components"); file: ""; group: ""; entry: page.blank }
+            EntryRow { section: i18n("Language"); file: ""; group: ""; entry: page.blank }
+
+        RowLayout {
+            spacing: Kirigami.Units.smallSpacing
+            QQC2.Label {
+                Layout.preferredWidth: Kirigami.Units.gridUnit * 18
+                Layout.rightMargin: Kirigami.Units.largeSpacing - parent.spacing
+                horizontalAlignment: Text.AlignRight
+                text: i18n("Language:")
+            }
+            QQC2.ComboBox {
+                id: languageBox
+                // Language names are written in their own language.
+                readonly property var languages: [
+                    { code: "", name: i18n("System default") },
+                    { code: "en", name: "English" },
+                    { code: "tr", name: "Türkçe" },
+                    { code: "de", name: "Deutsch" },
+                    { code: "fr", name: "Français" },
+                    { code: "es", name: "Español" },
+                    { code: "pt_BR", name: "Português (Brasil)" },
+                    { code: "ru", name: "Русский" },
+                    { code: "zh_CN", name: "简体中文" },
+                    { code: "ja", name: "日本語" },
+                ]
+                readonly property string saved: Backend.readString("plasmyrsettingsrc", "General", "Language", "")
+                property bool changed: false
+                model: languages.map(l => l.name)
+                currentIndex: Math.max(0, languages.findIndex(l => l.code === saved))
+                onActivated: index => {
+                    Backend.writeString("plasmyrsettingsrc", "General", "Language", languages[index].code);
+                    changed = true;
+                }
+            }
+        }
+        RowLayout {
+            visible: languageBox.changed
+            Layout.leftMargin: Kirigami.Units.gridUnit * 18 + Kirigami.Units.largeSpacing
+            spacing: Kirigami.Units.smallSpacing
+            QQC2.Label {
+                text: i18n("The new language is used after a restart.")
+                color: Kirigami.Theme.disabledTextColor
+            }
+            QQC2.Button {
+                icon.name: "view-refresh"
+                text: i18n("Restart Now")
+                onClicked: Backend.restart()
+            }
+        }
+
+        EntryRow { section: i18n("Components"); file: ""; group: ""; entry: page.blank }
 
             Toggle {
                 text: i18n("Tiling")

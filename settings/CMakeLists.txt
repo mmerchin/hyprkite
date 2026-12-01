@@ -50,7 +50,7 @@ if(BUILD_TESTING)
     find_package(Qt6 REQUIRED COMPONENTS Test)
     include(ECMAddTests)
     add_library(plasmyrbackend STATIC backend.cpp backend.h)
-    target_link_libraries(plasmyrbackend PUBLIC Qt6::Core Qt6::DBus Qt6::Gui Qt6::Qml Qt6::Xml KF6::ConfigCore KF6::ConfigGui)
+    target_link_libraries(plasmyrbackend PUBLIC Qt6::Core Qt6::DBus Qt6::Gui Qt6::Qml Qt6::Xml KF6::ConfigCore KF6::ConfigGui KF6::I18n)
     ecm_add_test(autotests/backendtest.cpp
         TEST_NAME backendtest
         LINK_LIBRARIES plasmyrbackend Qt6::Test)
