@@ -4,9 +4,14 @@
     SPDX-License-Identifier: MIT
 */
 
+#include "backend.h"
+
 #include <KAboutData>
+#include <KConfig>
+#include <KConfigGroup>
 #include <KLocalizedQmlContext>
 #include <KLocalizedString>
+#include <KSharedConfig>
 
 #include <QApplication>
 #include <QCommandLineParser>
@@ -16,10 +21,17 @@
 #include <QQuickWindow>
 #include <QTimer>
 
+#include <cstdio>
+
 int main(int argc, char **argv)
 {
     QApplication app(argc, argv);
     KLocalizedString::setApplicationDomain("plasmyr-settings");
+    // The language picked on the Overview page; empty follows the system.
+    const QString language = KConfigGroup(KSharedConfig::openConfig(QStringLiteral("plasmyrsettingsrc")), QStringLiteral("General")).readEntry("Language", QString());
+    if (!language.isEmpty()) {
+        KLocalizedString::setLanguages({language});
+    }
     if (qEnvironmentVariableIsEmpty("QT_QUICK_CONTROLS_STYLE")) {
         QQuickStyle::setStyle(QStringLiteral("org.kde.desktop"));
     }
@@ -42,10 +54,24 @@ int main(int argc, char **argv)
     // Development aid: render one page to an image and quit.
     QCommandLineOption screenshot(QStringLiteral("screenshot"), QStringLiteral("Save the window to <file> and quit."), QStringLiteral("file"));
     QCommandLineOption page(QStringLiteral("page"), QStringLiteral("Open page <index>."), QStringLiteral("index"), QStringLiteral("0"));
+    // Translation aid: print the schema and shortcut texts as a POT body.
+    QCommandLineOption dumpStrings(QStringLiteral("dump-strings"), QStringLiteral("Print the translatable schema texts and quit."));
     parser.addOption(screenshot);
     parser.addOption(page);
+    parser.addOption(dumpStrings);
     parser.process(app);
     about.processCommandLine(&parser);
+
+    if (parser.isSet(dumpStrings)) {
+        const QStringList texts = Backend::translatableStrings({QStringLiteral("kwin/scripts/plasmyr/contents/config/main.xml"),
+                                                                QStringLiteral("config.kcfg/plasmyr-decoration.kcfg"),
+                                                                QStringLiteral("config.kcfg/plasmyr.kcfg")});
+        for (QString text : texts) {
+            text.replace(QLatin1Char('\\'), QStringLiteral("\\\\")).replace(QLatin1Char('"'), QStringLiteral("\\\"")).replace(QLatin1Char('\n'), QStringLiteral("\\n"));
+            std::printf("\nmsgid \"%s\"\nmsgstr \"\"\n", qUtf8Printable(text));
+        }
+        return 0;
+    }
 
     QQmlApplicationEngine engine;
     KLocalization::setupLocalizedContext(&engine);

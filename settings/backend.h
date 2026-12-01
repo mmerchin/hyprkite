@@ -50,6 +50,13 @@ public:
 
     Q_INVOKABLE void applyNow();
 
+    /* Starts the app again, for a new language to take effect. */
+    Q_INVOKABLE void restart() const;
+
+    /* Every schema and shortcut text the pages show, untranslated, for the
+     * translation template (plasmyr --dump-strings). */
+    static QStringList translatableStrings(const QStringList &schemaPaths);
+
 Q_SIGNALS:
     void changed();
 

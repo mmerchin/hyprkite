@@ -1,0 +1,1978 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: plasmyr-settings\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: pt_BR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Reset to default"
+msgstr "Restaurar o padrão"
+
+msgid "Plasmyr Settings"
+msgstr "Configurações do Plasmyr"
+
+msgid "Overview"
+msgstr "Visão geral"
+
+msgid "Tiling"
+msgstr "Lado a lado"
+
+msgid "Window Decoration"
+msgstr "Decoração de janelas"
+
+msgid "Application Style"
+msgstr "Estilo dos aplicativos"
+
+msgid "Shortcuts"
+msgstr "Atalhos"
+
+msgid "Support"
+msgstr "Apoiar"
+
+msgid "Binary Tree (Dwindle) layout"
+msgstr "Layout Árvore binária (Dwindle)"
+
+msgid "Scrolling layout"
+msgstr "Layout Rolagem"
+
+msgid "Tile layout"
+msgstr "Layout Mosaico"
+
+msgid "Monocle layout"
+msgstr "Layout Monóculo"
+
+msgid "Three Column layout"
+msgstr "Layout Três colunas"
+
+msgid "Spiral layout"
+msgstr "Layout Espiral"
+
+msgid "Quarter layout"
+msgstr "Layout Quartos"
+
+msgid "Stacked layout"
+msgstr "Layout Empilhado"
+
+msgid "Columns layout"
+msgstr "Layout Colunas"
+
+msgid "Spread layout"
+msgstr "Layout Espalhado"
+
+msgid "Stair layout"
+msgstr "Layout Escada"
+
+msgid "Cascade layout"
+msgstr "Layout Cascata"
+
+msgid "Floating layout"
+msgstr "Layout Flutuante"
+
+msgid "Gaps and window size"
+msgstr "Espaçamentos e tamanho das janelas"
+
+msgid "Screens and desktops"
+msgstr "Telas e áreas de trabalho"
+
+msgid "Focus and pointer"
+msgstr "Foco e ponteiro"
+
+msgid "Window rules"
+msgstr "Regras de janelas"
+
+msgid "Floating windows"
+msgstr "Janelas flutuantes"
+
+msgid "Dock"
+msgstr "Dock"
+
+msgid "Shortcut behaviour"
+msgstr "Comportamento dos atalhos"
+
+msgid "Logging"
+msgstr "Registro de eventos"
+
+msgid "Other"
+msgstr "Outros"
+
+msgid "General"
+msgstr "Geral"
+
+msgid "Title bar and buttons"
+msgstr "Barra de título e botões"
+
+msgid "System icons"
+msgstr "Ícones do sistema"
+
+msgid "Button size and spacing"
+msgstr "Tamanho e espaçamento dos botões"
+
+msgid "Button colors"
+msgstr "Cores dos botões"
+
+msgid "Button behaviour"
+msgstr "Comportamento dos botões"
+
+msgid "Title bar spacing"
+msgstr "Espaçamento da barra de título"
+
+msgid "Title bar opacity"
+msgstr "Opacidade da barra de título"
+
+msgid "Window outline"
+msgstr "Contorno da janela"
+
+msgid "Shadow"
+msgstr "Sombra"
+
+msgid "Per-application exceptions and presets have their own editor."
+msgstr "As exceções e predefinições por aplicativo têm seu próprio editor."
+
+msgid "Exceptions and Presets…"
+msgstr "Exceções e predefinições…"
+
+msgid "Language"
+msgstr "Idioma"
+
+msgid "Language:"
+msgstr "Idioma:"
+
+msgid "System default"
+msgstr "Padrão do sistema"
+
+msgid "The new language is used after a restart."
+msgstr "O novo idioma será usado após reiniciar."
+
+msgid "Restart Now"
+msgstr "Reiniciar agora"
+
+msgid "Components"
+msgstr "Componentes"
+
+msgid "Arranges windows automatically, like Hyprland."
+msgstr "Organiza as janelas automaticamente, como o Hyprland."
+
+msgid "Clip effect"
+msgstr "Efeito de recorte"
+
+msgid "Lets tiles crop windows that will not shrink to fit, instead of leaving them larger than their tile."
+msgstr "Permite que os blocos recortem janelas que não encolhem para caber, em vez de deixá-las maiores que o bloco."
+
+msgid "Plasmyr window decoration"
+msgstr "Decoração de janelas Plasmyr"
+
+msgid "Title bars, borders, rounded corners and the window outline. Off: Breeze."
+msgstr "Barras de título, bordas, cantos arredondados e o contorno da janela. Desligado: Breeze."
+
+msgid "Plasmyr application style"
+msgstr "Estilo de aplicativos Plasmyr"
+
+msgid "Buttons, scroll bars and frames inside applications. Takes effect in newly started applications. Off: Breeze."
+msgstr "Botões, barras de rolagem e molduras dentro dos aplicativos. Tem efeito nos aplicativos iniciados depois. Desligado: Breeze."
+
+msgid "Common settings"
+msgstr "Configurações comuns"
+
+msgid "Every other option is on the Tiling, Window Decoration and Application Style pages. Changes apply at once."
+msgstr "Todas as outras opções estão nas páginas Lado a lado, Decoração de janelas e Estilo dos aplicativos. As alterações são aplicadas imediatamente."
+
+msgid "Search %1 settings"
+msgstr "Pesquisar configurações de %1"
+
+msgid "This component is not installed"
+msgstr "Este componente não está instalado"
+
+msgid "Could not find %1. Reinstall the Plasmyr package."
+msgstr "Não foi possível encontrar %1. Reinstale o pacote do Plasmyr."
+
+msgid "No setting matches the search"
+msgstr "Nenhuma configuração corresponde à pesquisa"
+
+msgid "Search %1 shortcuts"
+msgstr "Pesquisar atalhos de %1"
+
+msgid "Edit Shortcuts…"
+msgstr "Editar atalhos…"
+
+msgid "Refresh"
+msgstr "Atualizar"
+
+msgid "No Plasmyr shortcuts yet"
+msgstr "Ainda não há atalhos do Plasmyr"
+
+msgid "They appear after tiling has been switched on once."
+msgstr "Eles aparecem depois que o lado a lado for ativado pela primeira vez."
+
+msgid "Not set"
+msgstr "Não definido"
+
+msgid "Support Plasmyr Development"
+msgstr "Apoie o desenvolvimento do Plasmyr"
+
+msgid "If you found this tool useful and want me to continue developing it, you can buy me a coffee!"
+msgstr "Se esta ferramenta foi útil para você e quer que eu continue a desenvolvê-la, pode me pagar um café!"
+
+msgid "☕ Buy Me a Coffee"
+msgstr "☕ Me pague um café"
+
+msgid "Scan the code with your phone to open the page."
+msgstr "Escaneie o código com seu celular para abrir a página."
+
+msgid "Plasmyr is built on <a href=\"https://codeberg.org/anametologin/Krohnkite\">Krohnkite</a> by Eon S. Jeon and anametologin (MIT) and <a href=\"https://github.com/paulmcauley/klassy\">Klassy</a> by Paul A McAuley (GPL). Thank you!"
+msgstr "O Plasmyr é baseado no <a href=\"https://codeberg.org/anametologin/Krohnkite\">Krohnkite</a>, de Eon S. Jeon e anametologin (MIT), e no <a href=\"https://github.com/paulmcauley/klassy\">Klassy</a>, de Paul A McAuley (GPL). Obrigado!"
+
+msgid "Tiling, window decoration, application style and shortcuts in one place"
+msgstr "Lado a lado, decoração de janelas, estilo dos aplicativos e atalhos em um só lugar"
+
+msgid "Based on Krohnkite and Klassy"
+msgstr "Baseado no Krohnkite e no Klassy"
+
+msgid "Enable Tile layout"
+msgstr "Ativar o layout Mosaico"
+
+msgid "Tile layout order"
+msgstr "Ordem do layout Mosaico"
+
+msgid "How many tiles can a layout contain before windows start floating or moving to another screen"
+msgstr "Quantos blocos um layout pode conter antes que as janelas passem a flutuar ou sejam movidas para outra tela"
+
+msgid "Tile layout initial rotation angle"
+msgstr "Ângulo de rotação inicial do layout Mosaico"
+
+msgid "Enable Monocle layout"
+msgstr "Ativar o layout Monóculo"
+
+msgid "Monocle layout order"
+msgstr "Ordem do layout Monóculo"
+
+msgid "Always maximize windows in Monocle layout"
+msgstr "Sempre maximizar as janelas no layout Monóculo"
+
+msgid "Minimize other tiles than the current one in Monocle layout"
+msgstr "Minimizar os outros blocos além do atual no layout Monóculo"
+
+msgid "Enable Three Column layout"
+msgstr "Ativar o layout Três colunas"
+
+msgid "Three Column layout order"
+msgstr "Ordem do layout Três colunas"
+
+msgid "Enable Spiral layout"
+msgstr "Ativar o layout Espiral"
+
+msgid "Spiral layout order"
+msgstr "Ordem do layout Espiral"
+
+msgid "Enable Quarter layout"
+msgstr "Ativar o layout Quartos"
+
+msgid "Quarter layout order"
+msgstr "Ordem do layout Quartos"
+
+msgid "Reset Quarter layout after closing a window"
+msgstr "Redefinir o layout Quartos após fechar uma janela"
+
+msgid "Enable Stacked layout"
+msgstr "Ativar o layout Empilhado"
+
+msgid "Stacked layout order"
+msgstr "Ordem do layout Empilhado"
+
+msgid "Enable Columns layout"
+msgstr "Ativar o layout Colunas"
+
+msgid "Columns layout order"
+msgstr "Ordem do layout Colunas"
+
+msgid "Columns layout initial rotation angle"
+msgstr "Ângulo de rotação inicial do layout Colunas"
+
+msgid "Enable/disable creating a new window in the shortest column"
+msgstr "Ativar/desativar a criação de novas janelas na coluna mais curta"
+
+msgid "Columns layout default configuration."
+msgstr "Configuração padrão do layout Colunas."
+
+msgid "Apply the \"Config\" to newly added columns."
+msgstr "Aplicar a \"Config\" às colunas recém-adicionadas."
+
+msgid "Limit the maximum number of columns in the columns layout according to the \"Config\"."
+msgstr "Limitar o número máximo de colunas no layout Colunas de acordo com a \"Config\"."
+
+msgid "Enable Spread layout"
+msgstr "Ativar o layout Espalhado"
+
+msgid "Spread layout order"
+msgstr "Ordem do layout Espalhado"
+
+msgid "Spread layout space between tiles (percent)"
+msgstr "Espaço entre os blocos no layout Espalhado (percentual)"
+
+msgid "Enable Floating layout"
+msgstr "Ativar o layout Flutuante"
+
+msgid "Floating layout order"
+msgstr "Ordem do layout Flutuante"
+
+msgid "Enable Stair layout"
+msgstr "Ativar o layout Escada"
+
+msgid "Stair layout order"
+msgstr "Ordem do layout Escada"
+
+msgid "Reverse the stair layout's orientation"
+msgstr "Inverter a orientação do layout Escada"
+
+msgid "Enable Binary Tree layout"
+msgstr "Ativar o layout Árvore binária"
+
+msgid "BTree layout order"
+msgstr "Ordem do layout Árvore binária"
+
+msgid "Share of the first (left/top) window when a binary tree split is created"
+msgstr "Proporção da primeira janela (esquerda/superior) quando uma divisão da árvore binária é criada"
+
+msgid "A binary tree area is split side by side when its width is at least its height times this value"
+msgstr "Uma área da árvore binária é dividida lado a lado quando sua largura é pelo menos sua altura multiplicada por este valor"
+
+msgid "Side a new window takes in the binary tree: 0 new window position, 1 pointer side, 2 first, 3 second"
+msgstr "Lado que uma nova janela ocupa na árvore binária: 0 posição da nova janela, 1 lado do ponteiro, 2 primeiro, 3 segundo"
+
+msgid "Choose the binary tree split direction and side from the pointer position inside the split window"
+msgstr "Escolher a direção e o lado da divisão da árvore binária pela posição do ponteiro dentro da janela dividida"
+
+msgid "Split the binary tree window under the pointer instead of the focused window"
+msgstr "Dividir a janela da árvore binária sob o ponteiro em vez da janela em foco"
+
+msgid "Binary tree splits keep their direction when their area changes shape"
+msgstr "As divisões da árvore binária mantêm sua direção quando a área muda de formato"
+
+msgid "Resizing a binary tree window moves only the grabbed edge"
+msgstr "Redimensionar uma janela da árvore binária move apenas a borda arrastada"
+
+msgid "A binary tree preselected direction stays until it is cleared"
+msgstr "Uma direção pré-selecionada na árvore binária permanece até ser limpa"
+
+msgid "Enable Cascade layout"
+msgstr "Ativar o layout Cascata"
+
+msgid "Cascade layout order"
+msgstr "Ordem do layout Cascata"
+
+msgid "Enable Scrolling layout"
+msgstr "Ativar o layout Rolagem"
+
+msgid "Scrolling layout order"
+msgstr "Ordem do layout Rolagem"
+
+msgid "Width of a new scrolling column as a fraction of the screen (0.05 - 1)"
+msgstr "Largura de uma nova coluna de rolagem como fração da tela (0,05 - 1)"
+
+msgid "A lone scrolling column fills the screen"
+msgstr "Uma coluna de rolagem sozinha preenche a tela"
+
+msgid "How the view follows the focused column: 0 - center, 1 - fit, 2 - clamped center"
+msgstr "Como a visualização acompanha a coluna em foco: 0 - centralizar, 1 - ajustar, 2 - centralizar com limite"
+
+msgid "Column width presets cycled by Increase and Decrease"
+msgstr "Larguras predefinidas de coluna alternadas por Aumentar e Diminuir"
+
+msgid "Column focus wraps around the ends of the tape"
+msgstr "O foco de coluna dá a volta nas extremidades da faixa"
+
+msgid "Column swaps wrap around the ends of the tape"
+msgstr "A troca de colunas dá a volta nas extremidades da faixa"
+
+msgid "Move windows to next screen if surface(or layout) capacity is exceeded"
+msgstr "Mover janelas para a próxima tela se a capacidade da superfície (ou do layout) for excedida"
+
+msgid "The order of the left screen to move exceeded windows"
+msgstr "Ordem da tela à esquerda para mover as janelas excedentes"
+
+msgid "The order of the Top screen to move exceeded windows"
+msgstr "Ordem da tela acima para mover as janelas excedentes"
+
+msgid "The order of the Right screen to move exceeded windows"
+msgstr "Ordem da tela à direita para mover as janelas excedentes"
+
+msgid "The order of the Bottom screen to move exceeded windows"
+msgstr "Ordem da tela abaixo para mover as janelas excedentes"
+
+msgid "The order of the left Virtual Desktop to move exceeded windows"
+msgstr "Ordem da área de trabalho virtual à esquerda para mover as janelas excedentes"
+
+msgid "The order of the Top Virtual Desktop to move exceeded windows"
+msgstr "Ordem da área de trabalho virtual acima para mover as janelas excedentes"
+
+msgid "The order of the Right Virtual Desktop to move exceeded windows"
+msgstr "Ordem da área de trabalho virtual à direita para mover as janelas excedentes"
+
+msgid "The order of the Bottom Virtual Desktop to move exceeded windows"
+msgstr "Ordem da área de trabalho virtual abaixo para mover as janelas excedentes"
+
+msgid "Which overcapacity windows to evict: 0 - last focused, 1 - oldest"
+msgstr "Quais janelas excedentes remover: 0 - última em foco, 1 - mais antiga"
+
+msgid "How to handle overcapacity windows: 0 - float, 1 - minimize"
+msgstr "Como tratar as janelas excedentes: 0 - flutuar, 1 - minimizar"
+
+msgid "Allow shortcut moves to a full surface"
+msgstr "Permitir que atalhos movam janelas para uma superfície cheia"
+
+msgid "Define surfaces with user lable. Surface=userLabel"
+msgstr "Definir superfícies com rótulo do usuário. Surface=userLabel"
+
+msgid "Surfaces settings change the default parameters for the surface"
+msgstr "As configurações de superfícies alteram os parâmetros padrão da superfície"
+
+msgid "Gap between tiles and screen borders (Left)"
+msgstr "Espaçamento entre os blocos e as bordas da tela (esquerda)"
+
+msgid "Gap between tiles and screen borders (Right)"
+msgstr "Espaçamento entre os blocos e as bordas da tela (direita)"
+
+msgid "Gap between tiles and screen borders (Top)"
+msgstr "Espaçamento entre os blocos e as bordas da tela (superior)"
+
+msgid "Gap between tiles and screen borders (Bottom)"
+msgstr "Espaçamento entre os blocos e as bordas da tela (inferior)"
+
+msgid "Gap between tiles in Tile layout"
+msgstr "Espaçamento entre os blocos no layout Mosaico"
+
+msgid "Override default screen gaps"
+msgstr "Substituir os espaçamentos padrão da tela"
+
+msgid "Limit the width of tiles"
+msgstr "Limitar a largura dos blocos"
+
+msgid "Ratio of maximum tile width to the height of screen"
+msgstr "Proporção entre a largura máxima do bloco e a altura da tela"
+
+msgid "Time Duration in milliseconds for alter register"
+msgstr "Duração em milissegundos do registro alternativo"
+
+msgid "Plasmyr alter register shorcut works as a switcher"
+msgstr "O atalho do registro alternativo do Plasmyr funciona como alternador"
+
+msgid "Push twice the alter register shortcut to enable/disable the register"
+msgstr "Pressione duas vezes o atalho do registro alternativo para ativar/desativar o registro"
+
+msgid "Max waiting time the sequence of shortcuts."
+msgstr "Tempo máximo de espera da sequência de atalhos."
+
+msgid "Case Insensitive. Redefining the default keybindings (see the wiki for details)"
+msgstr "Não diferencia maiúsculas de minúsculas. Redefine as associações de teclas padrão (veja a wiki para detalhes)"
+
+msgid "Adjust layout with mouse"
+msgstr "Ajustar o layout com o mouse"
+
+msgid "Adjust as window is being resized"
+msgstr "Ajustar enquanto a janela é redimensionada"
+
+msgid "What types of window can be focused using Plasmyr's focus keys."
+msgstr "Quais tipos de janela podem receber foco pelas teclas de foco do Plasmyr."
+
+msgid "What types of window can be focused using Plasmyr's meta focus shortcuts."
+msgstr "Quais tipos de janela podem receber foco pelos atalhos de foco Meta do Plasmyr."
+
+msgid "Focusing/moving windows across screens in normal shortcut mode"
+msgstr "Foco/movimentação de janelas entre telas no modo de atalho normal"
+
+msgid "Focusing/moving windows across VDesktops in normal shortcut mode"
+msgstr "Foco/movimentação de janelas entre áreas de trabalho virtuais no modo de atalho normal"
+
+msgid "Focusing/moving windows across screens in meta shortcut mode"
+msgstr "Foco/movimentação de janelas entre telas no modo de atalho Meta"
+
+msgid "Focusing/moving windows across VDesktops in meta shortcut mode"
+msgstr "Foco/movimentação de janelas entre áreas de trabalho virtuais no modo de atalho Meta"
+
+msgid "Move mouse cursor to the center of a window/screen when it becomes focused"
+msgstr "Mover o cursor do mouse para o centro de uma janela/tela quando ela recebe o foco"
+
+msgid "Move the pointer on focus only when focus changes through a Plasmyr shortcut"
+msgstr "Mover o ponteiro ao focar somente quando o foco muda por um atalho do Plasmyr"
+
+msgid "Move mouse cursor to the center of the focused window when it is resized"
+msgstr "Mover o cursor do mouse para o centro da janela em foco quando ela é redimensionada"
+
+msgid "Move mouse cursor to the center of a window that opens, or of the newly focused window when one closes"
+msgstr "Mover o cursor do mouse para o centro de uma janela que abre, ou da janela que recebe o foco quando outra é fechada"
+
+msgid "The position every new window in the screen window array"
+msgstr "A posição de cada nova janela na lista de janelas da tela"
+
+msgid "Ignore windows with certain classes(comma-separated list)"
+msgstr "Ignorar janelas com determinadas classes (lista separada por vírgulas)"
+
+msgid "Class rules also match the resource name (instance or executable name)"
+msgstr "As regras de classe também correspondem ao nome do recurso (nome da instância ou do executável)"
+
+msgid "Ignore windows with certain string in title(comma-separated list)"
+msgstr "Ignorar janelas com determinado texto no título (lista separada por vírgulas)"
+
+msgid "Ignore windows with specific role(comma-separated list)"
+msgstr "Ignorar janelas com função específica (lista separada por vírgulas)"
+
+msgid "Do not apply tiling on some activities(comma-separated list of activity names)"
+msgstr "Não aplicar o lado a lado em algumas atividades (lista separada por vírgulas de nomes de atividades)"
+
+msgid "Do not apply tiling on some screens(comma-separated list of screen names)"
+msgstr "Não aplicar o lado a lado em algumas telas (lista separada por vírgulas de nomes de telas)"
+
+msgid "Do not apply tiling on some virtual desktops(comma-separated list of virtual desktops names)"
+msgstr "Não aplicar o lado a lado em algumas áreas de trabalho virtuais (lista separada por vírgulas de nomes de áreas de trabalho virtuais)"
+
+msgid "Don't tile any windows by default"
+msgstr "Não organizar nenhuma janela lado a lado por padrão"
+
+msgid "Tile windows with certain classes(comma-separated list)"
+msgstr "Organizar lado a lado as janelas com determinadas classes (lista separada por vírgulas)"
+
+msgid "Assigning number of layout to screen(output) by default"
+msgstr "Atribuir número de layout à tela (saída) por padrão"
+
+msgid "Will Plasmyr override native window float size"
+msgstr "O Plasmyr substituirá o tamanho flutuante nativo da janela"
+
+msgid "The initial width of a floating window in percent of the screen width."
+msgstr "A largura inicial de uma janela flutuante em porcentagem da largura da tela."
+
+msgid "The initial height of a floating window in percent of the screen height."
+msgstr "A altura inicial de uma janela flutuante em porcentagem da altura da tela."
+
+msgid "Randomize the initial position of floating window."
+msgstr "Posicionar aleatoriamente a janela flutuante ao abrir."
+
+msgid "Percentage of the range from the left border of the screen to the window placed in the center of the screen.Determines the randomization spread."
+msgstr "Porcentagem da distância entre a borda esquerda da tela e a janela posicionada no centro da tela. Determina a amplitude da aleatoriedade."
+
+msgid "Percentage of the range from the top of the screen to the window placed in the center of the screen.Determines the randomization spread."
+msgstr "Porcentagem da distância entre o topo da tela e a janela posicionada no centro da tela. Determina a amplitude da aleatoriedade."
+
+msgid "What percentage of the screen width will the floating window expand or contract by each time the keyboard shortcut is pressed?"
+msgstr "Em que porcentagem da largura da tela a janela flutuante aumenta ou diminui cada vez que o atalho de teclado é pressionado?"
+
+msgid "What percentage of the screen height will the floating window expand or contract by each time the keyboard shortcut is pressed?"
+msgstr "Em que porcentagem da altura da tela a janela flutuante aumenta ou diminui cada vez que o atalho de teclado é pressionado?"
+
+msgid "by default all new windows become floating"
+msgstr "por padrão, todas as novas janelas ficam flutuantes"
+
+msgid "Automatically float utility windows (Dialog, Splash, Utility)"
+msgstr "Tornar flutuantes automaticamente as janelas utilitárias (Diálogo, Splash, Utilitário)"
+
+msgid "The order of the docked window in the dock"
+msgstr "A ordem da janela encaixada no dock"
+
+msgid "The default height of a horizontal docked window in percent"
+msgstr "A altura padrão de uma janela encaixada horizontal em porcentagem"
+
+msgid "The default width of a horizontal docked window in percent"
+msgstr "A largura padrão de uma janela encaixada horizontal em porcentagem"
+
+msgid "The default Gap of a horizontal docked window in pixels"
+msgstr "O espaçamento padrão de uma janela encaixada horizontal em pixels"
+
+msgid "The default Vertical Gap of a horizontal docked window in pixels"
+msgstr "O espaçamento vertical padrão de uma janela encaixada horizontal em pixels"
+
+msgid "The default Alignment of a horizontal docked window which can be Center , Left, Right"
+msgstr "O alinhamento padrão de uma janela encaixada horizontal, que pode ser Centro, Esquerda, Direita"
+
+msgid "The default vertical Alignment of a horizontal docked window which can be Edge Screen, Middle, Center Screen"
+msgstr "O alinhamento vertical padrão de uma janela encaixada horizontal, que pode ser Borda da tela, Meio, Centro da tela"
+
+msgid "The default height of a vertical docked window in percent"
+msgstr "A altura padrão de uma janela encaixada vertical em porcentagem"
+
+msgid "The default width of a vertical docked window in percent"
+msgstr "A largura padrão de uma janela encaixada vertical em porcentagem"
+
+msgid "The default horizontal Gap of a vertical docked window in pixels"
+msgstr "O espaçamento horizontal padrão de uma janela encaixada vertical em pixels"
+
+msgid "The default Gap of a vertical docked window in pixels"
+msgstr "O espaçamento padrão de uma janela encaixada vertical em pixels"
+
+msgid "The default horizontal Alignment of a vertical docked window which can be Edge Screen, Middle or Center Screen"
+msgstr "O alinhamento horizontal padrão de uma janela encaixada vertical, que pode ser Borda da tela, Meio ou Centro da tela"
+
+msgid "The default vertical Alignment of a vertical docked window which can be Center, Top, Bottom"
+msgstr "O alinhamento vertical padrão de uma janela encaixada vertical, que pode ser Centro, Topo, Base"
+
+msgid "Dock settings change the default parameters for the surface"
+msgstr "As configurações do dock alteram os parâmetros padrão da superfície"
+
+msgid "Dock default settings for WindowClass which with high priority."
+msgstr "Configurações padrão do dock por WindowClass, com alta prioridade."
+
+msgid "What layer will have tiled windows"
+msgstr "Em qual camada ficarão as janelas lado a lado"
+
+msgid "What layer will have floated windows"
+msgstr "Em qual camada ficarão as janelas flutuantes"
+
+msgid "The sole window width in percent."
+msgstr "A largura da janela única em porcentagem."
+
+msgid "The sole window height in percent."
+msgstr "A altura da janela única em porcentagem."
+
+msgid "Do not draw borders around sole window"
+msgstr "Não desenhar bordas ao redor da janela única"
+
+msgid "Do not draw gaps around sole window"
+msgstr "Não desenhar espaçamentos ao redor da janela única"
+
+msgid "Override sole the window size by output"
+msgstr "Substituir o tamanho da janela única por saída"
+
+msgid "Treat the size a tiled window keeps when it refuses a smaller tile as its minimum size"
+msgstr "Tratar o tamanho que uma janela lado a lado mantém ao recusar um bloco menor como seu tamanho mínimo"
+
+msgid "Clip tiled windows that stay larger than their tile, as Hyprland does"
+msgstr "Recortar as janelas lado a lado que continuam maiores que o bloco, como faz o Hyprland"
+
+msgid "(Experimental)If enable make all windows floating if they minimum size to large for tile"
+msgstr "(Experimental) Se ativado, torna flutuantes todas as janelas cujo tamanho mínimo é grande demais para o bloco"
+
+msgid "If enable make all windows floating if the maximum size to small for tile"
+msgstr "Se ativado, torna flutuantes todas as janelas cujo tamanho máximo é pequeno demais para o bloco"
+
+msgid "Duration of pop-up notifications"
+msgstr "Duração das notificações"
+
+msgid "Use separate layouts and window split ratios per activity."
+msgstr "Usar layouts e proporções de divisão de janelas separados por atividade."
+
+msgid "Use separate layouts and window split ratios per desktop."
+msgstr "Usar layouts e proporções de divisão de janelas separados por área de trabalho."
+
+msgid "Remove borders of tiled windows"
+msgstr "Remover as bordas das janelas lado a lado"
+
+msgid "Enable Virtual Keyboard support. 5DBus request when window becomes active."
+msgstr "Ativar suporte ao teclado virtual. Requisição DBus quando a janela se torna ativa."
+
+msgid "Always preserve the tiling status of a window upon dragging"
+msgstr "Sempre preservar o estado lado a lado de uma janela ao arrastá-la"
+
+msgid "Hide new windows until Plasmyr has placed them"
+msgstr "Ocultar novas janelas até o Plasmyr posicioná-las"
+
+msgid "Show a preview rectangle when dragging a window over a dock slot"
+msgstr "Mostrar um retângulo de pré-visualização ao arrastar uma janela sobre uma posição do dock"
+
+msgid "Fill color of the drag preview rectangle"
+msgstr "Cor de preenchimento do retângulo de pré-visualização do arraste"
+
+msgid "Border color of the drag preview rectangle"
+msgstr "Cor da borda do retângulo de pré-visualização do arraste"
+
+msgid "Top drag zone thickness in pixels"
+msgstr "Espessura da zona de arraste superior em pixels"
+
+msgid "Bottom drag zone thickness in pixels"
+msgstr "Espessura da zona de arraste inferior em pixels"
+
+msgid "Left drag zone thickness in pixels"
+msgstr "Espessura da zona de arraste esquerda em pixels"
+
+msgid "Right drag zone thickness in pixels"
+msgstr "Espessura da zona de arraste direita em pixels"
+
+msgid "Prevent windows from minimizing"
+msgstr "Impedir que as janelas sejam minimizadas"
+
+msgid "Prevent windows from protruding out of screen"
+msgstr "Impedir que as janelas ultrapassem os limites da tela"
+
+msgid "Make the window float if its property: skipPager=true (HACK)"
+msgstr "Tornar a janela flutuante se tiver a propriedade skipPager=true (HACK)"
+
+msgid "Enable logging"
+msgstr "Ativar registro de eventos"
+
+msgid "Log new windows"
+msgstr "Registrar novas janelas"
+
+msgid "Log filtered windows"
+msgstr "Registrar janelas filtradas"
+
+msgid "Log unmanaged windows"
+msgstr "Registrar janelas não gerenciadas"
+
+msgid "Log signals from workspace"
+msgstr "Registrar sinais do espaço de trabalho"
+
+msgid "Specify a comma separated list of numbers workspace signals submodules"
+msgstr "Especifique uma lista separada por vírgulas com os números dos submódulos de sinais do espaço de trabalho"
+
+msgid "Log signals from windows"
+msgstr "Registrar sinais das janelas"
+
+msgid "Specify a comma separated list of numbers window signals submodules"
+msgstr "Especifique uma lista separada por vírgulas com os números dos submódulos de sinais das janelas"
+
+msgid "Log all other modules"
+msgstr "Registrar todos os outros módulos"
+
+msgid "Specify a comma separated list of numbers all other submodules"
+msgstr "Especifique uma lista separada por vírgulas com os números de todos os outros submódulos"
+
+msgid "Enable log filters"
+msgstr "Ativar filtros de registro"
+
+msgid "Specify a comma separated list of filters"
+msgstr "Especifique uma lista separada por vírgulas de filtros"
+
+msgid "Look and feel set"
+msgstr "Conjunto de aparência"
+
+msgid "Global"
+msgstr "Global"
+
+msgid "Button icon style"
+msgstr "Estilo dos ícones dos botões"
+
+msgid "Style system icon theme"
+msgstr "Tema de ícones do sistema"
+
+msgid "Style material dynamic"
+msgstr "Material dinâmico"
+
+msgid "Style material centered"
+msgstr "Material centralizado"
+
+msgid "Style material"
+msgstr "Material"
+
+msgid "Style oxygen"
+msgstr "Oxygen"
+
+msgid "Style kite dynamic"
+msgstr "Kite dinâmico"
+
+msgid "Style kite"
+msgstr "Kite"
+
+msgid "Style traditional dynamic"
+msgstr "Tradicional dinâmico"
+
+msgid "Style traditional"
+msgstr "Tradicional"
+
+msgid "Style metro"
+msgstr "Metro"
+
+msgid "Style fluent"
+msgstr "Fluent"
+
+msgid "Style ark"
+msgstr "Ark"
+
+msgid "Style kisweet dynamic"
+msgstr "Kisweet dinâmico"
+
+msgid "Style kisweet"
+msgstr "Kisweet"
+
+msgid "Icon size"
+msgstr "Tamanho dos ícones"
+
+msgid "Icon tiny"
+msgstr "Minúsculo"
+
+msgid "Icon very small"
+msgstr "Muito pequeno"
+
+msgid "Icon small"
+msgstr "Pequeno"
+
+msgid "Icon small medium"
+msgstr "Pequeno-médio"
+
+msgid "Icon medium"
+msgstr "Médio"
+
+msgid "Icon large medium"
+msgstr "Médio-grande"
+
+msgid "Icon large"
+msgstr "Grande"
+
+msgid "Icon very large"
+msgstr "Muito grande"
+
+msgid "Icon giant"
+msgstr "Gigante"
+
+msgid "Icon humongous"
+msgstr "Enorme"
+
+msgid "System icon size"
+msgstr "Tamanho dos ícones do sistema"
+
+msgid "System icon 8"
+msgstr "8 px"
+
+msgid "System icon 12"
+msgstr "12 px"
+
+msgid "System icon 14"
+msgstr "14 px"
+
+msgid "System icon 16"
+msgstr "16 px"
+
+msgid "System icon 18"
+msgstr "18 px"
+
+msgid "System icon 20"
+msgstr "20 px"
+
+msgid "System icon 22"
+msgstr "22 px"
+
+msgid "System icon 24"
+msgstr "24 px"
+
+msgid "System icon 32"
+msgstr "32 px"
+
+msgid "System icon 48"
+msgstr "48 px"
+
+msgid "Force colorize system icons"
+msgstr "Forçar a colorização dos ícones do sistema"
+
+msgid "Bold button icons"
+msgstr "Ícones dos botões em negrito"
+
+msgid "Bold icons bold"
+msgstr "Negrito"
+
+msgid "Bold icons fine"
+msgstr "Fino"
+
+msgid "Bold icons hi dpi only"
+msgstr "Negrito somente em alta resolução (HiDPI)"
+
+msgid "Bold icons active"
+msgstr "Negrito na janela ativa"
+
+msgid "Bold icons active hi dpi"
+msgstr "Negrito na janela ativa em alta resolução (HiDPI)"
+
+msgid "Button shape"
+msgstr "Formato dos botões"
+
+msgid "Shape full height rectangle"
+msgstr "Retângulo de altura total"
+
+msgid "Shape full height rounded rectangle"
+msgstr "Retângulo arredondado de altura total"
+
+msgid "Shape integrated rounded rectangle"
+msgstr "Retângulo arredondado integrado"
+
+msgid "Shape integrated rounded rectangle grouped"
+msgstr "Retângulo arredondado integrado agrupado"
+
+msgid "Shape small circle"
+msgstr "Círculo pequeno"
+
+msgid "Shape small square"
+msgstr "Quadrado pequeno"
+
+msgid "Shape small rounded square"
+msgstr "Quadrado arredondado pequeno"
+
+msgid "Match title bar to application color"
+msgstr "Usar a cor do aplicativo na barra de título"
+
+msgid "Draw background gradient"
+msgstr "Desenhar gradiente no fundo"
+
+msgid "Draw title bar separator"
+msgstr "Desenhar separador da barra de título"
+
+msgid "Bold title"
+msgstr "Título em negrito"
+
+msgid "Underline title"
+msgstr "Sublinhar o título"
+
+msgid "Window corner radius"
+msgstr "Raio dos cantos da janela"
+
+msgid "Round all corners when no borders"
+msgstr "Arredondar todos os cantos quando não houver bordas"
+
+msgid "Use title bar color for all borders"
+msgstr "Usar a cor da barra de título em todas as bordas"
+
+msgid "Draw border on maximized windows"
+msgstr "Desenhar borda em janelas maximizadas"
+
+msgid "Colorize window outline with button"
+msgstr "Colorir o contorno da janela como os botões"
+
+msgid "Animations enabled"
+msgstr "Animações ativadas"
+
+msgid "Animations speed relative system"
+msgstr "Velocidade das animações em relação ao sistema"
+
+msgid "Windeco"
+msgstr "Decoração de janelas"
+
+msgid "Plasmyr icon theme inherits"
+msgstr "Tema de ícones herdado pelo Plasmyr"
+
+msgid "Plasmyr dark icon theme inherits"
+msgstr "Tema de ícones escuro herdado pelo Plasmyr"
+
+msgid "System icon generation"
+msgstr "Geração de ícones do sistema"
+
+msgid "Scale background percent"
+msgstr "Escala do fundo (percentual)"
+
+msgid "Button spacing left"
+msgstr "Espaçamento dos botões à esquerda"
+
+msgid "Button spacing right"
+msgstr "Espaçamento dos botões à direita"
+
+msgid "Lock button spacing left right"
+msgstr "Vincular espaçamento esquerdo e direito dos botões"
+
+msgid "Full height button width margin left"
+msgstr "Margem esquerda dos botões de altura total"
+
+msgid "Full height button width margin right"
+msgstr "Margem direita dos botões de altura total"
+
+msgid "Close full height button width margin relative"
+msgstr "Margem relativa do botão Fechar de altura total"
+
+msgid "Lock full height button width margins"
+msgstr "Vincular margens dos botões de altura total"
+
+msgid "Full height button spacing left"
+msgstr "Espaçamento à esquerda dos botões de altura total"
+
+msgid "Full height button spacing right"
+msgstr "Espaçamento à direita dos botões de altura total"
+
+msgid "Lock full height button spacing left right"
+msgstr "Vincular espaçamento esquerdo e direito dos botões de altura total"
+
+msgid "Button corner radius"
+msgstr "Raio dos cantos dos botões"
+
+msgid "Same as window"
+msgstr "Igual ao da janela"
+
+msgid "Custom"
+msgstr "Personalizado"
+
+msgid "Button custom corner radius"
+msgstr "Raio personalizado dos cantos dos botões"
+
+msgid "Integrated rounded rectangle bottom padding"
+msgstr "Preenchimento inferior do retângulo arredondado integrado"
+
+msgid "Spacer button width relative"
+msgstr "Largura relativa do botão espaçador"
+
+msgid "Button sizing"
+msgstr "Dimensionamento dos botões"
+
+msgid "Lock button colors active inactive"
+msgstr "Vincular cores dos botões da janela ativa e inativa"
+
+msgid "Button colors inactive same hover press"
+msgstr "Cores dos botões inativos iguais ao passar o mouse e pressionar"
+
+msgid "Button icon colors inactive"
+msgstr "Cores dos ícones dos botões (inativa)"
+
+msgid "Title bar text"
+msgstr "Texto da barra de título"
+
+msgid "Title bar text negative close"
+msgstr "Texto da barra de título, Fechar em cor negativa"
+
+msgid "Accent"
+msgstr "Destaque"
+
+msgid "Accent negative close"
+msgstr "Destaque, Fechar em cor negativa"
+
+msgid "Accent traffic lights"
+msgstr "Destaque, estilo semáforo"
+
+msgid "Button icon colors active"
+msgstr "Cores dos ícones dos botões (ativa)"
+
+msgid "Close button icon color inactive"
+msgstr "Cor do ícone do botão Fechar (inativa)"
+
+msgid "As selected"
+msgstr "Conforme selecionado"
+
+msgid "Negative when hover press"
+msgstr "Negativa ao passar o mouse/pressionar"
+
+msgid "White"
+msgstr "Branco"
+
+msgid "White when hover press"
+msgstr "Branco ao passar o mouse/pressionar"
+
+msgid "Close button icon color active"
+msgstr "Cor do ícone do botão Fechar (ativa)"
+
+msgid "On poor icon contrast inactive"
+msgstr "Com baixo contraste dos ícones (inativa)"
+
+msgid "Nothing"
+msgstr "Nada"
+
+msgid "Black white"
+msgstr "Preto e branco"
+
+msgid "Title bar background"
+msgstr "Fundo da barra de título"
+
+msgid "On poor icon contrast active"
+msgstr "Com baixo contraste dos ícones (ativa)"
+
+msgid "Poor icon contrast threshold inactive"
+msgstr "Limite de baixo contraste dos ícones (inativa)"
+
+msgid "Poor icon contrast threshold active"
+msgstr "Limite de baixo contraste dos ícones (ativa)"
+
+msgid "Button background colors inactive"
+msgstr "Cores de fundo dos botões (inativa)"
+
+msgid "Button background colors active"
+msgstr "Cores de fundo dos botões (ativa)"
+
+msgid "Negative close background hover press inactive"
+msgstr "Fundo negativo do Fechar ao passar o mouse/pressionar (inativa)"
+
+msgid "Negative close background hover press active"
+msgstr "Fundo negativo do Fechar ao passar o mouse/pressionar (ativa)"
+
+msgid "Use hover accent inactive"
+msgstr "Usar destaque ao passar o mouse (inativa)"
+
+msgid "Use hover accent active"
+msgstr "Usar destaque ao passar o mouse (ativa)"
+
+msgid "Adjust background color on poor contrast inactive"
+msgstr "Ajustar a cor de fundo com baixo contraste (inativa)"
+
+msgid "Adjust background color on poor contrast active"
+msgstr "Ajustar a cor de fundo com baixo contraste (ativa)"
+
+msgid "Poor background contrast threshold inactive"
+msgstr "Limite de baixo contraste do fundo (inativa)"
+
+msgid "Poor background contrast threshold active"
+msgstr "Limite de baixo contraste do fundo (ativa)"
+
+msgid "Button icon opacity inactive"
+msgstr "Opacidade dos ícones dos botões (inativa)"
+
+msgid "Button icon opacity active"
+msgstr "Opacidade dos ícones dos botões (ativa)"
+
+msgid "Button background opacity inactive"
+msgstr "Opacidade do fundo dos botões (inativa)"
+
+msgid "Button background opacity active"
+msgstr "Opacidade do fundo dos botões (ativa)"
+
+msgid "Button override colors active menu"
+msgstr "Cores personalizadas do botão Menu (ativa)"
+
+msgid "Button override colors active application menu"
+msgstr "Cores personalizadas do botão Menu do aplicativo (ativa)"
+
+msgid "Button override colors active on all desktops"
+msgstr "Cores personalizadas do botão Em todas as áreas de trabalho (ativa)"
+
+msgid "Button override colors active minimize"
+msgstr "Cores personalizadas do botão Minimizar (ativa)"
+
+msgid "Button override colors active maximize"
+msgstr "Cores personalizadas do botão Maximizar (ativa)"
+
+msgid "Button override colors active close"
+msgstr "Cores personalizadas do botão Fechar (ativa)"
+
+msgid "Button override colors active context help"
+msgstr "Cores personalizadas do botão Ajuda contextual (ativa)"
+
+msgid "Button override colors active shade"
+msgstr "Cores personalizadas do botão Enrolar (ativa)"
+
+msgid "Button override colors active keep below"
+msgstr "Cores personalizadas do botão Manter abaixo (ativa)"
+
+msgid "Button override colors active keep above"
+msgstr "Cores personalizadas do botão Manter acima (ativa)"
+
+msgid "Button override colors active exclude from capture"
+msgstr "Cores personalizadas do botão Excluir da captura (ativa)"
+
+msgid "Button override colors inactive menu"
+msgstr "Cores personalizadas do botão Menu (inativa)"
+
+msgid "Button override colors inactive application menu"
+msgstr "Cores personalizadas do botão Menu do aplicativo (inativa)"
+
+msgid "Button override colors inactive on all desktops"
+msgstr "Cores personalizadas do botão Em todas as áreas de trabalho (inativa)"
+
+msgid "Button override colors inactive minimize"
+msgstr "Cores personalizadas do botão Minimizar (inativa)"
+
+msgid "Button override colors inactive maximize"
+msgstr "Cores personalizadas do botão Maximizar (inativa)"
+
+msgid "Button override colors inactive close"
+msgstr "Cores personalizadas do botão Fechar (inativa)"
+
+msgid "Button override colors inactive context help"
+msgstr "Cores personalizadas do botão Ajuda contextual (inativa)"
+
+msgid "Button override colors inactive shade"
+msgstr "Cores personalizadas do botão Enrolar (inativa)"
+
+msgid "Button override colors inactive keep below"
+msgstr "Cores personalizadas do botão Manter abaixo (inativa)"
+
+msgid "Button override colors inactive keep above"
+msgstr "Cores personalizadas do botão Manter acima (inativa)"
+
+msgid "Button override colors inactive exclude from capture"
+msgstr "Cores personalizadas do botão Excluir da captura (inativa)"
+
+msgid "Button override colors lock states inactive"
+msgstr "Vincular estados das cores personalizadas dos botões (inativa)"
+
+msgid "Button override colors lock states active"
+msgstr "Vincular estados das cores personalizadas dos botões (ativa)"
+
+msgid "Show icon on press inactive"
+msgstr "Mostrar ícone ao pressionar (inativa)"
+
+msgid "Show icon on press active"
+msgstr "Mostrar ícone ao pressionar (ativa)"
+
+msgid "Show background on press inactive"
+msgstr "Mostrar fundo ao pressionar (inativa)"
+
+msgid "Show background on press active"
+msgstr "Mostrar fundo ao pressionar (ativa)"
+
+msgid "Show outline on press inactive"
+msgstr "Mostrar contorno ao pressionar (inativa)"
+
+msgid "Show outline on press active"
+msgstr "Mostrar contorno ao pressionar (ativa)"
+
+msgid "Show icon on hover inactive"
+msgstr "Mostrar ícone ao passar o mouse (inativa)"
+
+msgid "Show icon on hover active"
+msgstr "Mostrar ícone ao passar o mouse (ativa)"
+
+msgid "Show background on hover inactive"
+msgstr "Mostrar fundo ao passar o mouse (inativa)"
+
+msgid "Show background on hover active"
+msgstr "Mostrar fundo ao passar o mouse (ativa)"
+
+msgid "Show outline on hover inactive"
+msgstr "Mostrar contorno ao passar o mouse (inativa)"
+
+msgid "Show outline on hover active"
+msgstr "Mostrar contorno ao passar o mouse (ativa)"
+
+msgid "Show icon normally inactive"
+msgstr "Mostrar ícone normalmente (inativa)"
+
+msgid "Show icon normally active"
+msgstr "Mostrar ícone normalmente (ativa)"
+
+msgid "Show background normally inactive"
+msgstr "Mostrar fundo normalmente (inativa)"
+
+msgid "Show background normally active"
+msgstr "Mostrar fundo normalmente (ativa)"
+
+msgid "Show outline normally inactive"
+msgstr "Mostrar contorno normalmente (inativa)"
+
+msgid "Show outline normally active"
+msgstr "Mostrar contorno normalmente (ativa)"
+
+msgid "Vary color icon inactive"
+msgstr "Variar a cor do ícone (inativa)"
+
+msgid "No"
+msgstr "Não"
+
+msgid "Opaque"
+msgstr "Opaco"
+
+msgid "Most opaque hover"
+msgstr "Mais opaco ao passar o mouse"
+
+msgid "Transparent"
+msgstr "Transparente"
+
+msgid "Most transparent hover"
+msgstr "Mais transparente ao passar o mouse"
+
+msgid "Light"
+msgstr "Claro"
+
+msgid "Lightest hover"
+msgstr "Mais claro ao passar o mouse"
+
+msgid "Dark"
+msgstr "Escuro"
+
+msgid "Darkest hover"
+msgstr "Mais escuro ao passar o mouse"
+
+msgid "More title bar"
+msgstr "Mais próximo da barra de título"
+
+msgid "Most title bar hover"
+msgstr "O mais próximo da barra de título ao passar o mouse"
+
+msgid "Less title bar"
+msgstr "Menos próximo da barra de título"
+
+msgid "Least title bar hover"
+msgstr "O menos próximo da barra de título ao passar o mouse"
+
+msgid "Vary color icon active"
+msgstr "Variar a cor do ícone (ativa)"
+
+msgid "Vary color background inactive"
+msgstr "Variar a cor do fundo (inativa)"
+
+msgid "Vary color background active"
+msgstr "Variar a cor do fundo (ativa)"
+
+msgid "Vary color outline inactive"
+msgstr "Variar a cor do contorno (inativa)"
+
+msgid "Vary color outline active"
+msgstr "Variar a cor do contorno (ativa)"
+
+msgid "Button state checked inactive"
+msgstr "Estado marcado dos botões (inativa)"
+
+msgid "Hover"
+msgstr "Ao passar o mouse"
+
+msgid "Press"
+msgstr "Ao pressionar"
+
+msgid "Button state checked active"
+msgstr "Estado marcado dos botões (ativa)"
+
+msgid "Show close icon on press inactive"
+msgstr "Mostrar ícone do Fechar ao pressionar (inativa)"
+
+msgid "Show close icon on press active"
+msgstr "Mostrar ícone do Fechar ao pressionar (ativa)"
+
+msgid "Show close background on press inactive"
+msgstr "Mostrar fundo do Fechar ao pressionar (inativa)"
+
+msgid "Show close background on press active"
+msgstr "Mostrar fundo do Fechar ao pressionar (ativa)"
+
+msgid "Show close outline on press inactive"
+msgstr "Mostrar contorno do Fechar ao pressionar (inativa)"
+
+msgid "Show close outline on press active"
+msgstr "Mostrar contorno do Fechar ao pressionar (ativa)"
+
+msgid "Show close icon on hover inactive"
+msgstr "Mostrar ícone do Fechar ao passar o mouse (inativa)"
+
+msgid "Show close icon on hover active"
+msgstr "Mostrar ícone do Fechar ao passar o mouse (ativa)"
+
+msgid "Show close background on hover inactive"
+msgstr "Mostrar fundo do Fechar ao passar o mouse (inativa)"
+
+msgid "Show close background on hover active"
+msgstr "Mostrar fundo do Fechar ao passar o mouse (ativa)"
+
+msgid "Show close outline on hover inactive"
+msgstr "Mostrar contorno do Fechar ao passar o mouse (inativa)"
+
+msgid "Show close outline on hover active"
+msgstr "Mostrar contorno do Fechar ao passar o mouse (ativa)"
+
+msgid "Show close icon normally inactive"
+msgstr "Mostrar ícone do Fechar normalmente (inativa)"
+
+msgid "Show close icon normally active"
+msgstr "Mostrar ícone do Fechar normalmente (ativa)"
+
+msgid "Show close background normally inactive"
+msgstr "Mostrar fundo do Fechar normalmente (inativa)"
+
+msgid "Show close background normally active"
+msgstr "Mostrar fundo do Fechar normalmente (ativa)"
+
+msgid "Show close outline normally inactive"
+msgstr "Mostrar contorno do Fechar normalmente (inativa)"
+
+msgid "Show close outline normally active"
+msgstr "Mostrar contorno do Fechar normalmente (ativa)"
+
+msgid "Vary color close icon inactive"
+msgstr "Variar a cor do ícone do Fechar (inativa)"
+
+msgid "Vary color close icon active"
+msgstr "Variar a cor do ícone do Fechar (ativa)"
+
+msgid "Vary color close background inactive"
+msgstr "Variar a cor do fundo do Fechar (inativa)"
+
+msgid "Vary color close background active"
+msgstr "Variar a cor do fundo do Fechar (ativa)"
+
+msgid "Vary color close outline inactive"
+msgstr "Variar a cor do contorno do Fechar (inativa)"
+
+msgid "Vary color close outline active"
+msgstr "Variar a cor do contorno do Fechar (ativa)"
+
+msgid "Lock close button behaviour inactive"
+msgstr "Vincular comportamento do botão Fechar (inativa)"
+
+msgid "Lock close button behaviour active"
+msgstr "Vincular comportamento do botão Fechar (ativa)"
+
+msgid "Lock button behaviour active inactive"
+msgstr "Vincular comportamento dos botões da janela ativa e inativa"
+
+msgid "Unison hovering"
+msgstr "Destacar todos juntos ao passar o mouse"
+
+msgid "Title bar top margin"
+msgstr "Margem superior da barra de título"
+
+msgid "Title bar bottom margin"
+msgstr "Margem inferior da barra de título"
+
+msgid "Lock title bar top bottom margins"
+msgstr "Vincular margens superior e inferior da barra de título"
+
+msgid "Title bar left margin"
+msgstr "Margem esquerda da barra de título"
+
+msgid "Title bar right margin"
+msgstr "Margem direita da barra de título"
+
+msgid "Lock title bar left right margins"
+msgstr "Vincular margens esquerda e direita da barra de título"
+
+msgid "Title alignment"
+msgstr "Alinhamento do título"
+
+msgid "Align left"
+msgstr "Alinhar à esquerda"
+
+msgid "Align center"
+msgstr "Centralizar"
+
+msgid "Align center full width"
+msgstr "Centralizar na largura total"
+
+msgid "Align right"
+msgstr "Alinhar à direita"
+
+msgid "Title side padding"
+msgstr "Preenchimento lateral do título"
+
+msgid "Percent maximized top bottom margins"
+msgstr "Margens superior e inferior em janelas maximizadas (percentual)"
+
+msgid "Title bar opacity active"
+msgstr "Opacidade da barra de título (ativa)"
+
+msgid "Title bar opacity inactive"
+msgstr "Opacidade da barra de título (inativa)"
+
+msgid "Opaque maximized title bars"
+msgstr "Barras de título opacas em janelas maximizadas"
+
+msgid "Blur transparent title bars"
+msgstr "Desfocar barras de título transparentes"
+
+msgid "Apply opacity to header"
+msgstr "Aplicar opacidade ao cabeçalho"
+
+msgid "Override title bar opacity active"
+msgstr "Substituir opacidade da barra de título (ativa)"
+
+msgid "Override title bar opacity inactive"
+msgstr "Substituir opacidade da barra de título (inativa)"
+
+msgid "Window outline thickness"
+msgstr "Espessura do contorno da janela"
+
+msgid "Window outline style inactive"
+msgstr "Estilo do contorno da janela (inativa)"
+
+msgid "Window outline none"
+msgstr "Sem contorno"
+
+msgid "Window outline shadow color"
+msgstr "Cor da sombra"
+
+msgid "Window outline contrast"
+msgstr "Contraste"
+
+msgid "Window outline accent color"
+msgstr "Cor de destaque"
+
+msgid "Window outline accent with contrast"
+msgstr "Destaque com contraste"
+
+msgid "Window outline custom color"
+msgstr "Cor personalizada"
+
+msgid "Window outline custom with contrast"
+msgstr "Personalizada com contraste"
+
+msgid "Window outline style active"
+msgstr "Estilo do contorno da janela (ativa)"
+
+msgid "Lock window outline style active inactive"
+msgstr "Vincular estilo do contorno da janela ativa e inativa"
+
+msgid "Window outline custom color inactive"
+msgstr "Cor personalizada do contorno da janela (inativa)"
+
+msgid "Window outline custom color active"
+msgstr "Cor personalizada do contorno da janela (ativa)"
+
+msgid "Lock window outline custom color active inactive"
+msgstr "Vincular cor personalizada do contorno da janela ativa e inativa"
+
+msgid "Window outline shadow color opacity"
+msgstr "Opacidade da cor da sombra do contorno da janela"
+
+msgid "Window outline contrast from color scheme inactive"
+msgstr "Contraste do contorno da janela a partir do esquema de cores (inativa)"
+
+msgid "Window outline contrast from color scheme active"
+msgstr "Contraste do contorno da janela a partir do esquema de cores (ativa)"
+
+msgid "Window outline contrast opacity inactive"
+msgstr "Opacidade do contraste do contorno da janela (inativa)"
+
+msgid "Window outline contrast opacity active"
+msgstr "Opacidade do contraste do contorno da janela (ativa)"
+
+msgid "Window outline accent color opacity inactive"
+msgstr "Opacidade da cor de destaque do contorno da janela (inativa)"
+
+msgid "Window outline accent color opacity active"
+msgstr "Opacidade da cor de destaque do contorno da janela (ativa)"
+
+msgid "Window outline accent with contrast opacity inactive"
+msgstr "Opacidade do destaque com contraste do contorno da janela (inativa)"
+
+msgid "Window outline accent with contrast opacity active"
+msgstr "Opacidade do destaque com contraste do contorno da janela (ativa)"
+
+msgid "Window outline custom color opacity inactive"
+msgstr "Opacidade da cor personalizada do contorno da janela (inativa)"
+
+msgid "Window outline custom color opacity active"
+msgstr "Opacidade da cor personalizada do contorno da janela (ativa)"
+
+msgid "Window outline custom with contrast opacity inactive"
+msgstr "Opacidade da personalizada com contraste do contorno da janela (inativa)"
+
+msgid "Window outline custom with contrast opacity active"
+msgstr "Opacidade da personalizada com contraste do contorno da janela (ativa)"
+
+msgid "Window outline style"
+msgstr "Estilo do contorno da janela"
+
+msgid "Shadow strength inactive"
+msgstr "Intensidade da sombra (inativa)"
+
+msgid "Shadow strength active"
+msgstr "Intensidade da sombra (ativa)"
+
+msgid "Shadow size inactive"
+msgstr "Tamanho da sombra (inativa)"
+
+msgid "Shadow none"
+msgstr "Sem sombra"
+
+msgid "Shadow small"
+msgstr "Pequena"
+
+msgid "Shadow medium"
+msgstr "Média"
+
+msgid "Shadow large"
+msgstr "Grande"
+
+msgid "Shadow very large"
+msgstr "Muito grande"
+
+msgid "Shadow size active"
+msgstr "Tamanho da sombra (ativa)"
+
+msgid "Shadow color inactive"
+msgstr "Cor da sombra (inativa)"
+
+msgid "Shadow color active"
+msgstr "Cor da sombra (ativa)"
+
+msgid "Shadow style"
+msgstr "Estilo da sombra"
+
+msgid "Hide title bar"
+msgstr "Ocultar barra de título"
+
+msgid "Never"
+msgstr "Nunca"
+
+msgid "Always"
+msgstr "Sempre"
+
+msgid "Maximized"
+msgstr "Maximizada"
+
+msgid "Any maximization"
+msgstr "Qualquer maximização"
+
+msgid "Kept behind"
+msgstr "Mantida atrás"
+
+msgid "Any maximization or kept behind"
+msgstr "Qualquer maximização ou mantida atrás"
+
+msgid "Opaque title bar"
+msgstr "Barra de título opaca"
+
+msgid "Exception match title bar to application color"
+msgstr "Exceção: usar a cor do aplicativo na barra de título"
+
+msgid "Prevent apply opacity to header"
+msgstr "Não aplicar opacidade ao cabeçalho"
+
+msgid "Exception program name pattern"
+msgstr "Exceção: padrão do nome do programa"
+
+msgid "Exception window property type"
+msgstr "Exceção: tipo de propriedade da janela"
+
+msgid "Exception window class name"
+msgstr "Exceção: nome da classe da janela"
+
+msgid "Exception window title"
+msgstr "Exceção: título da janela"
+
+msgid "Exception window property pattern"
+msgstr "Exceção: padrão da propriedade da janela"
+
+msgid "Exception windows behind only"
+msgstr "Exceção: somente janelas mantidas atrás"
+
+msgid "Enabled"
+msgstr "Ativado"
+
+msgid "Exception border"
+msgstr "Exceção: borda"
+
+msgid "Border size"
+msgstr "Tamanho da borda"
+
+msgid "None"
+msgstr "Nenhum"
+
+msgid "No sides"
+msgstr "Sem bordas laterais"
+
+msgid "Tiny"
+msgstr "Minúsculo"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Large"
+msgstr "Grande"
+
+msgid "Very large"
+msgstr "Muito grande"
+
+msgid "Huge"
+msgstr "Enorme"
+
+msgid "Very huge"
+msgstr "Muito enorme"
+
+msgid "Oversized"
+msgstr "Gigantesco"
+
+msgid "Exception preset"
+msgstr "Exceção: predefinição"
+
+msgid "Exceptions"
+msgstr "Exceções"
+
+msgid "Frame corner radius"
+msgstr "Raio dos cantos das molduras"
+
+msgid "FCR_ derived from window"
+msgstr "Derivado da janela"
+
+msgid "FCR_ custom"
+msgstr "Personalizado"
+
+msgid "Frame custom corner radius"
+msgstr "Raio personalizado dos cantos das molduras"
+
+msgid "Animation steps"
+msgstr "Etapas de animação"
+
+msgid "Animations duration"
+msgstr "Duração das animações"
+
+msgid "Stacked widget transitions enabled"
+msgstr "Transições de widgets empilhados ativadas"
+
+msgid "Progress bar animated"
+msgstr "Barra de progresso animada"
+
+msgid "Progress bar busy step duration"
+msgstr "Duração da etapa da barra de progresso ocupada"
+
+msgid "Scroll bar separator"
+msgstr "Separador da barra de rolagem"
+
+msgid "Scroll bar top bottom margins"
+msgstr "Margens superior e inferior da barra de rolagem"
+
+msgid "Scroll bar add line buttons"
+msgstr "Botões de avançar da barra de rolagem"
+
+msgid "Scroll bar sub line buttons"
+msgstr "Botões de retroceder da barra de rolagem"
+
+msgid "Scroll bar top one button spacing"
+msgstr "Espaçamento superior com um botão na barra de rolagem"
+
+msgid "Scroll bar bottom one button spacing"
+msgstr "Espaçamento inferior com um botão na barra de rolagem"
+
+msgid "Scroll bar top two button spacing"
+msgstr "Espaçamento superior com dois botões na barra de rolagem"
+
+msgid "Scroll bar bottom two button spacing"
+msgstr "Espaçamento inferior com dois botões na barra de rolagem"
+
+msgid "Scroll bar auto hide arrows"
+msgstr "Ocultar automaticamente as setas da barra de rolagem"
+
+msgid "Scroll bar slider thickness mouse over"
+msgstr "Espessura do controle deslizante da barra de rolagem com o mouse sobre ela"
+
+msgid "Scroll bar slider thickness mouse not over percent"
+msgstr "Espessura do controle deslizante da barra de rolagem sem o mouse sobre ela (percentual)"
+
+msgid "Scroll bar slider padding"
+msgstr "Preenchimento do controle deslizante da barra de rolagem"
+
+msgid "Scroll bar min slider height"
+msgstr "Altura mínima do controle deslizante da barra de rolagem"
+
+msgid "Mnemonics mode"
+msgstr "Modo dos mnemônicos"
+
+msgid "MN_NEVER"
+msgstr "Nunca"
+
+msgid "MN_AUTO"
+msgstr "Automático"
+
+msgid "MN_ALWAYS"
+msgstr "Sempre"
+
+msgid "Tool bar draw item separator"
+msgstr "Desenhar separadores de itens na barra de ferramentas"
+
+msgid "View draw focus indicator"
+msgstr "Desenhar indicador de foco nas visualizações"
+
+msgid "Slider draw tick marks"
+msgstr "Desenhar marcas de escala nos controles deslizantes"
+
+msgid "View draw tree branch lines"
+msgstr "Desenhar linhas de ramificação da árvore nas visualizações"
+
+msgid "View invert sort indicator"
+msgstr "Inverter indicador de ordenação nas visualizações"
+
+msgid "Tab bar draw centered tabs"
+msgstr "Centralizar as abas na barra de abas"
+
+msgid "Button gradient"
+msgstr "Gradiente nos botões"
+
+msgid "Dock widget draw frame"
+msgstr "Desenhar moldura nos widgets acopláveis"
+
+msgid "Side panel draw frame"
+msgstr "Desenhar moldura nos painéis laterais"
+
+msgid "Menu item draw strong focus"
+msgstr "Destacar fortemente o foco dos itens de menu"
+
+msgid "Window drag mode"
+msgstr "Modo de arrastar janelas"
+
+msgid "WD_NONE"
+msgstr "Nenhum"
+
+msgid "WD_MINIMAL"
+msgstr "Mínimo"
+
+msgid "WD_FULL"
+msgstr "Completo"
+
+msgid "Window drag white list"
+msgstr "Lista de permissões para arrastar janelas"
+
+msgid "Window drag black list"
+msgstr "Lista de bloqueio para arrastar janelas"
+
+msgid "Splitter proxy enabled"
+msgstr "Proxy do divisor ativado"
+
+msgid "Splitter proxy width"
+msgstr "Largura do proxy do divisor"
+
+msgid "Widget explorer enabled"
+msgstr "Explorador de widgets ativado"
+
+msgid "Draw widget rects"
+msgstr "Desenhar retângulos dos widgets"
+
+msgid "Menu opacity"
+msgstr "Opacidade dos menus"
+
+msgid "Style"
+msgstr "Estilo"
+
+msgid "Select Layout - BTree"
+msgstr "Selecionar layout - Árvore binária"
+
+msgid "Select Layout - Cascade"
+msgstr "Selecionar layout - Cascata"
+
+msgid "Select Layout - Columns"
+msgstr "Selecionar layout - Colunas"
+
+msgid "Decrease"
+msgstr "Diminuir"
+
+msgid "BTree: Decrease Split Ratio"
+msgstr "Árvore binária: diminuir proporção da divisão"
+
+msgid "Toggle Float All"
+msgstr "Alternar flutuação de todas"
+
+msgid "Select Layout - Floating"
+msgstr "Selecionar layout - Flutuante"
+
+msgid "Focus Down"
+msgstr "Focar abaixo"
+
+msgid "Focus Left"
+msgstr "Focar à esquerda"
+
+msgid "Focus Next"
+msgstr "Focar próxima"
+
+msgid "Focus Previous"
+msgstr "Focar anterior"
+
+msgid "Focus Right"
+msgstr "Focar à direita"
+
+msgid "Focus Up"
+msgstr "Focar acima"
+
+msgid "Grow Height"
+msgstr "Aumentar altura"
+
+msgid "Increase"
+msgstr "Aumentar"
+
+msgid "BTree: Increase Split Ratio"
+msgstr "Árvore binária: aumentar proporção da divisão"
+
+msgid "Layout Chooser"
+msgstr "Seletor de layout"
+
+msgid "Lower Surface Capacity"
+msgstr "Reduzir capacidade da superfície"
+
+msgid "Alter Register"
+msgstr "Registro alternativo"
+
+msgid "Select Layout - Monocle"
+msgstr "Selecionar layout - Monóculo"
+
+msgid "BTree: Move To Root"
+msgstr "Árvore binária: mover para a raiz"
+
+msgid "Next Layout"
+msgstr "Próximo layout"
+
+msgid "BTree: Clear Preselection"
+msgstr "Árvore binária: limpar pré-seleção"
+
+msgid "BTree: Preselect Down"
+msgstr "Árvore binária: pré-selecionar abaixo"
+
+msgid "BTree: Preselect Left"
+msgstr "Árvore binária: pré-selecionar à esquerda"
+
+msgid "BTree: Preselect Right"
+msgstr "Árvore binária: pré-selecionar à direita"
+
+msgid "BTree: Preselect Up"
+msgstr "Árvore binária: pré-selecionar acima"
+
+msgid "Previous Layout"
+msgstr "Layout anterior"
+
+msgid "Select Layout - Quarter"
+msgstr "Selecionar layout - Quartos"
+
+msgid "Raise Surface Capacity"
+msgstr "Aumentar capacidade da superfície"
+
+msgid "Rotate"
+msgstr "Girar"
+
+msgid "Rotate Part"
+msgstr "Girar parte"
+
+msgid "Scrolling - Center Column"
+msgstr "Rolagem - Centralizar coluna"
+
+msgid "Scrolling - Consume or Expel Left"
+msgstr "Rolagem - Absorver ou expelir à esquerda"
+
+msgid "Scrolling - Consume or Expel Right"
+msgstr "Rolagem - Absorver ou expelir à direita"
+
+msgid "Scrolling - Fit Active Column"
+msgstr "Rolagem - Ajustar coluna ativa"
+
+msgid "Scrolling - Fit All Columns"
+msgstr "Rolagem - Ajustar todas as colunas"
+
+msgid "Scrolling - Fit Visible Columns"
+msgstr "Rolagem - Ajustar colunas visíveis"
+
+msgid "Select Layout - Scrolling"
+msgstr "Selecionar layout - Rolagem"
+
+msgid "Scrolling - Promote Window to Column"
+msgstr "Rolagem - Promover janela a coluna"
+
+msgid "Scrolling - Swap Column Left"
+msgstr "Rolagem - Trocar coluna à esquerda"
+
+msgid "Scrolling - Swap Column Right"
+msgstr "Rolagem - Trocar coluna à direita"
+
+msgid "Set master"
+msgstr "Definir como principal"
+
+msgid "Move Down/Next"
+msgstr "Mover abaixo/próxima"
+
+msgid "Move Left"
+msgstr "Mover à esquerda"
+
+msgid "Move Right"
+msgstr "Mover à direita"
+
+msgid "Move Up/Prev"
+msgstr "Mover acima/anterior"
+
+msgid "Shrink Height"
+msgstr "Reduzir altura"
+
+msgid "Shrink Width"
+msgstr "Reduzir largura"
+
+msgid "Select Layout - Spiral"
+msgstr "Selecionar layout - Espiral"
+
+msgid "Select Layout - Spread"
+msgstr "Selecionar layout - Espalhado"
+
+msgid "Select Layout - Stacked"
+msgstr "Selecionar layout - Empilhado"
+
+msgid "Select Layout - Stair"
+msgstr "Selecionar layout - Escada"
+
+msgid "BTree: Swap Split"
+msgstr "Árvore binária: trocar divisão"
+
+msgid "Select Layout - Tile"
+msgstr "Selecionar layout - Mosaico"
+
+msgid "Toggle Float"
+msgstr "Alternar flutuação"
+
+msgid "BTree: Toggle Pseudotile"
+msgstr "Árvore binária: alternar pseudobloco"
+
+msgid "Select Layout -  Three Column"
+msgstr "Selecionar layout -  Três colunas"
+
+msgid "Grow Width"
+msgstr "Aumentar largura"
+
+msgid "Toggle Dock"
+msgstr "Alternar dock"

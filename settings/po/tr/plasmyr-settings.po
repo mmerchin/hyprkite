@@ -1,186 +1,99 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: plasmyr-settings\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Language: tr\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-
-msgid "Application Style"
-msgstr "Uygulama Stili"
-
-msgid "Arranges windows automatically, like Hyprland."
-msgstr "Pencereleri Hyprland gibi kendiliğinden yerleştirir."
-
-msgid "Based on Krohnkite and Klassy"
-msgstr "Krohnkite ve Klassy temelinde"
-
-msgid "Binary Tree (Dwindle) layout"
-msgstr "İkili Ağaç (Dwindle) düzeni"
-
-msgid "Buttons, scroll bars and frames inside applications. Takes effect in newly started applications. Off: Breeze."
-msgstr "Uygulamaların içindeki düğmeler, kaydırma çubukları ve çerçeveler. Yeni açılan uygulamalarda geçerli olur. Kapalıyken: Breeze."
-
-msgid "☕ Buy Me a Coffee"
-msgstr "☕ Bir Kahve Ismarla"
-
-msgid "Cascade layout"
-msgstr "Basamaklı düzen"
-
-msgid "Clip effect"
-msgstr "Kesme efekti"
-
-msgid "Columns layout"
-msgstr "Sütunlar düzeni"
-
-msgid "Common settings"
-msgstr "Sık kullanılan ayarlar"
-
-msgid "Components"
-msgstr "Bileşenler"
-
-msgid "Dock"
-msgstr "Dock"
-
-msgid "Edit Shortcuts…"
-msgstr "Kısayolları Düzenle…"
-
-msgid "Every other option is on the Tiling, Window Decoration and Application Style pages. Changes apply at once."
-msgstr "Diğer bütün seçenekler Döşeme, Pencere Dekorasyonu ve Uygulama Stili sayfalarında. Değişiklikler hemen uygulanır."
-
-msgid "Exceptions and Presets…"
-msgstr "İstisnalar ve Hazır Ayarlar…"
-
-msgid "Floating layout"
-msgstr "Yüzen düzen"
-
-msgid "Floating windows"
-msgstr "Yüzen pencereler"
-
-msgid "Focus and pointer"
-msgstr "Odak ve imleç"
-
-msgid "Gaps and window size"
-msgstr "Boşluklar ve pencere boyutu"
-
-msgid "If you found this tool useful and want me to continue developing it, you can buy me a coffee!"
-msgstr "Eğer bu araç işinize yaradıysa ve geliştirmeye devam etmemi istiyorsanız, bana bir kahve ısmarlayabilirsiniz!"
-
-msgid "Lets tiles crop windows that will not shrink to fit, instead of leaving them larger than their tile."
-msgstr "Sığacak kadar küçülmeyen pencereleri döşemesinden taşırmak yerine keser."
-
-msgid "Logging"
-msgstr "Günlük"
-
-msgid "Monocle layout"
-msgstr "Monocle düzeni"
-
-msgid "No Plasmyr shortcuts yet"
-msgstr "Henüz Plasmyr kısayolu yok"
-
-msgid "No setting matches the search"
-msgstr "Aramaya uyan ayar yok"
-
-msgid "Not set"
-msgstr "Atanmamış"
-
-msgid "Other"
-msgstr "Diğer"
-
-msgid "Overview"
-msgstr "Genel Bakış"
-
-msgid "Per-application exceptions and presets have their own editor."
-msgstr "Uygulamaya özel istisnaların ve hazır ayarların kendi düzenleyicisi var."
-
-msgid "Plasmyr application style"
-msgstr "Plasmyr uygulama stili"
-
-msgid "Plasmyr is built on <a href=\"https://codeberg.org/anametologin/Krohnkite\">Krohnkite</a> by Eon S. Jeon and anametologin (MIT) and <a href=\"https://github.com/paulmcauley/klassy\">Klassy</a> by Paul A McAuley (GPL). Thank you!"
-msgstr "Plasmyr, Eon S. Jeon ve anametologin'in <a href=\"https://codeberg.org/anametologin/Krohnkite\">Krohnkite</a> (MIT) ve Paul A McAuley'nin <a href=\"https://github.com/paulmcauley/klassy\">Klassy</a> (GPL) projeleri üzerine kuruludur. Teşekkürler!"
-
-msgid "Plasmyr Settings"
-msgstr "Plasmyr Ayarları"
-
-msgid "Plasmyr window decoration"
-msgstr "Plasmyr pencere dekorasyonu"
-
-msgid "Quarter layout"
-msgstr "Çeyrek düzeni"
-
-msgid "Refresh"
-msgstr "Yenile"
 
 msgid "Reset to default"
 msgstr "Varsayılana döndür"
 
-msgid "Scan the code with your phone to open the page."
-msgstr "Sayfayı açmak için kodu telefonunuzla okutun."
+msgid "Plasmyr Settings"
+msgstr "Plasmyr Ayarları"
 
-msgid "Screens and desktops"
-msgstr "Ekranlar ve masaüstleri"
-
-msgid "Scrolling layout"
-msgstr "Kaydırmalı düzen"
-
-msgid "Shortcut behaviour"
-msgstr "Kısayol davranışı"
-
-msgid "Shortcuts"
-msgstr "Kısayollar"
-
-msgid "Spiral layout"
-msgstr "Sarmal düzen"
-
-msgid "Spread layout"
-msgstr "Yayılmış düzen"
-
-msgid "Stacked layout"
-msgstr "Yığın düzeni"
-
-msgid "Stair layout"
-msgstr "Merdiven düzeni"
-
-msgid "Support"
-msgstr "Destek"
-
-msgid "Support Plasmyr Development"
-msgstr "Plasmyr'ı Geliştirmeme Destek Olun"
-
-msgid "They appear after tiling has been switched on once."
-msgstr "Döşeme bir kez açıldıktan sonra görünürler."
-
-msgid "This component is not installed"
-msgstr "Bu bileşen kurulu değil"
-
-msgid "Three Column layout"
-msgstr "Üç Sütun düzeni"
-
-msgid "Tile layout"
-msgstr "Döşeme düzeni"
+msgid "Overview"
+msgstr "Genel Bakış"
 
 msgid "Tiling"
 msgstr "Döşeme"
 
-msgid "Tiling, window decoration, application style and shortcuts in one place"
-msgstr "Döşeme, pencere dekorasyonu, uygulama stili ve kısayollar tek yerde"
-
-msgid "Title bars, borders, rounded corners and the window outline. Off: Breeze."
-msgstr "Başlık çubukları, kenarlıklar, yuvarlak köşeler ve pencere çerçevesi. Kapalıyken: Breeze."
-
 msgid "Window Decoration"
 msgstr "Pencere Dekorasyonu"
+
+msgid "Application Style"
+msgstr "Uygulama Stili"
+
+msgid "Shortcuts"
+msgstr "Kısayollar"
+
+msgid "Support"
+msgstr "Destek"
+
+msgid "Binary Tree (Dwindle) layout"
+msgstr "İkili Ağaç (Dwindle) düzeni"
+
+msgid "Scrolling layout"
+msgstr "Kaydırmalı düzen"
+
+msgid "Tile layout"
+msgstr "Döşeme düzeni"
+
+msgid "Monocle layout"
+msgstr "Monocle düzeni"
+
+msgid "Three Column layout"
+msgstr "Üç Sütun düzeni"
+
+msgid "Spiral layout"
+msgstr "Sarmal düzen"
+
+msgid "Quarter layout"
+msgstr "Çeyrek düzeni"
+
+msgid "Stacked layout"
+msgstr "Yığın düzeni"
+
+msgid "Columns layout"
+msgstr "Sütunlar düzeni"
+
+msgid "Spread layout"
+msgstr "Yayılmış düzen"
+
+msgid "Stair layout"
+msgstr "Merdiven düzeni"
+
+msgid "Cascade layout"
+msgstr "Basamaklı düzen"
+
+msgid "Floating layout"
+msgstr "Yüzen düzen"
+
+msgid "Gaps and window size"
+msgstr "Boşluklar ve pencere boyutu"
+
+msgid "Screens and desktops"
+msgstr "Ekranlar ve masaüstleri"
+
+msgid "Focus and pointer"
+msgstr "Odak ve imleç"
 
 msgid "Window rules"
 msgstr "Pencere kuralları"
 
-msgid "Search %1 settings"
-msgstr "%1 ayarda ara"
+msgid "Floating windows"
+msgstr "Yüzen pencereler"
 
-msgid "Search %1 shortcuts"
-msgstr "%1 kısayolda ara"
+msgid "Dock"
+msgstr "Dock"
 
-msgid "Could not find %1. Reinstall the Plasmyr package."
-msgstr "%1 bulunamadı. Plasmyr paketini yeniden kurun."
+msgid "Shortcut behaviour"
+msgstr "Kısayol davranışı"
+
+msgid "Logging"
+msgstr "Günlük"
+
+msgid "Other"
+msgstr "Diğer"
 
 msgid "General"
 msgstr "Genel"
@@ -211,3 +124,1928 @@ msgstr "Pencere çerçevesi"
 
 msgid "Shadow"
 msgstr "Gölge"
+
+msgid "Per-application exceptions and presets have their own editor."
+msgstr ""
+"Uygulamaya özel istisnaların ve hazır ayarların kendi düzenleyicisi var."
+
+msgid "Exceptions and Presets…"
+msgstr "İstisnalar ve Hazır Ayarlar…"
+
+msgid "Language"
+msgstr "Dil"
+
+msgid "Language:"
+msgstr "Dil:"
+
+msgid "System default"
+msgstr "Sistem varsayılanı"
+
+msgid "The new language is used after a restart."
+msgstr "Yeni dil yeniden başlatmadan sonra kullanılır."
+
+msgid "Restart Now"
+msgstr "Şimdi Yeniden Başlat"
+
+msgid "Components"
+msgstr "Bileşenler"
+
+msgid "Arranges windows automatically, like Hyprland."
+msgstr "Pencereleri Hyprland gibi kendiliğinden yerleştirir."
+
+msgid "Clip effect"
+msgstr "Kesme efekti"
+
+msgid ""
+"Lets tiles crop windows that will not shrink to fit, instead of leaving them "
+"larger than their tile."
+msgstr ""
+"Sığacak kadar küçülmeyen pencereleri döşemesinden taşırmak yerine keser."
+
+msgid "Plasmyr window decoration"
+msgstr "Plasmyr pencere dekorasyonu"
+
+msgid ""
+"Title bars, borders, rounded corners and the window outline. Off: Breeze."
+msgstr ""
+"Başlık çubukları, kenarlıklar, yuvarlak köşeler ve pencere çerçevesi. "
+"Kapalıyken: Breeze."
+
+msgid "Plasmyr application style"
+msgstr "Plasmyr uygulama stili"
+
+msgid ""
+"Buttons, scroll bars and frames inside applications. Takes effect in newly "
+"started applications. Off: Breeze."
+msgstr ""
+"Uygulamaların içindeki düğmeler, kaydırma çubukları ve çerçeveler. Yeni "
+"açılan uygulamalarda geçerli olur. Kapalıyken: Breeze."
+
+msgid "Common settings"
+msgstr "Sık kullanılan ayarlar"
+
+msgid ""
+"Every other option is on the Tiling, Window Decoration and Application Style "
+"pages. Changes apply at once."
+msgstr ""
+"Diğer bütün seçenekler Döşeme, Pencere Dekorasyonu ve Uygulama Stili "
+"sayfalarında. Değişiklikler hemen uygulanır."
+
+msgid "Search %1 settings"
+msgstr "%1 ayarda ara"
+
+msgid "This component is not installed"
+msgstr "Bu bileşen kurulu değil"
+
+msgid "Could not find %1. Reinstall the Plasmyr package."
+msgstr "%1 bulunamadı. Plasmyr paketini yeniden kurun."
+
+msgid "No setting matches the search"
+msgstr "Aramaya uyan ayar yok"
+
+msgid "Search %1 shortcuts"
+msgstr "%1 kısayolda ara"
+
+msgid "Edit Shortcuts…"
+msgstr "Kısayolları Düzenle…"
+
+msgid "Refresh"
+msgstr "Yenile"
+
+msgid "No Plasmyr shortcuts yet"
+msgstr "Henüz Plasmyr kısayolu yok"
+
+msgid "They appear after tiling has been switched on once."
+msgstr "Döşeme bir kez açıldıktan sonra görünürler."
+
+msgid "Not set"
+msgstr "Atanmamış"
+
+msgid "Support Plasmyr Development"
+msgstr "Plasmyr'ı Geliştirmeme Destek Olun"
+
+msgid ""
+"If you found this tool useful and want me to continue developing it, you can "
+"buy me a coffee!"
+msgstr ""
+"Eğer bu araç işinize yaradıysa ve geliştirmeye devam etmemi istiyorsanız, "
+"bana bir kahve ısmarlayabilirsiniz!"
+
+msgid "☕ Buy Me a Coffee"
+msgstr "☕ Bir Kahve Ismarla"
+
+msgid "Scan the code with your phone to open the page."
+msgstr "Sayfayı açmak için kodu telefonunuzla okutun."
+
+msgid ""
+"Plasmyr is built on <a href=\"https://codeberg.org/anametologin/"
+"Krohnkite\">Krohnkite</a> by Eon S. Jeon and anametologin (MIT) and <a "
+"href=\"https://github.com/paulmcauley/klassy\">Klassy</a> by Paul A McAuley "
+"(GPL). Thank you!"
+msgstr ""
+"Plasmyr, Eon S. Jeon ve anametologin'in <a href=\"https://codeberg.org/"
+"anametologin/Krohnkite\">Krohnkite</a> (MIT) ve Paul A McAuley'nin <a "
+"href=\"https://github.com/paulmcauley/klassy\">Klassy</a> (GPL) projeleri "
+"üzerine kuruludur. Teşekkürler!"
+
+msgid "Tiling, window decoration, application style and shortcuts in one place"
+msgstr "Döşeme, pencere dekorasyonu, uygulama stili ve kısayollar tek yerde"
+
+msgid "Based on Krohnkite and Klassy"
+msgstr "Krohnkite ve Klassy temelinde"
+
+msgid "Enable Tile layout"
+msgstr "Döşeme düzenini etkinleştir"
+
+msgid "Tile layout order"
+msgstr "Döşeme düzeni sırası"
+
+msgid ""
+"How many tiles can a layout contain before windows start floating or moving "
+"to another screen"
+msgstr "Pencereler yüzmeye ya da başka bir ekrana taşınmaya başlamadan önce bir düzenin içerebileceği döşeme sayısı"
+
+msgid "Tile layout initial rotation angle"
+msgstr "Döşeme düzeni başlangıç döndürme açısı"
+
+msgid "Enable Monocle layout"
+msgstr "Monocle düzenini etkinleştir"
+
+msgid "Monocle layout order"
+msgstr "Monocle düzeni sırası"
+
+msgid "Always maximize windows in Monocle layout"
+msgstr "Monocle düzeninde pencereleri her zaman büyüt"
+
+msgid "Minimize other tiles than the current one in Monocle layout"
+msgstr "Monocle düzeninde geçerli olan dışındaki döşemeleri simge durumuna küçült"
+
+msgid "Enable Three Column layout"
+msgstr "Üç Sütun düzenini etkinleştir"
+
+msgid "Three Column layout order"
+msgstr "Üç Sütun düzeni sırası"
+
+msgid "Enable Spiral layout"
+msgstr "Sarmal düzeni etkinleştir"
+
+msgid "Spiral layout order"
+msgstr "Sarmal düzen sırası"
+
+msgid "Enable Quarter layout"
+msgstr "Çeyrek düzenini etkinleştir"
+
+msgid "Quarter layout order"
+msgstr "Çeyrek düzeni sırası"
+
+msgid "Reset Quarter layout after closing a window"
+msgstr "Bir pencere kapatıldıktan sonra Çeyrek düzeni sıfırla"
+
+msgid "Enable Stacked layout"
+msgstr "Yığın düzenini etkinleştir"
+
+msgid "Stacked layout order"
+msgstr "Yığın düzeni sırası"
+
+msgid "Enable Columns layout"
+msgstr "Sütunlar düzenini etkinleştir"
+
+msgid "Columns layout order"
+msgstr "Sütunlar düzeni sırası"
+
+msgid "Columns layout initial rotation angle"
+msgstr "Sütunlar düzeni başlangıç döndürme açısı"
+
+msgid "Enable/disable creating a new window in the shortest column"
+msgstr "Yeni pencereyi en kısa sütunda oluşturmayı etkinleştir/devre dışı bırak"
+
+msgid "Columns layout default configuration."
+msgstr "Sütunlar düzeninin varsayılan yapılandırması."
+
+msgid "Apply the \"Config\" to newly added columns."
+msgstr "\"Yapılandırma\" ayarını yeni eklenen sütunlara uygula."
+
+msgid ""
+"Limit the maximum number of columns in the columns layout according to the "
+"\"Config\"."
+msgstr "Sütun düzenindeki en fazla sütun sayısını \"Yapılandırma\" ayarına göre sınırla."
+
+msgid "Enable Spread layout"
+msgstr "Yayılmış düzeni etkinleştir"
+
+msgid "Spread layout order"
+msgstr "Yayılmış düzen sırası"
+
+msgid "Spread layout space between tiles (percent)"
+msgstr "Yayılmış düzende döşemeler arası boşluk (yüzde)"
+
+msgid "Enable Floating layout"
+msgstr "Yüzen düzeni etkinleştir"
+
+msgid "Floating layout order"
+msgstr "Yüzen düzen sırası"
+
+msgid "Enable Stair layout"
+msgstr "Merdiven düzenini etkinleştir"
+
+msgid "Stair layout order"
+msgstr "Merdiven düzeni sırası"
+
+msgid "Reverse the stair layout's orientation"
+msgstr "Merdiven düzeninin yönünü ters çevir"
+
+msgid "Enable Binary Tree layout"
+msgstr "İkili Ağaç düzenini etkinleştir"
+
+msgid "BTree layout order"
+msgstr "İkili Ağaç düzeni sırası"
+
+msgid ""
+"Share of the first (left/top) window when a binary tree split is created"
+msgstr "İkili ağaç bölmesi oluşturulduğunda ilk (sol/üst) pencerenin payı"
+
+msgid ""
+"A binary tree area is split side by side when its width is at least its "
+"height times this value"
+msgstr "Bir ikili ağaç alanı, genişliği en az yüksekliğinin bu değerle çarpımı kadarsa yan yana bölünür"
+
+msgid ""
+"Side a new window takes in the binary tree: 0 new window position, 1 pointer "
+"side, 2 first, 3 second"
+msgstr "Yeni pencerenin ikili ağaçta aldığı taraf: 0 yeni pencere konumu, 1 fare imleci tarafı, 2 ilk, 3 ikinci"
+
+msgid ""
+"Choose the binary tree split direction and side from the pointer position "
+"inside the split window"
+msgstr "İkili ağaç bölme yönünü ve tarafını, bölünen pencere içindeki fare imleci konumuna göre seç"
+
+msgid ""
+"Split the binary tree window under the pointer instead of the focused window"
+msgstr "Odaktaki pencere yerine fare imlecinin altındaki ikili ağaç penceresini böl"
+
+msgid "Binary tree splits keep their direction when their area changes shape"
+msgstr "İkili ağaç bölmeleri, alanlarının biçimi değiştiğinde yönlerini korur"
+
+msgid "Resizing a binary tree window moves only the grabbed edge"
+msgstr "Bir ikili ağaç penceresini yeniden boyutlandırmak yalnızca tutulan kenarı taşır"
+
+msgid "A binary tree preselected direction stays until it is cleared"
+msgstr "İkili ağaçta ön seçilen yön temizlenene kadar kalır"
+
+msgid "Enable Cascade layout"
+msgstr "Basamaklı düzeni etkinleştir"
+
+msgid "Cascade layout order"
+msgstr "Basamaklı düzen sırası"
+
+msgid "Enable Scrolling layout"
+msgstr "Kaydırmalı düzeni etkinleştir"
+
+msgid "Scrolling layout order"
+msgstr "Kaydırmalı düzen sırası"
+
+msgid "Width of a new scrolling column as a fraction of the screen (0.05 - 1)"
+msgstr "Yeni kaydırmalı sütunun ekran genişliğine oranı (0.05 - 1)"
+
+msgid "A lone scrolling column fills the screen"
+msgstr "Tek kaydırmalı sütun ekranı doldurur"
+
+msgid ""
+"How the view follows the focused column: 0 - center, 1 - fit, 2 - clamped "
+"center"
+msgstr "Görünümün odaktaki sütunu izleme biçimi: 0 - ortala, 1 - sığdır, 2 - sınırlı ortala"
+
+msgid "Column width presets cycled by Increase and Decrease"
+msgstr "Artır ve Azalt ile dönülen sütun genişliği hazır ayarları"
+
+msgid "Column focus wraps around the ends of the tape"
+msgstr "Sütun odağı şeridin uçlarında başa döner"
+
+msgid "Column swaps wrap around the ends of the tape"
+msgstr "Sütun yer değiştirmeleri şeridin uçlarında başa döner"
+
+msgid "Move windows to next screen if surface(or layout) capacity is exceeded"
+msgstr "Yüzey (ya da düzen) kapasitesi aşılırsa pencereleri sonraki ekrana taşı"
+
+msgid "The order of the left screen to move exceeded windows"
+msgstr "Kapasiteyi aşan pencerelerin taşınacağı sol ekranın sırası"
+
+msgid "The order of the Top screen to move exceeded windows"
+msgstr "Kapasiteyi aşan pencerelerin taşınacağı üst ekranın sırası"
+
+msgid "The order of the Right screen to move exceeded windows"
+msgstr "Kapasiteyi aşan pencerelerin taşınacağı sağ ekranın sırası"
+
+msgid "The order of the Bottom screen to move exceeded windows"
+msgstr "Kapasiteyi aşan pencerelerin taşınacağı alt ekranın sırası"
+
+msgid "The order of the left Virtual Desktop to move exceeded windows"
+msgstr "Kapasiteyi aşan pencerelerin taşınacağı sol sanal masaüstünün sırası"
+
+msgid "The order of the Top Virtual Desktop to move exceeded windows"
+msgstr "Kapasiteyi aşan pencerelerin taşınacağı üst sanal masaüstünün sırası"
+
+msgid "The order of the Right Virtual Desktop to move exceeded windows"
+msgstr "Kapasiteyi aşan pencerelerin taşınacağı sağ sanal masaüstünün sırası"
+
+msgid "The order of the Bottom Virtual Desktop to move exceeded windows"
+msgstr "Kapasiteyi aşan pencerelerin taşınacağı alt sanal masaüstünün sırası"
+
+msgid "Which overcapacity windows to evict: 0 - last focused, 1 - oldest"
+msgstr "Kapasiteyi aşan hangi pencerelerin çıkarılacağı: 0 - son odaklanan, 1 - en eski"
+
+msgid "How to handle overcapacity windows: 0 - float, 1 - minimize"
+msgstr "Kapasiteyi aşan pencerelerin nasıl işleneceği: 0 - yüzdür, 1 - simge durumuna küçült"
+
+msgid "Allow shortcut moves to a full surface"
+msgstr "Kısayolla dolu bir yüzeye taşımaya izin ver"
+
+msgid "Define surfaces with user lable. Surface=userLabel"
+msgstr "Yüzeyleri kullanıcı etiketiyle tanımla. Yüzey=kullanıcıEtiketi"
+
+msgid "Surfaces settings change the default parameters for the surface"
+msgstr "Yüzey ayarları, yüzeyin varsayılan parametrelerini değiştirir"
+
+msgid "Gap between tiles and screen borders (Left)"
+msgstr "Döşemeler ile ekran kenarları arasındaki boşluk (Sol)"
+
+msgid "Gap between tiles and screen borders (Right)"
+msgstr "Döşemeler ile ekran kenarları arasındaki boşluk (Sağ)"
+
+msgid "Gap between tiles and screen borders (Top)"
+msgstr "Döşemeler ile ekran kenarları arasındaki boşluk (Üst)"
+
+msgid "Gap between tiles and screen borders (Bottom)"
+msgstr "Döşemeler ile ekran kenarları arasındaki boşluk (Alt)"
+
+msgid "Gap between tiles in Tile layout"
+msgstr "Döşeme düzeninde döşemeler arası boşluk"
+
+msgid "Override default screen gaps"
+msgstr "Varsayılan ekran boşluklarını geçersiz kıl"
+
+msgid "Limit the width of tiles"
+msgstr "Döşemelerin genişliğini sınırla"
+
+msgid "Ratio of maximum tile width to the height of screen"
+msgstr "En fazla döşeme genişliğinin ekran yüksekliğine oranı"
+
+msgid "Time Duration in milliseconds for alter register"
+msgstr "İkincil kip için milisaniye cinsinden süre"
+
+msgid "Plasmyr alter register shorcut works as a switcher"
+msgstr "Plasmyr ikincil kip kısayolu açma/kapama anahtarı olarak çalışır"
+
+msgid "Push twice the alter register shortcut to enable/disable the register"
+msgstr "İkincil kipi etkinleştirmek/devre dışı bırakmak için ikincil kip kısayoluna iki kez basın"
+
+msgid "Max waiting time the sequence of shortcuts."
+msgstr "Kısayol dizisi için en uzun bekleme süresi."
+
+msgid ""
+"Case Insensitive. Redefining the default keybindings (see the wiki for "
+"details)"
+msgstr "Büyük/küçük harf duyarsız. Varsayılan tuş atamalarını yeniden tanımlar (ayrıntılar için wiki'ye bakın)"
+
+msgid "Adjust layout with mouse"
+msgstr "Düzeni fareyle ayarla"
+
+msgid "Adjust as window is being resized"
+msgstr "Pencere yeniden boyutlandırılırken ayarla"
+
+msgid "What types of window can be focused using Plasmyr's focus keys."
+msgstr "Plasmyr'ın odak tuşlarıyla hangi tür pencerelerin odaklanabileceği."
+
+msgid ""
+"What types of window can be focused using Plasmyr's meta focus shortcuts."
+msgstr "Plasmyr'ın meta odak kısayollarıyla hangi tür pencerelerin odaklanabileceği."
+
+msgid "Focusing/moving windows across screens in normal shortcut mode"
+msgstr "Normal kısayol kipinde pencereleri ekranlar arasında odaklama/taşıma"
+
+msgid "Focusing/moving windows across VDesktops in normal shortcut mode"
+msgstr "Normal kısayol kipinde pencereleri sanal masaüstleri arasında odaklama/taşıma"
+
+msgid "Focusing/moving windows across screens in meta shortcut mode"
+msgstr "Meta kısayol kipinde pencereleri ekranlar arasında odaklama/taşıma"
+
+msgid "Focusing/moving windows across VDesktops in meta shortcut mode"
+msgstr "Meta kısayol kipinde pencereleri sanal masaüstleri arasında odaklama/taşıma"
+
+msgid ""
+"Move mouse cursor to the center of a window/screen when it becomes focused"
+msgstr "Bir pencere/ekran odak aldığında fare imlecini onun ortasına taşı"
+
+msgid ""
+"Move the pointer on focus only when focus changes through a Plasmyr shortcut"
+msgstr "Fare imlecini yalnızca odak bir Plasmyr kısayoluyla değiştiğinde taşı"
+
+msgid ""
+"Move mouse cursor to the center of the focused window when it is resized"
+msgstr "Odaktaki pencere yeniden boyutlandırıldığında fare imlecini onun ortasına taşı"
+
+msgid ""
+"Move mouse cursor to the center of a window that opens, or of the newly "
+"focused window when one closes"
+msgstr "Fare imlecini açılan pencerenin ya da bir pencere kapandığında yeni odak alan pencerenin ortasına taşı"
+
+msgid "The position every new window in the screen window array"
+msgstr "Her yeni pencerenin ekrandaki pencere dizisindeki konumu"
+
+msgid "Ignore windows with certain classes(comma-separated list)"
+msgstr "Belirli sınıflara sahip pencereleri yoksay (virgülle ayrılmış liste)"
+
+msgid "Class rules also match the resource name (instance or executable name)"
+msgstr "Sınıf kuralları kaynak adıyla da (örnek ya da çalıştırılabilir dosya adı) eşleşir"
+
+msgid "Ignore windows with certain string in title(comma-separated list)"
+msgstr "Başlığında belirli bir dizgi bulunan pencereleri yoksay (virgülle ayrılmış liste)"
+
+msgid "Ignore windows with specific role(comma-separated list)"
+msgstr "Belirli role sahip pencereleri yoksay (virgülle ayrılmış liste)"
+
+msgid ""
+"Do not apply tiling on some activities(comma-separated list of activity "
+"names)"
+msgstr "Bazı etkinliklerde döşeme uygulama (virgülle ayrılmış etkinlik adları listesi)"
+
+msgid ""
+"Do not apply tiling on some screens(comma-separated list of screen names)"
+msgstr "Bazı ekranlarda döşeme uygulama (virgülle ayrılmış ekran adları listesi)"
+
+msgid ""
+"Do not apply tiling on some virtual desktops(comma-separated list of virtual "
+"desktops names)"
+msgstr "Bazı sanal masaüstlerinde döşeme uygulama (virgülle ayrılmış sanal masaüstü adları listesi)"
+
+msgid "Don't tile any windows by default"
+msgstr "Varsayılan olarak hiçbir pencereyi döşeme"
+
+msgid "Tile windows with certain classes(comma-separated list)"
+msgstr "Belirli sınıflara sahip pencereleri döşe (virgülle ayrılmış liste)"
+
+msgid "Assigning number of layout to screen(output) by default"
+msgstr "Ekrana (çıkışa) varsayılan olarak düzen numarası atama"
+
+msgid "Will Plasmyr override native window float size"
+msgstr "Plasmyr özgün yüzen pencere boyutunu geçersiz kılsın mı"
+
+msgid "The initial width of a floating window in percent of the screen width."
+msgstr "Yüzen pencerenin ekran genişliğinin yüzdesi olarak başlangıç genişliği."
+
+msgid ""
+"The initial height of a floating window in percent of the screen height."
+msgstr "Yüzen pencerenin ekran yüksekliğinin yüzdesi olarak başlangıç yüksekliği."
+
+msgid "Randomize the initial position of floating window."
+msgstr "Yüzen pencerenin başlangıç konumunu rastgele belirle."
+
+msgid ""
+"Percentage of the range from the left border of the screen to the window "
+"placed in the center of the screen.Determines the randomization spread."
+msgstr "Ekranın sol kenarından ekranın ortasına yerleştirilen pencereye kadar olan aralığın yüzdesi. Rastgeleleştirme yayılımını belirler."
+
+msgid ""
+"Percentage of the range from the top of the screen to the window placed in "
+"the center of the screen.Determines the randomization spread."
+msgstr "Ekranın üstünden ekranın ortasına yerleştirilen pencereye kadar olan aralığın yüzdesi. Rastgeleleştirme yayılımını belirler."
+
+msgid ""
+"What percentage of the screen width will the floating window expand or "
+"contract by each time the keyboard shortcut is pressed?"
+msgstr "Klavye kısayoluna her basıldığında yüzen pencere ekran genişliğinin yüzde kaçı kadar genişlesin ya da daralsın?"
+
+msgid ""
+"What percentage of the screen height will the floating window expand or "
+"contract by each time the keyboard shortcut is pressed?"
+msgstr "Klavye kısayoluna her basıldığında yüzen pencere ekran yüksekliğinin yüzde kaçı kadar genişlesin ya da daralsın?"
+
+msgid "by default all new windows become floating"
+msgstr "varsayılan olarak tüm yeni pencereler yüzen olur"
+
+msgid "Automatically float utility windows (Dialog, Splash, Utility)"
+msgstr "Yardımcı pencereleri otomatik olarak yüzdür (Dialog, Splash, Utility)"
+
+msgid "The order of the docked window in the dock"
+msgstr "Dock'taki pencerenin dock içindeki sırası"
+
+msgid "The default height of a horizontal docked window in percent"
+msgstr "Yatay dock penceresinin yüzde cinsinden varsayılan yüksekliği"
+
+msgid "The default width of a horizontal docked window in percent"
+msgstr "Yatay dock penceresinin yüzde cinsinden varsayılan genişliği"
+
+msgid "The default Gap of a horizontal docked window in pixels"
+msgstr "Yatay dock penceresinin piksel cinsinden varsayılan boşluğu"
+
+msgid "The default Vertical Gap of a horizontal docked window in pixels"
+msgstr "Yatay dock penceresinin piksel cinsinden varsayılan dikey boşluğu"
+
+msgid ""
+"The default Alignment of a horizontal docked window which can be Center , "
+"Left, Right"
+msgstr "Yatay dock penceresinin varsayılan hizalaması: Orta, Sol, Sağ"
+
+msgid ""
+"The default vertical Alignment of a horizontal docked window which can be "
+"Edge Screen, Middle, Center Screen"
+msgstr "Yatay dock penceresinin varsayılan dikey hizalaması: Ekran Kenarı, Orta, Ekran Ortası"
+
+msgid "The default height of a vertical docked window in percent"
+msgstr "Dikey dock penceresinin yüzde cinsinden varsayılan yüksekliği"
+
+msgid "The default width of a vertical docked window in percent"
+msgstr "Dikey dock penceresinin yüzde cinsinden varsayılan genişliği"
+
+msgid "The default horizontal Gap of a vertical docked window in pixels"
+msgstr "Dikey dock penceresinin piksel cinsinden varsayılan yatay boşluğu"
+
+msgid "The default Gap of a vertical docked window in pixels"
+msgstr "Dikey dock penceresinin piksel cinsinden varsayılan boşluğu"
+
+msgid ""
+"The default horizontal Alignment of a vertical docked window which can be "
+"Edge Screen, Middle or Center Screen"
+msgstr "Dikey dock penceresinin varsayılan yatay hizalaması: Ekran Kenarı, Orta ya da Ekran Ortası"
+
+msgid ""
+"The default vertical Alignment of a vertical docked window which can be "
+"Center, Top, Bottom"
+msgstr "Dikey dock penceresinin varsayılan dikey hizalaması: Orta, Üst, Alt"
+
+msgid "Dock settings change the default parameters for the surface"
+msgstr "Dock ayarları, yüzeyin varsayılan parametrelerini değiştirir"
+
+msgid "Dock default settings for WindowClass which with high priority."
+msgstr "Yüksek öncelikli, pencere sınıfına (WindowClass) özgü dock varsayılan ayarları."
+
+msgid "What layer will have tiled windows"
+msgstr "Döşenen pencerelerin bulunacağı katman"
+
+msgid "What layer will have floated windows"
+msgstr "Yüzen pencerelerin bulunacağı katman"
+
+msgid "The sole window width in percent."
+msgstr "Tek pencerenin yüzde cinsinden genişliği."
+
+msgid "The sole window height in percent."
+msgstr "Tek pencerenin yüzde cinsinden yüksekliği."
+
+msgid "Do not draw borders around sole window"
+msgstr "Tek pencerenin çevresine kenarlık çizme"
+
+msgid "Do not draw gaps around sole window"
+msgstr "Tek pencerenin çevresinde boşluk bırakma"
+
+msgid "Override sole the window size by output"
+msgstr "Tek pencere boyutunu çıkışa göre geçersiz kıl"
+
+msgid ""
+"Treat the size a tiled window keeps when it refuses a smaller tile as its "
+"minimum size"
+msgstr "Döşenen bir pencerenin daha küçük bir döşemeyi reddettiğinde koruduğu boyutu en küçük boyutu olarak kabul et"
+
+msgid "Clip tiled windows that stay larger than their tile, as Hyprland does"
+msgstr "Döşemelerinden büyük kalan döşenen pencereleri Hyprland gibi kırp"
+
+msgid ""
+"(Experimental)If enable make all windows floating if they minimum size to "
+"large for tile"
+msgstr "(Deneysel) Etkinse, en küçük boyutu döşeme için fazla büyük olan tüm pencereleri yüzen yap"
+
+msgid ""
+"If enable make all windows floating if the maximum size to small for tile"
+msgstr "Etkinse, en büyük boyutu döşeme için fazla küçük olan tüm pencereleri yüzen yap"
+
+msgid "Duration of pop-up notifications"
+msgstr "Açılır bildirimlerin süresi"
+
+msgid "Use separate layouts and window split ratios per activity."
+msgstr "Her etkinlik için ayrı düzen ve pencere bölme oranları kullan."
+
+msgid "Use separate layouts and window split ratios per desktop."
+msgstr "Her masaüstü için ayrı düzen ve pencere bölme oranları kullan."
+
+msgid "Remove borders of tiled windows"
+msgstr "Döşenen pencerelerin kenarlıklarını kaldır"
+
+msgid ""
+"Enable Virtual Keyboard support. 5DBus request when window becomes active."
+msgstr "Sanal klavye desteğini etkinleştir. Pencere etkin olduğunda DBus isteği gönderir."
+
+msgid "Always preserve the tiling status of a window upon dragging"
+msgstr "Sürüklerken pencerenin döşeme durumunu her zaman koru"
+
+msgid "Hide new windows until Plasmyr has placed them"
+msgstr "Yeni pencereleri Plasmyr yerleştirene kadar gizle"
+
+msgid "Show a preview rectangle when dragging a window over a dock slot"
+msgstr "Pencere bir dock yuvası üzerinde sürüklenirken önizleme dikdörtgeni göster"
+
+msgid "Fill color of the drag preview rectangle"
+msgstr "Sürükleme önizleme dikdörtgeninin dolgu rengi"
+
+msgid "Border color of the drag preview rectangle"
+msgstr "Sürükleme önizleme dikdörtgeninin kenarlık rengi"
+
+msgid "Top drag zone thickness in pixels"
+msgstr "Üst sürükleme bölgesinin piksel cinsinden kalınlığı"
+
+msgid "Bottom drag zone thickness in pixels"
+msgstr "Alt sürükleme bölgesinin piksel cinsinden kalınlığı"
+
+msgid "Left drag zone thickness in pixels"
+msgstr "Sol sürükleme bölgesinin piksel cinsinden kalınlığı"
+
+msgid "Right drag zone thickness in pixels"
+msgstr "Sağ sürükleme bölgesinin piksel cinsinden kalınlığı"
+
+msgid "Prevent windows from minimizing"
+msgstr "Pencerelerin simge durumuna küçültülmesini engelle"
+
+msgid "Prevent windows from protruding out of screen"
+msgstr "Pencerelerin ekrandan taşmasını engelle"
+
+msgid "Make the window float if its property: skipPager=true (HACK)"
+msgstr "Pencerenin skipPager=true özelliği varsa yüzen yap (HACK)"
+
+msgid "Enable logging"
+msgstr "Günlüğü etkinleştir"
+
+msgid "Log new windows"
+msgstr "Yeni pencereleri günlüğe kaydet"
+
+msgid "Log filtered windows"
+msgstr "Süzülen pencereleri günlüğe kaydet"
+
+msgid "Log unmanaged windows"
+msgstr "Yönetilmeyen pencereleri günlüğe kaydet"
+
+msgid "Log signals from workspace"
+msgstr "Çalışma alanı sinyallerini günlüğe kaydet"
+
+msgid "Specify a comma separated list of numbers workspace signals submodules"
+msgstr "Çalışma alanı sinyalleri alt modüllerinin numaralarını virgülle ayrılmış liste olarak belirtin"
+
+msgid "Log signals from windows"
+msgstr "Pencere sinyallerini günlüğe kaydet"
+
+msgid "Specify a comma separated list of numbers window signals submodules"
+msgstr "Pencere sinyalleri alt modüllerinin numaralarını virgülle ayrılmış liste olarak belirtin"
+
+msgid "Log all other modules"
+msgstr "Diğer tüm modülleri günlüğe kaydet"
+
+msgid "Specify a comma separated list of numbers all other submodules"
+msgstr "Diğer tüm alt modüllerin numaralarını virgülle ayrılmış liste olarak belirtin"
+
+msgid "Enable log filters"
+msgstr "Günlük süzgeçlerini etkinleştir"
+
+msgid "Specify a comma separated list of filters"
+msgstr "Virgülle ayrılmış süzgeç listesi belirtin"
+
+msgid "Look and feel set"
+msgstr "Görünüm ve his kümesi"
+
+msgid "Global"
+msgstr "Küresel"
+
+msgid "Button icon style"
+msgstr "Düğme simgesi stili"
+
+msgid "Style system icon theme"
+msgstr "Sistem simge teması"
+
+msgid "Style material dynamic"
+msgstr "Material (dinamik)"
+
+msgid "Style material centered"
+msgstr "Material (ortalanmış)"
+
+msgid "Style material"
+msgstr "Material"
+
+msgid "Style oxygen"
+msgstr "Oxygen"
+
+msgid "Style kite dynamic"
+msgstr "Kite (dinamik)"
+
+msgid "Style kite"
+msgstr "Kite"
+
+msgid "Style traditional dynamic"
+msgstr "Geleneksel (dinamik)"
+
+msgid "Style traditional"
+msgstr "Geleneksel"
+
+msgid "Style metro"
+msgstr "Metro"
+
+msgid "Style fluent"
+msgstr "Fluent"
+
+msgid "Style ark"
+msgstr "Ark"
+
+msgid "Style kisweet dynamic"
+msgstr "KiSweet (dinamik)"
+
+msgid "Style kisweet"
+msgstr "KiSweet"
+
+msgid "Icon size"
+msgstr "Simge boyutu"
+
+msgid "Icon tiny"
+msgstr "Minik"
+
+msgid "Icon very small"
+msgstr "Çok küçük"
+
+msgid "Icon small"
+msgstr "Küçük"
+
+msgid "Icon small medium"
+msgstr "Küçük-orta"
+
+msgid "Icon medium"
+msgstr "Orta"
+
+msgid "Icon large medium"
+msgstr "Büyük-orta"
+
+msgid "Icon large"
+msgstr "Büyük"
+
+msgid "Icon very large"
+msgstr "Çok büyük"
+
+msgid "Icon giant"
+msgstr "Dev"
+
+msgid "Icon humongous"
+msgstr "Devasa"
+
+msgid "System icon size"
+msgstr "Sistem simgesi boyutu"
+
+msgid "System icon 8"
+msgstr "8 px"
+
+msgid "System icon 12"
+msgstr "12 px"
+
+msgid "System icon 14"
+msgstr "14 px"
+
+msgid "System icon 16"
+msgstr "16 px"
+
+msgid "System icon 18"
+msgstr "18 px"
+
+msgid "System icon 20"
+msgstr "20 px"
+
+msgid "System icon 22"
+msgstr "22 px"
+
+msgid "System icon 24"
+msgstr "24 px"
+
+msgid "System icon 32"
+msgstr "32 px"
+
+msgid "System icon 48"
+msgstr "48 px"
+
+msgid "Force colorize system icons"
+msgstr "Sistem simgelerini zorla renklendir"
+
+msgid "Bold button icons"
+msgstr "Kalın düğme simgeleri"
+
+msgid "Bold icons bold"
+msgstr "Kalın"
+
+msgid "Bold icons fine"
+msgstr "İnce"
+
+msgid "Bold icons hi dpi only"
+msgstr "Yalnızca yüksek DPI'da kalın"
+
+msgid "Bold icons active"
+msgstr "Etkin pencerede kalın"
+
+msgid "Bold icons active hi dpi"
+msgstr "Yüksek DPI'da etkin pencerede kalın"
+
+msgid "Button shape"
+msgstr "Düğme biçimi"
+
+msgid "Shape full height rectangle"
+msgstr "Tam yükseklikte dikdörtgen"
+
+msgid "Shape full height rounded rectangle"
+msgstr "Tam yükseklikte yuvarlatılmış dikdörtgen"
+
+msgid "Shape integrated rounded rectangle"
+msgstr "Bütünleşik yuvarlatılmış dikdörtgen"
+
+msgid "Shape integrated rounded rectangle grouped"
+msgstr "Bütünleşik yuvarlatılmış dikdörtgen (gruplu)"
+
+msgid "Shape small circle"
+msgstr "Küçük daire"
+
+msgid "Shape small square"
+msgstr "Küçük kare"
+
+msgid "Shape small rounded square"
+msgstr "Küçük yuvarlatılmış kare"
+
+msgid "Match title bar to application color"
+msgstr "Başlık çubuğunu uygulama rengiyle eşle"
+
+msgid "Draw background gradient"
+msgstr "Arka plan renk geçişi çiz"
+
+msgid "Draw title bar separator"
+msgstr "Başlık çubuğu ayırıcısı çiz"
+
+msgid "Bold title"
+msgstr "Kalın başlık"
+
+msgid "Underline title"
+msgstr "Başlığın altını çiz"
+
+msgid "Window corner radius"
+msgstr "Pencere köşe yarıçapı"
+
+msgid "Round all corners when no borders"
+msgstr "Kenarlık yokken tüm köşeleri yuvarlat"
+
+msgid "Use title bar color for all borders"
+msgstr "Tüm kenarlıklar için başlık çubuğu rengini kullan"
+
+msgid "Draw border on maximized windows"
+msgstr "Büyütülmüş pencerelerde kenarlık çiz"
+
+msgid "Colorize window outline with button"
+msgstr "Pencere çerçevesini düğmeyle birlikte renklendir"
+
+msgid "Animations enabled"
+msgstr "Canlandırmalar etkin"
+
+msgid "Animations speed relative system"
+msgstr "Canlandırma hızı (sisteme göre)"
+
+msgid "Windeco"
+msgstr "Pencere dekorasyonu"
+
+msgid "Plasmyr icon theme inherits"
+msgstr "Plasmyr simge temasının miras aldığı tema"
+
+msgid "Plasmyr dark icon theme inherits"
+msgstr "Plasmyr koyu simge temasının miras aldığı tema"
+
+msgid "System icon generation"
+msgstr "Sistem simgesi üretimi"
+
+msgid "Scale background percent"
+msgstr "Arka plan ölçeği (yüzde)"
+
+msgid "Button spacing left"
+msgstr "Sol düğme aralığı"
+
+msgid "Button spacing right"
+msgstr "Sağ düğme aralığı"
+
+msgid "Lock button spacing left right"
+msgstr "Sol ve sağ düğme aralığını bağla"
+
+msgid "Full height button width margin left"
+msgstr "Tam yükseklikte düğme genişliği sol kenar payı"
+
+msgid "Full height button width margin right"
+msgstr "Tam yükseklikte düğme genişliği sağ kenar payı"
+
+msgid "Close full height button width margin relative"
+msgstr "Tam yükseklikte Kapat düğmesi genişlik kenar payı (göreli)"
+
+msgid "Lock full height button width margins"
+msgstr "Tam yükseklikte düğme genişliği kenar paylarını bağla"
+
+msgid "Full height button spacing left"
+msgstr "Tam yükseklikte sol düğme aralığı"
+
+msgid "Full height button spacing right"
+msgstr "Tam yükseklikte sağ düğme aralığı"
+
+msgid "Lock full height button spacing left right"
+msgstr "Tam yükseklikte sol ve sağ düğme aralığını bağla"
+
+msgid "Button corner radius"
+msgstr "Düğme köşe yarıçapı"
+
+msgid "Same as window"
+msgstr "Pencereyle aynı"
+
+msgid "Custom"
+msgstr "Özel"
+
+msgid "Button custom corner radius"
+msgstr "Özel düğme köşe yarıçapı"
+
+msgid "Integrated rounded rectangle bottom padding"
+msgstr "Bütünleşik yuvarlatılmış dikdörtgen alt dolgusu"
+
+msgid "Spacer button width relative"
+msgstr "Boşluk düğmesi genişliği (göreli)"
+
+msgid "Button sizing"
+msgstr "Düğme boyutlandırma"
+
+msgid "Lock button colors active inactive"
+msgstr "Etkin ve etkin olmayan düğme renklerini bağla"
+
+msgid "Button colors inactive same hover press"
+msgstr "Etkin olmayan düğme renkleri üzerine gelme/basma ile aynı"
+
+msgid "Button icon colors inactive"
+msgstr "Düğme simgesi renkleri (etkin olmayan)"
+
+msgid "Title bar text"
+msgstr "Başlık çubuğu metni"
+
+msgid "Title bar text negative close"
+msgstr "Başlık çubuğu metni, Kapat olumsuz renkte"
+
+msgid "Accent"
+msgstr "Vurgu"
+
+msgid "Accent negative close"
+msgstr "Vurgu, Kapat olumsuz renkte"
+
+msgid "Accent traffic lights"
+msgstr "Vurgu, trafik ışıkları"
+
+msgid "Button icon colors active"
+msgstr "Düğme simgesi renkleri (etkin)"
+
+msgid "Close button icon color inactive"
+msgstr "Kapat düğmesi simge rengi (etkin olmayan)"
+
+msgid "As selected"
+msgstr "Seçilenle aynı"
+
+msgid "Negative when hover press"
+msgstr "Üzerine gelince/basınca olumsuz renk"
+
+msgid "White"
+msgstr "Beyaz"
+
+msgid "White when hover press"
+msgstr "Üzerine gelince/basınca beyaz"
+
+msgid "Close button icon color active"
+msgstr "Kapat düğmesi simge rengi (etkin)"
+
+msgid "On poor icon contrast inactive"
+msgstr "Simge karşıtlığı zayıfsa (etkin olmayan)"
+
+msgid "Nothing"
+msgstr "Hiçbir şey yapma"
+
+msgid "Black white"
+msgstr "Siyah/beyaz"
+
+msgid "Title bar background"
+msgstr "Başlık çubuğu arka planı"
+
+msgid "On poor icon contrast active"
+msgstr "Simge karşıtlığı zayıfsa (etkin)"
+
+msgid "Poor icon contrast threshold inactive"
+msgstr "Zayıf simge karşıtlığı eşiği (etkin olmayan)"
+
+msgid "Poor icon contrast threshold active"
+msgstr "Zayıf simge karşıtlığı eşiği (etkin)"
+
+msgid "Button background colors inactive"
+msgstr "Düğme arka plan renkleri (etkin olmayan)"
+
+msgid "Button background colors active"
+msgstr "Düğme arka plan renkleri (etkin)"
+
+msgid "Negative close background hover press inactive"
+msgstr "Üzerine gelince/basınca Kapat arka planı olumsuz renkte (etkin olmayan)"
+
+msgid "Negative close background hover press active"
+msgstr "Üzerine gelince/basınca Kapat arka planı olumsuz renkte (etkin)"
+
+msgid "Use hover accent inactive"
+msgstr "Üzerine gelince vurgu rengi kullan (etkin olmayan)"
+
+msgid "Use hover accent active"
+msgstr "Üzerine gelince vurgu rengi kullan (etkin)"
+
+msgid "Adjust background color on poor contrast inactive"
+msgstr "Karşıtlık zayıfsa arka plan rengini ayarla (etkin olmayan)"
+
+msgid "Adjust background color on poor contrast active"
+msgstr "Karşıtlık zayıfsa arka plan rengini ayarla (etkin)"
+
+msgid "Poor background contrast threshold inactive"
+msgstr "Zayıf arka plan karşıtlığı eşiği (etkin olmayan)"
+
+msgid "Poor background contrast threshold active"
+msgstr "Zayıf arka plan karşıtlığı eşiği (etkin)"
+
+msgid "Button icon opacity inactive"
+msgstr "Düğme simgesi saydamlığı (etkin olmayan)"
+
+msgid "Button icon opacity active"
+msgstr "Düğme simgesi saydamlığı (etkin)"
+
+msgid "Button background opacity inactive"
+msgstr "Düğme arka planı saydamlığı (etkin olmayan)"
+
+msgid "Button background opacity active"
+msgstr "Düğme arka planı saydamlığı (etkin)"
+
+msgid "Button override colors active menu"
+msgstr "Özel düğme renkleri (etkin): Menü"
+
+msgid "Button override colors active application menu"
+msgstr "Özel düğme renkleri (etkin): Uygulama menüsü"
+
+msgid "Button override colors active on all desktops"
+msgstr "Özel düğme renkleri (etkin): Tüm masaüstlerinde"
+
+msgid "Button override colors active minimize"
+msgstr "Özel düğme renkleri (etkin): Simge durumuna küçült"
+
+msgid "Button override colors active maximize"
+msgstr "Özel düğme renkleri (etkin): Büyüt"
+
+msgid "Button override colors active close"
+msgstr "Özel düğme renkleri (etkin): Kapat"
+
+msgid "Button override colors active context help"
+msgstr "Özel düğme renkleri (etkin): Bağlam yardımı"
+
+msgid "Button override colors active shade"
+msgstr "Özel düğme renkleri (etkin): Gölgele"
+
+msgid "Button override colors active keep below"
+msgstr "Özel düğme renkleri (etkin): Diğerlerinin altında tut"
+
+msgid "Button override colors active keep above"
+msgstr "Özel düğme renkleri (etkin): Diğerlerinin üstünde tut"
+
+msgid "Button override colors active exclude from capture"
+msgstr "Özel düğme renkleri (etkin): Ekran yakalamadan hariç tut"
+
+msgid "Button override colors inactive menu"
+msgstr "Özel düğme renkleri (etkin olmayan): Menü"
+
+msgid "Button override colors inactive application menu"
+msgstr "Özel düğme renkleri (etkin olmayan): Uygulama menüsü"
+
+msgid "Button override colors inactive on all desktops"
+msgstr "Özel düğme renkleri (etkin olmayan): Tüm masaüstlerinde"
+
+msgid "Button override colors inactive minimize"
+msgstr "Özel düğme renkleri (etkin olmayan): Simge durumuna küçült"
+
+msgid "Button override colors inactive maximize"
+msgstr "Özel düğme renkleri (etkin olmayan): Büyüt"
+
+msgid "Button override colors inactive close"
+msgstr "Özel düğme renkleri (etkin olmayan): Kapat"
+
+msgid "Button override colors inactive context help"
+msgstr "Özel düğme renkleri (etkin olmayan): Bağlam yardımı"
+
+msgid "Button override colors inactive shade"
+msgstr "Özel düğme renkleri (etkin olmayan): Gölgele"
+
+msgid "Button override colors inactive keep below"
+msgstr "Özel düğme renkleri (etkin olmayan): Diğerlerinin altında tut"
+
+msgid "Button override colors inactive keep above"
+msgstr "Özel düğme renkleri (etkin olmayan): Diğerlerinin üstünde tut"
+
+msgid "Button override colors inactive exclude from capture"
+msgstr "Özel düğme renkleri (etkin olmayan): Ekran yakalamadan hariç tut"
+
+msgid "Button override colors lock states inactive"
+msgstr "Özel düğme renklerinde durumları bağla (etkin olmayan)"
+
+msgid "Button override colors lock states active"
+msgstr "Özel düğme renklerinde durumları bağla (etkin)"
+
+msgid "Show icon on press inactive"
+msgstr "Basınca simgeyi göster (etkin olmayan)"
+
+msgid "Show icon on press active"
+msgstr "Basınca simgeyi göster (etkin)"
+
+msgid "Show background on press inactive"
+msgstr "Basınca arka planı göster (etkin olmayan)"
+
+msgid "Show background on press active"
+msgstr "Basınca arka planı göster (etkin)"
+
+msgid "Show outline on press inactive"
+msgstr "Basınca dış çizgiyi göster (etkin olmayan)"
+
+msgid "Show outline on press active"
+msgstr "Basınca dış çizgiyi göster (etkin)"
+
+msgid "Show icon on hover inactive"
+msgstr "Üzerine gelince simgeyi göster (etkin olmayan)"
+
+msgid "Show icon on hover active"
+msgstr "Üzerine gelince simgeyi göster (etkin)"
+
+msgid "Show background on hover inactive"
+msgstr "Üzerine gelince arka planı göster (etkin olmayan)"
+
+msgid "Show background on hover active"
+msgstr "Üzerine gelince arka planı göster (etkin)"
+
+msgid "Show outline on hover inactive"
+msgstr "Üzerine gelince dış çizgiyi göster (etkin olmayan)"
+
+msgid "Show outline on hover active"
+msgstr "Üzerine gelince dış çizgiyi göster (etkin)"
+
+msgid "Show icon normally inactive"
+msgstr "Normalde simgeyi göster (etkin olmayan)"
+
+msgid "Show icon normally active"
+msgstr "Normalde simgeyi göster (etkin)"
+
+msgid "Show background normally inactive"
+msgstr "Normalde arka planı göster (etkin olmayan)"
+
+msgid "Show background normally active"
+msgstr "Normalde arka planı göster (etkin)"
+
+msgid "Show outline normally inactive"
+msgstr "Normalde dış çizgiyi göster (etkin olmayan)"
+
+msgid "Show outline normally active"
+msgstr "Normalde dış çizgiyi göster (etkin)"
+
+msgid "Vary color icon inactive"
+msgstr "Simge rengi değişimi (etkin olmayan)"
+
+msgid "No"
+msgstr "Hayır"
+
+msgid "Opaque"
+msgstr "Opak"
+
+msgid "Most opaque hover"
+msgstr "Üzerine gelince en opak"
+
+msgid "Transparent"
+msgstr "Saydam"
+
+msgid "Most transparent hover"
+msgstr "Üzerine gelince en saydam"
+
+msgid "Light"
+msgstr "Açık"
+
+msgid "Lightest hover"
+msgstr "Üzerine gelince en açık"
+
+msgid "Dark"
+msgstr "Koyu"
+
+msgid "Darkest hover"
+msgstr "Üzerine gelince en koyu"
+
+msgid "More title bar"
+msgstr "Başlık çubuğuna daha yakın"
+
+msgid "Most title bar hover"
+msgstr "Üzerine gelince başlık çubuğuna en yakın"
+
+msgid "Less title bar"
+msgstr "Başlık çubuğundan daha uzak"
+
+msgid "Least title bar hover"
+msgstr "Üzerine gelince başlık çubuğundan en uzak"
+
+msgid "Vary color icon active"
+msgstr "Simge rengi değişimi (etkin)"
+
+msgid "Vary color background inactive"
+msgstr "Arka plan rengi değişimi (etkin olmayan)"
+
+msgid "Vary color background active"
+msgstr "Arka plan rengi değişimi (etkin)"
+
+msgid "Vary color outline inactive"
+msgstr "Dış çizgi rengi değişimi (etkin olmayan)"
+
+msgid "Vary color outline active"
+msgstr "Dış çizgi rengi değişimi (etkin)"
+
+msgid "Button state checked inactive"
+msgstr "İşaretli düğme durumu (etkin olmayan)"
+
+msgid "Hover"
+msgstr "Üzerine gelme"
+
+msgid "Press"
+msgstr "Basma"
+
+msgid "Button state checked active"
+msgstr "İşaretli düğme durumu (etkin)"
+
+msgid "Show close icon on press inactive"
+msgstr "Kapat düğmesinde basınca simgeyi göster (etkin olmayan)"
+
+msgid "Show close icon on press active"
+msgstr "Kapat düğmesinde basınca simgeyi göster (etkin)"
+
+msgid "Show close background on press inactive"
+msgstr "Kapat düğmesinde basınca arka planı göster (etkin olmayan)"
+
+msgid "Show close background on press active"
+msgstr "Kapat düğmesinde basınca arka planı göster (etkin)"
+
+msgid "Show close outline on press inactive"
+msgstr "Kapat düğmesinde basınca dış çizgiyi göster (etkin olmayan)"
+
+msgid "Show close outline on press active"
+msgstr "Kapat düğmesinde basınca dış çizgiyi göster (etkin)"
+
+msgid "Show close icon on hover inactive"
+msgstr "Kapat düğmesinde üzerine gelince simgeyi göster (etkin olmayan)"
+
+msgid "Show close icon on hover active"
+msgstr "Kapat düğmesinde üzerine gelince simgeyi göster (etkin)"
+
+msgid "Show close background on hover inactive"
+msgstr "Kapat düğmesinde üzerine gelince arka planı göster (etkin olmayan)"
+
+msgid "Show close background on hover active"
+msgstr "Kapat düğmesinde üzerine gelince arka planı göster (etkin)"
+
+msgid "Show close outline on hover inactive"
+msgstr "Kapat düğmesinde üzerine gelince dış çizgiyi göster (etkin olmayan)"
+
+msgid "Show close outline on hover active"
+msgstr "Kapat düğmesinde üzerine gelince dış çizgiyi göster (etkin)"
+
+msgid "Show close icon normally inactive"
+msgstr "Kapat düğmesinde normalde simgeyi göster (etkin olmayan)"
+
+msgid "Show close icon normally active"
+msgstr "Kapat düğmesinde normalde simgeyi göster (etkin)"
+
+msgid "Show close background normally inactive"
+msgstr "Kapat düğmesinde normalde arka planı göster (etkin olmayan)"
+
+msgid "Show close background normally active"
+msgstr "Kapat düğmesinde normalde arka planı göster (etkin)"
+
+msgid "Show close outline normally inactive"
+msgstr "Kapat düğmesinde normalde dış çizgiyi göster (etkin olmayan)"
+
+msgid "Show close outline normally active"
+msgstr "Kapat düğmesinde normalde dış çizgiyi göster (etkin)"
+
+msgid "Vary color close icon inactive"
+msgstr "Kapat düğmesi simge rengi değişimi (etkin olmayan)"
+
+msgid "Vary color close icon active"
+msgstr "Kapat düğmesi simge rengi değişimi (etkin)"
+
+msgid "Vary color close background inactive"
+msgstr "Kapat düğmesi arka plan rengi değişimi (etkin olmayan)"
+
+msgid "Vary color close background active"
+msgstr "Kapat düğmesi arka plan rengi değişimi (etkin)"
+
+msgid "Vary color close outline inactive"
+msgstr "Kapat düğmesi dış çizgi rengi değişimi (etkin olmayan)"
+
+msgid "Vary color close outline active"
+msgstr "Kapat düğmesi dış çizgi rengi değişimi (etkin)"
+
+msgid "Lock close button behaviour inactive"
+msgstr "Kapat düğmesi davranışını diğer düğmelere bağla (etkin olmayan)"
+
+msgid "Lock close button behaviour active"
+msgstr "Kapat düğmesi davranışını diğer düğmelere bağla (etkin)"
+
+msgid "Lock button behaviour active inactive"
+msgstr "Etkin ve etkin olmayan düğme davranışını bağla"
+
+msgid "Unison hovering"
+msgstr "Birlikte vurgulama"
+
+msgid "Title bar top margin"
+msgstr "Başlık çubuğu üst kenar boşluğu"
+
+msgid "Title bar bottom margin"
+msgstr "Başlık çubuğu alt kenar boşluğu"
+
+msgid "Lock title bar top bottom margins"
+msgstr "Başlık çubuğu üst ve alt kenar boşluklarını bağla"
+
+msgid "Title bar left margin"
+msgstr "Başlık çubuğu sol kenar boşluğu"
+
+msgid "Title bar right margin"
+msgstr "Başlık çubuğu sağ kenar boşluğu"
+
+msgid "Lock title bar left right margins"
+msgstr "Başlık çubuğu sol ve sağ kenar boşluklarını bağla"
+
+msgid "Title alignment"
+msgstr "Başlık hizalaması"
+
+msgid "Align left"
+msgstr "Sola"
+
+msgid "Align center"
+msgstr "Ortaya"
+
+msgid "Align center full width"
+msgstr "Tam genişlikte ortaya"
+
+msgid "Align right"
+msgstr "Sağa"
+
+msgid "Title side padding"
+msgstr "Başlık yan dolgusu"
+
+msgid "Percent maximized top bottom margins"
+msgstr "Büyütülmüş pencerede üst ve alt kenar boşlukları (yüzde)"
+
+msgid "Title bar opacity active"
+msgstr "Başlık çubuğu saydamlığı (etkin)"
+
+msgid "Title bar opacity inactive"
+msgstr "Başlık çubuğu saydamlığı (etkin olmayan)"
+
+msgid "Opaque maximized title bars"
+msgstr "Büyütülmüş pencerelerde opak başlık çubukları"
+
+msgid "Blur transparent title bars"
+msgstr "Saydam başlık çubuklarını bulanıklaştır"
+
+msgid "Apply opacity to header"
+msgstr "Saydamlığı başlık alanına da uygula"
+
+msgid "Override title bar opacity active"
+msgstr "Başlık çubuğu saydamlığını geçersiz kıl (etkin)"
+
+msgid "Override title bar opacity inactive"
+msgstr "Başlık çubuğu saydamlığını geçersiz kıl (etkin olmayan)"
+
+msgid "Window outline thickness"
+msgstr "Pencere çerçevesi kalınlığı"
+
+msgid "Window outline style inactive"
+msgstr "Pencere çerçevesi stili (etkin olmayan)"
+
+msgid "Window outline none"
+msgstr "Yok"
+
+msgid "Window outline shadow color"
+msgstr "Gölge rengi"
+
+msgid "Window outline contrast"
+msgstr "Karşıtlık"
+
+msgid "Window outline accent color"
+msgstr "Vurgu rengi"
+
+msgid "Window outline accent with contrast"
+msgstr "Karşıtlıklı vurgu rengi"
+
+msgid "Window outline custom color"
+msgstr "Özel renk"
+
+msgid "Window outline custom with contrast"
+msgstr "Karşıtlıklı özel renk"
+
+msgid "Window outline style active"
+msgstr "Pencere çerçevesi stili (etkin)"
+
+msgid "Lock window outline style active inactive"
+msgstr "Etkin ve etkin olmayan pencere çerçevesi stilini bağla"
+
+msgid "Window outline custom color inactive"
+msgstr "Pencere çerçevesi özel rengi (etkin olmayan)"
+
+msgid "Window outline custom color active"
+msgstr "Pencere çerçevesi özel rengi (etkin)"
+
+msgid "Lock window outline custom color active inactive"
+msgstr "Etkin ve etkin olmayan pencere çerçevesi özel rengini bağla"
+
+msgid "Window outline shadow color opacity"
+msgstr "Pencere çerçevesi gölge rengi saydamlığı"
+
+msgid "Window outline contrast from color scheme inactive"
+msgstr "Pencere çerçevesi karşıtlığını renk şemasından al (etkin olmayan)"
+
+msgid "Window outline contrast from color scheme active"
+msgstr "Pencere çerçevesi karşıtlığını renk şemasından al (etkin)"
+
+msgid "Window outline contrast opacity inactive"
+msgstr "Pencere çerçevesi karşıtlık saydamlığı (etkin olmayan)"
+
+msgid "Window outline contrast opacity active"
+msgstr "Pencere çerçevesi karşıtlık saydamlığı (etkin)"
+
+msgid "Window outline accent color opacity inactive"
+msgstr "Pencere çerçevesi vurgu rengi saydamlığı (etkin olmayan)"
+
+msgid "Window outline accent color opacity active"
+msgstr "Pencere çerçevesi vurgu rengi saydamlığı (etkin)"
+
+msgid "Window outline accent with contrast opacity inactive"
+msgstr "Pencere çerçevesi karşıtlıklı vurgu rengi saydamlığı (etkin olmayan)"
+
+msgid "Window outline accent with contrast opacity active"
+msgstr "Pencere çerçevesi karşıtlıklı vurgu rengi saydamlığı (etkin)"
+
+msgid "Window outline custom color opacity inactive"
+msgstr "Pencere çerçevesi özel renk saydamlığı (etkin olmayan)"
+
+msgid "Window outline custom color opacity active"
+msgstr "Pencere çerçevesi özel renk saydamlığı (etkin)"
+
+msgid "Window outline custom with contrast opacity inactive"
+msgstr "Pencere çerçevesi karşıtlıklı özel renk saydamlığı (etkin olmayan)"
+
+msgid "Window outline custom with contrast opacity active"
+msgstr "Pencere çerçevesi karşıtlıklı özel renk saydamlığı (etkin)"
+
+msgid "Window outline style"
+msgstr "Pencere çerçevesi stili"
+
+msgid "Shadow strength inactive"
+msgstr "Gölge gücü (etkin olmayan)"
+
+msgid "Shadow strength active"
+msgstr "Gölge gücü (etkin)"
+
+msgid "Shadow size inactive"
+msgstr "Gölge boyutu (etkin olmayan)"
+
+msgid "Shadow none"
+msgstr "Yok"
+
+msgid "Shadow small"
+msgstr "Küçük"
+
+msgid "Shadow medium"
+msgstr "Orta"
+
+msgid "Shadow large"
+msgstr "Büyük"
+
+msgid "Shadow very large"
+msgstr "Çok büyük"
+
+msgid "Shadow size active"
+msgstr "Gölge boyutu (etkin)"
+
+msgid "Shadow color inactive"
+msgstr "Gölge rengi (etkin olmayan)"
+
+msgid "Shadow color active"
+msgstr "Gölge rengi (etkin)"
+
+msgid "Shadow style"
+msgstr "Gölge stili"
+
+msgid "Hide title bar"
+msgstr "Başlık çubuğunu gizle"
+
+msgid "Never"
+msgstr "Hiçbir zaman"
+
+msgid "Always"
+msgstr "Her zaman"
+
+msgid "Maximized"
+msgstr "Büyütülmüşse"
+
+msgid "Any maximization"
+msgstr "Herhangi bir büyütmede"
+
+msgid "Kept behind"
+msgstr "Arkada tutulursa"
+
+msgid "Any maximization or kept behind"
+msgstr "Herhangi bir büyütmede ya da arkada tutulursa"
+
+msgid "Opaque title bar"
+msgstr "Opak başlık çubuğu"
+
+msgid "Exception match title bar to application color"
+msgstr "İstisna: başlık çubuğunu uygulama rengiyle eşle"
+
+msgid "Prevent apply opacity to header"
+msgstr "Saydamlığı başlık alanına uygulama"
+
+msgid "Exception program name pattern"
+msgstr "İstisna: program adı deseni"
+
+msgid "Exception window property type"
+msgstr "İstisna: pencere özelliği türü"
+
+msgid "Exception window class name"
+msgstr "İstisna: pencere sınıfı adı"
+
+msgid "Exception window title"
+msgstr "İstisna: pencere başlığı"
+
+msgid "Exception window property pattern"
+msgstr "İstisna: pencere özelliği deseni"
+
+msgid "Exception windows behind only"
+msgstr "İstisna: yalnızca arkadaki pencereler"
+
+msgid "Enabled"
+msgstr "Etkin"
+
+msgid "Exception border"
+msgstr "İstisna: kenarlık"
+
+msgid "Border size"
+msgstr "Kenarlık boyutu"
+
+msgid "None"
+msgstr "Yok"
+
+msgid "No sides"
+msgstr "Yan Kenarlık Yok"
+
+msgid "Tiny"
+msgstr "Çok İnce"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Large"
+msgstr "Büyük"
+
+msgid "Very large"
+msgstr "Çok Büyük"
+
+msgid "Huge"
+msgstr "Devasa"
+
+msgid "Very huge"
+msgstr "Çok Devasa"
+
+msgid "Oversized"
+msgstr "Aşırı Büyük"
+
+msgid "Exception preset"
+msgstr "İstisna: hazır ayar"
+
+msgid "Exceptions"
+msgstr "İstisnalar"
+
+msgid "Frame corner radius"
+msgstr "Çerçeve köşe yarıçapı"
+
+msgid "FCR_ derived from window"
+msgstr "Pencereden türet"
+
+msgid "FCR_ custom"
+msgstr "Özel"
+
+msgid "Frame custom corner radius"
+msgstr "Özel çerçeve köşe yarıçapı"
+
+msgid "Animation steps"
+msgstr "Canlandırma adımları"
+
+msgid "Animations duration"
+msgstr "Canlandırma süresi"
+
+msgid "Stacked widget transitions enabled"
+msgstr "Yığın pencere öğesi geçişleri etkin"
+
+msgid "Progress bar animated"
+msgstr "Canlandırmalı ilerleme çubuğu"
+
+msgid "Progress bar busy step duration"
+msgstr "Meşgul ilerleme çubuğu adım süresi"
+
+msgid "Scroll bar separator"
+msgstr "Kaydırma çubuğu ayırıcısı"
+
+msgid "Scroll bar top bottom margins"
+msgstr "Kaydırma çubuğu üst ve alt kenar boşlukları"
+
+msgid "Scroll bar add line buttons"
+msgstr "Kaydırma çubuğu ileri ok düğmeleri"
+
+msgid "Scroll bar sub line buttons"
+msgstr "Kaydırma çubuğu geri ok düğmeleri"
+
+msgid "Scroll bar top one button spacing"
+msgstr "Kaydırma çubuğu üstte tek düğme aralığı"
+
+msgid "Scroll bar bottom one button spacing"
+msgstr "Kaydırma çubuğu altta tek düğme aralığı"
+
+msgid "Scroll bar top two button spacing"
+msgstr "Kaydırma çubuğu üstte iki düğme aralığı"
+
+msgid "Scroll bar bottom two button spacing"
+msgstr "Kaydırma çubuğu altta iki düğme aralığı"
+
+msgid "Scroll bar auto hide arrows"
+msgstr "Kaydırma çubuğu oklarını otomatik gizle"
+
+msgid "Scroll bar slider thickness mouse over"
+msgstr "Fare üzerindeyken kaydırıcı kalınlığı"
+
+msgid "Scroll bar slider thickness mouse not over percent"
+msgstr "Fare üzerinde değilken kaydırıcı kalınlığı (yüzde)"
+
+msgid "Scroll bar slider padding"
+msgstr "Kaydırıcı dolgusu"
+
+msgid "Scroll bar min slider height"
+msgstr "En küçük kaydırıcı yüksekliği"
+
+msgid "Mnemonics mode"
+msgstr "Hızlandırıcı tuş gösterimi"
+
+msgid "MN_NEVER"
+msgstr "Hiçbir zaman"
+
+msgid "MN_AUTO"
+msgstr "Otomatik"
+
+msgid "MN_ALWAYS"
+msgstr "Her zaman"
+
+msgid "Tool bar draw item separator"
+msgstr "Araç çubuğunda öğe ayırıcıları çiz"
+
+msgid "View draw focus indicator"
+msgstr "Görünümlerde odak göstergesi çiz"
+
+msgid "Slider draw tick marks"
+msgstr "Kaydırıcılarda çentik işaretleri çiz"
+
+msgid "View draw tree branch lines"
+msgstr "Ağaç görünümlerinde dal çizgileri çiz"
+
+msgid "View invert sort indicator"
+msgstr "Sıralama göstergesini ters çevir"
+
+msgid "Tab bar draw centered tabs"
+msgstr "Sekme çubuğunda sekmeleri ortala"
+
+msgid "Button gradient"
+msgstr "Düğme renk geçişi"
+
+msgid "Dock widget draw frame"
+msgstr "Yerleşik pencere öğelerine çerçeve çiz"
+
+msgid "Side panel draw frame"
+msgstr "Yan panellere çerçeve çiz"
+
+msgid "Menu item draw strong focus"
+msgstr "Menü öğelerinde güçlü odak çiz"
+
+msgid "Window drag mode"
+msgstr "Pencere sürükleme kipi"
+
+msgid "WD_NONE"
+msgstr "Yalnızca başlık çubuğundan"
+
+msgid "WD_MINIMAL"
+msgstr "Başlık, menü ve araç çubuklarından"
+
+msgid "WD_FULL"
+msgstr "Tüm boş alanlardan"
+
+msgid "Window drag white list"
+msgstr "Pencere sürükleme izin listesi"
+
+msgid "Window drag black list"
+msgstr "Pencere sürükleme engel listesi"
+
+msgid "Splitter proxy enabled"
+msgstr "Ayırıcı vekili etkin"
+
+msgid "Splitter proxy width"
+msgstr "Ayırıcı vekili genişliği"
+
+msgid "Widget explorer enabled"
+msgstr "Pencere öğesi gezgini etkin"
+
+msgid "Draw widget rects"
+msgstr "Pencere öğesi dikdörtgenlerini çiz"
+
+msgid "Menu opacity"
+msgstr "Menü saydamlığı"
+
+msgid "Style"
+msgstr "Stil"
+
+msgid "Select Layout - BTree"
+msgstr "Düzen Seç - İkili Ağaç"
+
+msgid "Select Layout - Cascade"
+msgstr "Düzen Seç - Basamaklı"
+
+msgid "Select Layout - Columns"
+msgstr "Düzen Seç - Sütunlar"
+
+msgid "Decrease"
+msgstr "Azalt"
+
+msgid "BTree: Decrease Split Ratio"
+msgstr "İkili Ağaç: Bölme Oranını Azalt"
+
+msgid "Toggle Float All"
+msgstr "Tümünü Yüzdürmeyi Aç/Kapat"
+
+msgid "Select Layout - Floating"
+msgstr "Düzen Seç - Yüzen"
+
+msgid "Focus Down"
+msgstr "Aşağıdakine Odaklan"
+
+msgid "Focus Left"
+msgstr "Soldakine Odaklan"
+
+msgid "Focus Next"
+msgstr "Sonrakine Odaklan"
+
+msgid "Focus Previous"
+msgstr "Öncekine Odaklan"
+
+msgid "Focus Right"
+msgstr "Sağdakine Odaklan"
+
+msgid "Focus Up"
+msgstr "Yukarıdakine Odaklan"
+
+msgid "Grow Height"
+msgstr "Yüksekliği Artır"
+
+msgid "Increase"
+msgstr "Artır"
+
+msgid "BTree: Increase Split Ratio"
+msgstr "İkili Ağaç: Bölme Oranını Artır"
+
+msgid "Layout Chooser"
+msgstr "Düzen Seçici"
+
+msgid "Lower Surface Capacity"
+msgstr "Yüzey Kapasitesini Düşür"
+
+msgid "Alter Register"
+msgstr "İkincil Kip (Register)"
+
+msgid "Select Layout - Monocle"
+msgstr "Düzen Seç - Monocle"
+
+msgid "BTree: Move To Root"
+msgstr "İkili Ağaç: Köke Taşı"
+
+msgid "Next Layout"
+msgstr "Sonraki Düzen"
+
+msgid "BTree: Clear Preselection"
+msgstr "İkili Ağaç: Ön Seçimi Temizle"
+
+msgid "BTree: Preselect Down"
+msgstr "İkili Ağaç: Aşağıyı Ön Seç"
+
+msgid "BTree: Preselect Left"
+msgstr "İkili Ağaç: Solu Ön Seç"
+
+msgid "BTree: Preselect Right"
+msgstr "İkili Ağaç: Sağı Ön Seç"
+
+msgid "BTree: Preselect Up"
+msgstr "İkili Ağaç: Yukarıyı Ön Seç"
+
+msgid "Previous Layout"
+msgstr "Önceki Düzen"
+
+msgid "Select Layout - Quarter"
+msgstr "Düzen Seç - Çeyrek"
+
+msgid "Raise Surface Capacity"
+msgstr "Yüzey Kapasitesini Yükselt"
+
+msgid "Rotate"
+msgstr "Döndür"
+
+msgid "Rotate Part"
+msgstr "Parçayı Döndür"
+
+msgid "Scrolling - Center Column"
+msgstr "Kaydırmalı - Sütunu Ortala"
+
+msgid "Scrolling - Consume or Expel Left"
+msgstr "Kaydırmalı - Sola Kat veya Ayır"
+
+msgid "Scrolling - Consume or Expel Right"
+msgstr "Kaydırmalı - Sağa Kat veya Ayır"
+
+msgid "Scrolling - Fit Active Column"
+msgstr "Kaydırmalı - Etkin Sütunu Sığdır"
+
+msgid "Scrolling - Fit All Columns"
+msgstr "Kaydırmalı - Tüm Sütunları Sığdır"
+
+msgid "Scrolling - Fit Visible Columns"
+msgstr "Kaydırmalı - Görünür Sütunları Sığdır"
+
+msgid "Select Layout - Scrolling"
+msgstr "Düzen Seç - Kaydırmalı"
+
+msgid "Scrolling - Promote Window to Column"
+msgstr "Kaydırmalı - Pencereyi Ayrı Sütun Yap"
+
+msgid "Scrolling - Swap Column Left"
+msgstr "Kaydırmalı - Sütunu Solla Değiştir"
+
+msgid "Scrolling - Swap Column Right"
+msgstr "Kaydırmalı - Sütunu Sağla Değiştir"
+
+msgid "Set master"
+msgstr "Ana pencere yap"
+
+msgid "Move Down/Next"
+msgstr "Aşağı/Sonrakine Taşı"
+
+msgid "Move Left"
+msgstr "Sola Taşı"
+
+msgid "Move Right"
+msgstr "Sağa Taşı"
+
+msgid "Move Up/Prev"
+msgstr "Yukarı/Öncekine Taşı"
+
+msgid "Shrink Height"
+msgstr "Yüksekliği Azalt"
+
+msgid "Shrink Width"
+msgstr "Genişliği Azalt"
+
+msgid "Select Layout - Spiral"
+msgstr "Düzen Seç - Sarmal"
+
+msgid "Select Layout - Spread"
+msgstr "Düzen Seç - Yayılmış"
+
+msgid "Select Layout - Stacked"
+msgstr "Düzen Seç - Yığın"
+
+msgid "Select Layout - Stair"
+msgstr "Düzen Seç - Merdiven"
+
+msgid "BTree: Swap Split"
+msgstr "İkili Ağaç: Bölmeyi Değiştir"
+
+msgid "Select Layout - Tile"
+msgstr "Düzen Seç - Döşeme"
+
+msgid "Toggle Float"
+msgstr "Yüzdürmeyi Aç/Kapat"
+
+msgid "BTree: Toggle Pseudotile"
+msgstr "İkili Ağaç: Sözde Döşemeyi Aç/Kapat"
+
+msgid "Select Layout -  Three Column"
+msgstr "Düzen Seç - Üç Sütun"
+
+msgid "Grow Width"
+msgstr "Genişliği Artır"
+
+msgid "Toggle Dock"
+msgstr "Dock'u Aç/Kapat"

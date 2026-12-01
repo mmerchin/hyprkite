@@ -1,0 +1,1978 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: plasmyr-settings\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Reset to default"
+msgstr "既定値にリセット"
+
+msgid "Plasmyr Settings"
+msgstr "Plasmyr 設定"
+
+msgid "Overview"
+msgstr "概要"
+
+msgid "Tiling"
+msgstr "タイル表示"
+
+msgid "Window Decoration"
+msgstr "ウィンドウの飾り"
+
+msgid "Application Style"
+msgstr "アプリケーションのスタイル"
+
+msgid "Shortcuts"
+msgstr "ショートカット"
+
+msgid "Support"
+msgstr "サポート"
+
+msgid "Binary Tree (Dwindle) layout"
+msgstr "二分木 (Dwindle) レイアウト"
+
+msgid "Scrolling layout"
+msgstr "スクロールレイアウト"
+
+msgid "Tile layout"
+msgstr "タイルレイアウト"
+
+msgid "Monocle layout"
+msgstr "モノクルレイアウト"
+
+msgid "Three Column layout"
+msgstr "3 列レイアウト"
+
+msgid "Spiral layout"
+msgstr "スパイラルレイアウト"
+
+msgid "Quarter layout"
+msgstr "4 分割レイアウト"
+
+msgid "Stacked layout"
+msgstr "スタックレイアウト"
+
+msgid "Columns layout"
+msgstr "列レイアウト"
+
+msgid "Spread layout"
+msgstr "スプレッドレイアウト"
+
+msgid "Stair layout"
+msgstr "階段レイアウト"
+
+msgid "Cascade layout"
+msgstr "カスケードレイアウト"
+
+msgid "Floating layout"
+msgstr "フローティングレイアウト"
+
+msgid "Gaps and window size"
+msgstr "隙間とウィンドウサイズ"
+
+msgid "Screens and desktops"
+msgstr "画面とデスクトップ"
+
+msgid "Focus and pointer"
+msgstr "フォーカスとポインタ"
+
+msgid "Window rules"
+msgstr "ウィンドウルール"
+
+msgid "Floating windows"
+msgstr "フローティングウィンドウ"
+
+msgid "Dock"
+msgstr "ドック"
+
+msgid "Shortcut behaviour"
+msgstr "ショートカットの動作"
+
+msgid "Logging"
+msgstr "ログ記録"
+
+msgid "Other"
+msgstr "その他"
+
+msgid "General"
+msgstr "一般"
+
+msgid "Title bar and buttons"
+msgstr "タイトルバーとボタン"
+
+msgid "System icons"
+msgstr "システムアイコン"
+
+msgid "Button size and spacing"
+msgstr "ボタンのサイズと間隔"
+
+msgid "Button colors"
+msgstr "ボタンの色"
+
+msgid "Button behaviour"
+msgstr "ボタンの動作"
+
+msgid "Title bar spacing"
+msgstr "タイトルバーの余白"
+
+msgid "Title bar opacity"
+msgstr "タイトルバーの不透明度"
+
+msgid "Window outline"
+msgstr "ウィンドウの輪郭線"
+
+msgid "Shadow"
+msgstr "影"
+
+msgid "Per-application exceptions and presets have their own editor."
+msgstr "アプリケーションごとの例外とプリセットは専用のエディタで編集します。"
+
+msgid "Exceptions and Presets…"
+msgstr "例外とプリセット…"
+
+msgid "Language"
+msgstr "言語"
+
+msgid "Language:"
+msgstr "言語："
+
+msgid "System default"
+msgstr "システムの既定"
+
+msgid "The new language is used after a restart."
+msgstr "新しい言語は再起動後に使用されます。"
+
+msgid "Restart Now"
+msgstr "今すぐ再起動"
+
+msgid "Components"
+msgstr "コンポーネント"
+
+msgid "Arranges windows automatically, like Hyprland."
+msgstr "Hyprland のようにウィンドウを自動的に配置します。"
+
+msgid "Clip effect"
+msgstr "クリップ効果"
+
+msgid "Lets tiles crop windows that will not shrink to fit, instead of leaving them larger than their tile."
+msgstr "縮小に応じないウィンドウをタイルより大きいまま残さず、タイルの大きさに切り取れるようにします。"
+
+msgid "Plasmyr window decoration"
+msgstr "Plasmyr ウィンドウの飾り"
+
+msgid "Title bars, borders, rounded corners and the window outline. Off: Breeze."
+msgstr "タイトルバー、枠、角の丸み、ウィンドウの輪郭線。オフの場合：Breeze。"
+
+msgid "Plasmyr application style"
+msgstr "Plasmyr アプリケーションのスタイル"
+
+msgid "Buttons, scroll bars and frames inside applications. Takes effect in newly started applications. Off: Breeze."
+msgstr "アプリケーション内のボタン、スクロールバー、フレーム。新しく起動したアプリケーションで有効になります。オフの場合：Breeze。"
+
+msgid "Common settings"
+msgstr "共通設定"
+
+msgid "Every other option is on the Tiling, Window Decoration and Application Style pages. Changes apply at once."
+msgstr "その他のオプションはすべて「タイル表示」「ウィンドウの飾り」「アプリケーションのスタイル」の各ページにあります。変更はすぐに適用されます。"
+
+msgid "Search %1 settings"
+msgstr "%1 の設定を検索"
+
+msgid "This component is not installed"
+msgstr "このコンポーネントはインストールされていません"
+
+msgid "Could not find %1. Reinstall the Plasmyr package."
+msgstr "%1 が見つかりませんでした。Plasmyr パッケージを再インストールしてください。"
+
+msgid "No setting matches the search"
+msgstr "検索に一致する設定はありません"
+
+msgid "Search %1 shortcuts"
+msgstr "%1 のショートカットを検索"
+
+msgid "Edit Shortcuts…"
+msgstr "ショートカットを編集…"
+
+msgid "Refresh"
+msgstr "更新"
+
+msgid "No Plasmyr shortcuts yet"
+msgstr "Plasmyr のショートカットはまだありません"
+
+msgid "They appear after tiling has been switched on once."
+msgstr "タイル表示を一度有効にすると表示されます。"
+
+msgid "Not set"
+msgstr "未設定"
+
+msgid "Support Plasmyr Development"
+msgstr "Plasmyr の開発を支援"
+
+msgid "If you found this tool useful and want me to continue developing it, you can buy me a coffee!"
+msgstr "このツールが役に立ち、今後も開発を続けてほしいと思われたら、コーヒーをおごってください！"
+
+msgid "☕ Buy Me a Coffee"
+msgstr "☕ Buy Me a Coffee"
+
+msgid "Scan the code with your phone to open the page."
+msgstr "スマートフォンでコードをスキャンするとページが開きます。"
+
+msgid "Plasmyr is built on <a href=\"https://codeberg.org/anametologin/Krohnkite\">Krohnkite</a> by Eon S. Jeon and anametologin (MIT) and <a href=\"https://github.com/paulmcauley/klassy\">Klassy</a> by Paul A McAuley (GPL). Thank you!"
+msgstr "Plasmyr は、Eon S. Jeon 氏と anametologin 氏による <a href=\"https://codeberg.org/anametologin/Krohnkite\">Krohnkite</a> (MIT) と、Paul A McAuley 氏による <a href=\"https://github.com/paulmcauley/klassy\">Klassy</a> (GPL) をもとに作られています。ありがとうございます！"
+
+msgid "Tiling, window decoration, application style and shortcuts in one place"
+msgstr "タイル表示、ウィンドウの飾り、アプリケーションのスタイル、ショートカットをひとつの場所で"
+
+msgid "Based on Krohnkite and Klassy"
+msgstr "Krohnkite と Klassy をベースにしています"
+
+msgid "Enable Tile layout"
+msgstr "タイルレイアウトを有効にする"
+
+msgid "Tile layout order"
+msgstr "タイルレイアウトの順序"
+
+msgid "How many tiles can a layout contain before windows start floating or moving to another screen"
+msgstr "ウィンドウがフローティングになるか別の画面に移動するまでに、レイアウトに収められるタイルの数"
+
+msgid "Tile layout initial rotation angle"
+msgstr "タイルレイアウトの初期回転角度"
+
+msgid "Enable Monocle layout"
+msgstr "モノクルレイアウトを有効にする"
+
+msgid "Monocle layout order"
+msgstr "モノクルレイアウトの順序"
+
+msgid "Always maximize windows in Monocle layout"
+msgstr "モノクルレイアウトでは常にウィンドウを最大化する"
+
+msgid "Minimize other tiles than the current one in Monocle layout"
+msgstr "モノクルレイアウトで現在のタイル以外を最小化する"
+
+msgid "Enable Three Column layout"
+msgstr "3 列レイアウトを有効にする"
+
+msgid "Three Column layout order"
+msgstr "3 列レイアウトの順序"
+
+msgid "Enable Spiral layout"
+msgstr "スパイラルレイアウトを有効にする"
+
+msgid "Spiral layout order"
+msgstr "スパイラルレイアウトの順序"
+
+msgid "Enable Quarter layout"
+msgstr "4 分割レイアウトを有効にする"
+
+msgid "Quarter layout order"
+msgstr "4 分割レイアウトの順序"
+
+msgid "Reset Quarter layout after closing a window"
+msgstr "ウィンドウを閉じた後に 4 分割レイアウトをリセットする"
+
+msgid "Enable Stacked layout"
+msgstr "スタックレイアウトを有効にする"
+
+msgid "Stacked layout order"
+msgstr "スタックレイアウトの順序"
+
+msgid "Enable Columns layout"
+msgstr "列レイアウトを有効にする"
+
+msgid "Columns layout order"
+msgstr "列レイアウトの順序"
+
+msgid "Columns layout initial rotation angle"
+msgstr "列レイアウトの初期回転角度"
+
+msgid "Enable/disable creating a new window in the shortest column"
+msgstr "新しいウィンドウを最も短い列に作成する"
+
+msgid "Columns layout default configuration."
+msgstr "列レイアウトの既定の構成。"
+
+msgid "Apply the \"Config\" to newly added columns."
+msgstr "新しく追加された列に「構成」を適用します。"
+
+msgid "Limit the maximum number of columns in the columns layout according to the \"Config\"."
+msgstr "列レイアウトの最大列数を「構成」に従って制限します。"
+
+msgid "Enable Spread layout"
+msgstr "スプレッドレイアウトを有効にする"
+
+msgid "Spread layout order"
+msgstr "スプレッドレイアウトの順序"
+
+msgid "Spread layout space between tiles (percent)"
+msgstr "スプレッドレイアウトのタイル間の間隔 (パーセント)"
+
+msgid "Enable Floating layout"
+msgstr "フローティングレイアウトを有効にする"
+
+msgid "Floating layout order"
+msgstr "フローティングレイアウトの順序"
+
+msgid "Enable Stair layout"
+msgstr "階段レイアウトを有効にする"
+
+msgid "Stair layout order"
+msgstr "階段レイアウトの順序"
+
+msgid "Reverse the stair layout's orientation"
+msgstr "階段レイアウトの向きを反転する"
+
+msgid "Enable Binary Tree layout"
+msgstr "二分木レイアウトを有効にする"
+
+msgid "BTree layout order"
+msgstr "二分木レイアウトの順序"
+
+msgid "Share of the first (left/top) window when a binary tree split is created"
+msgstr "二分木の分割を作成するときの最初 (左/上) のウィンドウの割合"
+
+msgid "A binary tree area is split side by side when its width is at least its height times this value"
+msgstr "二分木の領域は、幅が高さのこの倍数以上のとき左右に分割されます"
+
+msgid "Side a new window takes in the binary tree: 0 new window position, 1 pointer side, 2 first, 3 second"
+msgstr "二分木で新しいウィンドウが配置される側：0 新しいウィンドウの位置、1 ポインタ側、2 最初、3 2 番目"
+
+msgid "Choose the binary tree split direction and side from the pointer position inside the split window"
+msgstr "分割されるウィンドウ内のポインタ位置から二分木の分割方向と側を決める"
+
+msgid "Split the binary tree window under the pointer instead of the focused window"
+msgstr "フォーカスされたウィンドウではなく、ポインタの下にあるウィンドウで二分木を分割する"
+
+msgid "Binary tree splits keep their direction when their area changes shape"
+msgstr "領域の形が変わっても二分木の分割方向を維持する"
+
+msgid "Resizing a binary tree window moves only the grabbed edge"
+msgstr "二分木のウィンドウのサイズ変更時は掴んだ辺のみを動かす"
+
+msgid "A binary tree preselected direction stays until it is cleared"
+msgstr "二分木の事前選択した方向を解除するまで保持する"
+
+msgid "Enable Cascade layout"
+msgstr "カスケードレイアウトを有効にする"
+
+msgid "Cascade layout order"
+msgstr "カスケードレイアウトの順序"
+
+msgid "Enable Scrolling layout"
+msgstr "スクロールレイアウトを有効にする"
+
+msgid "Scrolling layout order"
+msgstr "スクロールレイアウトの順序"
+
+msgid "Width of a new scrolling column as a fraction of the screen (0.05 - 1)"
+msgstr "新しいスクロール列の幅 (画面に対する割合、0.05 - 1)"
+
+msgid "A lone scrolling column fills the screen"
+msgstr "スクロール列が 1 つだけのときは画面全体に広げる"
+
+msgid "How the view follows the focused column: 0 - center, 1 - fit, 2 - clamped center"
+msgstr "フォーカスされた列にビューを追従させる方法：0 - 中央、1 - 収める、2 - 制限付き中央"
+
+msgid "Column width presets cycled by Increase and Decrease"
+msgstr "「増加」と「減少」で切り替える列幅のプリセット"
+
+msgid "Column focus wraps around the ends of the tape"
+msgstr "列のフォーカスをテープの端で反対側に回り込ませる"
+
+msgid "Column swaps wrap around the ends of the tape"
+msgstr "列の入れ替えをテープの端で反対側に回り込ませる"
+
+msgid "Move windows to next screen if surface(or layout) capacity is exceeded"
+msgstr "サーフェス (またはレイアウト) の容量を超えたらウィンドウを次の画面に移動する"
+
+msgid "The order of the left screen to move exceeded windows"
+msgstr "超過したウィンドウを移動する左の画面の順序"
+
+msgid "The order of the Top screen to move exceeded windows"
+msgstr "超過したウィンドウを移動する上の画面の順序"
+
+msgid "The order of the Right screen to move exceeded windows"
+msgstr "超過したウィンドウを移動する右の画面の順序"
+
+msgid "The order of the Bottom screen to move exceeded windows"
+msgstr "超過したウィンドウを移動する下の画面の順序"
+
+msgid "The order of the left Virtual Desktop to move exceeded windows"
+msgstr "超過したウィンドウを移動する左の仮想デスクトップの順序"
+
+msgid "The order of the Top Virtual Desktop to move exceeded windows"
+msgstr "超過したウィンドウを移動する上の仮想デスクトップの順序"
+
+msgid "The order of the Right Virtual Desktop to move exceeded windows"
+msgstr "超過したウィンドウを移動する右の仮想デスクトップの順序"
+
+msgid "The order of the Bottom Virtual Desktop to move exceeded windows"
+msgstr "超過したウィンドウを移動する下の仮想デスクトップの順序"
+
+msgid "Which overcapacity windows to evict: 0 - last focused, 1 - oldest"
+msgstr "容量超過時に追い出すウィンドウ：0 - 最後にフォーカスされたもの、1 - 最も古いもの"
+
+msgid "How to handle overcapacity windows: 0 - float, 1 - minimize"
+msgstr "容量超過ウィンドウの扱い：0 - フローティング、1 - 最小化"
+
+msgid "Allow shortcut moves to a full surface"
+msgstr "満杯のサーフェスへのショートカットでの移動を許可する"
+
+msgid "Define surfaces with user lable. Surface=userLabel"
+msgstr "ユーザーラベルでサーフェスを定義します。Surface=userLabel"
+
+msgid "Surfaces settings change the default parameters for the surface"
+msgstr "サーフェス設定はサーフェスの既定のパラメータを変更します"
+
+msgid "Gap between tiles and screen borders (Left)"
+msgstr "タイルと画面端の隙間 (左)"
+
+msgid "Gap between tiles and screen borders (Right)"
+msgstr "タイルと画面端の隙間 (右)"
+
+msgid "Gap between tiles and screen borders (Top)"
+msgstr "タイルと画面端の隙間 (上)"
+
+msgid "Gap between tiles and screen borders (Bottom)"
+msgstr "タイルと画面端の隙間 (下)"
+
+msgid "Gap between tiles in Tile layout"
+msgstr "タイルレイアウトのタイル間の隙間"
+
+msgid "Override default screen gaps"
+msgstr "画面の既定の隙間を上書きする"
+
+msgid "Limit the width of tiles"
+msgstr "タイルの幅を制限する"
+
+msgid "Ratio of maximum tile width to the height of screen"
+msgstr "画面の高さに対するタイルの最大幅の比率"
+
+msgid "Time Duration in milliseconds for alter register"
+msgstr "代替レジスタの持続時間 (ミリ秒)"
+
+msgid "Plasmyr alter register shorcut works as a switcher"
+msgstr "Plasmyr の代替レジスタのショートカットを切り替えスイッチとして動作させる"
+
+msgid "Push twice the alter register shortcut to enable/disable the register"
+msgstr "代替レジスタのショートカットを 2 回押してレジスタを有効/無効にする"
+
+msgid "Max waiting time the sequence of shortcuts."
+msgstr "ショートカットの連続入力の最大待ち時間。"
+
+msgid "Case Insensitive. Redefining the default keybindings (see the wiki for details)"
+msgstr "大文字と小文字を区別しません。既定のキー割り当てを再定義します (詳細は wiki を参照)"
+
+msgid "Adjust layout with mouse"
+msgstr "マウスでレイアウトを調整する"
+
+msgid "Adjust as window is being resized"
+msgstr "ウィンドウのサイズ変更中に調整する"
+
+msgid "What types of window can be focused using Plasmyr's focus keys."
+msgstr "Plasmyr のフォーカスキーでフォーカスできるウィンドウの種類。"
+
+msgid "What types of window can be focused using Plasmyr's meta focus shortcuts."
+msgstr "Plasmyr の Meta フォーカスショートカットでフォーカスできるウィンドウの種類。"
+
+msgid "Focusing/moving windows across screens in normal shortcut mode"
+msgstr "通常ショートカットモードで画面をまたいでウィンドウをフォーカス/移動する"
+
+msgid "Focusing/moving windows across VDesktops in normal shortcut mode"
+msgstr "通常ショートカットモードで仮想デスクトップをまたいでウィンドウをフォーカス/移動する"
+
+msgid "Focusing/moving windows across screens in meta shortcut mode"
+msgstr "Meta ショートカットモードで画面をまたいでウィンドウをフォーカス/移動する"
+
+msgid "Focusing/moving windows across VDesktops in meta shortcut mode"
+msgstr "Meta ショートカットモードで仮想デスクトップをまたいでウィンドウをフォーカス/移動する"
+
+msgid "Move mouse cursor to the center of a window/screen when it becomes focused"
+msgstr "ウィンドウ/画面がフォーカスされたときにマウスカーソルをその中央に移動する"
+
+msgid "Move the pointer on focus only when focus changes through a Plasmyr shortcut"
+msgstr "Plasmyr のショートカットでフォーカスが変わったときだけポインタを移動する"
+
+msgid "Move mouse cursor to the center of the focused window when it is resized"
+msgstr "フォーカスされたウィンドウのサイズが変更されたときにマウスカーソルをその中央に移動する"
+
+msgid "Move mouse cursor to the center of a window that opens, or of the newly focused window when one closes"
+msgstr "ウィンドウが開いたときはその中央に、ウィンドウが閉じたときは新しくフォーカスされたウィンドウの中央にマウスカーソルを移動する"
+
+msgid "The position every new window in the screen window array"
+msgstr "画面のウィンドウ配列における新しいウィンドウの位置"
+
+msgid "Ignore windows with certain classes(comma-separated list)"
+msgstr "特定のクラスのウィンドウを無視する (カンマ区切りのリスト)"
+
+msgid "Class rules also match the resource name (instance or executable name)"
+msgstr "クラスのルールをリソース名 (インスタンス名または実行ファイル名) にも一致させる"
+
+msgid "Ignore windows with certain string in title(comma-separated list)"
+msgstr "タイトルに特定の文字列を含むウィンドウを無視する (カンマ区切りのリスト)"
+
+msgid "Ignore windows with specific role(comma-separated list)"
+msgstr "特定のロールのウィンドウを無視する (カンマ区切りのリスト)"
+
+msgid "Do not apply tiling on some activities(comma-separated list of activity names)"
+msgstr "一部のアクティビティではタイル表示を適用しない (アクティビティ名のカンマ区切りのリスト)"
+
+msgid "Do not apply tiling on some screens(comma-separated list of screen names)"
+msgstr "一部の画面ではタイル表示を適用しない (画面名のカンマ区切りのリスト)"
+
+msgid "Do not apply tiling on some virtual desktops(comma-separated list of virtual desktops names)"
+msgstr "一部の仮想デスクトップではタイル表示を適用しない (仮想デスクトップ名のカンマ区切りのリスト)"
+
+msgid "Don't tile any windows by default"
+msgstr "既定ではどのウィンドウもタイル表示しない"
+
+msgid "Tile windows with certain classes(comma-separated list)"
+msgstr "特定のクラスのウィンドウをタイル表示する (カンマ区切りのリスト)"
+
+msgid "Assigning number of layout to screen(output) by default"
+msgstr "既定で画面 (出力) に割り当てるレイアウトの番号"
+
+msgid "Will Plasmyr override native window float size"
+msgstr "Plasmyr がウィンドウ本来のフローティングサイズを上書きする"
+
+msgid "The initial width of a floating window in percent of the screen width."
+msgstr "フローティングウィンドウの初期幅 (画面幅に対するパーセント)。"
+
+msgid "The initial height of a floating window in percent of the screen height."
+msgstr "フローティングウィンドウの初期の高さ (画面の高さに対するパーセント)。"
+
+msgid "Randomize the initial position of floating window."
+msgstr "フローティングウィンドウの初期位置をランダムにする。"
+
+msgid "Percentage of the range from the left border of the screen to the window placed in the center of the screen.Determines the randomization spread."
+msgstr "画面の左端から画面中央に配置されたウィンドウまでの範囲に対するパーセント。ランダム化の広がりを決めます。"
+
+msgid "Percentage of the range from the top of the screen to the window placed in the center of the screen.Determines the randomization spread."
+msgstr "画面の上端から画面中央に配置されたウィンドウまでの範囲に対するパーセント。ランダム化の広がりを決めます。"
+
+msgid "What percentage of the screen width will the floating window expand or contract by each time the keyboard shortcut is pressed?"
+msgstr "キーボードショートカットを押すたびに、フローティングウィンドウを画面幅の何パーセント拡大または縮小するか"
+
+msgid "What percentage of the screen height will the floating window expand or contract by each time the keyboard shortcut is pressed?"
+msgstr "キーボードショートカットを押すたびに、フローティングウィンドウを画面の高さの何パーセント拡大または縮小するか"
+
+msgid "by default all new windows become floating"
+msgstr "既定ですべての新しいウィンドウをフローティングにする"
+
+msgid "Automatically float utility windows (Dialog, Splash, Utility)"
+msgstr "ユーティリティウィンドウ (ダイアログ、スプラッシュ、ユーティリティ) を自動的にフローティングにする"
+
+msgid "The order of the docked window in the dock"
+msgstr "ドック内でのドックされたウィンドウの順序"
+
+msgid "The default height of a horizontal docked window in percent"
+msgstr "水平にドックされたウィンドウの既定の高さ (パーセント)"
+
+msgid "The default width of a horizontal docked window in percent"
+msgstr "水平にドックされたウィンドウの既定の幅 (パーセント)"
+
+msgid "The default Gap of a horizontal docked window in pixels"
+msgstr "水平にドックされたウィンドウの既定の隙間 (ピクセル)"
+
+msgid "The default Vertical Gap of a horizontal docked window in pixels"
+msgstr "水平にドックされたウィンドウの既定の垂直方向の隙間 (ピクセル)"
+
+msgid "The default Alignment of a horizontal docked window which can be Center , Left, Right"
+msgstr "水平にドックされたウィンドウの既定の配置 (中央、左、右)"
+
+msgid "The default vertical Alignment of a horizontal docked window which can be Edge Screen, Middle, Center Screen"
+msgstr "水平にドックされたウィンドウの既定の垂直方向の配置 (画面端、中間、画面中央)"
+
+msgid "The default height of a vertical docked window in percent"
+msgstr "垂直にドックされたウィンドウの既定の高さ (パーセント)"
+
+msgid "The default width of a vertical docked window in percent"
+msgstr "垂直にドックされたウィンドウの既定の幅 (パーセント)"
+
+msgid "The default horizontal Gap of a vertical docked window in pixels"
+msgstr "垂直にドックされたウィンドウの既定の水平方向の隙間 (ピクセル)"
+
+msgid "The default Gap of a vertical docked window in pixels"
+msgstr "垂直にドックされたウィンドウの既定の隙間 (ピクセル)"
+
+msgid "The default horizontal Alignment of a vertical docked window which can be Edge Screen, Middle or Center Screen"
+msgstr "垂直にドックされたウィンドウの既定の水平方向の配置 (画面端、中間、画面中央)"
+
+msgid "The default vertical Alignment of a vertical docked window which can be Center, Top, Bottom"
+msgstr "垂直にドックされたウィンドウの既定の垂直方向の配置 (中央、上、下)"
+
+msgid "Dock settings change the default parameters for the surface"
+msgstr "ドック設定はサーフェスの既定のパラメータを変更します"
+
+msgid "Dock default settings for WindowClass which with high priority."
+msgstr "ウィンドウクラスごとのドックの既定設定 (優先度高)。"
+
+msgid "What layer will have tiled windows"
+msgstr "タイル表示されたウィンドウを置くレイヤー"
+
+msgid "What layer will have floated windows"
+msgstr "フローティングウィンドウを置くレイヤー"
+
+msgid "The sole window width in percent."
+msgstr "単独のウィンドウの幅 (パーセント)。"
+
+msgid "The sole window height in percent."
+msgstr "単独のウィンドウの高さ (パーセント)。"
+
+msgid "Do not draw borders around sole window"
+msgstr "単独のウィンドウの周りに枠を描画しない"
+
+msgid "Do not draw gaps around sole window"
+msgstr "単独のウィンドウの周りに隙間を描画しない"
+
+msgid "Override sole the window size by output"
+msgstr "出力ごとに単独のウィンドウのサイズを上書きする"
+
+msgid "Treat the size a tiled window keeps when it refuses a smaller tile as its minimum size"
+msgstr "タイル表示されたウィンドウが小さいタイルを拒んだときに保つサイズを、その最小サイズとして扱う"
+
+msgid "Clip tiled windows that stay larger than their tile, as Hyprland does"
+msgstr "タイルより大きいままのタイル表示されたウィンドウを Hyprland のように切り取る"
+
+msgid "(Experimental)If enable make all windows floating if they minimum size to large for tile"
+msgstr "(実験的) 有効にすると、最小サイズがタイルに対して大きすぎるウィンドウをすべてフローティングにする"
+
+msgid "If enable make all windows floating if the maximum size to small for tile"
+msgstr "有効にすると、最大サイズがタイルに対して小さすぎるウィンドウをすべてフローティングにする"
+
+msgid "Duration of pop-up notifications"
+msgstr "ポップアップ通知の表示時間"
+
+msgid "Use separate layouts and window split ratios per activity."
+msgstr "アクティビティごとに個別のレイアウトとウィンドウの分割比率を使用する。"
+
+msgid "Use separate layouts and window split ratios per desktop."
+msgstr "デスクトップごとに個別のレイアウトとウィンドウの分割比率を使用する。"
+
+msgid "Remove borders of tiled windows"
+msgstr "タイル表示されたウィンドウの枠を削除する"
+
+msgid "Enable Virtual Keyboard support. 5DBus request when window becomes active."
+msgstr "仮想キーボードのサポートを有効にする。ウィンドウがアクティブになったときに 5DBus リクエストを送信します。"
+
+msgid "Always preserve the tiling status of a window upon dragging"
+msgstr "ドラッグ時にウィンドウのタイル表示状態を常に保持する"
+
+msgid "Hide new windows until Plasmyr has placed them"
+msgstr "Plasmyr が配置するまで新しいウィンドウを隠す"
+
+msgid "Show a preview rectangle when dragging a window over a dock slot"
+msgstr "ウィンドウをドックスロットの上にドラッグしたときにプレビューの矩形を表示する"
+
+msgid "Fill color of the drag preview rectangle"
+msgstr "ドラッグプレビューの矩形の塗りつぶし色"
+
+msgid "Border color of the drag preview rectangle"
+msgstr "ドラッグプレビューの矩形の枠の色"
+
+msgid "Top drag zone thickness in pixels"
+msgstr "上のドラッグゾーンの厚さ (ピクセル)"
+
+msgid "Bottom drag zone thickness in pixels"
+msgstr "下のドラッグゾーンの厚さ (ピクセル)"
+
+msgid "Left drag zone thickness in pixels"
+msgstr "左のドラッグゾーンの厚さ (ピクセル)"
+
+msgid "Right drag zone thickness in pixels"
+msgstr "右のドラッグゾーンの厚さ (ピクセル)"
+
+msgid "Prevent windows from minimizing"
+msgstr "ウィンドウの最小化を防ぐ"
+
+msgid "Prevent windows from protruding out of screen"
+msgstr "ウィンドウが画面外にはみ出すのを防ぐ"
+
+msgid "Make the window float if its property: skipPager=true (HACK)"
+msgstr "プロパティ skipPager=true のウィンドウをフローティングにする (ハック)"
+
+msgid "Enable logging"
+msgstr "ログ記録を有効にする"
+
+msgid "Log new windows"
+msgstr "新しいウィンドウをログに記録"
+
+msgid "Log filtered windows"
+msgstr "フィルタされたウィンドウをログに記録"
+
+msgid "Log unmanaged windows"
+msgstr "管理されていないウィンドウをログに記録"
+
+msgid "Log signals from workspace"
+msgstr "ワークスペースからのシグナルをログに記録"
+
+msgid "Specify a comma separated list of numbers workspace signals submodules"
+msgstr "ワークスペースシグナルのサブモジュール番号をカンマ区切りのリストで指定"
+
+msgid "Log signals from windows"
+msgstr "ウィンドウからのシグナルをログに記録"
+
+msgid "Specify a comma separated list of numbers window signals submodules"
+msgstr "ウィンドウシグナルのサブモジュール番号をカンマ区切りのリストで指定"
+
+msgid "Log all other modules"
+msgstr "その他すべてのモジュールをログに記録"
+
+msgid "Specify a comma separated list of numbers all other submodules"
+msgstr "その他すべてのサブモジュール番号をカンマ区切りのリストで指定"
+
+msgid "Enable log filters"
+msgstr "ログフィルタを有効にする"
+
+msgid "Specify a comma separated list of filters"
+msgstr "フィルタをカンマ区切りのリストで指定"
+
+msgid "Look and feel set"
+msgstr "外観のセット"
+
+msgid "Global"
+msgstr "グローバル"
+
+msgid "Button icon style"
+msgstr "ボタンアイコンのスタイル"
+
+msgid "Style system icon theme"
+msgstr "システムのアイコンテーマ"
+
+msgid "Style material dynamic"
+msgstr "Material (動的)"
+
+msgid "Style material centered"
+msgstr "Material (中央揃え)"
+
+msgid "Style material"
+msgstr "Material"
+
+msgid "Style oxygen"
+msgstr "Oxygen"
+
+msgid "Style kite dynamic"
+msgstr "Kite (動的)"
+
+msgid "Style kite"
+msgstr "Kite"
+
+msgid "Style traditional dynamic"
+msgstr "従来型 (動的)"
+
+msgid "Style traditional"
+msgstr "従来型"
+
+msgid "Style metro"
+msgstr "Metro"
+
+msgid "Style fluent"
+msgstr "Fluent"
+
+msgid "Style ark"
+msgstr "Ark"
+
+msgid "Style kisweet dynamic"
+msgstr "KiSweet (動的)"
+
+msgid "Style kisweet"
+msgstr "KiSweet"
+
+msgid "Icon size"
+msgstr "アイコンサイズ"
+
+msgid "Icon tiny"
+msgstr "極小"
+
+msgid "Icon very small"
+msgstr "特小"
+
+msgid "Icon small"
+msgstr "小"
+
+msgid "Icon small medium"
+msgstr "やや小"
+
+msgid "Icon medium"
+msgstr "中"
+
+msgid "Icon large medium"
+msgstr "やや大"
+
+msgid "Icon large"
+msgstr "大"
+
+msgid "Icon very large"
+msgstr "特大"
+
+msgid "Icon giant"
+msgstr "巨大"
+
+msgid "Icon humongous"
+msgstr "超巨大"
+
+msgid "System icon size"
+msgstr "システムアイコンのサイズ"
+
+msgid "System icon 8"
+msgstr "8 px"
+
+msgid "System icon 12"
+msgstr "12 px"
+
+msgid "System icon 14"
+msgstr "14 px"
+
+msgid "System icon 16"
+msgstr "16 px"
+
+msgid "System icon 18"
+msgstr "18 px"
+
+msgid "System icon 20"
+msgstr "20 px"
+
+msgid "System icon 22"
+msgstr "22 px"
+
+msgid "System icon 24"
+msgstr "24 px"
+
+msgid "System icon 32"
+msgstr "32 px"
+
+msgid "System icon 48"
+msgstr "48 px"
+
+msgid "Force colorize system icons"
+msgstr "システムアイコンを強制的に着色する"
+
+msgid "Bold button icons"
+msgstr "ボタンアイコンを太くする"
+
+msgid "Bold icons bold"
+msgstr "太く"
+
+msgid "Bold icons fine"
+msgstr "細く"
+
+msgid "Bold icons hi dpi only"
+msgstr "高 DPI のみ"
+
+msgid "Bold icons active"
+msgstr "アクティブウィンドウのみ"
+
+msgid "Bold icons active hi dpi"
+msgstr "アクティブウィンドウかつ高 DPI のみ"
+
+msgid "Button shape"
+msgstr "ボタンの形状"
+
+msgid "Shape full height rectangle"
+msgstr "全高の矩形"
+
+msgid "Shape full height rounded rectangle"
+msgstr "全高の角丸矩形"
+
+msgid "Shape integrated rounded rectangle"
+msgstr "一体型の角丸矩形"
+
+msgid "Shape integrated rounded rectangle grouped"
+msgstr "一体型の角丸矩形 (グループ化)"
+
+msgid "Shape small circle"
+msgstr "小さな円"
+
+msgid "Shape small square"
+msgstr "小さな正方形"
+
+msgid "Shape small rounded square"
+msgstr "小さな角丸正方形"
+
+msgid "Match title bar to application color"
+msgstr "タイトルバーをアプリケーションの色に合わせる"
+
+msgid "Draw background gradient"
+msgstr "背景にグラデーションを描画する"
+
+msgid "Draw title bar separator"
+msgstr "タイトルバーの区切り線を描画する"
+
+msgid "Bold title"
+msgstr "タイトルを太字にする"
+
+msgid "Underline title"
+msgstr "タイトルに下線を引く"
+
+msgid "Window corner radius"
+msgstr "ウィンドウの角の丸み"
+
+msgid "Round all corners when no borders"
+msgstr "枠がないときはすべての角を丸める"
+
+msgid "Use title bar color for all borders"
+msgstr "すべての枠にタイトルバーの色を使用する"
+
+msgid "Draw border on maximized windows"
+msgstr "最大化したウィンドウに枠を描画する"
+
+msgid "Colorize window outline with button"
+msgstr "ウィンドウの輪郭線をボタンと同じ色にする"
+
+msgid "Animations enabled"
+msgstr "アニメーションを有効にする"
+
+msgid "Animations speed relative system"
+msgstr "アニメーション速度 (システム比)"
+
+msgid "Windeco"
+msgstr "ウィンドウの飾り"
+
+msgid "Plasmyr icon theme inherits"
+msgstr "Plasmyr アイコンテーマの継承元"
+
+msgid "Plasmyr dark icon theme inherits"
+msgstr "Plasmyr ダークアイコンテーマの継承元"
+
+msgid "System icon generation"
+msgstr "システムアイコンの生成"
+
+msgid "Scale background percent"
+msgstr "背景の拡大率 (パーセント)"
+
+msgid "Button spacing left"
+msgstr "ボタンの間隔 (左)"
+
+msgid "Button spacing right"
+msgstr "ボタンの間隔 (右)"
+
+msgid "Lock button spacing left right"
+msgstr "ボタンの左右の間隔を連動させる"
+
+msgid "Full height button width margin left"
+msgstr "全高ボタンの幅の余白 (左)"
+
+msgid "Full height button width margin right"
+msgstr "全高ボタンの幅の余白 (右)"
+
+msgid "Close full height button width margin relative"
+msgstr "全高の閉じるボタンの幅の余白 (相対)"
+
+msgid "Lock full height button width margins"
+msgstr "全高ボタンの幅の余白を連動させる"
+
+msgid "Full height button spacing left"
+msgstr "全高ボタンの間隔 (左)"
+
+msgid "Full height button spacing right"
+msgstr "全高ボタンの間隔 (右)"
+
+msgid "Lock full height button spacing left right"
+msgstr "全高ボタンの左右の間隔を連動させる"
+
+msgid "Button corner radius"
+msgstr "ボタンの角の丸み"
+
+msgid "Same as window"
+msgstr "ウィンドウと同じ"
+
+msgid "Custom"
+msgstr "カスタム"
+
+msgid "Button custom corner radius"
+msgstr "ボタンのカスタムの角の丸み"
+
+msgid "Integrated rounded rectangle bottom padding"
+msgstr "一体型の角丸矩形の下の余白"
+
+msgid "Spacer button width relative"
+msgstr "スペーサーボタンの幅 (相対)"
+
+msgid "Button sizing"
+msgstr "ボタンのサイズ設定"
+
+msgid "Lock button colors active inactive"
+msgstr "アクティブ/非アクティブのボタンの色を連動させる"
+
+msgid "Button colors inactive same hover press"
+msgstr "非アクティブ時のボタンの色をホバー/押下時と同じにする"
+
+msgid "Button icon colors inactive"
+msgstr "ボタンアイコンの色 (非アクティブ)"
+
+msgid "Title bar text"
+msgstr "タイトルバーのテキスト"
+
+msgid "Title bar text negative close"
+msgstr "タイトルバーのテキスト (閉じるボタンはネガティブ色)"
+
+msgid "Accent"
+msgstr "アクセント"
+
+msgid "Accent negative close"
+msgstr "アクセント (閉じるボタンはネガティブ色)"
+
+msgid "Accent traffic lights"
+msgstr "アクセント (信号機色)"
+
+msgid "Button icon colors active"
+msgstr "ボタンアイコンの色 (アクティブ)"
+
+msgid "Close button icon color inactive"
+msgstr "閉じるボタンのアイコンの色 (非アクティブ)"
+
+msgid "As selected"
+msgstr "選択に従う"
+
+msgid "Negative when hover press"
+msgstr "ホバー/押下時にネガティブ色"
+
+msgid "White"
+msgstr "白"
+
+msgid "White when hover press"
+msgstr "ホバー/押下時に白"
+
+msgid "Close button icon color active"
+msgstr "閉じるボタンのアイコンの色 (アクティブ)"
+
+msgid "On poor icon contrast inactive"
+msgstr "アイコンのコントラストが低いとき (非アクティブ)"
+
+msgid "Nothing"
+msgstr "何もしない"
+
+msgid "Black white"
+msgstr "白黒"
+
+msgid "Title bar background"
+msgstr "タイトルバーの背景"
+
+msgid "On poor icon contrast active"
+msgstr "アイコンのコントラストが低いとき (アクティブ)"
+
+msgid "Poor icon contrast threshold inactive"
+msgstr "アイコンの低コントラストのしきい値 (非アクティブ)"
+
+msgid "Poor icon contrast threshold active"
+msgstr "アイコンの低コントラストのしきい値 (アクティブ)"
+
+msgid "Button background colors inactive"
+msgstr "ボタンの背景色 (非アクティブ)"
+
+msgid "Button background colors active"
+msgstr "ボタンの背景色 (アクティブ)"
+
+msgid "Negative close background hover press inactive"
+msgstr "ホバー/押下時に閉じるボタンの背景をネガティブ色にする (非アクティブ)"
+
+msgid "Negative close background hover press active"
+msgstr "ホバー/押下時に閉じるボタンの背景をネガティブ色にする (アクティブ)"
+
+msgid "Use hover accent inactive"
+msgstr "ホバー時にアクセント色を使用 (非アクティブ)"
+
+msgid "Use hover accent active"
+msgstr "ホバー時にアクセント色を使用 (アクティブ)"
+
+msgid "Adjust background color on poor contrast inactive"
+msgstr "コントラストが低いときに背景色を調整 (非アクティブ)"
+
+msgid "Adjust background color on poor contrast active"
+msgstr "コントラストが低いときに背景色を調整 (アクティブ)"
+
+msgid "Poor background contrast threshold inactive"
+msgstr "背景の低コントラストのしきい値 (非アクティブ)"
+
+msgid "Poor background contrast threshold active"
+msgstr "背景の低コントラストのしきい値 (アクティブ)"
+
+msgid "Button icon opacity inactive"
+msgstr "ボタンアイコンの不透明度 (非アクティブ)"
+
+msgid "Button icon opacity active"
+msgstr "ボタンアイコンの不透明度 (アクティブ)"
+
+msgid "Button background opacity inactive"
+msgstr "ボタンの背景の不透明度 (非アクティブ)"
+
+msgid "Button background opacity active"
+msgstr "ボタンの背景の不透明度 (アクティブ)"
+
+msgid "Button override colors active menu"
+msgstr "「メニュー」ボタンの上書き色 (アクティブ)"
+
+msgid "Button override colors active application menu"
+msgstr "「アプリケーションメニュー」ボタンの上書き色 (アクティブ)"
+
+msgid "Button override colors active on all desktops"
+msgstr "「すべてのデスクトップ」ボタンの上書き色 (アクティブ)"
+
+msgid "Button override colors active minimize"
+msgstr "「最小化」ボタンの上書き色 (アクティブ)"
+
+msgid "Button override colors active maximize"
+msgstr "「最大化」ボタンの上書き色 (アクティブ)"
+
+msgid "Button override colors active close"
+msgstr "「閉じる」ボタンの上書き色 (アクティブ)"
+
+msgid "Button override colors active context help"
+msgstr "「コンテキストヘルプ」ボタンの上書き色 (アクティブ)"
+
+msgid "Button override colors active shade"
+msgstr "「シェード」ボタンの上書き色 (アクティブ)"
+
+msgid "Button override colors active keep below"
+msgstr "「背面に保持」ボタンの上書き色 (アクティブ)"
+
+msgid "Button override colors active keep above"
+msgstr "「前面に保持」ボタンの上書き色 (アクティブ)"
+
+msgid "Button override colors active exclude from capture"
+msgstr "「キャプチャから除外」ボタンの上書き色 (アクティブ)"
+
+msgid "Button override colors inactive menu"
+msgstr "「メニュー」ボタンの上書き色 (非アクティブ)"
+
+msgid "Button override colors inactive application menu"
+msgstr "「アプリケーションメニュー」ボタンの上書き色 (非アクティブ)"
+
+msgid "Button override colors inactive on all desktops"
+msgstr "「すべてのデスクトップ」ボタンの上書き色 (非アクティブ)"
+
+msgid "Button override colors inactive minimize"
+msgstr "「最小化」ボタンの上書き色 (非アクティブ)"
+
+msgid "Button override colors inactive maximize"
+msgstr "「最大化」ボタンの上書き色 (非アクティブ)"
+
+msgid "Button override colors inactive close"
+msgstr "「閉じる」ボタンの上書き色 (非アクティブ)"
+
+msgid "Button override colors inactive context help"
+msgstr "「コンテキストヘルプ」ボタンの上書き色 (非アクティブ)"
+
+msgid "Button override colors inactive shade"
+msgstr "「シェード」ボタンの上書き色 (非アクティブ)"
+
+msgid "Button override colors inactive keep below"
+msgstr "「背面に保持」ボタンの上書き色 (非アクティブ)"
+
+msgid "Button override colors inactive keep above"
+msgstr "「前面に保持」ボタンの上書き色 (非アクティブ)"
+
+msgid "Button override colors inactive exclude from capture"
+msgstr "「キャプチャから除外」ボタンの上書き色 (非アクティブ)"
+
+msgid "Button override colors lock states inactive"
+msgstr "ボタンの上書き色の状態を連動させる (非アクティブ)"
+
+msgid "Button override colors lock states active"
+msgstr "ボタンの上書き色の状態を連動させる (アクティブ)"
+
+msgid "Show icon on press inactive"
+msgstr "押下時にアイコンを表示 (非アクティブ)"
+
+msgid "Show icon on press active"
+msgstr "押下時にアイコンを表示 (アクティブ)"
+
+msgid "Show background on press inactive"
+msgstr "押下時に背景を表示 (非アクティブ)"
+
+msgid "Show background on press active"
+msgstr "押下時に背景を表示 (アクティブ)"
+
+msgid "Show outline on press inactive"
+msgstr "押下時に輪郭を表示 (非アクティブ)"
+
+msgid "Show outline on press active"
+msgstr "押下時に輪郭を表示 (アクティブ)"
+
+msgid "Show icon on hover inactive"
+msgstr "ホバー時にアイコンを表示 (非アクティブ)"
+
+msgid "Show icon on hover active"
+msgstr "ホバー時にアイコンを表示 (アクティブ)"
+
+msgid "Show background on hover inactive"
+msgstr "ホバー時に背景を表示 (非アクティブ)"
+
+msgid "Show background on hover active"
+msgstr "ホバー時に背景を表示 (アクティブ)"
+
+msgid "Show outline on hover inactive"
+msgstr "ホバー時に輪郭を表示 (非アクティブ)"
+
+msgid "Show outline on hover active"
+msgstr "ホバー時に輪郭を表示 (アクティブ)"
+
+msgid "Show icon normally inactive"
+msgstr "通常時にアイコンを表示 (非アクティブ)"
+
+msgid "Show icon normally active"
+msgstr "通常時にアイコンを表示 (アクティブ)"
+
+msgid "Show background normally inactive"
+msgstr "通常時に背景を表示 (非アクティブ)"
+
+msgid "Show background normally active"
+msgstr "通常時に背景を表示 (アクティブ)"
+
+msgid "Show outline normally inactive"
+msgstr "通常時に輪郭を表示 (非アクティブ)"
+
+msgid "Show outline normally active"
+msgstr "通常時に輪郭を表示 (アクティブ)"
+
+msgid "Vary color icon inactive"
+msgstr "アイコンの色の変化 (非アクティブ)"
+
+msgid "No"
+msgstr "なし"
+
+msgid "Opaque"
+msgstr "不透明"
+
+msgid "Most opaque hover"
+msgstr "ホバー時に最も不透明"
+
+msgid "Transparent"
+msgstr "透明"
+
+msgid "Most transparent hover"
+msgstr "ホバー時に最も透明"
+
+msgid "Light"
+msgstr "明るく"
+
+msgid "Lightest hover"
+msgstr "ホバー時に最も明るく"
+
+msgid "Dark"
+msgstr "暗く"
+
+msgid "Darkest hover"
+msgstr "ホバー時に最も暗く"
+
+msgid "More title bar"
+msgstr "タイトルバーの色に近づける"
+
+msgid "Most title bar hover"
+msgstr "ホバー時に最もタイトルバーの色に近づける"
+
+msgid "Less title bar"
+msgstr "タイトルバーの色から離す"
+
+msgid "Least title bar hover"
+msgstr "ホバー時に最もタイトルバーの色から離す"
+
+msgid "Vary color icon active"
+msgstr "アイコンの色の変化 (アクティブ)"
+
+msgid "Vary color background inactive"
+msgstr "背景色の変化 (非アクティブ)"
+
+msgid "Vary color background active"
+msgstr "背景色の変化 (アクティブ)"
+
+msgid "Vary color outline inactive"
+msgstr "輪郭の色の変化 (非アクティブ)"
+
+msgid "Vary color outline active"
+msgstr "輪郭の色の変化 (アクティブ)"
+
+msgid "Button state checked inactive"
+msgstr "チェック状態のボタン (非アクティブ)"
+
+msgid "Hover"
+msgstr "ホバー"
+
+msgid "Press"
+msgstr "押下"
+
+msgid "Button state checked active"
+msgstr "チェック状態のボタン (アクティブ)"
+
+msgid "Show close icon on press inactive"
+msgstr "押下時に閉じるボタンのアイコンを表示 (非アクティブ)"
+
+msgid "Show close icon on press active"
+msgstr "押下時に閉じるボタンのアイコンを表示 (アクティブ)"
+
+msgid "Show close background on press inactive"
+msgstr "押下時に閉じるボタンの背景を表示 (非アクティブ)"
+
+msgid "Show close background on press active"
+msgstr "押下時に閉じるボタンの背景を表示 (アクティブ)"
+
+msgid "Show close outline on press inactive"
+msgstr "押下時に閉じるボタンの輪郭を表示 (非アクティブ)"
+
+msgid "Show close outline on press active"
+msgstr "押下時に閉じるボタンの輪郭を表示 (アクティブ)"
+
+msgid "Show close icon on hover inactive"
+msgstr "ホバー時に閉じるボタンのアイコンを表示 (非アクティブ)"
+
+msgid "Show close icon on hover active"
+msgstr "ホバー時に閉じるボタンのアイコンを表示 (アクティブ)"
+
+msgid "Show close background on hover inactive"
+msgstr "ホバー時に閉じるボタンの背景を表示 (非アクティブ)"
+
+msgid "Show close background on hover active"
+msgstr "ホバー時に閉じるボタンの背景を表示 (アクティブ)"
+
+msgid "Show close outline on hover inactive"
+msgstr "ホバー時に閉じるボタンの輪郭を表示 (非アクティブ)"
+
+msgid "Show close outline on hover active"
+msgstr "ホバー時に閉じるボタンの輪郭を表示 (アクティブ)"
+
+msgid "Show close icon normally inactive"
+msgstr "通常時に閉じるボタンのアイコンを表示 (非アクティブ)"
+
+msgid "Show close icon normally active"
+msgstr "通常時に閉じるボタンのアイコンを表示 (アクティブ)"
+
+msgid "Show close background normally inactive"
+msgstr "通常時に閉じるボタンの背景を表示 (非アクティブ)"
+
+msgid "Show close background normally active"
+msgstr "通常時に閉じるボタンの背景を表示 (アクティブ)"
+
+msgid "Show close outline normally inactive"
+msgstr "通常時に閉じるボタンの輪郭を表示 (非アクティブ)"
+
+msgid "Show close outline normally active"
+msgstr "通常時に閉じるボタンの輪郭を表示 (アクティブ)"
+
+msgid "Vary color close icon inactive"
+msgstr "閉じるボタンのアイコンの色の変化 (非アクティブ)"
+
+msgid "Vary color close icon active"
+msgstr "閉じるボタンのアイコンの色の変化 (アクティブ)"
+
+msgid "Vary color close background inactive"
+msgstr "閉じるボタンの背景色の変化 (非アクティブ)"
+
+msgid "Vary color close background active"
+msgstr "閉じるボタンの背景色の変化 (アクティブ)"
+
+msgid "Vary color close outline inactive"
+msgstr "閉じるボタンの輪郭の色の変化 (非アクティブ)"
+
+msgid "Vary color close outline active"
+msgstr "閉じるボタンの輪郭の色の変化 (アクティブ)"
+
+msgid "Lock close button behaviour inactive"
+msgstr "閉じるボタンの動作を他のボタンと連動させる (非アクティブ)"
+
+msgid "Lock close button behaviour active"
+msgstr "閉じるボタンの動作を他のボタンと連動させる (アクティブ)"
+
+msgid "Lock button behaviour active inactive"
+msgstr "アクティブ/非アクティブのボタンの動作を連動させる"
+
+msgid "Unison hovering"
+msgstr "すべてのボタンを同時にホバー表示する"
+
+msgid "Title bar top margin"
+msgstr "タイトルバーの上の余白"
+
+msgid "Title bar bottom margin"
+msgstr "タイトルバーの下の余白"
+
+msgid "Lock title bar top bottom margins"
+msgstr "タイトルバーの上下の余白を連動させる"
+
+msgid "Title bar left margin"
+msgstr "タイトルバーの左の余白"
+
+msgid "Title bar right margin"
+msgstr "タイトルバーの右の余白"
+
+msgid "Lock title bar left right margins"
+msgstr "タイトルバーの左右の余白を連動させる"
+
+msgid "Title alignment"
+msgstr "タイトルの配置"
+
+msgid "Align left"
+msgstr "左揃え"
+
+msgid "Align center"
+msgstr "中央揃え"
+
+msgid "Align center full width"
+msgstr "中央揃え (全幅)"
+
+msgid "Align right"
+msgstr "右揃え"
+
+msgid "Title side padding"
+msgstr "タイトルの左右の余白"
+
+msgid "Percent maximized top bottom margins"
+msgstr "最大化時の上下の余白 (パーセント)"
+
+msgid "Title bar opacity active"
+msgstr "タイトルバーの不透明度 (アクティブ)"
+
+msgid "Title bar opacity inactive"
+msgstr "タイトルバーの不透明度 (非アクティブ)"
+
+msgid "Opaque maximized title bars"
+msgstr "最大化時はタイトルバーを不透明にする"
+
+msgid "Blur transparent title bars"
+msgstr "透明なタイトルバーをぼかす"
+
+msgid "Apply opacity to header"
+msgstr "ヘッダーにも不透明度を適用する"
+
+msgid "Override title bar opacity active"
+msgstr "タイトルバーの不透明度を上書き (アクティブ)"
+
+msgid "Override title bar opacity inactive"
+msgstr "タイトルバーの不透明度を上書き (非アクティブ)"
+
+msgid "Window outline thickness"
+msgstr "ウィンドウの輪郭線の太さ"
+
+msgid "Window outline style inactive"
+msgstr "ウィンドウの輪郭線のスタイル (非アクティブ)"
+
+msgid "Window outline none"
+msgstr "なし"
+
+msgid "Window outline shadow color"
+msgstr "影の色"
+
+msgid "Window outline contrast"
+msgstr "コントラスト"
+
+msgid "Window outline accent color"
+msgstr "アクセント色"
+
+msgid "Window outline accent with contrast"
+msgstr "アクセント色とコントラスト"
+
+msgid "Window outline custom color"
+msgstr "カスタム色"
+
+msgid "Window outline custom with contrast"
+msgstr "カスタム色とコントラスト"
+
+msgid "Window outline style active"
+msgstr "ウィンドウの輪郭線のスタイル (アクティブ)"
+
+msgid "Lock window outline style active inactive"
+msgstr "アクティブ/非アクティブのウィンドウの輪郭線のスタイルを連動させる"
+
+msgid "Window outline custom color inactive"
+msgstr "ウィンドウの輪郭線のカスタム色 (非アクティブ)"
+
+msgid "Window outline custom color active"
+msgstr "ウィンドウの輪郭線のカスタム色 (アクティブ)"
+
+msgid "Lock window outline custom color active inactive"
+msgstr "アクティブ/非アクティブのウィンドウの輪郭線のカスタム色を連動させる"
+
+msgid "Window outline shadow color opacity"
+msgstr "ウィンドウの輪郭線の影の色の不透明度"
+
+msgid "Window outline contrast from color scheme inactive"
+msgstr "ウィンドウの輪郭線のコントラストを配色から取得 (非アクティブ)"
+
+msgid "Window outline contrast from color scheme active"
+msgstr "ウィンドウの輪郭線のコントラストを配色から取得 (アクティブ)"
+
+msgid "Window outline contrast opacity inactive"
+msgstr "ウィンドウの輪郭線のコントラストの不透明度 (非アクティブ)"
+
+msgid "Window outline contrast opacity active"
+msgstr "ウィンドウの輪郭線のコントラストの不透明度 (アクティブ)"
+
+msgid "Window outline accent color opacity inactive"
+msgstr "ウィンドウの輪郭線のアクセント色の不透明度 (非アクティブ)"
+
+msgid "Window outline accent color opacity active"
+msgstr "ウィンドウの輪郭線のアクセント色の不透明度 (アクティブ)"
+
+msgid "Window outline accent with contrast opacity inactive"
+msgstr "ウィンドウの輪郭線のアクセント色とコントラストの不透明度 (非アクティブ)"
+
+msgid "Window outline accent with contrast opacity active"
+msgstr "ウィンドウの輪郭線のアクセント色とコントラストの不透明度 (アクティブ)"
+
+msgid "Window outline custom color opacity inactive"
+msgstr "ウィンドウの輪郭線のカスタム色の不透明度 (非アクティブ)"
+
+msgid "Window outline custom color opacity active"
+msgstr "ウィンドウの輪郭線のカスタム色の不透明度 (アクティブ)"
+
+msgid "Window outline custom with contrast opacity inactive"
+msgstr "ウィンドウの輪郭線のカスタム色とコントラストの不透明度 (非アクティブ)"
+
+msgid "Window outline custom with contrast opacity active"
+msgstr "ウィンドウの輪郭線のカスタム色とコントラストの不透明度 (アクティブ)"
+
+msgid "Window outline style"
+msgstr "ウィンドウの輪郭線のスタイル"
+
+msgid "Shadow strength inactive"
+msgstr "影の強さ (非アクティブ)"
+
+msgid "Shadow strength active"
+msgstr "影の強さ (アクティブ)"
+
+msgid "Shadow size inactive"
+msgstr "影のサイズ (非アクティブ)"
+
+msgid "Shadow none"
+msgstr "なし"
+
+msgid "Shadow small"
+msgstr "小"
+
+msgid "Shadow medium"
+msgstr "中"
+
+msgid "Shadow large"
+msgstr "大"
+
+msgid "Shadow very large"
+msgstr "特大"
+
+msgid "Shadow size active"
+msgstr "影のサイズ (アクティブ)"
+
+msgid "Shadow color inactive"
+msgstr "影の色 (非アクティブ)"
+
+msgid "Shadow color active"
+msgstr "影の色 (アクティブ)"
+
+msgid "Shadow style"
+msgstr "影のスタイル"
+
+msgid "Hide title bar"
+msgstr "タイトルバーを隠す"
+
+msgid "Never"
+msgstr "しない"
+
+msgid "Always"
+msgstr "常に"
+
+msgid "Maximized"
+msgstr "最大化時"
+
+msgid "Any maximization"
+msgstr "何らかの最大化時"
+
+msgid "Kept behind"
+msgstr "背面に保持時"
+
+msgid "Any maximization or kept behind"
+msgstr "何らかの最大化時または背面に保持時"
+
+msgid "Opaque title bar"
+msgstr "タイトルバーを不透明にする"
+
+msgid "Exception match title bar to application color"
+msgstr "タイトルバーをアプリケーションの色に合わせる"
+
+msgid "Prevent apply opacity to header"
+msgstr "ヘッダーに不透明度を適用しない"
+
+msgid "Exception program name pattern"
+msgstr "プログラム名のパターン"
+
+msgid "Exception window property type"
+msgstr "ウィンドウプロパティの種類"
+
+msgid "Exception window class name"
+msgstr "ウィンドウクラス名"
+
+msgid "Exception window title"
+msgstr "ウィンドウのタイトル"
+
+msgid "Exception window property pattern"
+msgstr "ウィンドウプロパティのパターン"
+
+msgid "Exception windows behind only"
+msgstr "背面のウィンドウのみ"
+
+msgid "Enabled"
+msgstr "有効"
+
+msgid "Exception border"
+msgstr "枠"
+
+msgid "Border size"
+msgstr "枠のサイズ"
+
+msgid "None"
+msgstr "なし"
+
+msgid "No sides"
+msgstr "側面なし"
+
+msgid "Tiny"
+msgstr "極小"
+
+msgid "Normal"
+msgstr "標準"
+
+msgid "Large"
+msgstr "大"
+
+msgid "Very large"
+msgstr "特大"
+
+msgid "Huge"
+msgstr "巨大"
+
+msgid "Very huge"
+msgstr "超巨大"
+
+msgid "Oversized"
+msgstr "規格外"
+
+msgid "Exception preset"
+msgstr "プリセット"
+
+msgid "Exceptions"
+msgstr "例外"
+
+msgid "Frame corner radius"
+msgstr "フレームの角の丸み"
+
+msgid "FCR_ derived from window"
+msgstr "ウィンドウから取得"
+
+msgid "FCR_ custom"
+msgstr "カスタム"
+
+msgid "Frame custom corner radius"
+msgstr "フレームのカスタムの角の丸み"
+
+msgid "Animation steps"
+msgstr "アニメーションのステップ数"
+
+msgid "Animations duration"
+msgstr "アニメーションの長さ"
+
+msgid "Stacked widget transitions enabled"
+msgstr "スタックウィジェットの切り替え効果を有効にする"
+
+msgid "Progress bar animated"
+msgstr "プログレスバーをアニメーションさせる"
+
+msgid "Progress bar busy step duration"
+msgstr "ビジー状態のプログレスバーのステップ時間"
+
+msgid "Scroll bar separator"
+msgstr "スクロールバーの区切り線"
+
+msgid "Scroll bar top bottom margins"
+msgstr "スクロールバーの上下の余白"
+
+msgid "Scroll bar add line buttons"
+msgstr "スクロールバーの進むボタン"
+
+msgid "Scroll bar sub line buttons"
+msgstr "スクロールバーの戻るボタン"
+
+msgid "Scroll bar top one button spacing"
+msgstr "スクロールバー上端のボタンが 1 個のときの間隔"
+
+msgid "Scroll bar bottom one button spacing"
+msgstr "スクロールバー下端のボタンが 1 個のときの間隔"
+
+msgid "Scroll bar top two button spacing"
+msgstr "スクロールバー上端のボタンが 2 個のときの間隔"
+
+msgid "Scroll bar bottom two button spacing"
+msgstr "スクロールバー下端のボタンが 2 個のときの間隔"
+
+msgid "Scroll bar auto hide arrows"
+msgstr "スクロールバーの矢印を自動的に隠す"
+
+msgid "Scroll bar slider thickness mouse over"
+msgstr "マウスオーバー時のスクロールバーのスライダーの太さ"
+
+msgid "Scroll bar slider thickness mouse not over percent"
+msgstr "マウスが乗っていないときのスクロールバーのスライダーの太さ (パーセント)"
+
+msgid "Scroll bar slider padding"
+msgstr "スクロールバーのスライダーの余白"
+
+msgid "Scroll bar min slider height"
+msgstr "スクロールバーのスライダーの最小の高さ"
+
+msgid "Mnemonics mode"
+msgstr "ニーモニック (アクセスキー) の表示"
+
+msgid "MN_NEVER"
+msgstr "表示しない"
+
+msgid "MN_AUTO"
+msgstr "Alt キーを押したときに表示"
+
+msgid "MN_ALWAYS"
+msgstr "常に表示"
+
+msgid "Tool bar draw item separator"
+msgstr "ツールバーの項目間に区切り線を描画する"
+
+msgid "View draw focus indicator"
+msgstr "ビューにフォーカスインジケータを描画する"
+
+msgid "Slider draw tick marks"
+msgstr "スライダーに目盛りを描画する"
+
+msgid "View draw tree branch lines"
+msgstr "ツリービューに枝線を描画する"
+
+msgid "View invert sort indicator"
+msgstr "ビューの並べ替えインジケータを反転する"
+
+msgid "Tab bar draw centered tabs"
+msgstr "タブバーのタブを中央に配置する"
+
+msgid "Button gradient"
+msgstr "ボタンのグラデーション"
+
+msgid "Dock widget draw frame"
+msgstr "ドックウィジェットにフレームを描画する"
+
+msgid "Side panel draw frame"
+msgstr "サイドパネルにフレームを描画する"
+
+msgid "Menu item draw strong focus"
+msgstr "メニュー項目のフォーカスを強調表示する"
+
+msgid "Window drag mode"
+msgstr "ウィンドウのドラッグモード"
+
+msgid "WD_NONE"
+msgstr "タイトルバーのみ"
+
+msgid "WD_MINIMAL"
+msgstr "タイトルバー、メニューバー、ツールバー"
+
+msgid "WD_FULL"
+msgstr "すべての空白領域"
+
+msgid "Window drag white list"
+msgstr "ウィンドウドラッグの許可リスト"
+
+msgid "Window drag black list"
+msgstr "ウィンドウドラッグの拒否リスト"
+
+msgid "Splitter proxy enabled"
+msgstr "スプリッタープロキシを有効にする"
+
+msgid "Splitter proxy width"
+msgstr "スプリッタープロキシの幅"
+
+msgid "Widget explorer enabled"
+msgstr "ウィジェットエクスプローラを有効にする"
+
+msgid "Draw widget rects"
+msgstr "ウィジェットの矩形を描画する"
+
+msgid "Menu opacity"
+msgstr "メニューの不透明度"
+
+msgid "Style"
+msgstr "スタイル"
+
+msgid "Select Layout - BTree"
+msgstr "レイアウトを選択 - 二分木"
+
+msgid "Select Layout - Cascade"
+msgstr "レイアウトを選択 - カスケード"
+
+msgid "Select Layout - Columns"
+msgstr "レイアウトを選択 - 列"
+
+msgid "Decrease"
+msgstr "減少"
+
+msgid "BTree: Decrease Split Ratio"
+msgstr "二分木：分割比率を減らす"
+
+msgid "Toggle Float All"
+msgstr "すべてのフローティングを切り替え"
+
+msgid "Select Layout - Floating"
+msgstr "レイアウトを選択 - フローティング"
+
+msgid "Focus Down"
+msgstr "下にフォーカス"
+
+msgid "Focus Left"
+msgstr "左にフォーカス"
+
+msgid "Focus Next"
+msgstr "次にフォーカス"
+
+msgid "Focus Previous"
+msgstr "前にフォーカス"
+
+msgid "Focus Right"
+msgstr "右にフォーカス"
+
+msgid "Focus Up"
+msgstr "上にフォーカス"
+
+msgid "Grow Height"
+msgstr "高さを拡大"
+
+msgid "Increase"
+msgstr "増加"
+
+msgid "BTree: Increase Split Ratio"
+msgstr "二分木：分割比率を増やす"
+
+msgid "Layout Chooser"
+msgstr "レイアウトセレクタ"
+
+msgid "Lower Surface Capacity"
+msgstr "サーフェスの容量を減らす"
+
+msgid "Alter Register"
+msgstr "代替レジスタ"
+
+msgid "Select Layout - Monocle"
+msgstr "レイアウトを選択 - モノクル"
+
+msgid "BTree: Move To Root"
+msgstr "二分木：ルートへ移動"
+
+msgid "Next Layout"
+msgstr "次のレイアウト"
+
+msgid "BTree: Clear Preselection"
+msgstr "二分木：事前選択を解除"
+
+msgid "BTree: Preselect Down"
+msgstr "二分木：下を事前選択"
+
+msgid "BTree: Preselect Left"
+msgstr "二分木：左を事前選択"
+
+msgid "BTree: Preselect Right"
+msgstr "二分木：右を事前選択"
+
+msgid "BTree: Preselect Up"
+msgstr "二分木：上を事前選択"
+
+msgid "Previous Layout"
+msgstr "前のレイアウト"
+
+msgid "Select Layout - Quarter"
+msgstr "レイアウトを選択 - 4 分割"
+
+msgid "Raise Surface Capacity"
+msgstr "サーフェスの容量を増やす"
+
+msgid "Rotate"
+msgstr "回転"
+
+msgid "Rotate Part"
+msgstr "一部を回転"
+
+msgid "Scrolling - Center Column"
+msgstr "スクロール - 列を中央に"
+
+msgid "Scrolling - Consume or Expel Left"
+msgstr "スクロール - 左に取り込み/追い出し"
+
+msgid "Scrolling - Consume or Expel Right"
+msgstr "スクロール - 右に取り込み/追い出し"
+
+msgid "Scrolling - Fit Active Column"
+msgstr "スクロール - アクティブな列を収める"
+
+msgid "Scrolling - Fit All Columns"
+msgstr "スクロール - すべての列を収める"
+
+msgid "Scrolling - Fit Visible Columns"
+msgstr "スクロール - 表示中の列を収める"
+
+msgid "Select Layout - Scrolling"
+msgstr "レイアウトを選択 - スクロール"
+
+msgid "Scrolling - Promote Window to Column"
+msgstr "スクロール - ウィンドウを列に昇格"
+
+msgid "Scrolling - Swap Column Left"
+msgstr "スクロール - 列を左と入れ替え"
+
+msgid "Scrolling - Swap Column Right"
+msgstr "スクロール - 列を右と入れ替え"
+
+msgid "Set master"
+msgstr "マスターに設定"
+
+msgid "Move Down/Next"
+msgstr "下/次へ移動"
+
+msgid "Move Left"
+msgstr "左へ移動"
+
+msgid "Move Right"
+msgstr "右へ移動"
+
+msgid "Move Up/Prev"
+msgstr "上/前へ移動"
+
+msgid "Shrink Height"
+msgstr "高さを縮小"
+
+msgid "Shrink Width"
+msgstr "幅を縮小"
+
+msgid "Select Layout - Spiral"
+msgstr "レイアウトを選択 - スパイラル"
+
+msgid "Select Layout - Spread"
+msgstr "レイアウトを選択 - スプレッド"
+
+msgid "Select Layout - Stacked"
+msgstr "レイアウトを選択 - スタック"
+
+msgid "Select Layout - Stair"
+msgstr "レイアウトを選択 - 階段"
+
+msgid "BTree: Swap Split"
+msgstr "二分木：分割を入れ替え"
+
+msgid "Select Layout - Tile"
+msgstr "レイアウトを選択 - タイル"
+
+msgid "Toggle Float"
+msgstr "フローティングを切り替え"
+
+msgid "BTree: Toggle Pseudotile"
+msgstr "二分木：疑似タイルを切り替え"
+
+msgid "Select Layout -  Three Column"
+msgstr "レイアウトを選択 - 3 列"
+
+msgid "Grow Width"
+msgstr "幅を拡大"
+
+msgid "Toggle Dock"
+msgstr "ドックを切り替え"
