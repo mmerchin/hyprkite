@@ -26,7 +26,8 @@ depends=('kwin' 'qt6-base' 'qt6-declarative' 'qt6-svg' 'kcoreaddons' 'kconfig'
          'kirigami')
 makedepends=('git' 'npm' 'cmake' 'extra-cmake-modules')
 provides=('plasmyr')
-conflicts=('plasmyr')
+# decoration/ is all of Klassy; its colour schemes keep their names.
+conflicts=('plasmyr' 'klassy')
 source=("$pkgname::git+$url.git")
 sha256sums=('SKIP')
 
