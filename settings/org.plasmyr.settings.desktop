@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Plasmyr Settings
+Name[tr]=Plasmyr Ayarları
+Comment=Tiling, window decoration, application style and shortcuts in one place
+Comment[tr]=Döşeme, pencere dekorasyonu, uygulama stili ve kısayollar tek yerde
+Exec=plasmyr
+Icon=plasmyr
+Categories=Qt;KDE;Settings;DesktopSettings;
+Keywords=tiling;decoration;window;plasmyr;
+Keywords[tr]=döşeme;dekorasyon;pencere;plasmyr;

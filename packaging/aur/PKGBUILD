@@ -1,35 +1,34 @@
 # Maintainer: Mustafa Erçin <mmerchin@gmail.com>
 #
-# Plasmyr in one package: the tiling script, the Plasmyr Clip effect and
-# the Klassy window decoration (https://github.com/paulmcauley/klassy, built
-# unchanged). The repository pins Klassy as the third_party/klassy submodule;
-# here the same tag is fetched as a release archive, which is far smaller than
-# Klassy's git history. Keep _klassyver equal to the submodule's tag.
+# Plasmyr in one package: the tiling script, the Plasmyr Clip effect, the
+# Plasmyr window decoration and application style in decoration/, which is
+# Klassy (https://github.com/paulmcauley/klassy) renamed by
+# tools/import-klassy.py, and the settings app in settings/ that manages them
+# all.
 #
 # The effect is built against the installed KWin and turns itself off under any
 # other KWin version, so rebuild this package after a KWin update.
 
 pkgname=plasmyr-git
-_klassyver=6.7.3
 pkgver=0.9.11.1.r0.g0000000
 pkgrel=1
-pkgdesc="Hyprland-style dynamic tiling for KWin, with a window clipping effect and the Klassy decoration"
+pkgdesc="Hyprland-style dynamic tiling for KWin, with a window clipping effect and window decoration"
 arch=('x86_64' 'aarch64')
 url="https://github.com/mmerchin/hyprkite"
 license=('MIT' 'GPL-2.0-only AND GPL-3.0-only AND GPL-2.0-or-later AND LGPL-2.1-or-later')
 depends=('kwin' 'qt6-base' 'qt6-declarative' 'qt6-svg' 'kcoreaddons' 'kconfig'
          'kwindowsystem' 'python'
-         # Klassy
+         # decoration
          'kdecoration' 'kcmutils' 'kcolorscheme' 'kguiaddons' 'ki18n' 'kiconthemes'
          'kwidgetsaddons' 'frameworkintegration' 'breeze-icons' 'hicolor-icon-theme'
-         'xdg-utils')
+         'xdg-utils'
+         # settings app
+         'kirigami')
 makedepends=('git' 'npm' 'cmake' 'extra-cmake-modules')
-provides=('plasmyr' 'klassy')
-conflicts=('plasmyr' 'klassy')
-source=("$pkgname::git+$url.git"
-        "klassy-$_klassyver.tar.gz::https://github.com/paulmcauley/klassy/archive/refs/tags/v$_klassyver.tar.gz")
-sha256sums=('SKIP'
-            'a3e9b96723cda1b3c46d6f456d495e5e34d051940e6f71aa9a345e8fb850e1fb')
+provides=('plasmyr')
+conflicts=('plasmyr')
+source=("$pkgname::git+$url.git")
+sha256sums=('SKIP')
 
 pkgver() {
     cd "$pkgname"
@@ -48,12 +47,19 @@ build() {
         -DCMAKE_INSTALL_PREFIX=/usr
     cmake --build build/effect
 
-    cmake -B build/klassy -S "$srcdir/klassy-$_klassyver" \
+    cmake -B build/decoration -S decoration \
         -DCMAKE_BUILD_TYPE=Release \
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DBUILD_TESTING=OFF \
         -DBUILD_QT5=OFF
-    cmake --build build/klassy
+    cmake --build build/decoration
+
+    cmake -B build/settings -S settings \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_INSTALL_PREFIX=/usr \
+        -DBUILD_TESTING=OFF \
+        -DPLASMYR_VERSION="$(git describe --tags --abbrev=0 | sed 's/^v//')"
+    cmake --build build/settings
 }
 
 package() {
@@ -61,7 +67,8 @@ package() {
     install -dm755 "$pkgdir/usr/share/kwin/scripts"
     cp -r build/kwinscript "$pkgdir/usr/share/kwin/scripts/plasmyr"
     DESTDIR="$pkgdir" cmake --install build/effect
-    DESTDIR="$pkgdir" cmake --install build/klassy
+    DESTDIR="$pkgdir" cmake --install build/decoration
+    DESTDIR="$pkgdir" cmake --install build/settings
     install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
-    cp -r "$srcdir/klassy-$_klassyver/LICENSES" "$pkgdir/usr/share/licenses/$pkgname/klassy"
+    cp -r decoration/LICENSES "$pkgdir/usr/share/licenses/$pkgname/decoration"
 }

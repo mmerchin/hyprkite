@@ -1,6 +1,11 @@
 # Plasmyr
 
-Plasmyr is a fork of [Krohnkite](https://codeberg.org/anametologin/Krohnkite), the dynamic tiling extension for KWin 6. It keeps Krohnkite's layouts and adds Hyprland-style tiling features on top. All credit for the original work goes to Eon S. Jeon and anametologin.
+Plasmyr brings Hyprland-style tiling and looks to KDE Plasma 6. It is built on two projects:
+
+- [Krohnkite](https://codeberg.org/anametologin/Krohnkite) (MIT), the dynamic tiling extension for KWin 6, by Eon S. Jeon and anametologin. Plasmyr keeps its layouts and adds Hyprland-style tiling features on top.
+- [Klassy](https://github.com/paulmcauley/klassy) (GPL), the window decoration and application style by Paul A McAuley, included renamed as the Plasmyr decoration and style.
+
+All credit for the original work goes to them.
 
 ## Support
 
@@ -12,11 +17,12 @@ If you found Plasmyr useful and want me to keep developing it, you can buy me a 
 
 ## Installing Plasmyr
 
-Plasmyr ships as one package with three parts:
+Plasmyr ships as one package with four parts:
 
 - **The KWin script** (`/usr/share/kwin/scripts/plasmyr`): all layouts, shortcuts and settings. Written in TypeScript and compiled to JavaScript, so it works on any KWin 6.
 - **The Plasmyr Clip effect** (`/usr/lib/qt6/plugins/kwin/effects/plugins/plasmyrclip.so`): a small native KWin effect that crops tiled windows larger than their tile, the way Hyprland does. It is optional. Without it, or when it was built for a different KWin version, the script falls back to Krohnkite's behaviour and leaves such windows at their minimum size.
-- **The Klassy window decoration** ([paulmcauley/klassy](https://github.com/paulmcauley/klassy), GPL): built unchanged from the release pinned by the `third_party/klassy` submodule. The package replaces a separately installed `klassy` package; your Klassy settings are kept. The clip effect works with any decoration, Klassy is just the one we ship.
+- **The Plasmyr window decoration and application style** in [decoration/](decoration/): [Klassy](https://github.com/paulmcauley/klassy) (GPL) renamed to Plasmyr, so it installs next to a Klassy package without conflicts and keeps its own settings in `~/.config/plasmyr/`. The clip effect works with any decoration; this is just the one we ship.
+- **Plasmyr Settings** (`plasmyr`, in [settings/](settings/)): one Kirigami app for all of it. It turns the parts on and off and shows every option of the script, the decoration and the style, read from their KConfigXT descriptions, with search, reset to default, and changes applied to the running KWin at once. It also lists Plasmyr's shortcuts. Per-application decoration exceptions and presets still open Klassy's own editor.
 
 ### Arch Linux (AUR)
 
@@ -24,7 +30,7 @@ Plasmyr ships as one package with three parts:
 yay -S plasmyr-git
 ```
 
-Then enable **Plasmyr** in _System Settings_ > _Window Management_ > _KWin Scripts_, pick **Klassy** under _Window Decorations_ if you want it, and log out and back in once so KWin loads the effect.
+Then open **Plasmyr Settings** from the application menu, switch on the parts you want on its Overview page, and log out and back in once so KWin loads the effect.
 
 The effect links against KWin's internal API, so it has to match the installed KWin exactly. After a KWin upgrade, rebuild the package (`yay -S plasmyr-git` again). Until then the effect stays disabled and the script keeps working.
 
@@ -35,7 +41,8 @@ The AUR recipe is [packaging/aur/PKGBUILD](packaging/aur/PKGBUILD). It shows eve
 1. `npm ci && npm run tsc` compiles the script.
 2. [tools/build-kwinscript.sh](tools/build-kwinscript.sh) assembles the KWin script directory.
 3. CMake builds the effect in [effect/](effect/) against the installed KWin headers.
-4. CMake builds Klassy from its release archive, the same tag as the `third_party/klassy` submodule.
+4. CMake builds the decoration and style in [decoration/](decoration/).
+5. CMake builds the settings app in [settings/](settings/).
 
 To build and install it from a checkout on Arch:
 
@@ -44,7 +51,17 @@ cd packaging/aur
 makepkg -si
 ```
 
-Build dependencies: `git npm cmake extra-cmake-modules` plus `kwin` and its development headers (part of the `kwin` package on Arch). On other distributions follow the same steps; the effect also needs your distribution's KWin development package.
+Build dependencies: `git npm cmake extra-cmake-modules` plus `kwin` and its development headers (part of the `kwin` package on Arch), `kdecoration` and `kirigami`. On other distributions follow the same steps; the effect also needs your distribution's KWin development package.
+
+### Updating the decoration from Klassy
+
+[decoration/](decoration/) is generated; do not edit it by hand. [tools/import-klassy.py](tools/import-klassy.py) unpacks a Klassy release, renames every Klassy identifier, file and directory to Plasmyr (links to Klassy and its author stay), and replaces the directory. `decoration/UPSTREAM` records the release. To move to a new Klassy release:
+
+```
+python3 tools/import-klassy.py v6.7.3
+```
+
+then review the diff and rebuild.
 
 ### Script only
 
