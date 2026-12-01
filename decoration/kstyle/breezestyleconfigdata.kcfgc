@@ -1,0 +1,6 @@
+File=breeze.kcfg
+ClassName=StyleConfigData
+NameSpace=Plasmyr
+Singleton=true
+Mutators=true
+GlobalEnums=true

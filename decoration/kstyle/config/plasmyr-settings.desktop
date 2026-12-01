@@ -1,0 +1,11 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+NoDisplay=true
+Type=Application
+Terminal=false
+Exec=plasmyr-settings %f
+TryExec=plasmyr-settings
+Name=Plasmyr Settings
+Name[fr]=Paramètres Plasmyr
+Icon=plasmyr-settings
+Categories=Settings

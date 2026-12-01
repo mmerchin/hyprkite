@@ -1,0 +1,2382 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-09-02 17:27+0100\n"
+"PO-Revision-Date: 2026-09-03 00:00+0800\n"
+"Last-Translator: KairikiFedora <13278297951@sina.cn>\n"
+"Language-Team: KairikiFedora <13278297951@sina.cn>\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: config/breezeconfigwidget.cpp:71
+#, kde-format
+msgid "&Presets..."
+msgstr "プリセット(&P)..."
+
+#: config/breezeconfigwidget.cpp:560
+#, kde-format
+msgid "Button Colours - Plasmyr Settings"
+msgstr "ボタンの色 - Plasmyr設定"
+
+#: config/breezeconfigwidget.cpp:567
+#, kde-format
+msgid "Button Behaviour - Plasmyr Settings"
+msgstr "ボタンの挙動 - Plasmyr設定"
+
+#: config/breezeconfigwidget.cpp:573
+#, kde-format
+msgid "Titlebar Spacing - Plasmyr Settings"
+msgstr "タイトルバーの間隔 - Plasmyr設定"
+
+#: config/breezeconfigwidget.cpp:579
+#, kde-format
+msgid "Titlebar Opacity - Plasmyr Settings"
+msgstr "タイトルバーの不透明度 - Plasmyr設定"
+
+#: config/breezeconfigwidget.cpp:585
+#, kde-format
+msgid "Shadow Style - Plasmyr Settings"
+msgstr "シャドウスタイル - Plasmyr設定"
+
+#: config/breezeconfigwidget.cpp:591
+#, kde-format
+msgid "Window Outline Style - Plasmyr Settings"
+msgstr "ウィンドウ輪郭線スタイル - Plasmyr設定"
+
+#: config/breezeconfigwidget.cpp:597
+#, kde-format
+msgid "Presets - Plasmyr Settings"
+msgstr "プリセット - Plasmyr設定"
+
+#: config/breezeexceptionlistwidget.cpp:90
+#, kde-format
+msgid "New Exception - Plasmyr Settings"
+msgstr "新規例外 - Plasmyr設定"
+
+#: config/breezeexceptionlistwidget.cpp:138
+#, kde-format
+msgid "Edit Exception - Plasmyr Settings"
+msgstr "例外の編集 - Plasmyr設定"
+
+#: config/breezeexceptionlistwidget.cpp:169
+#: config/loadpreset.cpp:82 config/loadpreset.cpp:131 config/loadpreset.cpp:156
+#: config/loadpreset.cpp:179
+#, kde-format
+msgid "Question - Plasmyr Settings"
+msgstr "確認 - Plasmyr設定"
+
+#: config/breezeexceptionlistwidget.cpp:170
+#, kde-format
+msgid "Remove selected exception?"
+msgstr "選択した例外を削除しますか?"
+
+#. i18n: ectx: property (text), widget (QPushButton, removeButton)
+#: config/breezeexceptionlistwidget.cpp:172
+#: config/loadpreset.cpp:134 config/ui/breezeexceptionlistwidget.ui:91
+#: config/ui/loadpreset.ui:62
+#, kde-format
+msgid "Remove"
+msgstr "削除"
+
+#: config/breezeexceptionlistwidget.cpp:306
+#: config/breezeexceptionlistwidget.cpp:308
+#: config/loadpreset.cpp:70
+#, kde-format
+msgid "Warning - Plasmyr Settings"
+msgstr "警告 - Plasmyr設定"
+
+#: config/breezeexceptionlistwidget.cpp:306
+#, kde-format
+msgid "Please provide an application name to match"
+msgstr "一致させるアプリケーション名を入力してください"
+
+#: config/breezeexceptionlistwidget.cpp:308
+#, kde-format
+msgid "Regular Expression syntax is incorrect"
+msgstr "正規表現の構文が正しくありません"
+
+#: config/breezeexceptionmodel.cpp:19
+#, kde-format
+msgid "Window Property Regular Expression"
+msgstr "ウィンドウプロパティの正規表現"
+
+#: config/breezeexceptionmodel.cpp:20
+#, kde-format
+msgid "Application Name Regular Expression"
+msgstr "アプリケーション名の正規表現"
+
+#: config/breezeexceptionmodel.cpp:40
+#, kde-format
+msgid "Class"
+msgstr "クラス"
+
+#: config/breezeexceptionmodel.cpp:42
+#, kde-format
+msgid "Title"
+msgstr "タイトル"
+
+#: config/breezeexceptionmodel.cpp:59
+#, kde-format
+msgid "Enable/disable this exception"
+msgstr "この例外を有効/無効にする"
+
+#: config/buttonbehaviour.cpp:43
+#, kde-format
+msgid "Icons"
+msgstr "アイコン"
+
+#: config/buttonbehaviour.cpp:43
+#, kde-format
+msgid "Backgrounds"
+msgstr "背景"
+
+#: config/buttonbehaviour.cpp:43
+#, kde-format
+msgid "Outlines"
+msgstr "輪郭線"
+
+#: config/buttonbehaviour.cpp:44
+#, kde-format
+msgid ""
+"Close\n"
+"Icon"
+msgstr ""
+"閉じる\n"
+"アイコン"
+
+#: config/buttonbehaviour.cpp:44
+#, kde-format
+msgid ""
+"Close\n"
+"Background"
+msgstr ""
+"閉じる\n"
+"背景"
+
+#: config/buttonbehaviour.cpp:44
+#, kde-format
+msgid ""
+"Close\n"
+"Outline"
+msgstr ""
+"閉じる\n"
+"輪郭線"
+
+#: config/buttonbehaviour.cpp:45
+#, kde-format
+msgid "Show normally"
+msgstr "通常時に表示"
+
+#: config/buttonbehaviour.cpp:45
+#, kde-format
+msgid "Show on hover"
+msgstr "ホバー時に表示"
+
+#: config/buttonbehaviour.cpp:45
+#, kde-format
+msgid "Show on press"
+msgstr "押下時に表示"
+
+#: config/buttonbehaviour.cpp:45
+#, kde-format
+msgid "Vary colour on state change"
+msgstr "状態変化で色を変える"
+
+#: config/buttonbehaviour.cpp:102
+#, kde-format
+msgid "No"
+msgstr "いいえ"
+
+#: config/buttonbehaviour.cpp:103
+#, kde-format
+msgid "Progressively more opaque"
+msgstr "徐々に不透明に"
+
+#: config/buttonbehaviour.cpp:104
+#, kde-format
+msgid "Most opaque on hover"
+msgstr "ホバー時に最も不透明"
+
+#: config/buttonbehaviour.cpp:105
+#, kde-format
+msgid "Progressively more transparent"
+msgstr "徐々に透明に"
+
+#: config/buttonbehaviour.cpp:106
+#, kde-format
+msgid "Most transparent on hover"
+msgstr "ホバー時に最も透明"
+
+#: config/buttonbehaviour.cpp:107
+#, kde-format
+msgid "Progressively lighter"
+msgstr "徐々に明るく"
+
+#: config/buttonbehaviour.cpp:108
+#, kde-format
+msgid "Lightest on hover"
+msgstr "ホバー時に最も明るい"
+
+#: config/buttonbehaviour.cpp:109
+#, kde-format
+msgid "Progressively darker"
+msgstr "徐々に暗く"
+
+#: config/buttonbehaviour.cpp:110
+#, kde-format
+msgid "Darkest on hover"
+msgstr "ホバー時に最も暗い"
+
+#: config/buttonbehaviour.cpp:111
+#, kde-format
+msgid "Progressively more titlebar"
+msgstr "徐々にタイトルバー色に"
+
+#: config/buttonbehaviour.cpp:112
+#, kde-format
+msgid "Most titlebar on hover"
+msgstr "ホバー時に最もタイトルバー色に"
+
+#: config/buttonbehaviour.cpp:113
+#, kde-format
+msgid "Progressively less titlebar"
+msgstr "徐々にタイトルバー色から離れる"
+
+#: config/buttonbehaviour.cpp:114
+#, kde-format
+msgid "Least titlebar on hover"
+msgstr "ホバー時に最もタイトルバー色から離れる"
+
+#: config/buttoncolors.cpp:427
+#, kde-format
+msgid "Lock to make all colours in this row the same"
+msgstr "この行のすべての色を同じにするためにロック"
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, buttonIconOpacityActive)
+#. i18n: ectx: property (suffix), widget (QSpinBox, buttonBackgroundOpacityActive)
+#. i18n: ectx: property (suffix), widget (QSpinBox, buttonIconOpacityInactive)
+#. i18n: ectx: property (suffix), widget (QSpinBox, buttonBackgroundOpacityInactive)
+#: config/buttoncolors.cpp:475 config/ui/buttoncolors.ui:294
+#: config/ui/buttoncolors.ui:580 config/ui/buttoncolors.ui:1072
+#: config/ui/buttoncolors.ui:1358
+#, no-c-format, kde-format
+msgid "%"
+msgstr "%"
+
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#. i18n: ectx: property (text), widget (QLabel, label_8)
+#. i18n: ectx: property (text), widget (QLabel, label_7)
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#. i18n: ectx: property (text), widget (QLabel, label_9)
+#. i18n: ectx: property (text), widget (QLabel, label_11)
+#. i18n: ectx: property (text), widget (QLabel, label_13)
+#. i18n: ectx: property (text), widget (QLabel, label_15)
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#. i18n: ectx: property (text), widget (QLabel, label_10)
+#. i18n: ectx: property (text), widget (QLabel, label_12)
+#. i18n: ectx: property (text), widget (QLabel, label_14)
+#. i18n: ectx: property (text), widget (QLabel, label_16)
+#: config/buttoncolors.cpp:477 config/ui/buttoncolors.ui:228
+#: config/ui/buttoncolors.ui:514 config/ui/buttoncolors.ui:1006
+#: config/ui/buttoncolors.ui:1292 config/ui/windowoutlinestyle.ui:119
+#: config/ui/windowoutlinestyle.ui:325 config/ui/windowoutlinestyle.ui:493
+#: config/ui/windowoutlinestyle.ui:653 config/ui/windowoutlinestyle.ui:859
+#: config/ui/windowoutlinestyle.ui:1036 config/ui/windowoutlinestyle.ui:1543
+#: config/ui/windowoutlinestyle.ui:1601 config/ui/windowoutlinestyle.ui:1763
+#: config/ui/windowoutlinestyle.ui:1923 config/ui/windowoutlinestyle.ui:2253
+#: config/ui/windowoutlinestyle.ui:2391
+#, kde-format
+msgid "Opacity:"
+msgstr "不透明度:"
+
+#: config/buttoncolors.cpp:492
+#, kde-format
+msgid ", "
+msgstr ", "
+
+#: config/buttoncolors.cpp:930
+#, kde-format
+msgid "Traffic lights icon colours:"
+msgstr "信号機アイコンの色:"
+
+#: config/buttoncolors.cpp:932
+#, kde-format
+msgid "Close icon colour:"
+msgstr "閉じるアイコンの色:"
+
+#: config/buttoncolors.cpp:940
+#, kde-format
+msgid "White close"
+msgstr "白い閉じるボタン"
+
+#: config/buttoncolors.cpp:941
+#, kde-format
+msgid "White close when hovered/pressed"
+msgstr "ホバー/押下時に白い閉じるボタン"
+
+#: config/buttoncolors.cpp:943 config/buttoncolors.h:221
+#, kde-format
+msgid "White"
+msgstr "白"
+
+#: config/buttoncolors.cpp:944
+#, kde-format
+msgid "White when hovered/pressed"
+msgstr "ホバー/押下時に白"
+
+#: config/buttoncolors.cpp:955
+#, kde-format
+msgid "Traffic lights when hovered/pressed"
+msgstr "ホバー/押下時に信号機"
+
+#: config/buttoncolors.cpp:957
+#, kde-format
+msgid "Negative when hovered/pressed"
+msgstr "ホバー/押下時にネガティブ"
+
+#: config/buttoncolors.cpp:964
+#, kde-format
+msgid "Titlebar text"
+msgstr "タイトルバーのテキスト"
+
+#: config/buttoncolors.cpp:967 config/buttoncolors.cpp:973
+#, kde-format
+msgid "Negative"
+msgstr "ネガティブ"
+
+#: config/buttoncolors.cpp:970
+#, kde-format
+msgid "Accent"
+msgstr "アクセント"
+
+#: config/buttoncolors.cpp:976
+#, kde-format
+msgid "Traffic lights"
+msgstr "信号機"
+
+#. i18n: ectx: property (text), widget (QCheckBox, negativeCloseBackgroundHoverPressActive)
+#. i18n: ectx: property (text), widget (QCheckBox, negativeCloseBackgroundHoverPressInactive)
+#: config/buttoncolors.cpp:1090 config/ui/buttoncolors.ui:605
+#: config/ui/buttoncolors.ui:1383
+#, kde-format
+msgid "Negative close on hover/press only"
+msgstr "ホバー/押下時のみネガティブな閉じるボタン"
+
+#: config/buttoncolors.cpp:1094
+#, kde-format
+msgid "Traffic lights on hover/press only"
+msgstr "ホバー/押下時のみ信号機"
+
+#. i18n: ectx: property (text), widget (QPushButton, cancelButton)
+#: config/buttoncolors.h:174 config/ui/loadpreset.ui:103
+#, kde-format
+msgid "Close"
+msgstr "閉じる"
+
+#: config/buttoncolors.h:175
+#, kde-format
+msgid "Maximize/Float"
+msgstr "最大化/フロート"
+
+#: config/buttoncolors.h:176
+#, kde-format
+msgid "Minimize"
+msgstr "最小化"
+
+#: config/buttoncolors.h:177
+#, kde-format
+msgid "Help"
+msgstr "ヘルプ"
+
+#: config/buttoncolors.h:178
+#, kde-format
+msgid "Shade"
+msgstr "シェード"
+
+#: config/buttoncolors.h:179
+#, kde-format
+msgid "All desktops"
+msgstr "すべてのデスクトップ"
+
+#: config/buttoncolors.h:180
+#, kde-format
+msgid "Keep behind"
+msgstr "奥に配置"
+
+#: config/buttoncolors.h:181
+#, kde-format
+msgid "Keep in front"
+msgstr "手前に配置"
+
+#: config/buttoncolors.h:182
+#, kde-format
+msgid "Exclude from capture"
+msgstr "キャプチャから除外"
+
+#: config/buttoncolors.h:183
+#, kde-format
+msgid "Application menu"
+msgstr "アプリケーションメニュー"
+
+#: config/buttoncolors.h:184
+#, kde-format
+msgid "Window menu"
+msgstr "ウィンドウメニュー"
+
+#: config/buttoncolors.h:189
+#, kde-format
+msgid "Icon normal"
+msgstr "アイコン通常"
+
+#: config/buttoncolors.h:190
+#, kde-format
+msgid "Icon hover"
+msgstr "アイコンホバー"
+
+#: config/buttoncolors.h:191
+#, kde-format
+msgid "Icon pressed"
+msgstr "アイコン押下"
+
+#: config/buttoncolors.h:192
+#, kde-format
+msgid "Background normal"
+msgstr "背景通常"
+
+#: config/buttoncolors.h:193
+#, kde-format
+msgid "Background hover"
+msgstr "背景ホバー"
+
+#: config/buttoncolors.h:194
+#, kde-format
+msgid "Background pressed"
+msgstr "背景押下"
+
+#: config/buttoncolors.h:195
+#, kde-format
+msgid "Outline normal"
+msgstr "輪郭線通常"
+
+#: config/buttoncolors.h:196
+#, kde-format
+msgid "Outline hover"
+msgstr "輪郭線ホバー"
+
+#: config/buttoncolors.h:197
+#, kde-format
+msgid "Outline pressed"
+msgstr "輪郭線押下"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonCornerRadius)
+#: config/buttoncolors.h:200 config/ui/buttonsizing.ui:870
+#, kde-format
+msgid "Custom"
+msgstr "カスタム"
+
+#: config/buttoncolors.h:201
+#, kde-format
+msgid "Titlebar text, auto"
+msgstr "タイトルバーテキスト、自動"
+
+#: config/buttoncolors.h:202
+#, kde-format
+msgid "Titlebar text, active"
+msgstr "タイトルバーテキスト、アクティブ"
+
+#: config/buttoncolors.h:203
+#, kde-format
+msgid "Titlebar text, inactive"
+msgstr "タイトルバーテキスト、非アクティブ"
+
+#: config/buttoncolors.h:204
+#, kde-format
+msgid "Titlebar background, auto"
+msgstr "タイトルバー背景、自動"
+
+#: config/buttoncolors.h:205
+#, kde-format
+msgid "Titlebar background, active"
+msgstr "タイトルバー背景、アクティブ"
+
+#: config/buttoncolors.h:206
+#, kde-format
+msgid "Titlebar background, inactive"
+msgstr "タイトルバー背景、非アクティブ"
+
+#: config/buttoncolors.h:207
+#, kde-format
+msgid "Accent (button focus)"
+msgstr "アクセント（ボタンフォーカス）"
+
+#: config/buttoncolors.h:208
+#, kde-format
+msgid "Accent (button hover)"
+msgstr "アクセント（ボタンホバー）"
+
+#: config/buttoncolors.h:209
+#, kde-format
+msgid "Accent (highlight)"
+msgstr "アクセント（ハイライト）"
+
+#: config/buttoncolors.h:210
+#, kde-format
+msgid "Accent (highlight, less saturated)"
+msgstr "アクセント（ハイライト、低彩度）"
+
+#: config/buttoncolors.h:211
+#, kde-format
+msgid "Negative text"
+msgstr "ネガティブテキスト"
+
+#: config/buttoncolors.h:212
+#, kde-format
+msgid "Negative, less saturated"
+msgstr "ネガティブ、低彩度"
+
+#: config/buttoncolors.h:213
+#, kde-format
+msgid "Negative, saturated"
+msgstr "ネガティブ、高彩度"
+
+#: config/buttoncolors.h:214
+#, kde-format
+msgid "Negative, fully saturated"
+msgstr "ネガティブ、最高彩度"
+
+#: config/buttoncolors.h:215
+#, kde-format
+msgid "Neutral text"
+msgstr "ニュートラルテキスト"
+
+#: config/buttoncolors.h:216
+#, kde-format
+msgid "Neutral, less saturated"
+msgstr "ニュートラル、低彩度"
+
+#: config/buttoncolors.h:217
+#, kde-format
+msgid "Neutral, saturated"
+msgstr "ニュートラル、高彩度"
+
+#: config/buttoncolors.h:218
+#, kde-format
+msgid "Positive text"
+msgstr "ポジティブテキスト"
+
+#: config/buttoncolors.h:219
+#, kde-format
+msgid "Positive, less saturated"
+msgstr "ポジティブ、低彩度"
+
+#: config/buttoncolors.h:220
+#, kde-format
+msgid "Positive, saturated"
+msgstr "ポジティブ、高彩度"
+
+#: config/buttoncolors.h:222
+#, kde-format
+msgid "Window outline, auto"
+msgstr "ウィンドウ輪郭線、自動"
+
+#: config/buttoncolors.h:223
+#, kde-format
+msgid "Window outline, active"
+msgstr "ウィンドウ輪郭線、アクティブ"
+
+#: config/buttoncolors.h:224
+#, kde-format
+msgid "Window outline, inactive"
+msgstr "ウィンドウ輪郭線、非アクティブ"
+
+#: config/buttoncolors.h:225
+#, kde-format
+msgid "Window shadow, auto"
+msgstr "ウィンドウシャドウ、自動"
+
+#: config/buttoncolors.h:226
+#, kde-format
+msgid "Window shadow, active"
+msgstr "ウィンドウシャドウ、アクティブ"
+
+#: config/buttoncolors.h:227
+#, kde-format
+msgid "Window shadow, inactive"
+msgstr "ウィンドウシャドウ、非アクティブ"
+
+#: config/buttonsizing.cpp:128 config/buttonsizing.cpp:175
+#, kde-format
+msgid "Button Sizing & Spacing - Plasmyr Settings"
+msgstr "ボタンのサイズと間隔 - Plasmyr設定"
+
+#: config/buttonsizing.cpp:129
+#, kde-format
+msgid "Full-height Rectangle Sizing && Spacing"
+msgstr "全高長方形のサイズと間隔"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: config/buttonsizing.cpp:176 config/ui/buttonsizing.ui:20
+#, kde-format
+msgid "Integrated Rounded Rectangle Sizing && Spacing"
+msgstr "統合角丸長方形のサイズと間隔"
+
+#: config/buttonsizing.cpp:221
+#, kde-format
+msgid "Button Size & Spacing - Plasmyr Settings"
+msgstr "ボタンのサイズと間隔 - Plasmyr設定"
+
+#: config/buttonsizing.cpp:222
+#, kde-format
+msgid "Button Size && Spacing"
+msgstr "ボタンのサイズと間隔"
+
+#: config/loadpreset.cpp:60 config/loadpreset.cpp:71
+#, kde-format
+msgid "Add Preset - Plasmyr Settings"
+msgstr "プリセットの追加 - Plasmyr設定"
+
+#: config/loadpreset.cpp:70
+#, kde-format
+msgid "Please provide a name for the Preset"
+msgstr "プリセットの名前を入力してください"
+
+#: config/loadpreset.cpp:83 config/loadpreset.cpp:157
+#, kde-format
+msgid "A preset with the name \""
+msgstr "名前\" "
+
+#: config/loadpreset.cpp:83 config/loadpreset.cpp:157
+#, kde-format
+msgid "\" already exists. Overwrite?"
+msgstr "\" のプリセットが既に存在します。上書きしますか?"
+
+#: config/loadpreset.cpp:85 config/loadpreset.cpp:159
+#, kde-format
+msgid "Overwrite"
+msgstr "上書き"
+
+#: config/loadpreset.cpp:132
+#, kde-format
+msgid "Remove \""
+msgstr "削除: \""
+
+#: config/loadpreset.cpp:132
+#, kde-format
+msgid "\" preset?"
+msgstr "\" プリセット?"
+
+#: config/loadpreset.cpp:147
+#, kde-format
+msgid "Select Plasmyr Preset to Import"
+msgstr "インポートするPlasmyrプリセットを選択"
+
+#: config/loadpreset.cpp:147 config/loadpreset.cpp:223
+#, kde-format
+msgid "Plasmyr Preset (*.klpw)"
+msgstr "Plasmyrプリセット (*.klpw)"
+
+#: config/loadpreset.cpp:171
+#, kde-format
+msgid "Invalid Plasmyr Preset file at \""
+msgstr "不正なPlasmyrプリセットファイル: \""
+
+#: config/loadpreset.cpp:171 config/loadpreset.cpp:197
+#: config/loadpreset.cpp:204
+#, kde-format
+msgid "\"."
+msgstr "\"."
+
+#: config/loadpreset.cpp:180
+#, kde-format
+msgid "The file to import at \""
+msgstr "インポートするファイル: \""
+
+#: config/loadpreset.cpp:181
+#, kde-format
+msgid ""
+"\" was created for a different version of Plasmyr.\n"
+" Try to import anyway?"
+msgstr ""
+"\" は異なるバージョンのPlasmyr用に作成されています。\n"
+"そのままインポートを試みますか?"
+
+#: config/loadpreset.cpp:183
+#, kde-format
+msgid "Continue Import"
+msgstr "インポートを続行"
+
+#: config/loadpreset.cpp:197
+#, kde-format
+msgid "No preset group found in Plasmyr Preset file at \""
+msgstr "Plasmyrプリセットファイルにプリセットグループが見つかりません: \""
+
+#: config/loadpreset.cpp:204
+#, kde-format
+msgid "Invalid key \""
+msgstr "不正なキー: \""
+
+#: config/loadpreset.cpp:204
+#, kde-format
+msgid "\" in Plasmyr Preset file at \""
+msgstr "\" (Plasmyrプリセットファイル: \""
+
+#: config/loadpreset.cpp:223
+#, kde-format
+msgid "Export Plasmyr Preset to File"
+msgstr "Plasmyrプリセットをファイルにエクスポート"
+
+#: config/systemicongeneration.cpp:26
+#, kde-format
+msgid "System Icon Generation - Plasmyr Settings"
+msgstr "システムアイコン生成 - Plasmyr設定"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, AddPreset)
+#. i18n: ectx: property (windowTitle), widget (QDialog, LoadPreset)
+#. i18n: ectx: property (windowTitle), widget (QDialog, TitleBarOpacity)
+#. i18n: ectx: property (windowTitle), widget (QDialog, SystemIconGeneration)
+#. i18n: ectx: property (windowTitle), widget (QDialog, ButtonBehaviour)
+#. i18n: ectx: property (windowTitle), widget (QDialog, ButtonColors)
+#. i18n: ectx: property (windowTitle), widget (QDialog, ButtonSizing)
+#. i18n: ectx: property (windowTitle), widget (QDialog, ShadowStyle)
+#. i18n: ectx: property (windowTitle), widget (QDialog, BreezeExceptionDialog)
+#. i18n: ectx: property (windowTitle), widget (QDialog, TitleBarSpacing)
+#. i18n: ectx: property (windowTitle), widget (QDialog, WindowOutlineStyle)
+#: config/ui/addpreset.ui:14 config/ui/breezeexceptiondialog.ui:14
+#: config/ui/buttonbehaviour.ui:14 config/ui/buttoncolors.ui:14
+#: config/ui/buttonsizing.ui:14 config/ui/loadpreset.ui:14
+#: config/ui/shadowstyle.ui:14 config/ui/systemicongeneration.ui:14
+#: config/ui/titlebaropacity.ui:14 config/ui/titlebarspacing.ui:14
+#: config/ui/windowoutlinestyle.ui:14
+#, kde-format
+msgid "Dialog"
+msgstr "ダイアログ"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: config/ui/addpreset.ui:20
+#, kde-format
+msgid "Import a new Preset from a Preset file"
+msgstr "プリセットファイルから新しいプリセットをインポート"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: config/ui/addpreset.ui:26
+#, kde-format
+msgid ""
+"<html><head/><body><p><a href=\"https://github.com/paulmcauley/klassy/"
+"discussions/102\"><span style=\" text-decoration: underline; "
+"color:#2980b9;\">Download Plasmyr Preset files</span></a></p></body></html>"
+msgstr "<html><head/><body><p><a href=\"https://github.com/paulmcauley/klassy/discussions/102\"><span style=\" text-decoration: underline; color:#2980b9;\">Plasmyrプリセットファイルをダウンロード</span></a></p></body></html>"
+
+#. i18n: ectx: property (text), widget (QPushButton, importButton)
+#: config/ui/addpreset.ui:45
+#, kde-format
+msgid "Import From File..."
+msgstr "ファイルからインポート..."
+
+#. i18n: ectx: property (text), widget (QPushButton, pushButton)
+#: config/ui/addpreset.ui:78
+#, kde-format
+msgid "Cancel"
+msgstr "キャンセル"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: config/ui/addpreset.ui:88
+#, kde-format
+msgid "Save current settings as a new Preset"
+msgstr "現在の設定を新しいプリセットとして保存"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: config/ui/addpreset.ui:107
+#, kde-format
+msgid "Name of new Preset:"
+msgstr "新しいプリセットの名前:"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_buttons)
+#: config/ui/breezeconfigurationui.ui:50
+#, kde-format
+msgid "&Buttons"
+msgstr "ボタン(&B)"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#. i18n: ectx: property (text), widget (QLabel, label_32)
+#: config/ui/breezeconfigurationui.ui:132
+#: config/ui/breezeconfigurationui.ui:243
+#, kde-format
+msgid "Icon si&ze:   "
+msgstr "アイコンサイズ(&Z):   "
+
+#. i18n: ectx: property (text), item, widget (QComboBox, iconSize)
+#. i18n: ectx: property (text), item, widget (QComboBox, systemIconSize)
+#: config/ui/breezeconfigurationui.ui:155
+#: config/ui/breezeconfigurationui.ui:269
+#, kde-format
+msgid "8  - Tiny"
+msgstr "8 - 極小"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, iconSize)
+#. i18n: ectx: property (text), item, widget (QComboBox, systemIconSize)
+#: config/ui/breezeconfigurationui.ui:160
+#: config/ui/breezeconfigurationui.ui:274
+#, kde-format
+msgid "12 - Very Small"
+msgstr "12 - より小さい"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, iconSize)
+#. i18n: ectx: property (text), item, widget (QComboBox, systemIconSize)
+#: config/ui/breezeconfigurationui.ui:165
+#: config/ui/breezeconfigurationui.ui:279
+#, kde-format
+msgid "14 - Small"
+msgstr "14 - 小"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, iconSize)
+#. i18n: ectx: property (text), item, widget (QComboBox, systemIconSize)
+#: config/ui/breezeconfigurationui.ui:170
+#: config/ui/breezeconfigurationui.ui:284
+#, kde-format
+msgid "16 - Small-Medium"
+msgstr "16 - 小-中"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, iconSize)
+#. i18n: ectx: property (text), item, widget (QComboBox, systemIconSize)
+#: config/ui/breezeconfigurationui.ui:175
+#: config/ui/breezeconfigurationui.ui:289
+#, kde-format
+msgid "18 - Medium"
+msgstr "18 - 中"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, iconSize)
+#. i18n: ectx: property (text), item, widget (QComboBox, systemIconSize)
+#: config/ui/breezeconfigurationui.ui:180
+#: config/ui/breezeconfigurationui.ui:294
+#, kde-format
+msgid "20 - Large-Medium"
+msgstr "20 - 中-大"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, iconSize)
+#. i18n: ectx: property (text), item, widget (QComboBox, systemIconSize)
+#: config/ui/breezeconfigurationui.ui:185
+#: config/ui/breezeconfigurationui.ui:299
+#, kde-format
+msgid "22 - Large"
+msgstr "22 - 大"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, iconSize)
+#. i18n: ectx: property (text), item, widget (QComboBox, systemIconSize)
+#: config/ui/breezeconfigurationui.ui:190
+#: config/ui/breezeconfigurationui.ui:304
+#, kde-format
+msgid "24 - Very Large"
+msgstr "24 - より大きい"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, iconSize)
+#. i18n: ectx: property (text), item, widget (QComboBox, systemIconSize)
+#: config/ui/breezeconfigurationui.ui:195
+#: config/ui/breezeconfigurationui.ui:309
+#, kde-format
+msgid "32 - Giant"
+msgstr "32 - 巨大"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, iconSize)
+#. i18n: ectx: property (text), item, widget (QComboBox, systemIconSize)
+#: config/ui/breezeconfigurationui.ui:200
+#: config/ui/breezeconfigurationui.ui:314
+#, kde-format
+msgid "48 - Humongous"
+msgstr "48 - 超巨大"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonShape)
+#: config/ui/breezeconfigurationui.ui:357
+#, kde-format
+msgid "Full-height Rectangle"
+msgstr "全高長方形"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonShape)
+#: config/ui/breezeconfigurationui.ui:362
+#, kde-format
+msgid "Full-height Rounded Rectangle"
+msgstr "全高角丸長方形"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonShape)
+#: config/ui/breezeconfigurationui.ui:367
+#, kde-format
+msgid "Integrated Rounded Rectangle"
+msgstr "統合角丸長方形"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonShape)
+#: config/ui/breezeconfigurationui.ui:372
+#, kde-format
+msgid "Integrated Rounded Rectangle, grouped"
+msgstr "統合角丸長方形、グループ化"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonShape)
+#: config/ui/breezeconfigurationui.ui:377
+#, kde-format
+msgid "Circle"
+msgstr "円"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonShape)
+#: config/ui/breezeconfigurationui.ui:382
+#, kde-format
+msgid "Square"
+msgstr "四角"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonShape)
+#: config/ui/breezeconfigurationui.ui:387
+#, kde-format
+msgid "Rounded Square"
+msgstr "角丸四角"
+
+#. i18n: ectx: property (text), widget (QLabel, label_9)
+#: config/ui/breezeconfigurationui.ui:411
+#, kde-format
+msgid "&Shape:"
+msgstr "形状(&S):"
+
+#. i18n: ectx: property (text), widget (QPushButton, buttonBehaviourButton)
+#: config/ui/breezeconfigurationui.ui:447
+#, kde-format
+msgid "Button Behaviour..."
+msgstr "ボタンの挙動..."
+
+#. i18n: ectx: property (text), widget (QLabel, label_16)
+#: config/ui/breezeconfigurationui.ui:477
+#, kde-format
+msgid "Bold i&cons: "
+msgstr "太字アイコン(&C): "
+
+#. i18n: ectx: property (text), item, widget (QComboBox, boldButtonIcons)
+#: config/ui/breezeconfigurationui.ui:497
+#, kde-format
+msgid "Bold"
+msgstr "太字"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, boldButtonIcons)
+#: config/ui/breezeconfigurationui.ui:502
+#, kde-format
+msgid "Fine"
+msgstr "細字"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, boldButtonIcons)
+#: config/ui/breezeconfigurationui.ui:507
+#, kde-format
+msgid "Bold on HiDPI only"
+msgstr "HiDPIのみ太字"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, boldButtonIcons)
+#: config/ui/breezeconfigurationui.ui:512
+#, kde-format
+msgid "Bold active window"
+msgstr "アクティブウィンドウを太字"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, boldButtonIcons)
+#: config/ui/breezeconfigurationui.ui:517
+#, kde-format
+msgid "Bold active, HiDPI"
+msgstr "アクティブ太字、HiDPI"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconStyle)
+#: config/ui/breezeconfigurationui.ui:559
+#, kde-format
+msgid "Use system icon theme"
+msgstr "システムアイコンテーマを使用"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconStyle)
+#: config/ui/breezeconfigurationui.ui:564
+#, kde-format
+msgid "  Material (dynamic minimize)"
+msgstr "  Material（動的最小化）"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconStyle)
+#: config/ui/breezeconfigurationui.ui:569
+#, kde-format
+msgid "  Material (centred minimize)"
+msgstr "  Material（中央寄せ最小化）"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconStyle)
+#: config/ui/breezeconfigurationui.ui:574
+#, kde-format
+msgid "  Material"
+msgstr "  Material"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconStyle)
+#: config/ui/breezeconfigurationui.ui:579
+#, kde-format
+msgid "  Oxygen/Breeze"
+msgstr "  Oxygen/Breeze"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconStyle)
+#: config/ui/breezeconfigurationui.ui:588
+#, kde-format
+msgid "  Kite (dynamic minimize)"
+msgstr "  Kite（動的最小化）"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconStyle)
+#: config/ui/breezeconfigurationui.ui:597
+#, kde-format
+msgid "  Kite"
+msgstr "  Kite"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconStyle)
+#: config/ui/breezeconfigurationui.ui:602
+#, kde-format
+msgid "  Traditional (dynamic minimize)"
+msgstr "  トラディショナル（動的最小化）"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconStyle)
+#: config/ui/breezeconfigurationui.ui:611
+#, kde-format
+msgid "  Traditional"
+msgstr "  トラディショナル"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconStyle)
+#: config/ui/breezeconfigurationui.ui:620
+#, kde-format
+msgid "  Metro"
+msgstr "  Metro"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconStyle)
+#: config/ui/breezeconfigurationui.ui:629
+#, kde-format
+msgid "  Fluent"
+msgstr "  Fluent"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconStyle)
+#: config/ui/breezeconfigurationui.ui:634
+#, kde-format
+msgid "  Ark"
+msgstr "  Ark"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconStyle)
+#: config/ui/breezeconfigurationui.ui:639
+#, kde-format
+msgid "  Kisweet (dynamic minimize)"
+msgstr "  Kisweet（動的最小化）"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconStyle)
+#: config/ui/breezeconfigurationui.ui:644
+#, kde-format
+msgid "  Kisweet"
+msgstr "  Kisweet"
+
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#: config/ui/breezeconfigurationui.ui:675
+#, kde-format
+msgid ""
+"&Icons: \n"
+" "
+msgstr ""
+"アイコン(&I): \n"
+" "
+
+#. i18n: ectx: property (text), widget (QPushButton, buttonColorsButton)
+#: config/ui/breezeconfigurationui.ui:706
+#, kde-format
+msgid "Button &Colours..."
+msgstr "ボタンの色(&C)..."
+
+#. i18n: ectx: property (text), widget (QLabel, version)
+#: config/ui/breezeconfigurationui.ui:758
+#, kde-format
+msgid "<version>"
+msgstr "<バージョン>"
+
+#. i18n: ectx: property (text), widget (QLabel, label_24)
+#: config/ui/breezeconfigurationui.ui:774
+#, kde-format
+msgid ""
+"<html><head/><body><p><a href=\"https://github.com/paulmcauley/"
+"plasmyr\"><span style=\" text-decoration: underline; color:#2980b9;\">Source "
+"code</span></a></p></body></html>"
+msgstr "<html><head/><body><p><a href=\"https://github.com/paulmcauley/klassy\"><span style=\" text-decoration: underline; color:#2980b9;\">ソースコード</span></a></p></body></html>"
+
+#. i18n: ectx: property (text), widget (QPushButton, buttonSizingButton)
+#: config/ui/breezeconfigurationui.ui:814
+#, kde-format
+msgid "Button Size && Spacing..."
+msgstr "ボタンのサイズと間隔..."
+
+#. i18n: ectx: property (text), widget (QPushButton, systemIconGenerationButton)
+#: config/ui/breezeconfigurationui.ui:861
+#, kde-format
+msgid "System Icon Generation..."
+msgstr "システムアイコン生成..."
+
+#. i18n: ectx: property (text), widget (QCheckBox, forceColorizeSystemIcons)
+#: config/ui/breezeconfigurationui.ui:887
+#, kde-format
+msgid "Force-colourize icons"
+msgstr "アイコンに強制的に着色"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_titlebar)
+#: config/ui/breezeconfigurationui.ui:967
+#, kde-format
+msgid "&Titlebar"
+msgstr "タイトルバー(&T)"
+
+#. i18n: ectx: property (text), widget (QPushButton, titleBarSpacingButton)
+#: config/ui/breezeconfigurationui.ui:1001
+#, kde-format
+msgid "Titlebar &Spacing..."
+msgstr "タイトルバーの間隔(&S)..."
+
+#. i18n: ectx: property (text), widget (QPushButton, titleBarOpacityButton)
+#: config/ui/breezeconfigurationui.ui:1024
+#, kde-format
+msgid "Titlebar &Opacity..."
+msgstr "タイトルバーの不透明度(&O)..."
+
+#. i18n: ectx: property (text), widget (QCheckBox, matchTitleBarToApplicationColor)
+#. i18n: ectx: property (text), widget (QCheckBox, exceptionMatchTitleBarToApplicationColor)
+#: config/ui/breezeconfigurationui.ui:1050
+#: config/ui/breezeexceptiondialog.ui:178
+#, kde-format
+msgid "Match titlebar to application colour"
+msgstr "タイトルバーをアプリケーションの色に合わせる"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: config/ui/breezeconfigurationui.ui:1073
+#, kde-format
+msgid "On active window:"
+msgstr "アクティブウィンドウ時:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, drawBackgroundGradient)
+#: config/ui/breezeconfigurationui.ui:1080
+#, kde-format
+msgid "Draw titlebar background &gradient"
+msgstr "タイトルバー背景のグラデーションを描画(&G)"
+
+#. i18n: ectx: property (text), widget (QCheckBox, drawTitleBarSeparator)
+#: config/ui/breezeconfigurationui.ui:1087
+#, kde-format
+msgid "Draw separator under titlebar"
+msgstr "タイトルバーの下にセパレータを描画"
+
+#. i18n: ectx: property (text), widget (QCheckBox, boldTitle)
+#: config/ui/breezeconfigurationui.ui:1094
+#, kde-format
+msgid "Make title bold"
+msgstr "タイトルを太字にする"
+
+#. i18n: ectx: property (text), widget (QCheckBox, underlineTitle)
+#: config/ui/breezeconfigurationui.ui:1101
+#, kde-format
+msgid "Underline title"
+msgstr "タイトルに下線を引く"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_window)
+#: config/ui/breezeconfigurationui.ui:1122
+#, kde-format
+msgid "&Window"
+msgstr "ウィンドウ(&W)"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_5)
+#: config/ui/breezeconfigurationui.ui:1156
+#, kde-format
+msgid "Shadows"
+msgstr "シャドウ"
+
+#. i18n: ectx: property (text), widget (QPushButton, shadowStyleButton)
+#: config/ui/breezeconfigurationui.ui:1189
+#, kde-format
+msgid "Shadow Style..."
+msgstr "シャドウスタイル..."
+
+#. i18n: ectx: property (title), widget (QGroupBox, borders_groupBox)
+#: config/ui/breezeconfigurationui.ui:1202
+#, kde-format
+msgid "Borders"
+msgstr "境界線"
+
+#. i18n: ectx: property (text), widget (QCheckBox, useTitleBarColorForAllBorders)
+#: config/ui/breezeconfigurationui.ui:1223
+#, kde-format
+msgid "Use titlebar colour for all window borders"
+msgstr "すべてのウィンドウ境界線にタイトルバーの色を使用"
+
+#. i18n: ectx: property (text), widget (QCheckBox, drawBorderOnMaximizedWindows)
+#: config/ui/breezeconfigurationui.ui:1237
+#, kde-format
+msgid ""
+"Draw border on maximized windows\n"
+"(borders must be enabled for maximized resizing to work)"
+msgstr ""
+"最大化ウィンドウに境界線を描画\n"
+"(最大化時のリサイズを機能させるには境界線を有効にする必要があります)"
+
+#. i18n: ectx: property (title), widget (QGroupBox, Corners)
+#: config/ui/breezeconfigurationui.ui:1324
+#, kde-format
+msgid "Corners"
+msgstr "角"
+
+#. i18n: ectx: property (text), widget (QLabel, cornerRadiusIcon)
+#: config/ui/breezeconfigurationui.ui:1349
+#, kde-format
+msgid "Icon"
+msgstr "アイコン"
+
+#. i18n: ectx: property (text), widget (QLabel, cornerRadiusLabel)
+#: config/ui/breezeconfigurationui.ui:1356
+#, kde-format
+msgid "&Corner Radius:"
+msgstr "角の半径(&C):"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, roundAllCornersWhenNoBorders)
+#: config/ui/breezeconfigurationui.ui:1383
+#, kde-format
+msgid "<html><head/><body><p><br/></p></body></html>"
+msgstr "<html><head/><body><p><br/></p></body></html>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, roundAllCornersWhenNoBorders)
+#: config/ui/breezeconfigurationui.ui:1386
+#, kde-format
+msgid "Round all corners when no borders (clips window content)"
+msgstr "境界線がない場合すべての角を丸める（ウィンドウコンテンツがクリップされます）"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: config/ui/breezeconfigurationui.ui:1402
+#, kde-format
+msgid "Thin window outline"
+msgstr "細いウィンドウ輪郭線"
+
+#. i18n: ectx: property (text), widget (QPushButton, windowOutlineStyleButton)
+#: config/ui/breezeconfigurationui.ui:1435
+#, kde-format
+msgid "Window Outline Style..."
+msgstr "ウィンドウ輪郭線スタイル..."
+
+#. i18n: ectx: property (text), widget (QCheckBox, colorizeWindowOutlineWithButton)
+#: config/ui/breezeconfigurationui.ui:1445
+#, kde-format
+msgid "Colourize with highlighted button's colour"
+msgstr "ハイライトされたボタンの色で着色"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_animations)
+#: config/ui/breezeconfigurationui.ui:1456
+#, kde-format
+msgid "Ani&mations"
+msgstr "アニメーション(&M):"
+
+#. i18n: ectx: property (text), widget (QLabel, animationsSpeedLabel1)
+#: config/ui/breezeconfigurationui.ui:1494
+#, kde-format
+msgid "Animations spee&d:"
+msgstr "アニメーション速度(&D):"
+
+#. i18n: ectx: property (text), widget (QCheckBox, animationsEnabled)
+#: config/ui/breezeconfigurationui.ui:1504
+#, kde-format
+msgid "Enable animations"
+msgstr "アニメーションを有効化"
+
+#. i18n: ectx: property (text), widget (QLabel, animationsSpeedLabel2)
+#: config/ui/breezeconfigurationui.ui:1557
+#, kde-format
+msgid "Slower"
+msgstr "遅く"
+
+#. i18n: ectx: property (text), widget (QLabel, animationsSpeedLabel4)
+#: config/ui/breezeconfigurationui.ui:1567
+#, kde-format
+msgid "Faster"
+msgstr "速く"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_overrides)
+#: config/ui/breezeconfigurationui.ui:1596
+#, kde-format
+msgid "Window-Specific Overrides"
+msgstr "ウィンドウ固有のオーバーライド"
+
+#. i18n: ectx: property (text), widget (QLabel, defaultExceptionsLabel)
+#: config/ui/breezeconfigurationui.ui:1624
+#, kde-format
+msgid "Default overrides (can be enabled/disabled only):"
+msgstr "デフォルトのオーバーライド（有効/無効のみ可能）:"
+
+#. i18n: ectx: property (text), widget (QLabel, userExceptionsLabel)
+#: config/ui/breezeconfigurationui.ui:1681
+#, kde-format
+msgid "User-specified overrides:"
+msgstr "ユーザー指定のオーバーライド:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: config/ui/breezeexceptiondialog.ui:20
+#, kde-format
+msgid "Window Identification"
+msgstr "ウィンドウの識別"
+
+#. i18n: ectx: property (text), widget (QPushButton, detectDialogButton)
+#: config/ui/breezeexceptiondialog.ui:26
+#, kde-format
+msgid "Detect Window Properties..."
+msgstr "ウィンドウプロパティを検出..."
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: config/ui/breezeexceptiondialog.ui:33
+#, kde-format
+msgid "Regular expression &to match: "
+msgstr "一致させる正規表現(&T): "
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: config/ui/breezeexceptiondialog.ui:46
+#, kde-format
+msgid "&Window property: "
+msgstr "ウィンドウプロパティ(&W): "
+
+#. i18n: ectx: property (text), item, widget (QComboBox, exceptionWindowPropertyType)
+#: config/ui/breezeexceptiondialog.ui:83
+#, kde-format
+msgid "Window Class Name"
+msgstr "ウィンドウクラス名"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, exceptionWindowPropertyType)
+#: config/ui/breezeexceptiondialog.ui:88
+#, kde-format
+msgid "Window Title"
+msgstr "ウィンドウタイトル"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: config/ui/breezeexceptiondialog.ui:99
+#, kde-format
+msgid "Window Decoration Options"
+msgstr "ウィンドウ装飾オプション"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, borderSizeComboBox)
+#: config/ui/breezeexceptiondialog.ui:116
+#, kde-format
+msgctxt "@item:inlistbox Border size:"
+msgid "No Border"
+msgstr "境界線なし"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, borderSizeComboBox)
+#: config/ui/breezeexceptiondialog.ui:121
+#, kde-format
+msgctxt "@item:inlistbox Border size:"
+msgid "No Side Borders"
+msgstr "側面境界線なし"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, borderSizeComboBox)
+#: config/ui/breezeexceptiondialog.ui:126
+#, kde-format
+msgctxt "@item:inlistbox Border size:"
+msgid "Tiny"
+msgstr "極小"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, borderSizeComboBox)
+#: config/ui/breezeexceptiondialog.ui:131
+#, kde-format
+msgctxt "@item:inlistbox Border size:"
+msgid "Normal"
+msgstr "通常"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, borderSizeComboBox)
+#: config/ui/breezeexceptiondialog.ui:136
+#, kde-format
+msgctxt "@item:inlistbox Border size:"
+msgid "Large"
+msgstr "大"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, borderSizeComboBox)
+#: config/ui/breezeexceptiondialog.ui:141
+#, kde-format
+msgctxt "@item:inlistbox Border size:"
+msgid "Very Large"
+msgstr "より大きい"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, borderSizeComboBox)
+#: config/ui/breezeexceptiondialog.ui:146
+#, kde-format
+msgctxt "@item:inlistbox Border size:"
+msgid "Huge"
+msgstr "巨大"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, borderSizeComboBox)
+#: config/ui/breezeexceptiondialog.ui:151
+#, kde-format
+msgctxt "@item:inlistbox Border size:"
+msgid "Very Huge"
+msgstr "超大"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, borderSizeComboBox)
+#: config/ui/breezeexceptiondialog.ui:156
+#, kde-format
+msgctxt "@item:inlistbox Border size:"
+msgid "Oversized"
+msgstr "オーバーサイズ"
+
+#. i18n: ectx: property (text), widget (QCheckBox, exceptionPresetCheckBox)
+#: config/ui/breezeexceptiondialog.ui:164
+#, kde-format
+msgid "Preset:"
+msgstr "プリセット:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, borderSizeCheckBox)
+#: config/ui/breezeexceptiondialog.ui:171
+#, kde-format
+msgid "Border size:"
+msgstr "境界線のサイズ:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, opaqueTitleBar)
+#: config/ui/breezeexceptiondialog.ui:185
+#, kde-format
+msgid "&Opaque titlebar"
+msgstr "不透明なタイトルバー(&O):"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: config/ui/breezeexceptiondialog.ui:192
+#, kde-format
+msgid "       Hide window titlebar:"
+msgstr "       ウィンドウタイトルバーを隠す:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, hideTitleBar)
+#: config/ui/breezeexceptiondialog.ui:203
+#, kde-format
+msgid "Never"
+msgstr "なし"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, hideTitleBar)
+#: config/ui/breezeexceptiondialog.ui:208
+#, kde-format
+msgid "Always"
+msgstr "常に"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, hideTitleBar)
+#: config/ui/breezeexceptiondialog.ui:213
+#, kde-format
+msgid "On maximized windows"
+msgstr "最大化ウィンドウ時"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, hideTitleBar)
+#: config/ui/breezeexceptiondialog.ui:218
+#, kde-format
+msgid "On any maximization"
+msgstr "いずれかの最大化時"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, hideTitleBar)
+#: config/ui/breezeexceptiondialog.ui:223
+#, kde-format
+msgid "On windows kept behind"
+msgstr "奥に配置されたウィンドウ時"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, hideTitleBar)
+#: config/ui/breezeexceptiondialog.ui:228
+#, kde-format
+msgid "On any maximization or windows kept behind"
+msgstr "いずれかの最大化または奥に配置されたウィンドウ時"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
+#: config/ui/breezeexceptiondialog.ui:252
+#, kde-format
+msgid "Application Style Options"
+msgstr "アプリケーションスタイルオプション"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: config/ui/breezeexceptiondialog.ui:258
+#, kde-format
+msgid ""
+"<html><head/><body><p><span style=\"font-style:italic;\">Application name</"
+"span> regular expression to match:</p></body></html>"
+msgstr "<html><head/><body><p><span style=\"font-style:italic;\">アプリケーション名</span> の一致する正規表現:</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, preventApplyOpacityToHeader)
+#: config/ui/breezeexceptiondialog.ui:274
+#, kde-format
+msgid "Opaque &header"
+msgstr "不透明なヘッダー(&H):"
+
+#. i18n: ectx: property (text), widget (QPushButton, moveUpButton)
+#: config/ui/breezeexceptionlistwidget.ui:70
+#, kde-format
+msgid "Move Up"
+msgstr "上へ移動"
+
+#. i18n: ectx: property (text), widget (QPushButton, moveDownButton)
+#: config/ui/breezeexceptionlistwidget.ui:77
+#, kde-format
+msgid "Move Down"
+msgstr "下へ移動"
+
+#. i18n: ectx: property (text), widget (QPushButton, addButton)
+#: config/ui/breezeexceptionlistwidget.ui:84
+#, kde-format
+msgid "Add"
+msgstr "追加"
+
+#. i18n: ectx: property (text), widget (QPushButton, editButton)
+#: config/ui/breezeexceptionlistwidget.ui:98
+#, kde-format
+msgid "Edit"
+msgstr "編集"
+
+#. i18n: ectx: attribute (title), widget (QWidget, activeWindowButtonBehaviour)
+#. i18n: ectx: attribute (title), widget (QWidget, activeWindowButtonColors)
+#: config/ui/buttonbehaviour.ui:30 config/ui/buttoncolors.ui:30
+#, kde-format
+msgid "Active window"
+msgstr "アクティブウィンドウ"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: config/ui/buttonbehaviour.ui:51 config/ui/buttoncolors.ui:51
+#, kde-format
+msgid "Lock inactive:"
+msgstr "非アクティブをロック:"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, lockButtonBehaviourActive)
+#. i18n: ectx: property (toolTip), widget (QPushButton, lockButtonBehaviourInactive)
+#: config/ui/buttonbehaviour.ui:64 config/ui/buttonbehaviour.ui:400
+#, kde-format
+msgid "Lock to make the same changes to Active and Inactive button behaviours"
+msgstr "アクティブと非アクティブのボタン挙動に同じ変更を適用するためにロック"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, lockCloseButtonBehaviourActive)
+#. i18n: ectx: property (toolTip), widget (QPushButton, lockCloseButtonBehaviourInactive)
+#: config/ui/buttonbehaviour.ui:189 config/ui/buttonbehaviour.ui:496
+#, kde-format
+msgid ""
+"Lock to make the same changes to Normal button and Close button behaviours"
+msgstr "通常ボタンと閉じるボタンの挙動に同じ変更を適用するためにロック"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: config/ui/buttonbehaviour.ui:230 config/ui/buttonbehaviour.ui:566
+#, kde-format
+msgid "State to use for checked buttons: "
+msgstr "チェックされたボタンに使用する状態: "
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonStateCheckedActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonStateCheckedInactive)
+#: config/ui/buttonbehaviour.ui:241 config/ui/buttonbehaviour.ui:577
+#, kde-format
+msgid "Hover"
+msgstr "ホバー"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonStateCheckedActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonStateCheckedInactive)
+#: config/ui/buttonbehaviour.ui:246 config/ui/buttonbehaviour.ui:582
+#, kde-format
+msgid "Press"
+msgstr "押下"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: config/ui/buttonbehaviour.ui:274 config/ui/buttonbehaviour.ui:610
+#, kde-format
+msgid "Close Button Behaviour"
+msgstr "閉じるボタンの挙動"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_2)
+#. i18n: ectx: attribute (title), widget (QWidget, inactiveWindowButtonColors)
+#: config/ui/buttonbehaviour.ui:366 config/ui/buttoncolors.ui:816
+#, kde-format
+msgid "Inactive window"
+msgstr "非アクティブウィンドウ"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: config/ui/buttonbehaviour.ui:387 config/ui/buttoncolors.ui:844
+#, kde-format
+msgid "Lock active:"
+msgstr "アクティブをロック:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, unisonHovering)
+#: config/ui/buttonbehaviour.ui:705
+#, kde-format
+msgid "Unison hovering"
+msgstr "ユニゾンホバー"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, lockButtonColorsActive)
+#. i18n: ectx: property (toolTip), widget (QPushButton, lockButtonColorsInactive)
+#: config/ui/buttoncolors.ui:64 config/ui/buttoncolors.ui:857
+#, kde-format
+msgid "Lock to make the same changes to Active and Inactive button colours"
+msgstr "アクティブと非アクティブのボタンの色に同じ変更を適用するためにロック"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: config/ui/buttoncolors.ui:150 config/ui/buttoncolors.ui:928
+#, kde-format
+msgid ""
+"<html><head/><body><p><span style=\" font-size:11pt; font-weight:600;\">Icon "
+"colours:</span></p></body></html>"
+msgstr "<html><head/><body><p><span style=\" font-size:11pt; font-weight:600;\">アイコンの色:</span></p></body></html>"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconColorsActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonBackgroundColorsActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconColorsInactive)
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonBackgroundColorsInactive)
+#: config/ui/buttoncolors.ui:184 config/ui/buttoncolors.ui:470
+#: config/ui/buttoncolors.ui:962 config/ui/buttoncolors.ui:1248
+#, kde-format
+msgid "Titlebar text colour"
+msgstr "タイトルバーテキストの色"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconColorsActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconColorsInactive)
+#: config/ui/buttoncolors.ui:189 config/ui/buttoncolors.ui:967
+#, kde-format
+msgid "Titlebar text colour with negative close icon"
+msgstr "ネガティブな閉じるアイコン付きタイトルバーテキストの色"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconColorsActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonBackgroundColorsActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconColorsInactive)
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonBackgroundColorsInactive)
+#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleInactive)
+#: config/ui/buttoncolors.ui:194 config/ui/buttoncolors.ui:480
+#: config/ui/buttoncolors.ui:972 config/ui/buttoncolors.ui:1258
+#: config/ui/windowoutlinestyle.ui:1255 config/ui/windowoutlinestyle.ui:1345
+#, kde-format
+msgid "Accent colour"
+msgstr "アクセントカラー"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconColorsActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconColorsInactive)
+#: config/ui/buttoncolors.ui:199 config/ui/buttoncolors.ui:977
+#, kde-format
+msgid "Accent colour with negative close icon"
+msgstr "ネガティブな閉じるアイコン付きアクセントカラー"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconColorsActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonBackgroundColorsActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconColorsInactive)
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonBackgroundColorsInactive)
+#: config/ui/buttoncolors.ui:204 config/ui/buttoncolors.ui:490
+#: config/ui/buttoncolors.ui:982 config/ui/buttoncolors.ui:1268
+#, kde-format
+msgid "Accent colour with traffic lights"
+msgstr "信号機付きアクセントカラー"
+
+#. i18n: ectx: property (text), widget (QLabel, _menuOpacityTransparentLabel)
+#. i18n: ectx: property (text), widget (QLabel, _menuOpacityTransparentLabel_4)
+#. i18n: ectx: property (text), widget (QLabel, opacitySliderLabel_1_Active_2)
+#. i18n: ectx: property (text), widget (QLabel, opacitySliderLabel_1_Active)
+#. i18n: ectx: property (text), widget (QLabel, opacitySliderLabel_1_Inactive_2)
+#. i18n: ectx: property (text), widget (QLabel, opacitySliderLabel_1_Inactive)
+#. i18n: ectx: property (text), widget (QLabel, _menuOpacityTransparentLabel_3)
+#. i18n: ectx: property (text), widget (QLabel, _menuOpacityTransparentLabel_27)
+#. i18n: ectx: property (text), widget (QLabel, _menuOpacityTransparentLabel_29)
+#. i18n: ectx: property (text), widget (QLabel, _menuOpacityTransparentLabel_33)
+#. i18n: ectx: property (text), widget (QLabel, _menuOpacityTransparentLabel_35)
+#. i18n: ectx: property (text), widget (QLabel, _menuOpacityTransparentLabel_39)
+#. i18n: ectx: property (text), widget (QLabel, _menuOpacityTransparentLabel_25)
+#. i18n: ectx: property (text), widget (QLabel, _menuOpacityTransparentLabel_31)
+#. i18n: ectx: property (text), widget (QLabel, _menuOpacityTransparentLabel_37)
+#. i18n: ectx: property (text), widget (QLabel, _menuOpacityTransparentLabel_41)
+#. i18n: ectx: property (text), widget (QLabel, _menuOpacityTransparentLabel_45)
+#. i18n: ectx: property (text), widget (QLabel, _menuOpacityTransparentLabel_49)
+#: config/ui/buttoncolors.ui:240 config/ui/buttoncolors.ui:533
+#: config/ui/buttoncolors.ui:1025 config/ui/buttoncolors.ui:1326
+#: config/ui/titlebaropacity.ui:79 config/ui/titlebaropacity.ui:136
+#: config/ui/windowoutlinestyle.ui:152 config/ui/windowoutlinestyle.ui:364
+#: config/ui/windowoutlinestyle.ui:526 config/ui/windowoutlinestyle.ui:686
+#: config/ui/windowoutlinestyle.ui:890 config/ui/windowoutlinestyle.ui:1136
+#: config/ui/windowoutlinestyle.ui:1452 config/ui/windowoutlinestyle.ui:1634
+#: config/ui/windowoutlinestyle.ui:1796 config/ui/windowoutlinestyle.ui:1956
+#: config/ui/windowoutlinestyle.ui:2121 config/ui/windowoutlinestyle.ui:2416
+#, kde-format
+msgid "Transparent"
+msgstr "透明"
+
+#. i18n: ectx: property (text), widget (QLabel, _menuOpacityTransparentLabel_2)
+#. i18n: ectx: property (text), widget (QLabel, _menuOpacityTransparentLabel_3)
+#. i18n: ectx: property (text), widget (QLabel, opacitySliderLabel_2_Active_2)
+#. i18n: ectx: property (text), widget (QLabel, opacitySliderLabel_2_Active)
+#. i18n: ectx: property (text), widget (QLabel, opacitySliderLabel_2_Inactive_2)
+#. i18n: ectx: property (text), widget (QLabel, opacitySliderLabel_2_Inactive)
+#. i18n: ectx: property (text), widget (QLabel, _menuOpacityTransparentLabel_4)
+#. i18n: ectx: property (text), widget (QLabel, _menuOpacityTransparentLabel_28)
+#. i18n: ectx: property (text), widget (QLabel, _menuOpacityTransparentLabel_30)
+#. i18n: ectx: property (text), widget (QLabel, _menuOpacityTransparentLabel_34)
+#. i18n: ectx: property (text), widget (QLabel, _menuOpacityTransparentLabel_36)
+#. i18n: ectx: property (text), widget (QLabel, _menuOpacityTransparentLabel_40)
+#. i18n: ectx: property (text), widget (QLabel, _menuOpacityTransparentLabel_26)
+#. i18n: ectx: property (text), widget (QLabel, _menuOpacityTransparentLabel_32)
+#. i18n: ectx: property (text), widget (QLabel, _menuOpacityTransparentLabel_38)
+#. i18n: ectx: property (text), widget (QLabel, _menuOpacityTransparentLabel_42)
+#. i18n: ectx: property (text), widget (QLabel, _menuOpacityTransparentLabel_46)
+#. i18n: ectx: property (text), widget (QLabel, _menuOpacityTransparentLabel_50)
+#: config/ui/buttoncolors.ui:285 config/ui/buttoncolors.ui:526
+#: config/ui/buttoncolors.ui:1018 config/ui/buttoncolors.ui:1333
+#: config/ui/titlebaropacity.ui:125 config/ui/titlebaropacity.ui:182
+#: config/ui/windowoutlinestyle.ui:198 config/ui/windowoutlinestyle.ui:410
+#: config/ui/windowoutlinestyle.ui:572 config/ui/windowoutlinestyle.ui:732
+#: config/ui/windowoutlinestyle.ui:936 config/ui/windowoutlinestyle.ui:1182
+#: config/ui/windowoutlinestyle.ui:1498 config/ui/windowoutlinestyle.ui:1680
+#: config/ui/windowoutlinestyle.ui:1842 config/ui/windowoutlinestyle.ui:2002
+#: config/ui/windowoutlinestyle.ui:2167 config/ui/windowoutlinestyle.ui:2462
+#, kde-format
+msgid "Opaque"
+msgstr "不透明"
+
+#. i18n: ectx: property (text), widget (QLabel, closeButtonIconColorLabelActive)
+#: config/ui/buttoncolors.ui:327
+#, kde-format
+msgid "C&lose icon colour :"
+msgstr "閉じるアイコンの色(&L):"
+
+#. i18n: ectx: property (text), widget (QLabel, label_9)
+#. i18n: ectx: property (text), widget (QLabel, label_10)
+#: config/ui/buttoncolors.ui:357 config/ui/buttoncolors.ui:1135
+#, kde-format
+msgid "When poor contrast detected:"
+msgstr "コントラストが不十分な場合:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, onPoorIconContrastActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, onPoorIconContrastInactive)
+#: config/ui/buttoncolors.ui:371 config/ui/buttoncolors.ui:1149
+#, kde-format
+msgid "Do nothing"
+msgstr "何もしない"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, onPoorIconContrastActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, onPoorIconContrastInactive)
+#: config/ui/buttoncolors.ui:376 config/ui/buttoncolors.ui:1154
+#, kde-format
+msgid "Replace with black or white"
+msgstr "黒または白で置き換え"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, onPoorIconContrastActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, onPoorIconContrastInactive)
+#: config/ui/buttoncolors.ui:381 config/ui/buttoncolors.ui:1159
+#, kde-format
+msgid "Replace with titlebar background"
+msgstr "タイトルバー背景で置き換え"
+
+#. i18n: ectx: property (text), widget (QLabel, poorIconContrastThresholdActive_label)
+#: config/ui/buttoncolors.ui:389
+#, kde-format
+msgid "  &Threshold:"
+msgstr "  しきい値(&T):"
+
+#. i18n: ectx: property (text), widget (QLabel, label_22)
+#. i18n: ectx: property (text), widget (QLabel, label_23)
+#: config/ui/buttoncolors.ui:439 config/ui/buttoncolors.ui:1217
+#, kde-format
+msgid ""
+"<html><head/><body><p><span style=\" font-size:11pt; font-"
+"weight:600;\">Background &amp;&amp; outline<br/>colours:</span></p></body></"
+"html>"
+msgstr "<html><head/><body><p><span style=\" font-size:11pt; font-weight:600;\">背景 &amp;&amp; 輪郭線<br/>の色:</span></p></body></html>"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonBackgroundColorsActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonBackgroundColorsInactive)
+#: config/ui/buttoncolors.ui:475 config/ui/buttoncolors.ui:1253
+#, kde-format
+msgid "Titlebar text colour with negative close button"
+msgstr "ネガティブな閉じるボタン付きタイトルバーテキストの色"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonBackgroundColorsActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonBackgroundColorsInactive)
+#: config/ui/buttoncolors.ui:485 config/ui/buttoncolors.ui:1263
+#, kde-format
+msgid "Accent colour with negative close button"
+msgstr "ネガティブな閉じるボタン付きアクセントカラー"
+
+#. i18n: ectx: property (text), widget (QCheckBox, useHoverAccentActive)
+#. i18n: ectx: property (text), widget (QCheckBox, useHoverAccentInactive)
+#: config/ui/buttoncolors.ui:612 config/ui/buttoncolors.ui:1390
+#, kde-format
+msgid "Use hover colour from colour scheme"
+msgstr "カラースキームからホバー色を使用"
+
+#. i18n: ectx: property (text), widget (QCheckBox, adjustBackgroundColorOnPoorContrastActive)
+#. i18n: ectx: property (text), widget (QCheckBox, adjustBackgroundColorOnPoorContrastInactive)
+#: config/ui/buttoncolors.ui:621 config/ui/buttoncolors.ui:1399
+#, kde-format
+msgid "Adjust colour when poor contrast detected"
+msgstr "コントラストが不十分な場合に色を調整"
+
+#. i18n: ectx: property (text), widget (QLabel, poorBackgroundContrastThresholdActive_label)
+#. i18n: ectx: property (text), widget (QLabel, poorIconContrastThresholdInactive_label)
+#. i18n: ectx: property (text), widget (QLabel, poorBackgroundContrastThresholdInactive_label)
+#: config/ui/buttoncolors.ui:628 config/ui/buttoncolors.ui:1167
+#: config/ui/buttoncolors.ui:1406
+#, kde-format
+msgid "  Threshold:"
+msgstr "  しきい値:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, buttonColorOverrideToggleActive)
+#. i18n: ectx: property (text), widget (QCheckBox, buttonColorOverrideToggleInactive)
+#: config/ui/buttoncolors.ui:689 config/ui/buttoncolors.ui:1467
+#, kde-format
+msgid "Override individual colours"
+msgstr "個別の色を上書き"
+
+#. i18n: ectx: property (title), widget (QGroupBox, activeOverrideGroupBox)
+#. i18n: ectx: property (title), widget (QGroupBox, inactiveOverrideGroupBox)
+#: config/ui/buttoncolors.ui:704 config/ui/buttoncolors.ui:1482
+#, kde-format
+msgid "Override button colours"
+msgstr "ボタンの色を上書き"
+
+#. i18n: ectx: property (text), widget (QCheckBox, buttonColorsInactiveSameHoverPress)
+#: config/ui/buttoncolors.ui:824
+#, kde-format
+msgid "Use same hover and press colours as active window"
+msgstr "アクティブウィンドウと同じホバーおよび押下色を使用"
+
+#. i18n: ectx: property (text), widget (QLabel, closeButtonIconColorLabelInactive)
+#: config/ui/buttoncolors.ui:1105
+#, kde-format
+msgid "Close icon colour :"
+msgstr "閉じるアイコンの色:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: config/ui/buttonsizing.ui:41
+#, kde-format
+msgid "Button sizing"
+msgstr "ボタンのサイズ"
+
+#. i18n: ectx: property (text), widget (QLabel, scaleBackgroundPercentLabel)
+#: config/ui/buttonsizing.ui:70
+#, kde-format
+msgid "Scale b&utton background: "
+msgstr "ボタン背景をスケール(&U): "
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, activeTitleBarOpacity_2)
+#. i18n: ectx: property (suffix), widget (QSpinBox, inactiveTitleBarOpacity_2)
+#. i18n: ectx: property (suffix), widget (QSpinBox, scaleBackgroundPercent)
+#. i18n: ectx: property (suffix), widget (QSpinBox, spacerButtonWidthRelative)
+#. i18n: ectx: property (suffix), widget (QSpinBox, closeFullHeightButtonWidthMarginRelative)
+#. i18n: ectx: property (suffix), widget (QSpinBox, shadowStrengthActive)
+#. i18n: ectx: property (suffix), widget (QSpinBox, shadowStrengthInactive)
+#. i18n: ectx: property (suffix), widget (QSpinBox, percentMaximizedTopBottomMargins)
+#. i18n: ectx: property (suffix), widget (QSpinBox, windowOutlineShadowColorOpacity)
+#. i18n: ectx: property (suffix), widget (QSpinBox, windowOutlineContrastOpacityActive)
+#. i18n: ectx: property (suffix), widget (QSpinBox, windowOutlineAccentColorOpacityActive)
+#. i18n: ectx: property (suffix), widget (QSpinBox, windowOutlineAccentWithContrastOpacityActive)
+#. i18n: ectx: property (suffix), widget (QSpinBox, windowOutlineCustomColorOpacityActive)
+#. i18n: ectx: property (suffix), widget (QSpinBox, windowOutlineCustomWithContrastOpacityActive)
+#. i18n: ectx: property (suffix), widget (QSpinBox, windowOutlineShadowColorOpacity_3)
+#. i18n: ectx: property (suffix), widget (QSpinBox, windowOutlineContrastOpacityInactive)
+#. i18n: ectx: property (suffix), widget (QSpinBox, windowOutlineAccentColorOpacityInactive)
+#. i18n: ectx: property (suffix), widget (QSpinBox, windowOutlineAccentWithContrastOpacityInactive)
+#. i18n: ectx: property (suffix), widget (QSpinBox, windowOutlineCustomColorOpacityInactive)
+#. i18n: ectx: property (suffix), widget (QSpinBox, windowOutlineCustomWithContrastOpacityInactive)
+#: config/ui/buttonsizing.ui:83 config/ui/buttonsizing.ui:216
+#: config/ui/buttonsizing.ui:399 config/ui/shadowstyle.ui:93
+#: config/ui/shadowstyle.ui:198 config/ui/titlebaropacity.ui:99
+#: config/ui/titlebaropacity.ui:156 config/ui/titlebarspacing.ui:574
+#: config/ui/windowoutlinestyle.ui:172 config/ui/windowoutlinestyle.ui:384
+#: config/ui/windowoutlinestyle.ui:546 config/ui/windowoutlinestyle.ui:706
+#: config/ui/windowoutlinestyle.ui:910 config/ui/windowoutlinestyle.ui:1156
+#: config/ui/windowoutlinestyle.ui:1472 config/ui/windowoutlinestyle.ui:1654
+#: config/ui/windowoutlinestyle.ui:1816 config/ui/windowoutlinestyle.ui:1976
+#: config/ui/windowoutlinestyle.ui:2141 config/ui/windowoutlinestyle.ui:2436
+#, no-c-format, kde-format
+msgid " %"
+msgstr " %"
+
+#. i18n: ectx: property (text), widget (QLabel, fullHeightButtonWidthMarginLeftLabel)
+#: config/ui/buttonsizing.ui:172
+#, kde-format
+msgid ""
+"&Left-hand buttons'\n"
+" Width-margins:"
+msgstr ""
+"左側ボタン(&L)\n"
+" 幅マージン:"
+
+#. i18n: ectx: property (text), widget (QLabel, spacerButtonWidthRelativeLabel)
+#: config/ui/buttonsizing.ui:203
+#, kde-format
+msgid "Spacer button width:"
+msgstr "スペーサーボタンの幅:"
+
+#. i18n: ectx: property (text), widget (QLabel, fullHeightButtonWidthMarginRightLabel)
+#: config/ui/buttonsizing.ui:284
+#, kde-format
+msgid ""
+"&Right-hand buttons'\n"
+" Width-margins:"
+msgstr ""
+"右側ボタン(&R)\n"
+" 幅マージン:"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, lockFullHeightButtonWidthMargins)
+#: config/ui/buttonsizing.ui:319
+#, kde-format
+msgid ""
+"Lock to make Left-hand button width margin and Right-hand button width "
+"margin have the same value"
+msgstr "左側ボタンの幅マージンと右側ボタンの幅マージンを同じ値にするためにロック"
+
+#. i18n: ectx: property (text), widget (QLabel, closeFullHeightButtonWidthMarginRelativeLabel)
+#: config/ui/buttonsizing.ui:386
+#, kde-format
+msgid "&Close button width-margins:"
+msgstr "閉じるボタンの幅マージン(&C):"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
+#: config/ui/buttonsizing.ui:441
+#, kde-format
+msgid "Button spacing"
+msgstr "ボタンの間隔"
+
+#. i18n: ectx: property (text), widget (QLabel, fullHeightButtonSpacingRightLabel)
+#: config/ui/buttonsizing.ui:500
+#, kde-format
+msgid ""
+"Spacin&g between\n"
+"Right-hand buttons:"
+msgstr "右側ボタン間の間隔(&G):"
+
+#. i18n: ectx: property (text), widget (QLabel, buttonSpacingLeftLabel)
+#: config/ui/buttonsizing.ui:527
+#, kde-format
+msgid ""
+"Spacing between\n"
+"&Left-hand buttons:"
+msgstr "左側ボタン間の間隔(&L):"
+
+#. i18n: ectx: property (text), widget (QLabel, buttonSpacingRightLabel)
+#: config/ui/buttonsizing.ui:538
+#, kde-format
+msgid ""
+"S&pacing between\n"
+"Right-hand buttons:"
+msgstr "右側ボタン間の間隔(&P):"
+
+#. i18n: ectx: property (text), widget (QLabel, fullHeightButtonSpacingLeftLabel)
+#: config/ui/buttonsizing.ui:579
+#, kde-format
+msgid ""
+"&Spacing between\n"
+"&Left-hand buttons:"
+msgstr "左側ボタン間の間隔(&S):"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, lockFullHeightButtonSpacingLeftRight)
+#. i18n: ectx: property (toolTip), widget (QPushButton, lockButtonSpacingLeftRight)
+#: config/ui/buttonsizing.ui:638 config/ui/buttonsizing.ui:687
+#, kde-format
+msgid ""
+"Lock to make Left-hand button spacing and Right-hand button spacing have the "
+"same value"
+msgstr "左側ボタンの間隔と右側ボタンの間隔を同じ値にするためにロック"
+
+#. i18n: ectx: property (text), widget (QLabel, integratedRoundedRectangleBottomPaddingLabel)
+#: config/ui/buttonsizing.ui:771
+#, kde-format
+msgid "Botto&m padding:"
+msgstr "下部のパディング(&M):"
+
+#. i18n: ectx: property (text), widget (QLabel, cornerRadiusLabel)
+#: config/ui/buttonsizing.ui:845
+#, kde-format
+msgid "Button corner rad&ius:"
+msgstr "ボタン角の半径(&I):"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, buttonCornerRadius)
+#: config/ui/buttonsizing.ui:865
+#, kde-format
+msgid "Same as window"
+msgstr "ウィンドウと同じ"
+
+#. i18n: ectx: property (text), widget (QPushButton, loadButton)
+#: config/ui/loadpreset.ui:25
+#, kde-format
+msgid "Load"
+msgstr "読み込み"
+
+#. i18n: ectx: property (text), widget (QPushButton, addButton)
+#: config/ui/loadpreset.ui:48
+#, kde-format
+msgid "Add..."
+msgstr "追加..."
+
+#. i18n: ectx: property (text), widget (QPushButton, exportButton)
+#: config/ui/loadpreset.ui:79
+#, kde-format
+msgid "Export To File..."
+msgstr "ファイルにエクスポート..."
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_5)
+#: config/ui/shadowstyle.ui:20
+#, kde-format
+msgid "Active Window Shadow"
+msgstr "アクティブウィンドウのシャドウ"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: config/ui/shadowstyle.ui:38 config/ui/shadowstyle.ui:143
+#, kde-format
+msgid "Si&ze:"
+msgstr "サイズ(&Z):"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, shadowSizeActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, shadowSizeInactive)
+#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleInactive)
+#: config/ui/shadowstyle.ui:52 config/ui/shadowstyle.ui:157
+#: config/ui/windowoutlinestyle.ui:1240 config/ui/windowoutlinestyle.ui:1330
+#, kde-format
+msgid "None"
+msgstr "なし"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, shadowSizeActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, shadowSizeInactive)
+#: config/ui/shadowstyle.ui:57 config/ui/shadowstyle.ui:162
+#, kde-format
+msgid "Small"
+msgstr "小"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, shadowSizeActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, shadowSizeInactive)
+#: config/ui/shadowstyle.ui:62 config/ui/shadowstyle.ui:167
+#, kde-format
+msgid "Medium"
+msgstr "中"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, shadowSizeActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, shadowSizeInactive)
+#: config/ui/shadowstyle.ui:67 config/ui/shadowstyle.ui:172
+#, kde-format
+msgid "Large"
+msgstr "大"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, shadowSizeActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, shadowSizeInactive)
+#: config/ui/shadowstyle.ui:72 config/ui/shadowstyle.ui:177
+#, kde-format
+msgid "Very Large"
+msgstr "より大きい"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: config/ui/shadowstyle.ui:80 config/ui/shadowstyle.ui:185
+#, kde-format
+msgctxt "strength of the shadow (from transparent to opaque)"
+msgid "S&trength:"
+msgstr "強さ(&T):"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: config/ui/shadowstyle.ui:106
+#, kde-format
+msgid "&Colour:"
+msgstr "色(&C):"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_6)
+#: config/ui/shadowstyle.ui:125
+#, kde-format
+msgid "Inactive Window Shadow"
+msgstr "非アクティブウィンドウのシャドウ"
+
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#: config/ui/shadowstyle.ui:211
+#, kde-format
+msgid "Colour:"
+msgstr "色:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_5)
+#: config/ui/systemicongeneration.ui:20
+#, kde-format
+msgid "System Icon Generation"
+msgstr "システムアイコン生成"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: config/ui/systemicongeneration.ui:28
+#, kde-format
+msgid ""
+"The \"Plasmyr\" and \"Plasmyr Dark\" system icon themes are auto-generated.  "
+"These are used to provide window control icons in several places in Plasma.\n"
+"\n"
+"Icons unrelated to window control are inherited from another icon theme, as "
+"set below:"
+msgstr ""
+"\"Plasmyr\"および\"Plasmyr Dark\"システムアイコンテーマは自動生成されます。これらはPlasmaの複数の場所でウィンドウコントロールアイコンを提供するために使用されます。\n"
+"\n"
+"ウィンドウコントロールに関連しないアイコンは、以下で設定された別のアイコンテーマから継承されます:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: config/ui/systemicongeneration.ui:40
+#, kde-format
+msgid "&Plasmyr icon theme inherits:"
+msgstr "Plasmyrアイコンテーマの継承元(&K):"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: config/ui/systemicongeneration.ui:50
+#, kde-format
+msgid "Plasmyr Dark &icon theme inherits:"
+msgstr "Plasmyr Darkアイコンテーマの継承元(&I):"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_4)
+#: config/ui/titlebaropacity.ui:20
+#, kde-format
+msgid "Titlebar opacity"
+msgstr "タイトルバーの不透明度"
+
+#. i18n: ectx: property (text), widget (QLabel, _menuGroupDescription_2)
+#: config/ui/titlebaropacity.ui:67
+#, kde-format
+msgid "Inactive window:"
+msgstr "非アクティブウィンドウ:"
+
+#. i18n: ectx: property (text), widget (QLabel, _menuGroupDescription)
+#: config/ui/titlebaropacity.ui:225
+#, kde-format
+msgid "Active window:"
+msgstr "アクティブウィンドウ:"
+
+#. i18n: ectx: property (text), widget (QLabel, activeTitleBarOpacityFromColorSchemeLabel)
+#: config/ui/titlebaropacity.ui:251
+#, kde-format
+msgid "        Active opacity set by colour scheme"
+msgstr "        アクティブの不透明度はカラースキームで設定"
+
+#. i18n: ectx: property (text), widget (QCheckBox, overrideActiveTitleBarOpacity)
+#. i18n: ectx: property (text), widget (QCheckBox, overrideInactiveTitleBarOpacity)
+#: config/ui/titlebaropacity.ui:258 config/ui/titlebaropacity.ui:272
+#, kde-format
+msgid "Override colour scheme"
+msgstr "カラースキームを上書き"
+
+#. i18n: ectx: property (text), widget (QLabel, inactiveTitleBarOpacityFromColorSchemeLabel)
+#: config/ui/titlebaropacity.ui:265
+#, kde-format
+msgid "        Inactive opacity set by colour scheme"
+msgstr "        非アクティブの不透明度はカラースキームで設定"
+
+#. i18n: ectx: property (text), widget (QCheckBox, applyOpacityToHeader)
+#: config/ui/titlebaropacity.ui:334
+#, kde-format
+msgid ""
+"Apply these opacity settings to entire Header area\n"
+"(experimental, Plasmyr application style required)"
+msgstr ""
+"これらの不透明度設定をヘッダー領域全体に適用\n"
+"(実験的、Plasmyrアプリケーションスタイルが必要)"
+
+#. i18n: ectx: property (text), widget (QCheckBox, blurTransparentTitleBars)
+#: config/ui/titlebaropacity.ui:341
+#, kde-format
+msgid "Blur titlebars that have transparency"
+msgstr "透明なタイトルバーをぼかす"
+
+#. i18n: ectx: property (text), widget (QCheckBox, opaqueMaximizedTitleBars)
+#: config/ui/titlebaropacity.ui:364
+#, kde-format
+msgid "Always make maximized titlebars opaque"
+msgstr "最大化されたタイトルバーを常に不透明にする"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, lockTitleBarTopBottomMargins)
+#. i18n: ectx: property (toolTip), widget (QPushButton, lockTitleBarTopBottomMargins_2)
+#: config/ui/titlebarspacing.ui:105 config/ui/titlebarspacing.ui:526
+#, kde-format
+msgid ""
+"Lock to make Titlebar top margin and Titlebar bottom margin have the same "
+"value"
+msgstr "タイトルバー上部のマージンと下部のマージンを同じ値にするためにロック"
+
+#. i18n: ectx: property (text), widget (QLabel, label_13)
+#: config/ui/titlebarspacing.ui:131
+#, kde-format
+msgid "Titlebar top margin:"
+msgstr "タイトルバー上部のマージン:"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, lockTitleBarLeftRightMargins)
+#. i18n: ectx: property (toolTip), widget (QPushButton, lockTitleBarLeftRightMargins_2)
+#: config/ui/titlebarspacing.ui:211 config/ui/titlebarspacing.ui:267
+#, kde-format
+msgid ""
+"Lock to make Titlebar left margin and Titlebar right margin have the same "
+"value"
+msgstr "タイトルバー左側のマージンと右側のマージンを同じ値にするためにロック"
+
+#. i18n: ectx: property (text), widget (QLabel, label_11)
+#: config/ui/titlebarspacing.ui:241
+#, kde-format
+msgid ""
+"Titlebar\n"
+"right margin:"
+msgstr ""
+"タイトルバー\n"
+"右マージン:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_10)
+#: config/ui/titlebarspacing.ui:294
+#, kde-format
+msgid ""
+"Titlebar\n"
+"left margin:"
+msgstr ""
+"タイトルバー\n"
+"左マージン:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: config/ui/titlebarspacing.ui:357
+#, kde-format
+msgid ""
+"Title\n"
+"alignment:"
+msgstr ""
+"タイトル\n"
+"配置:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, titleAlignment)
+#: config/ui/titlebarspacing.ui:371
+#, kde-format
+msgid "Left"
+msgstr "左"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, titleAlignment)
+#: config/ui/titlebarspacing.ui:376
+#, kde-format
+msgid "Centre"
+msgstr "中央"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, titleAlignment)
+#: config/ui/titlebarspacing.ui:381
+#, kde-format
+msgid "Centre (Full Width)"
+msgstr "中央（全幅）"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, titleAlignment)
+#: config/ui/titlebarspacing.ui:386
+#, kde-format
+msgid "Right"
+msgstr "右"
+
+#. i18n: ectx: property (text), widget (QLabel, label_7)
+#. i18n: ectx: property (text), widget (QLabel, label_8)
+#: config/ui/titlebarspacing.ui:395 config/ui/titlebarspacing.ui:409
+#, kde-format
+msgid ""
+"Title\n"
+"padding:"
+msgstr ""
+"タイトル\n"
+"パディング:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_18)
+#: config/ui/titlebarspacing.ui:513
+#, kde-format
+msgid "Titlebar bottom margin:"
+msgstr "タイトルバー下部のマージン:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_15)
+#: config/ui/titlebarspacing.ui:564
+#, kde-format
+msgid "Titlebar top/bottom margins for maximized windows:"
+msgstr "最大化ウィンドウのタイトルバー上下マージン:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_30)
+#: config/ui/windowoutlinestyle.ui:30
+#, kde-format
+msgid "Window Outline Thickness:"
+msgstr "ウィンドウ輪郭線の太さ:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, activeWindowGroupBox)
+#: config/ui/windowoutlinestyle.ui:60
+#, kde-format
+msgid "Active Window"
+msgstr "アクティブウィンドウ"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, lockWindowOutlineStyleActive)
+#: config/ui/windowoutlinestyle.ui:85
+#, kde-format
+msgid ""
+"Lock to make Active and Inactive Thin Window Outlines have the same style"
+msgstr "アクティブと非アクティブの細いウィンドウ輪郭線を同じスタイルにするためにロック"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: config/ui/windowoutlinestyle.ui:98 config/ui/windowoutlinestyle.ui:1303
+#, kde-format
+msgid "Window Outline Style:"
+msgstr "ウィンドウ輪郭線のスタイル:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#: config/ui/windowoutlinestyle.ui:258 config/ui/windowoutlinestyle.ui:1410
+#, kde-format
+msgid "(relative to shadow opacity)"
+msgstr "(シャドウの不透明度に対する相対)"
+
+#. i18n: ectx: property (text), widget (QCheckBox, windowOutlineContrastFromColorSchemeActive)
+#. i18n: ectx: property (text), widget (QCheckBox, windowOutlineContrastFromColorSchemeInactive)
+#: config/ui/windowoutlinestyle.ui:300 config/ui/windowoutlinestyle.ui:1576
+#, kde-format
+msgid "Set contrast intensity from colour scheme "
+msgstr "コントラストの強さをカラースキームから設定 "
+
+#. i18n: ectx: property (text), widget (QLabel, label_17)
+#. i18n: ectx: property (text), widget (QLabel, label_19)
+#. i18n: ectx: property (text), widget (QLabel, label_18)
+#. i18n: ectx: property (text), widget (QLabel, label_20)
+#: config/ui/windowoutlinestyle.ui:815 config/ui/windowoutlinestyle.ui:1191
+#: config/ui/windowoutlinestyle.ui:2176 config/ui/windowoutlinestyle.ui:2404
+#, kde-format
+msgid "Custom Colour:"
+msgstr "カスタムカラー:"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, lockWindowOutlineCustomColorActive)
+#. i18n: ectx: property (toolTip), widget (QPushButton, lockWindowOutlineCustomColorActive_2)
+#: config/ui/windowoutlinestyle.ui:963 config/ui/windowoutlinestyle.ui:1101
+#, kde-format
+msgid "Lock to make Active and Inactive Custom Colours the same"
+msgstr "アクティブと非アクティブのカスタムカラーを同じにするためにロック"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleInactive)
+#: config/ui/windowoutlinestyle.ui:1245 config/ui/windowoutlinestyle.ui:1335
+#, kde-format
+msgid "Shadow colour"
+msgstr "シャドウの色"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleInactive)
+#: config/ui/windowoutlinestyle.ui:1250 config/ui/windowoutlinestyle.ui:1340
+#, kde-format
+msgid "Contrast"
+msgstr "コントラスト"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleInactive)
+#: config/ui/windowoutlinestyle.ui:1260 config/ui/windowoutlinestyle.ui:1350
+#, kde-format
+msgid "Contrast blended with accent colour"
+msgstr "コントラストをアクセントカラーでブレンド"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleInactive)
+#: config/ui/windowoutlinestyle.ui:1265 config/ui/windowoutlinestyle.ui:1355
+#, kde-format
+msgid "Custom colour"
+msgstr "カスタムカラー"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleInactive)
+#: config/ui/windowoutlinestyle.ui:1270 config/ui/windowoutlinestyle.ui:1360
+#, kde-format
+msgid "Contrast blended with custom colour"
+msgstr "コントラストをカスタムカラーでブレンド"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_7)
+#: config/ui/windowoutlinestyle.ui:1297
+#, kde-format
+msgid "Inactive Window"
+msgstr "非アクティブウィンドウ"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, lockWindowOutlineStyleInactive)
+#: config/ui/windowoutlinestyle.ui:1374
+#, kde-format
+msgid ""
+"Lock to make Inactive and Active Thin Window Outlines have the same style"
+msgstr "非アクティブとアクティブの細いウィンドウ輪郭線を同じスタイルにするためにロック"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, lockWindowOutlineCustomColorInactive)
+#. i18n: ectx: property (toolTip), widget (QPushButton, lockWindowOutlineCustomColorInactive_2)
+#: config/ui/windowoutlinestyle.ui:2204 config/ui/windowoutlinestyle.ui:2358
+#, kde-format
+msgid "Lock to make Inactive and Active Custom Colours the same"
+msgstr "非アクティブとアクティブのカスタムカラーを同じにするためにロック"

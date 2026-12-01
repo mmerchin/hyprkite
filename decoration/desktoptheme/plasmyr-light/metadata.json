@@ -1,0 +1,21 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "kde@paulmcauley.com",
+                "Name": "Paul A McAuley"
+            }
+        ],
+        "Category": "",
+        "Description": "Plasmyr Light - by Paul A McAuley",
+        "Description[fr]": "Plasmyr clair - par Paul A McAuley",
+        "EnabledByDefault": true,
+        "Id": "plasmyr-light",
+        "License": "LGPL",
+        "Name": "Plasmyr Light",
+        "Name[fr]": "Plasmyr clair",
+        "Version": "6.7",
+        "Website": "https://github.com/paulmcauley/klassy"
+    },
+    "X-Plasma-API": "5.0"
+}
