@@ -1958,6 +1958,9 @@ msgstr ""
 msgid "Select Layout - Tile"
 msgstr ""
 
+msgid "Toggle Fill"
+msgstr ""
+
 msgid "Toggle Float"
 msgstr ""
 
