@@ -114,3 +114,62 @@ test("repeating the same state does not forget again", () => {
 
   assert.equal(driver.forgets, 1);
 });
+
+test("filling a tiled window floats it over the area and tiles it on undo", () => {
+  const { WindowClass, WindowState, Rect } = setup();
+  const driver = fakeWindow(Rect);
+  const window = new WindowClass(driver);
+  const area = new Rect(12, 20, 1576, 868);
+  const floatGeometry = driver.floatGeometry;
+
+  window.state = WindowState.Tiled;
+  assert.equal(window.toggleFill(area), true);
+  assert.equal(window.state, WindowState.Floating);
+  assert.equal(driver.floatGeometry, area);
+
+  assert.equal(window.toggleFill(area), true);
+  assert.equal(window.state, WindowState.Tiled);
+  /* Floating it by hand later must not bring back the filled size. */
+  assert.equal(driver.floatGeometry, floatGeometry);
+});
+
+test("filling a floating window puts it back where it was on undo", () => {
+  const { WindowClass, WindowState, Rect } = setup();
+  const driver = fakeWindow(Rect);
+  const window = new WindowClass(driver);
+  const area = new Rect(12, 20, 1576, 868);
+
+  window.state = WindowState.Floating;
+  window.toggleFill(area);
+  assert.equal(driver.floatGeometry, area);
+
+  window.toggleFill(area);
+  assert.equal(window.state, WindowState.Floating);
+  assert.deepEqual(driver.floatGeometry, new Rect(10, 10, 800, 600));
+});
+
+test("a fill is forgotten once the window is tiled some other way", () => {
+  const { WindowClass, WindowState, Rect } = setup();
+  const driver = fakeWindow(Rect);
+  const window = new WindowClass(driver);
+  const area = new Rect(12, 20, 1576, 868);
+
+  window.state = WindowState.Tiled;
+  window.toggleFill(area);
+  window.state = WindowState.Tiled;
+
+  /* The next press fills again instead of undoing. */
+  window.toggleFill(area);
+  assert.equal(window.state, WindowState.Floating);
+  assert.equal(driver.floatGeometry, area);
+});
+
+test("a natively maximized window is not filled", () => {
+  const { WindowClass, WindowState, Rect } = setup();
+  const driver = fakeWindow(Rect);
+  const window = new WindowClass(driver);
+  window.state = WindowState.Tiled;
+  driver.maximized = true;
+
+  assert.equal(window.toggleFill(new Rect(0, 0, 10, 10)), false);
+});

@@ -4851,6 +4851,11 @@
             </item>
             <item>
              <property name="text">
+              <string>ToggleFill</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
               <string>ToggleRegister</string>
              </property>
             </item>
@@ -5169,6 +5174,11 @@
             <item>
              <property name="text">
               <string>ToggleFloatAllSC</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>ToggleFillSC</string>
              </property>
             </item>
            </widget>

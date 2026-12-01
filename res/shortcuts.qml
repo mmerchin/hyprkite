@@ -146,6 +146,13 @@ Item {
         sequence: "Meta+Shift+F";
     }
     ShortcutHandler {
+        id: toggleFill;
+
+        name: "PlasmyrToggleFill";
+        text: "Plasmyr: Toggle Fill";
+        sequence: "";
+    }
+    ShortcutHandler {
         id: nextLayout;
 
         name: "PlasmyrNextLayout";
@@ -453,6 +460,7 @@ Item {
         { name: "DecreaseSC", hdl: decrease },
         { name: "ToggleFloatSC", hdl: toggleFloat },
         { name: "ToggleFloatAllSC", hdl: floatAll },
+        { name: "ToggleFillSC", hdl: toggleFill },
         { name: "NextLayoutSC", hdl: nextLayout },
         { name: "PreviousLayoutSC", hdl: previousLayout },
         { name: "LayoutChooserSC", hdl: layoutChooser },
