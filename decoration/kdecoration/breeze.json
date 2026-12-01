@@ -1,0 +1,11 @@
+{
+    "KPlugin": {
+        "Description": "Customizable window decorations for the Plasma Desktop",
+        "EnabledByDefault": true,
+        "Name": "Plasmyr"
+    },
+    "X-KDE-ConfigModule": "kcm_plasmyrdecoration",
+    "org.kde.kdecoration3": {
+        "recommendedBorderSize": "Normal"
+    }
+}

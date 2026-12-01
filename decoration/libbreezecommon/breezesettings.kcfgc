@@ -1,0 +1,10 @@
+File=breezesettingsdata.kcfg
+ClassName=InternalSettings
+Visibility=PLASMYRCOMMON_EXPORT
+IncludeFiles=\"plasmyrcommon_export.h\"
+NameSpace=Plasmyr
+Singleton=false
+Mutators=true
+GlobalEnums=false
+#Notifiers=AlwaysShow
+UseEnumTypes=false
