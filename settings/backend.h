@@ -1,0 +1,61 @@
+/*
+    SPDX-FileCopyrightText: 2026 Mustafa Erçin <mmerchin@gmail.com>
+
+    SPDX-License-Identifier: MIT
+*/
+
+#pragma once
+
+#include <QObject>
+#include <QSet>
+#include <QTimer>
+#include <QVariant>
+#include <QtQml/qqmlregistration.h>
+
+/* Reads and writes every Plasmyr setting for the QML pages.
+ *
+ * Settings live where their owners read them: the tiling script in kwinrc
+ * [Script-plasmyr], the decoration and the application style in
+ * plasmyr/plasmyrrc, desktop effects and the decoration choice in kwinrc.
+ * Their descriptions come from the KConfigXT files the components install,
+ * so every option shows up here without being listed twice. Changes are
+ * written at once and applied after a short pause. */
+class Backend : public QObject
+{
+    Q_OBJECT
+    QML_ELEMENT
+    QML_SINGLETON
+
+public:
+    explicit Backend(QObject *parent = nullptr);
+
+    /* Groups of entries from an installed .kcfg/.xml file, located in the
+     * XDG data directories. Each entry: key, type, label, tooltip, default,
+     * min, max, choices [{name, label}]. Parameterised entries are expanded. */
+    Q_INVOKABLE QVariantList schema(const QString &dataPath, const QStringList &skipGroups = {}) const;
+
+    Q_INVOKABLE QVariant value(const QString &file, const QString &group, const QVariantMap &entry) const;
+    Q_INVOKABLE void setValue(const QString &file, const QString &group, const QVariantMap &entry, const QVariant &value);
+    Q_INVOKABLE bool isDefault(const QString &file, const QString &group, const QString &key) const;
+    Q_INVOKABLE void reset(const QString &file, const QString &group, const QString &key);
+
+    Q_INVOKABLE QString readString(const QString &file, const QString &group, const QString &key, const QString &fallback = {}) const;
+    Q_INVOKABLE void writeString(const QString &file, const QString &group, const QString &key, const QString &value);
+    Q_INVOKABLE bool readBool(const QString &file, const QString &group, const QString &key, bool fallback) const;
+    Q_INVOKABLE void writeBool(const QString &file, const QString &group, const QString &key, bool value);
+
+    /* Plasmyr's global shortcuts as [{name, keys, label}]. */
+    Q_INVOKABLE QVariantList shortcuts() const;
+    Q_INVOKABLE void run(const QString &program, const QStringList &arguments = {}) const;
+
+    Q_INVOKABLE void applyNow();
+
+Q_SIGNALS:
+    void changed();
+
+private:
+    void touched(const QString &file, const QString &group);
+
+    QTimer m_applyTimer;
+    QSet<QString> m_dirty;
+};

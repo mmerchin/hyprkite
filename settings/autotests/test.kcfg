@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0">
+  <kcfgfile name="testrc"/>
+  <group name="Main">
+    <entry name="Gap" type="Int"><label>Gap size</label><default>4</default><min>0</min><max>64</max></entry>
+    <entry name="WindowCornerRadius" type="Double"><default>3</default></entry>
+    <entry name="Outline" type="Color"><default>10,20,30</default></entry>
+    <entry name="Shape" type="Enum">
+      <choices><choice name="Square"/><choice name="RoundedRectangle"/></choices>
+      <default>Square</default>
+    </entry>
+    <entry name="Colors$(Which)" type="Enum">
+      <parameter name="Which" type="Enum"><values><value>Inactive</value><value>Active</value></values></parameter>
+      <choices><choice name="Plain"/><choice name="Accent"/></choices>
+      <default param="Active">Accent</default>
+      <default param="Inactive">Plain</default>
+    </entry>
+  </group>
+  <group name="Skipped"><entry name="Hidden" type="Bool"><default>false</default></entry></group>
+</kcfg>

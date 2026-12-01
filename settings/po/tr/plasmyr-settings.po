@@ -1,0 +1,213 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: plasmyr-settings\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Application Style"
+msgstr "Uygulama Stili"
+
+msgid "Arranges windows automatically, like Hyprland."
+msgstr "Pencereleri Hyprland gibi kendiliğinden yerleştirir."
+
+msgid "Based on Krohnkite and Klassy"
+msgstr "Krohnkite ve Klassy temelinde"
+
+msgid "Binary Tree (Dwindle) layout"
+msgstr "İkili Ağaç (Dwindle) düzeni"
+
+msgid "Buttons, scroll bars and frames inside applications. Takes effect in newly started applications. Off: Breeze."
+msgstr "Uygulamaların içindeki düğmeler, kaydırma çubukları ve çerçeveler. Yeni açılan uygulamalarda geçerli olur. Kapalıyken: Breeze."
+
+msgid "☕ Buy Me a Coffee"
+msgstr "☕ Bir Kahve Ismarla"
+
+msgid "Cascade layout"
+msgstr "Basamaklı düzen"
+
+msgid "Clip effect"
+msgstr "Kesme efekti"
+
+msgid "Columns layout"
+msgstr "Sütunlar düzeni"
+
+msgid "Common settings"
+msgstr "Sık kullanılan ayarlar"
+
+msgid "Components"
+msgstr "Bileşenler"
+
+msgid "Dock"
+msgstr "Dock"
+
+msgid "Edit Shortcuts…"
+msgstr "Kısayolları Düzenle…"
+
+msgid "Every other option is on the Tiling, Window Decoration and Application Style pages. Changes apply at once."
+msgstr "Diğer bütün seçenekler Döşeme, Pencere Dekorasyonu ve Uygulama Stili sayfalarında. Değişiklikler hemen uygulanır."
+
+msgid "Exceptions and Presets…"
+msgstr "İstisnalar ve Hazır Ayarlar…"
+
+msgid "Floating layout"
+msgstr "Yüzen düzen"
+
+msgid "Floating windows"
+msgstr "Yüzen pencereler"
+
+msgid "Focus and pointer"
+msgstr "Odak ve imleç"
+
+msgid "Gaps and window size"
+msgstr "Boşluklar ve pencere boyutu"
+
+msgid "If you found this tool useful and want me to continue developing it, you can buy me a coffee!"
+msgstr "Eğer bu araç işinize yaradıysa ve geliştirmeye devam etmemi istiyorsanız, bana bir kahve ısmarlayabilirsiniz!"
+
+msgid "Lets tiles crop windows that will not shrink to fit, instead of leaving them larger than their tile."
+msgstr "Sığacak kadar küçülmeyen pencereleri döşemesinden taşırmak yerine keser."
+
+msgid "Logging"
+msgstr "Günlük"
+
+msgid "Monocle layout"
+msgstr "Monocle düzeni"
+
+msgid "No Plasmyr shortcuts yet"
+msgstr "Henüz Plasmyr kısayolu yok"
+
+msgid "No setting matches the search"
+msgstr "Aramaya uyan ayar yok"
+
+msgid "Not set"
+msgstr "Atanmamış"
+
+msgid "Other"
+msgstr "Diğer"
+
+msgid "Overview"
+msgstr "Genel Bakış"
+
+msgid "Per-application exceptions and presets have their own editor."
+msgstr "Uygulamaya özel istisnaların ve hazır ayarların kendi düzenleyicisi var."
+
+msgid "Plasmyr application style"
+msgstr "Plasmyr uygulama stili"
+
+msgid "Plasmyr is built on <a href=\"https://codeberg.org/anametologin/Krohnkite\">Krohnkite</a> by Eon S. Jeon and anametologin (MIT) and <a href=\"https://github.com/paulmcauley/klassy\">Klassy</a> by Paul A McAuley (GPL). Thank you!"
+msgstr "Plasmyr, Eon S. Jeon ve anametologin'in <a href=\"https://codeberg.org/anametologin/Krohnkite\">Krohnkite</a> (MIT) ve Paul A McAuley'nin <a href=\"https://github.com/paulmcauley/klassy\">Klassy</a> (GPL) projeleri üzerine kuruludur. Teşekkürler!"
+
+msgid "Plasmyr Settings"
+msgstr "Plasmyr Ayarları"
+
+msgid "Plasmyr window decoration"
+msgstr "Plasmyr pencere dekorasyonu"
+
+msgid "Quarter layout"
+msgstr "Çeyrek düzeni"
+
+msgid "Refresh"
+msgstr "Yenile"
+
+msgid "Reset to default"
+msgstr "Varsayılana döndür"
+
+msgid "Scan the code with your phone to open the page."
+msgstr "Sayfayı açmak için kodu telefonunuzla okutun."
+
+msgid "Screens and desktops"
+msgstr "Ekranlar ve masaüstleri"
+
+msgid "Scrolling layout"
+msgstr "Kaydırmalı düzen"
+
+msgid "Shortcut behaviour"
+msgstr "Kısayol davranışı"
+
+msgid "Shortcuts"
+msgstr "Kısayollar"
+
+msgid "Spiral layout"
+msgstr "Sarmal düzen"
+
+msgid "Spread layout"
+msgstr "Yayılmış düzen"
+
+msgid "Stacked layout"
+msgstr "Yığın düzeni"
+
+msgid "Stair layout"
+msgstr "Merdiven düzeni"
+
+msgid "Support"
+msgstr "Destek"
+
+msgid "Support Plasmyr Development"
+msgstr "Plasmyr'ı Geliştirmeme Destek Olun"
+
+msgid "They appear after tiling has been switched on once."
+msgstr "Döşeme bir kez açıldıktan sonra görünürler."
+
+msgid "This component is not installed"
+msgstr "Bu bileşen kurulu değil"
+
+msgid "Three Column layout"
+msgstr "Üç Sütun düzeni"
+
+msgid "Tile layout"
+msgstr "Döşeme düzeni"
+
+msgid "Tiling"
+msgstr "Döşeme"
+
+msgid "Tiling, window decoration, application style and shortcuts in one place"
+msgstr "Döşeme, pencere dekorasyonu, uygulama stili ve kısayollar tek yerde"
+
+msgid "Title bars, borders, rounded corners and the window outline. Off: Breeze."
+msgstr "Başlık çubukları, kenarlıklar, yuvarlak köşeler ve pencere çerçevesi. Kapalıyken: Breeze."
+
+msgid "Window Decoration"
+msgstr "Pencere Dekorasyonu"
+
+msgid "Window rules"
+msgstr "Pencere kuralları"
+
+msgid "Search %1 settings"
+msgstr "%1 ayarda ara"
+
+msgid "Search %1 shortcuts"
+msgstr "%1 kısayolda ara"
+
+msgid "Could not find %1. Reinstall the Plasmyr package."
+msgstr "%1 bulunamadı. Plasmyr paketini yeniden kurun."
+
+msgid "General"
+msgstr "Genel"
+
+msgid "Title bar and buttons"
+msgstr "Başlık çubuğu ve düğmeler"
+
+msgid "System icons"
+msgstr "Sistem simgeleri"
+
+msgid "Button size and spacing"
+msgstr "Düğme boyutu ve aralığı"
+
+msgid "Button colors"
+msgstr "Düğme renkleri"
+
+msgid "Button behaviour"
+msgstr "Düğme davranışı"
+
+msgid "Title bar spacing"
+msgstr "Başlık çubuğu aralığı"
+
+msgid "Title bar opacity"
+msgstr "Başlık çubuğu saydamlığı"
+
+msgid "Window outline"
+msgstr "Pencere çerçevesi"
+
+msgid "Shadow"
+msgstr "Gölge"
