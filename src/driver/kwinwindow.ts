@@ -436,7 +436,10 @@ class DriverWindow implements IDriverWindow {
    * snaps to its own steps), so only the position has to match, within
    * `tolerance` pixels.
    */
-  public isGeometryApplied(tolerance: number = 1): boolean {
+  public isGeometryApplied(
+    tolerance: number = 1,
+    withSize: boolean = false,
+  ): boolean {
     const requested = this.lastRequestedGeometry;
     if (
       requested === null ||
@@ -445,9 +448,25 @@ class DriverWindow implements IDriverWindow {
       return true;
     try {
       const frame = this.window.frameGeometry;
-      const applied =
+      let applied =
         Math.abs(frame.x - requested.x) < tolerance &&
         Math.abs(frame.y - requested.y) < tolerance;
+      if (applied && withSize) {
+        /* A window reopened in the corner of its tile already sits at the
+         * requested position while it still has the size it was closed
+         * with. Compare the size too, within what its hints allow. */
+        const min = this.window.minSize;
+        const max = this.window.maxSize;
+        const fit = (value: number, low: number, high: number) =>
+          Math.max(low, high > 0 ? Math.min(value, high) : value);
+        applied =
+          Math.abs(
+            frame.width - fit(requested.width, min.width, max.width),
+          ) < tolerance &&
+          Math.abs(
+            frame.height - fit(requested.height, min.height, max.height),
+          ) < tolerance;
+      }
       LOG?.send(
         LogModules.window,
         "isGeometryApplied",

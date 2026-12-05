@@ -388,7 +388,13 @@ class KWinDriver implements IDriverContext {
   private _revealIfGeometryApplied(window: WindowClass): void {
     if (!window.window.isRevealPending) return;
     const caption = window.window.windowCaption;
-    if (window.window.isGeometryApplied()) this._revealWhenSettled(window);
+    if (
+      window.window.isGeometryApplied(
+        KWinDriver.NEW_WINDOW_REVEAL_TOLERANCE,
+        true,
+      )
+    )
+      this._revealWhenSettled(window);
     else
       LOG?.send(
         LogModules.newWindowAdded,
@@ -410,13 +416,15 @@ class KWinDriver implements IDriverContext {
    *
    * Not any change reveals it: a client such as Dolphin first shifts its
    * frame by a few pixels at the size it was last closed with, and showing it
-   * then is exactly what hiding is for. The tolerance covers a client-snapped
-   * size, which shifts the gravity-based result by a few pixels.
+   * then is exactly what hiding is for, and a window reopened in the corner
+   * of its tile is already in place at that old size. The tolerance covers a
+   * client-snapped size, which shifts the gravity-based result by a few
+   * pixels.
    */
   private _onHiddenWindowChanged(window: WindowClass): void {
     const driverWindow = window.window;
     if (!driverWindow.isRevealPending) return;
-    if (driverWindow.isGeometryApplied(KWinDriver.NEW_WINDOW_REVEAL_TOLERANCE)) {
+    if (driverWindow.isGeometryApplied(KWinDriver.NEW_WINDOW_REVEAL_TOLERANCE, true)) {
       this._revealWhenSettled(window);
     } else {
       /* A window that left its place again must not be shown by a wait
@@ -441,7 +449,7 @@ class KWinDriver implements IDriverContext {
       if (driverWindow.revealToken !== token || !driverWindow.isRevealPending)
         return;
       if (
-        !driverWindow.isGeometryApplied(KWinDriver.NEW_WINDOW_REVEAL_TOLERANCE)
+        !driverWindow.isGeometryApplied(KWinDriver.NEW_WINDOW_REVEAL_TOLERANCE, true)
       )
         return;
       LOG?.send(
