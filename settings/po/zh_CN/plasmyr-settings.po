@@ -163,6 +163,17 @@ msgid ""
 "larger than their tile."
 msgstr "允许平铺区域裁剪无法缩小到合适尺寸的窗口，而不是让窗口超出其平铺区域。"
 
+msgid "Window motion"
+msgstr "窗口动效"
+
+msgid ""
+"Windows slide to their new places instead of jumping, also while another "
+"window is dragged. Turns off the Geometry Change effect, which would animate "
+"them twice."
+msgstr ""
+"窗口平滑移动到新位置而不是跳变，拖动其他窗口时也是如此。会关闭 Geometry "
+"Change 效果，以免窗口被动画两次。"
+
 msgid "Plasmyr window decoration"
 msgstr "Plasmyr 窗口装饰"
 
@@ -799,6 +810,20 @@ msgstr "启用日志筛选器"
 
 msgid "Specify a comma separated list of filters"
 msgstr "指定逗号分隔的筛选器列表"
+
+msgid "Window motion duration"
+msgstr "窗口动效时长"
+
+msgid ""
+"How long a window takes to slide and resize into its new place, in "
+"milliseconds. 0 turns the animation off."
+msgstr "窗口滑动并调整到新位置所需的时间，单位为毫秒。0 表示关闭动画。"
+
+msgid "Windows without motion"
+msgstr "无动效的窗口"
+
+msgid "Comma-separated window classes that move without animation."
+msgstr "以逗号分隔的窗口类，这些窗口移动时没有动画。"
 
 msgid "Look and feel set"
 msgstr "外观风格集"

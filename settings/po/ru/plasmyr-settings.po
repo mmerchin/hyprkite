@@ -169,6 +169,18 @@ msgstr ""
 "Позволяет плиткам обрезать окна, которые не уменьшаются до нужного размера, "
 "вместо того чтобы оставлять их больше плитки."
 
+msgid "Window motion"
+msgstr "Движение окон"
+
+msgid ""
+"Windows slide to their new places instead of jumping, also while another "
+"window is dragged. Turns off the Geometry Change effect, which would animate "
+"them twice."
+msgstr ""
+"Окна плавно перемещаются на новое место вместо скачка, в том числе пока "
+"перетаскивается другое окно. Отключает эффект Geometry Change, который "
+"анимировал бы их дважды."
+
 msgid "Plasmyr window decoration"
 msgstr "Оформление окон Plasmyr"
 
@@ -899,6 +911,22 @@ msgstr "Включить фильтры журнала"
 
 msgid "Specify a comma separated list of filters"
 msgstr "Список фильтров через запятую"
+
+msgid "Window motion duration"
+msgstr "Длительность движения окон"
+
+msgid ""
+"How long a window takes to slide and resize into its new place, in "
+"milliseconds. 0 turns the animation off."
+msgstr ""
+"Сколько миллисекунд окно перемещается и меняет размер на новом месте. 0 "
+"отключает анимацию."
+
+msgid "Windows without motion"
+msgstr "Окна без движения"
+
+msgid "Comma-separated window classes that move without animation."
+msgstr "Классы окон через запятую, которые перемещаются без анимации."
 
 msgid "Look and feel set"
 msgstr "Набор оформления"

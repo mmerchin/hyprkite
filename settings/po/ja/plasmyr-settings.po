@@ -166,6 +166,18 @@ msgstr ""
 "縮小に応じないウィンドウをタイルより大きいまま残さず、タイルの大きさに切り取"
 "れるようにします。"
 
+msgid "Window motion"
+msgstr "ウィンドウの動き"
+
+msgid ""
+"Windows slide to their new places instead of jumping, also while another "
+"window is dragged. Turns off the Geometry Change effect, which would animate "
+"them twice."
+msgstr ""
+"ウィンドウは新しい位置へ瞬間移動せずに滑らかに移動します。別のウィンドウをド"
+"ラッグしている間も同様です。二重にアニメーションしないよう Geometry Change 効"
+"果をオフにします。"
+
 msgid "Plasmyr window decoration"
 msgstr "Plasmyr ウィンドウの飾り"
 
@@ -865,6 +877,22 @@ msgstr "ログフィルタを有効にする"
 
 msgid "Specify a comma separated list of filters"
 msgstr "フィルタをカンマ区切りのリストで指定"
+
+msgid "Window motion duration"
+msgstr "ウィンドウの動きの長さ"
+
+msgid ""
+"How long a window takes to slide and resize into its new place, in "
+"milliseconds. 0 turns the animation off."
+msgstr ""
+"ウィンドウが新しい位置へ滑らかに移動しサイズを変えるまでの時間（ミリ秒）。0 "
+"でアニメーションをオフにします。"
+
+msgid "Windows without motion"
+msgstr "動きのないウィンドウ"
+
+msgid "Comma-separated window classes that move without animation."
+msgstr "アニメーションなしで移動するウィンドウクラス（カンマ区切り）。"
 
 msgid "Look and feel set"
 msgstr "外観のセット"

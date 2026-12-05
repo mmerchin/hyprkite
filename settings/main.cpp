@@ -64,6 +64,7 @@ int main(int argc, char **argv)
 
     if (parser.isSet(dumpStrings)) {
         const QStringList texts = Backend::translatableStrings({QStringLiteral("kwin/scripts/plasmyr/contents/config/main.xml"),
+                                                                QStringLiteral("kwin/effects/plasmyrmotion/contents/config/main.xml"),
                                                                 QStringLiteral("config.kcfg/plasmyr-decoration.kcfg"),
                                                                 QStringLiteral("config.kcfg/plasmyr.kcfg")});
         for (QString text : texts) {
