@@ -245,7 +245,53 @@ test('a pending client commit is covered by a reveal timeout', () => {
   assert.equal(timers.length, 1);
   assert.equal(timers[0].timeout, 1000);
 
+  /* The client answered with a geometry of its own: show it. */
+  window.window.revealToken = 1;
   timers[0].func();
+  assert.equal(revealed, 1);
+});
+
+test('a client that has not committed anything yet gets until the busy timeout', () => {
+  const KWinDriver = loadKWinDriver();
+  const driver = Object.create(KWinDriver.prototype);
+  const timers = [];
+  driver.setTimeout = (func, timeout) => timers.push({ func, timeout });
+  let revealed = 0;
+  let applied = false;
+  const window = {
+    window: {
+      isRevealPending: true,
+      isGeometryApplied: () => applied,
+      reveal: () => revealed++,
+    },
+  };
+
+  /* GIMP's main window stays silent for most of a second. */
+  driver._revealIfGeometryApplied(window);
+  timers.shift().func();
+  assert.equal(revealed, 0);
+  assert.equal(timers[0].timeout, 250);
+
+  /* It never answers: shown once the busy timeout is over. */
+  let elapsed = 1250;
+  while (timers.length > 0 && revealed === 0) {
+    timers.shift().func();
+    elapsed += 250;
+  }
+  assert.equal(revealed, 1);
+  assert.equal(elapsed, 3250);
+
+  /* One that answers in time is shown by the settle wait instead. */
+  revealed = 0;
+  window.window.isRevealPending = true;
+  window.window.revealToken = 0;
+  timers.length = 0;
+  driver._revealIfGeometryApplied(window);
+  timers.shift().func();
+  applied = true;
+  driver._onHiddenWindowChanged(window);
+  const settle = timers.find((timer) => timer.timeout === 150);
+  settle.func();
   assert.equal(revealed, 1);
 });
 
@@ -312,4 +358,25 @@ test('a window reopened in the corner of its tile at its old size is not placed 
   window.lastRequestedGeometry = new Rect(11, 52, 300, 1386);
   window.window.frameGeometry = { x: 11, y: 52, width: 450, height: 1386 };
   assert.equal(window.isGeometryApplied(16, true), true);
+});
+
+test('a window of fixed client size counts as placed at that size plus its decoration', () => {
+  const { Rect } = loadDriverWindow();
+  const window = newWindow();
+  /* Obsidian's vault picker: an 800x650 client in an 808x684 frame. */
+  window.window.minSize = { width: 800, height: 650 };
+  window.window.maxSize = { width: 800, height: 650 };
+  window.window.frameGeometry = { x: 876, y: 458, width: 808, height: 684 };
+  window.window.clientGeometry = { x: 880, y: 488, width: 800, height: 650 };
+  window.lastRequestedGeometry = new Rect(876, 458, 1259, 775);
+  assert.equal(window.isGeometryApplied(16, true), true);
+
+  /* Plasmyr may already clip its request to the client-size hint. */
+  window.lastRequestedGeometry = new Rect(876, 458, 800, 650);
+  assert.equal(window.isGeometryApplied(16, true), true);
+
+  /* The old size of a resizable window still does not count. */
+  window.window.maxSize = { width: 0, height: 0 };
+  window.lastRequestedGeometry = new Rect(876, 458, 1259, 775);
+  assert.equal(window.isGeometryApplied(16, true), false);
 });
