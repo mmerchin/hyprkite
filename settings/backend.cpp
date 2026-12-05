@@ -383,10 +383,15 @@ void Backend::applyNow()
             } else {
                 call(QStringLiteral("/Scripting"), QStringLiteral("org.kde.kwin.Scripting"), QStringLiteral("unloadScript"), {QStringLiteral("plasmyr")});
             }
-            call(QStringLiteral("/Effects"),
-                 QStringLiteral("org.kde.kwin.Effects"),
-                 plugins.readEntry("plasmyrclipEnabled", true) ? QStringLiteral("loadEffect") : QStringLiteral("unloadEffect"),
-                 {QStringLiteral("plasmyrclip")});
+            const auto effect = [&plugins, &call](const QString &id, bool byDefault) {
+                call(QStringLiteral("/Effects"),
+                     QStringLiteral("org.kde.kwin.Effects"),
+                     plugins.readEntry(id + QLatin1String("Enabled"), byDefault) ? QStringLiteral("loadEffect") : QStringLiteral("unloadEffect"),
+                     {id});
+            };
+            effect(QStringLiteral("plasmyrclip"), true);
+            effect(QStringLiteral("plasmyrmotion"), true);
+            effect(QStringLiteral("kwin4_effect_geometry_change"), false);
             reconfigure = true;
         } else if (file == kwinrc) {
             reconfigure = true;

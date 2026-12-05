@@ -151,12 +151,19 @@ class TilingController {
     const draggingRect = toRect(windowRect);
     const mousePointer: QPoint =
       ctx.cursorPosition || draggingRect.activationPoint;
-    /* The middle of the dragged window horizontally, the cursor vertically.
-     * A window can cross to an adjacent output before the cursor does, so on
-     * a side with a neighboring monitor the dock zone must be tested against
-     * the window rather than the pointer. */
+    /* The window keeps its size while it is dragged, so the zones are tested
+     * against a quarter-screen block at its top left corner: a wide window
+     * would otherwise have to be pulled half its width past an edge.
+     * Horizontally the middle of that block, vertically the cursor. A window
+     * can cross to an adjacent output before the cursor does, so on a side
+     * with a neighboring monitor the dock zone must be tested against the
+     * window rather than the pointer. */
+    const dragWidth = Math.min(
+      draggingRect.width,
+      Math.max(window.minSize.width, workingArea.width * 0.25),
+    );
     const middlePointer: QPoint = {
-      x: draggingRect.center.x,
+      x: draggingRect.x + dragWidth / 2,
       y: mousePointer.y,
     };
     const getNeighbors = (srf: ISurface) => ({
@@ -191,15 +198,8 @@ class TilingController {
       };
     };
     if (this.dragAction === null) {
-      window.window.commit(
-        ctx,
-        new Rect(
-          window.actualGeometry.x,
-          window.actualGeometry.y,
-          Math.max(window.minSize.width, workingArea.width * 0.25),
-          Math.max(window.minSize.height, workingArea.height * 0.25),
-        ),
-      );
+      /* The window keeps the size it had when the drag started and gets the
+       * size of its new place only once it is dropped. */
       this.dragAction = getDragAction();
     }
     // 100 milliseconds - min interval between run this function

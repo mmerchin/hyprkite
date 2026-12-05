@@ -16,6 +16,7 @@ Kirigami.ScrollablePage {
     title: i18n("Overview")
 
     readonly property string tilingSchema: "kwin/scripts/plasmyr/contents/config/main.xml"
+    readonly property string motionSchema: "kwin/effects/plasmyrmotion/contents/config/main.xml"
     readonly property string decorationSchema: "config.kcfg/plasmyr-decoration.kcfg"
 
     readonly property var blank: ({ key: "", type: "", label: "", tooltip: "", defaultValue: "", choices: [] })
@@ -59,9 +60,10 @@ Kirigami.ScrollablePage {
         id: common
         required property string schemaPath
         required property string key
+        property string configGroup: "Script-plasmyr"
         readonly property var found: page.findEntry(schemaPath, key)
         visible: found !== null
-        group: found ? (file === "kwinrc" ? "Script-plasmyr" : found.group) : ""
+        group: found ? (file === "kwinrc" ? configGroup : found.group) : ""
         entry: found ? found.entry : page.blank
     }
 
@@ -135,6 +137,17 @@ Kirigami.ScrollablePage {
                 onToggled: on => Backend.writeBool("kwinrc", "Plugins", "plasmyrclipEnabled", on)
             }
             Toggle {
+                text: i18n("Window motion")
+                description: i18n("Windows slide to their new places instead of jumping, also while another window is dragged. Turns off the Geometry Change effect, which would animate them twice.")
+                checked: Backend.readBool("kwinrc", "Plugins", "plasmyrmotionEnabled", true)
+                onToggled: on => {
+                    if (on) {
+                        Backend.writeBool("kwinrc", "Plugins", "kwin4_effect_geometry_changeEnabled", false);
+                    }
+                    Backend.writeBool("kwinrc", "Plugins", "plasmyrmotionEnabled", on);
+                }
+            }
+            Toggle {
                 readonly property bool active: Backend.readString("kwinrc", "org.kde.kdecoration2", "library", "org.kde.breeze") === "org.kde.plasmyr"
                 text: i18n("Plasmyr window decoration")
                 description: i18n("Title bars, borders, rounded corners and the window outline. Off: Breeze.")
@@ -153,6 +166,7 @@ Kirigami.ScrollablePage {
 
             EntryRow { section: i18n("Common settings"); file: ""; group: ""; entry: page.blank }
 
+            Common { file: "kwinrc"; schemaPath: page.motionSchema; configGroup: "Effect-plasmyrmotion"; key: "Duration" }
             Common { file: "kwinrc"; schemaPath: page.tilingSchema; key: "screenGapBetween" }
             Common { file: "kwinrc"; schemaPath: page.tilingSchema; key: "screenGapTop" }
             Common { file: "kwinrc"; schemaPath: page.tilingSchema; key: "screenGapBottom" }
