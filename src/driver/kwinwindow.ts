@@ -441,10 +441,7 @@ class DriverWindow implements IDriverWindow {
     withSize: boolean = false,
   ): boolean {
     const requested = this.lastRequestedGeometry;
-    if (
-      requested === null ||
-      (requested.width === 0 && requested.height === 0)
-    )
+    if (requested === null || (requested.width === 0 && requested.height === 0))
       return true;
     try {
       const frame = this.window.frameGeometry;
@@ -457,15 +454,24 @@ class DriverWindow implements IDriverWindow {
          * with. Compare the size too, within what its hints allow. */
         const min = this.window.minSize;
         const max = this.window.maxSize;
-        const fit = (value: number, low: number, high: number) =>
-          Math.max(low, high > 0 ? Math.min(value, high) : value);
+        const client = this.window.clientGeometry ?? frame;
         applied =
-          Math.abs(
-            frame.width - fit(requested.width, min.width, max.width),
-          ) < tolerance &&
-          Math.abs(
-            frame.height - fit(requested.height, min.height, max.height),
-          ) < tolerance;
+          DriverWindow.isSizeApplied(
+            frame.width,
+            client.width,
+            requested.width,
+            min.width,
+            max.width,
+            tolerance,
+          ) &&
+          DriverWindow.isSizeApplied(
+            frame.height,
+            client.height,
+            requested.height,
+            min.height,
+            max.height,
+            tolerance,
+          );
       }
       LOG?.send(
         LogModules.window,
@@ -482,6 +488,32 @@ class DriverWindow implements IDriverWindow {
       );
       return false;
     }
+  }
+
+  /**
+   * Whether one dimension of a frame has the requested size as far as the
+   * window's hints allow.
+   *
+   * The hints are client sizes while the request is a frame size, and a
+   * request may itself already be clipped to a client-size hint. A window
+   * held at one of its hints in the direction of the request has therefore
+   * reached it too; otherwise a fixed-size window such as a splash screen
+   * would never count as placed.
+   */
+  private static isSizeApplied(
+    frame: number,
+    client: number,
+    requested: number,
+    min: number,
+    max: number,
+    tolerance: number,
+  ): boolean {
+    const deco = frame - client;
+    const high = max > 0 ? max : Infinity;
+    const expected = Math.max(min, Math.min(requested - deco, high)) + deco;
+    if (Math.abs(frame - expected) < tolerance) return true;
+    if (Math.abs(client - high) < 1 && requested >= high) return true;
+    return Math.abs(client - min) < 1 && requested <= frame;
   }
 
   /** Restore only window properties that this driver instance managed. */

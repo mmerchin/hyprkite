@@ -401,14 +401,48 @@ class KWinDriver implements IDriverContext {
         "newWindowRevealPending",
         `window: caption:${caption} waiting for the client commit`,
       );
-    this.setTimeout(() => {
-      LOG?.send(
-        LogModules.newWindowAdded,
-        "newWindowRevealTimeout",
-        `window: caption:${caption}`,
-      );
-      window.window.reveal();
-    }, KWinDriver.NEW_WINDOW_REVEAL_TIMEOUT_MS);
+    this._revealOnTimeout(window, KWinDriver.NEW_WINDOW_REVEAL_TIMEOUT_MS);
+  }
+  /**
+   * Safety net for a hidden new window that never reaches its place.
+   *
+   * A window that answered with a geometry of its own is shown once the
+   * timeout is over. A window that has not committed anything yet is only
+   * busy: GIMP takes most of a second to start drawing its main window, and
+   * showing it then would show the size it was closed with. Such a window
+   * gets until the busy timeout.
+   */
+  private _revealOnTimeout(window: WindowClass, elapsed: number): void {
+    const driverWindow = window.window;
+    const token = driverWindow.revealToken ?? 0;
+    this.setTimeout(
+      () => {
+        if (!driverWindow.isRevealPending) return;
+        if (
+          (driverWindow.revealToken ?? 0) === token &&
+          !driverWindow.isGeometryApplied(
+            KWinDriver.NEW_WINDOW_REVEAL_TOLERANCE,
+            true,
+          ) &&
+          elapsed < KWinDriver.NEW_WINDOW_BUSY_TIMEOUT_MS
+        ) {
+          this._revealOnTimeout(
+            window,
+            elapsed + KWinDriver.NEW_WINDOW_BUSY_STEP_MS,
+          );
+          return;
+        }
+        LOG?.send(
+          LogModules.newWindowAdded,
+          "newWindowRevealTimeout",
+          `window: caption:${driverWindow.windowCaption}`,
+        );
+        driverWindow.reveal();
+      },
+      elapsed === KWinDriver.NEW_WINDOW_REVEAL_TIMEOUT_MS
+        ? KWinDriver.NEW_WINDOW_REVEAL_TIMEOUT_MS
+        : KWinDriver.NEW_WINDOW_BUSY_STEP_MS,
+    );
   }
   /**
    * A hidden new window changed its frame or buffer: wait for it to settle if
@@ -424,7 +458,12 @@ class KWinDriver implements IDriverContext {
   private _onHiddenWindowChanged(window: WindowClass): void {
     const driverWindow = window.window;
     if (!driverWindow.isRevealPending) return;
-    if (driverWindow.isGeometryApplied(KWinDriver.NEW_WINDOW_REVEAL_TOLERANCE, true)) {
+    if (
+      driverWindow.isGeometryApplied(
+        KWinDriver.NEW_WINDOW_REVEAL_TOLERANCE,
+        true,
+      )
+    ) {
       this._revealWhenSettled(window);
     } else {
       /* A window that left its place again must not be shown by a wait
@@ -449,7 +488,10 @@ class KWinDriver implements IDriverContext {
       if (driverWindow.revealToken !== token || !driverWindow.isRevealPending)
         return;
       if (
-        !driverWindow.isGeometryApplied(KWinDriver.NEW_WINDOW_REVEAL_TOLERANCE, true)
+        !driverWindow.isGeometryApplied(
+          KWinDriver.NEW_WINDOW_REVEAL_TOLERANCE,
+          true,
+        )
       )
         return;
       LOG?.send(
@@ -1918,6 +1960,8 @@ class KWinDriver implements IDriverContext {
   private static readonly NEW_WINDOW_REVEAL_TIMEOUT_MS = 1000;
   private static readonly NEW_WINDOW_REVEAL_TOLERANCE = 16;
   private static readonly NEW_WINDOW_SETTLE_MS = 150;
+  private static readonly NEW_WINDOW_BUSY_TIMEOUT_MS = 3000;
+  private static readonly NEW_WINDOW_BUSY_STEP_MS = 250;
   private static readonly NEW_WINDOW_LANDING_TIMEOUT_MS = 3000;
   /* Delay between the settled layout and the move. The move goes through DBus
    * and runs after the layout pass has returned either way; the delay only
