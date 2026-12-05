@@ -432,9 +432,10 @@ class DriverWindow implements IDriverWindow {
    * A pure move is applied immediately, but a move that comes with a size
    * change waits until the client acknowledges the xdg configure and commits
    * a new buffer. The client may legitimately settle on another size (it
-   * snaps to its own steps), so only the position has to match.
+   * snaps to its own steps), so only the position has to match, within
+   * `tolerance` pixels.
    */
-  public isGeometryApplied(): boolean {
+  public isGeometryApplied(tolerance: number = 1): boolean {
     const requested = this.lastRequestedGeometry;
     if (
       requested === null ||
@@ -444,8 +445,8 @@ class DriverWindow implements IDriverWindow {
     try {
       const frame = this.window.frameGeometry;
       const applied =
-        Math.abs(frame.x - requested.x) < 1 &&
-        Math.abs(frame.y - requested.y) < 1;
+        Math.abs(frame.x - requested.x) < tolerance &&
+        Math.abs(frame.y - requested.y) < tolerance;
       LOG?.send(
         LogModules.window,
         "isGeometryApplied",

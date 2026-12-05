@@ -1870,7 +1870,8 @@ class KWinDriver implements IDriverContext {
   private static readonly INTERACTIVE_POINTER_GRACE_MS = 500;
   /* Upper bound for a new window to become visible when its show depends on
    * the client acknowledging the configure; see _revealIfGeometryApplied(). */
-  private static readonly NEW_WINDOW_REVEAL_TIMEOUT_MS = 500;
+  private static readonly NEW_WINDOW_REVEAL_TIMEOUT_MS = 1000;
+  private static readonly NEW_WINDOW_REVEAL_TOLERANCE = 16;
   private static readonly NEW_WINDOW_LANDING_TIMEOUT_MS = 3000;
   /* Delay between the settled layout and the move. The move goes through DBus
    * and runs after the layout pass has returned either way; the delay only
@@ -2135,10 +2136,14 @@ class KWinDriver implements IDriverContext {
       if (!client || client.deleted) return;
       /* KWin applies a size-changing geometry request only when the client
        * commits after acknowledging the xdg configure. A new window stays
-       * hidden until the first applied frame geometry; the exact position is
-       * not compared, because a client-snapped size shifts the gravity-based
-       * result by a few pixels. */
+       * hidden until its frame reaches the requested position. Not any frame
+       * change: a client such as Dolphin first shifts its frame by a few
+       * pixels at the size it was last closed with, and showing it then is
+       * exactly what hiding is for. The tolerance covers a client-snapped
+       * size, which shifts the gravity-based result by a few pixels. */
       if (!window.window.isRevealPending) return;
+      if (!window.window.isGeometryApplied(KWinDriver.NEW_WINDOW_REVEAL_TOLERANCE))
+        return;
       LOG?.send(
         LogModules.newWindowAdded,
         "newWindowRevealed",

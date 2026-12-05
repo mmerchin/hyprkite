@@ -209,7 +209,7 @@ test('a pending client commit is covered by a reveal timeout', () => {
 
   assert.equal(revealed, 0);
   assert.equal(timers.length, 1);
-  assert.equal(timers[0].timeout, 500);
+  assert.equal(timers[0].timeout, 1000);
 
   timers[0].func();
   assert.equal(revealed, 1);
@@ -233,4 +233,28 @@ test('a window that is not hidden is left alone', () => {
 
   assert.equal(revealed, 0);
   assert.equal(timers.length, 0);
+});
+
+test('a few pixels off the requested position count as applied only with a tolerance', () => {
+  const { Rect } = loadDriverWindow();
+  const window = newWindow();
+  window.lastRequestedGeometry = new Rect(1172, 56, 1143, 1386);
+
+  /* Dolphin first shifts its frame at the size it was closed with. */
+  window.window.frameGeometry = { x: 11, y: 52, width: 2304, height: 1386 };
+  assert.equal(window.isGeometryApplied(16), false);
+
+  /* A client-snapped size moves the gravity-based position a little. */
+  window.window.frameGeometry = { x: 1175, y: 58, width: 1137, height: 1382 };
+  assert.equal(window.isGeometryApplied(), false);
+  assert.equal(window.isGeometryApplied(16), true);
+});
+
+test('a frame change reveals a new window only once it reached its place', () => {
+  const driver = fs.readFileSync(path.join(ROOT, 'src/driver/kwindriver.ts'), 'utf8');
+  const handler = driver.match(
+    /client\.frameGeometryChanged, \(\) => \{[\s\S]*?window\.window\.reveal\(\);/,
+  );
+  assert.ok(handler, 'reveal on frame change missing');
+  assert.match(handler[0], /isGeometryApplied\(/);
 });

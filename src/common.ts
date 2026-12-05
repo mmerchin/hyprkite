@@ -219,7 +219,7 @@ interface IDriverWindow {
   hideUntilGeometryApplied(): void;
   readonly isRevealPending: boolean;
   reveal(): void;
-  isGeometryApplied(): boolean;
+  isGeometryApplied(tolerance?: number): boolean;
   isAlive(): boolean;
   /** Whether a tiled window larger than its tile can be clipped to it. */
   readonly canClip?: boolean;
