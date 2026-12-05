@@ -292,3 +292,24 @@ test('a frame change reveals a new window only once it reached its place', () =>
   assert.ok(handler, '_onHiddenWindowChanged missing');
   assert.match(handler[0], /isGeometryApplied\(/);
 });
+
+test('a window reopened in the corner of its tile at its old size is not placed yet', () => {
+  const { Rect } = loadDriverWindow();
+  const window = newWindow();
+  window.window.minSize = { width: 450, height: 120 };
+  window.window.maxSize = { width: 0, height: 0 };
+  window.lastRequestedGeometry = new Rect(11, 52, 2304, 1386);
+
+  /* Zen maps at the requested position with the size it was closed with. */
+  window.window.frameGeometry = { x: 11, y: 52, width: 620, height: 760 };
+  assert.equal(window.isGeometryApplied(16), true);
+  assert.equal(window.isGeometryApplied(16, true), false);
+
+  window.window.frameGeometry = { x: 12, y: 54, width: 2300, height: 1382 };
+  assert.equal(window.isGeometryApplied(16, true), true);
+
+  /* A tile below the minimum size is placed once the window hits that size. */
+  window.lastRequestedGeometry = new Rect(11, 52, 300, 1386);
+  window.window.frameGeometry = { x: 11, y: 52, width: 450, height: 1386 };
+  assert.equal(window.isGeometryApplied(16, true), true);
+});

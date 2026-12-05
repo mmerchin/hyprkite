@@ -219,7 +219,7 @@ interface IDriverWindow {
   hideUntilGeometryApplied(): void;
   readonly isRevealPending: boolean;
   reveal(): void;
-  isGeometryApplied(tolerance?: number): boolean;
+  isGeometryApplied(tolerance?: number, withSize?: boolean): boolean;
   /* Bumped by every change of a hidden new window; see KWinDriver. */
   revealToken?: number;
   isAlive(): boolean;
