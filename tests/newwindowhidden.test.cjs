@@ -171,11 +171,11 @@ test('an applied position counts as applied while the size may differ', () => {
   assert.equal(window.isGeometryApplied(), false);
 });
 
-test('a window whose geometry is already applied is revealed at once', () => {
+test('a window whose geometry is already applied is revealed once it settles', () => {
   const KWinDriver = loadKWinDriver();
   const driver = Object.create(KWinDriver.prototype);
   const timers = [];
-  driver.setTimeout = (func) => timers.push(func);
+  driver.setTimeout = (func, timeout) => timers.push({ func, timeout });
   let revealed = 0;
   const window = {
     window: {
@@ -187,8 +187,42 @@ test('a window whose geometry is already applied is revealed at once', () => {
 
   driver._revealIfGeometryApplied(window);
 
+  assert.equal(revealed, 0);
+  assert.deepEqual(
+    timers.map((timer) => timer.timeout),
+    [150, 1000],
+  );
+  timers[0].func();
   assert.equal(revealed, 1);
-  assert.equal(timers.length, 0);
+});
+
+test('a change while settling restarts the wait', () => {
+  const KWinDriver = loadKWinDriver();
+  const driver = Object.create(KWinDriver.prototype);
+  const timers = [];
+  driver.setTimeout = (func) => timers.push(func);
+  let revealed = 0;
+  let applied = true;
+  const window = {
+    window: {
+      isRevealPending: true,
+      isGeometryApplied: () => applied,
+      reveal: () => revealed++,
+    },
+  };
+
+  /* Zen takes its tile, grows back to its old size, and is resized again. */
+  driver._onHiddenWindowChanged(window);
+  applied = false;
+  driver._onHiddenWindowChanged(window);
+  timers[0]();
+  assert.equal(revealed, 0);
+
+  applied = true;
+  driver._onHiddenWindowChanged(window);
+  assert.equal(timers.length, 2);
+  timers[1]();
+  assert.equal(revealed, 1);
 });
 
 test('a pending client commit is covered by a reveal timeout', () => {
@@ -253,8 +287,8 @@ test('a few pixels off the requested position count as applied only with a toler
 test('a frame change reveals a new window only once it reached its place', () => {
   const driver = fs.readFileSync(path.join(ROOT, 'src/driver/kwindriver.ts'), 'utf8');
   const handler = driver.match(
-    /client\.frameGeometryChanged, \(\) => \{[\s\S]*?window\.window\.reveal\(\);/,
+    /private _onHiddenWindowChanged\([\s\S]*?\n  \}\n/,
   );
-  assert.ok(handler, 'reveal on frame change missing');
+  assert.ok(handler, '_onHiddenWindowChanged missing');
   assert.match(handler[0], /isGeometryApplied\(/);
 });

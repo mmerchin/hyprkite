@@ -94,7 +94,12 @@ test('the reveal follows the geometry the compositor applied', () => {
 
   assert.match(
     driver,
-    /this\._connect\(client\.frameGeometryChanged,[\s\S]*?isRevealPending[\s\S]*?reveal\(\)/,
+    /this\._connect\(client\.frameGeometryChanged, \(\) => \{[^}]*_onHiddenWindowChanged\(window\)/,
     'frameGeometryChanged must reveal a window once KWin applies a geometry',
+  );
+  assert.match(
+    driver,
+    /this\._connect\(client\.bufferGeometryChanged, \(\) => \{[^}]*_onHiddenWindowChanged\(window\)/,
+    'bufferGeometryChanged must restart the wait of a hidden window',
   );
 });
