@@ -158,6 +158,12 @@ msgstr ""
 msgid "Lets tiles crop windows that will not shrink to fit, instead of leaving them larger than their tile."
 msgstr ""
 
+msgid "Window motion"
+msgstr ""
+
+msgid "Windows slide to their new places instead of jumping, also while another window is dragged. Turns off the Geometry Change effect, which would animate them twice."
+msgstr ""
+
 msgid "Plasmyr window decoration"
 msgstr ""
 
@@ -726,6 +732,18 @@ msgid "Enable log filters"
 msgstr ""
 
 msgid "Specify a comma separated list of filters"
+msgstr ""
+
+msgid "Window motion duration"
+msgstr ""
+
+msgid "How long a window takes to slide and resize into its new place, in milliseconds. 0 turns the animation off."
+msgstr ""
+
+msgid "Windows without motion"
+msgstr ""
+
+msgid "Comma-separated window classes that move without animation."
 msgstr ""
 
 msgid "Look and feel set"

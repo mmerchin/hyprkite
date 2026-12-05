@@ -166,6 +166,18 @@ msgstr ""
 "Permite que os blocos recortem janelas que não encolhem para caber, em vez "
 "de deixá-las maiores que o bloco."
 
+msgid "Window motion"
+msgstr "Movimento das janelas"
+
+msgid ""
+"Windows slide to their new places instead of jumping, also while another "
+"window is dragged. Turns off the Geometry Change effect, which would animate "
+"them twice."
+msgstr ""
+"As janelas deslizam para o novo lugar em vez de saltar, também enquanto "
+"outra janela é arrastada. Desativa o efeito Geometry Change, que as animaria "
+"duas vezes."
+
 msgid "Plasmyr window decoration"
 msgstr "Decoração de janelas Plasmyr"
 
@@ -907,6 +919,22 @@ msgstr "Ativar filtros de registro"
 
 msgid "Specify a comma separated list of filters"
 msgstr "Especifique uma lista separada por vírgulas de filtros"
+
+msgid "Window motion duration"
+msgstr "Duração do movimento das janelas"
+
+msgid ""
+"How long a window takes to slide and resize into its new place, in "
+"milliseconds. 0 turns the animation off."
+msgstr ""
+"Quanto tempo uma janela leva para deslizar e redimensionar até o novo lugar, "
+"em milissegundos. 0 desativa a animação."
+
+msgid "Windows without motion"
+msgstr "Janelas sem movimento"
+
+msgid "Comma-separated window classes that move without animation."
+msgstr "Classes de janela separadas por vírgula que se movem sem animação."
 
 msgid "Look and feel set"
 msgstr "Conjunto de aparência"

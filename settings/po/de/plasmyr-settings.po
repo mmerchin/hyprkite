@@ -168,6 +168,18 @@ msgstr ""
 "Ermöglicht es Kacheln, Fenster zuzuschneiden, die sich nicht passend "
 "verkleinern lassen, statt sie größer als ihre Kachel zu lassen."
 
+msgid "Window motion"
+msgstr "Fensterbewegung"
+
+msgid ""
+"Windows slide to their new places instead of jumping, also while another "
+"window is dragged. Turns off the Geometry Change effect, which would animate "
+"them twice."
+msgstr ""
+"Fenster gleiten an ihren neuen Platz, statt zu springen, auch während ein "
+"anderes Fenster gezogen wird. Schaltet den Effekt „Geometry Change“ aus, der "
+"sie sonst doppelt animieren würde."
+
 msgid "Plasmyr window decoration"
 msgstr "Plasmyr-Fensterdekoration"
 
@@ -916,6 +928,22 @@ msgstr "Protokollfilter aktivieren"
 
 msgid "Specify a comma separated list of filters"
 msgstr "Kommagetrennte Liste von Filtern angeben"
+
+msgid "Window motion duration"
+msgstr "Dauer der Fensterbewegung"
+
+msgid ""
+"How long a window takes to slide and resize into its new place, in "
+"milliseconds. 0 turns the animation off."
+msgstr ""
+"Wie lange ein Fenster braucht, um an seinen neuen Platz zu gleiten und seine "
+"Größe anzupassen, in Millisekunden. 0 schaltet die Animation aus."
+
+msgid "Windows without motion"
+msgstr "Fenster ohne Bewegung"
+
+msgid "Comma-separated window classes that move without animation."
+msgstr "Kommagetrennte Fensterklassen, die ohne Animation verschoben werden."
 
 msgid "Look and feel set"
 msgstr "Erscheinungsbild-Set"

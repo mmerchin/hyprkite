@@ -168,6 +168,18 @@ msgstr ""
 "Permet aux tuiles de rogner les fenêtres qui ne peuvent pas rétrécir, au "
 "lieu de les laisser plus grandes que leur tuile."
 
+msgid "Window motion"
+msgstr "Mouvement des fenêtres"
+
+msgid ""
+"Windows slide to their new places instead of jumping, also while another "
+"window is dragged. Turns off the Geometry Change effect, which would animate "
+"them twice."
+msgstr ""
+"Les fenêtres glissent vers leur nouvelle place au lieu de sauter, y compris "
+"pendant qu'une autre fenêtre est déplacée. Désactive l'effet Geometry "
+"Change, qui les animerait deux fois."
+
 msgid "Plasmyr window decoration"
 msgstr "Décoration de fenêtre Plasmyr"
 
@@ -944,6 +956,23 @@ msgstr "Activer les filtres de journalisation"
 
 msgid "Specify a comma separated list of filters"
 msgstr "Indiquer une liste de filtres séparés par des virgules"
+
+msgid "Window motion duration"
+msgstr "Durée du mouvement des fenêtres"
+
+msgid ""
+"How long a window takes to slide and resize into its new place, in "
+"milliseconds. 0 turns the animation off."
+msgstr ""
+"Temps mis par une fenêtre pour glisser et se redimensionner à sa nouvelle "
+"place, en millisecondes. 0 désactive l'animation."
+
+msgid "Windows without motion"
+msgstr "Fenêtres sans mouvement"
+
+msgid "Comma-separated window classes that move without animation."
+msgstr ""
+"Classes de fenêtres, séparées par des virgules, déplacées sans animation."
 
 msgid "Look and feel set"
 msgstr "Ensemble d'apparence"

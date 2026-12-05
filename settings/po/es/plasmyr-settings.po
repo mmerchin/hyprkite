@@ -168,6 +168,18 @@ msgstr ""
 "Permite que los mosaicos recorten las ventanas que no se reducen para "
 "encajar, en lugar de dejarlas más grandes que su mosaico."
 
+msgid "Window motion"
+msgstr "Movimiento de ventanas"
+
+msgid ""
+"Windows slide to their new places instead of jumping, also while another "
+"window is dragged. Turns off the Geometry Change effect, which would animate "
+"them twice."
+msgstr ""
+"Las ventanas se deslizan a su nuevo lugar en vez de saltar, también mientras "
+"se arrastra otra ventana. Desactiva el efecto Geometry Change, que las "
+"animaría dos veces."
+
 msgid "Plasmyr window decoration"
 msgstr "Decoración de ventanas de Plasmyr"
 
@@ -935,6 +947,22 @@ msgstr "Activar filtros de registro"
 
 msgid "Specify a comma separated list of filters"
 msgstr "Indique una lista de filtros separada por comas"
+
+msgid "Window motion duration"
+msgstr "Duración del movimiento de ventanas"
+
+msgid ""
+"How long a window takes to slide and resize into its new place, in "
+"milliseconds. 0 turns the animation off."
+msgstr ""
+"Cuánto tarda una ventana en deslizarse y cambiar de tamaño hasta su nuevo "
+"lugar, en milisegundos. 0 desactiva la animación."
+
+msgid "Windows without motion"
+msgstr "Ventanas sin movimiento"
+
+msgid "Comma-separated window classes that move without animation."
+msgstr "Clases de ventana separadas por comas que se mueven sin animación."
 
 msgid "Look and feel set"
 msgstr "Conjunto de aspecto"

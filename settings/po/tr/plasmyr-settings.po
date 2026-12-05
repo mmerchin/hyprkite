@@ -162,6 +162,18 @@ msgid ""
 msgstr ""
 "Sığacak kadar küçülmeyen pencereleri döşemesinden taşırmak yerine keser."
 
+msgid "Window motion"
+msgstr "Pencere hareketi"
+
+msgid ""
+"Windows slide to their new places instead of jumping, also while another "
+"window is dragged. Turns off the Geometry Change effect, which would animate "
+"them twice."
+msgstr ""
+"Pencereler yeni yerlerine sıçramak yerine kayarak gider; başka bir pencere "
+"sürüklenirken de. Pencereleri iki kez canlandıracağı için Geometry Change "
+"efektini kapatır."
+
 msgid "Plasmyr window decoration"
 msgstr "Plasmyr pencere dekorasyonu"
 
@@ -876,6 +888,22 @@ msgstr "Günlük süzgeçlerini etkinleştir"
 
 msgid "Specify a comma separated list of filters"
 msgstr "Virgülle ayrılmış süzgeç listesi belirtin"
+
+msgid "Window motion duration"
+msgstr "Pencere hareketi süresi"
+
+msgid ""
+"How long a window takes to slide and resize into its new place, in "
+"milliseconds. 0 turns the animation off."
+msgstr ""
+"Bir pencerenin yeni yerine kayıp boyutlanmasının milisaniye cinsinden "
+"süresi. 0 animasyonu kapatır."
+
+msgid "Windows without motion"
+msgstr "Hareketsiz pencereler"
+
+msgid "Comma-separated window classes that move without animation."
+msgstr "Animasyonsuz taşınan pencere sınıfları, virgülle ayrılmış."
 
 msgid "Look and feel set"
 msgstr "Görünüm ve his kümesi"
