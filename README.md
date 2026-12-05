@@ -17,10 +17,11 @@ If you found Plasmyr useful and want me to keep developing it, you can buy me a 
 
 ## Installing Plasmyr
 
-Plasmyr ships as one package with four parts:
+Plasmyr ships as one package with five parts:
 
 - **The KWin script** (`/usr/share/kwin/scripts/plasmyr`): all layouts, shortcuts and settings. Written in TypeScript and compiled to JavaScript, so it works on any KWin 6.
 - **The Plasmyr Clip effect** (`/usr/lib/qt6/plugins/kwin/effects/plugins/plasmyrclip.so`): a small native KWin effect that crops tiled windows larger than their tile, the way Hyprland does. It is optional. Without it, or when it was built for a different KWin version, the script falls back to Krohnkite's behaviour and leaves such windows at their minimum size.
+- **The Plasmyr Motion effect** (`/usr/share/kwin/effects/plasmyrmotion`, in [motion/](motion/)): slides and resizes windows into the places Plasmyr gives them instead of letting them jump, also while another window is dragged over them, and starts a new move from where the window is on screen. It is based on Peter Fajdiga's [Geometry Change](https://github.com/peterfajdiga/kwin4_effect_geometry_change) effect (GPL-3.0); switching it on in Plasmyr Settings switches Geometry Change off so windows are not animated twice.
 - **The Plasmyr window decoration and application style** in [decoration/](decoration/): [Klassy](https://github.com/paulmcauley/klassy) (GPL) renamed to Plasmyr, so it installs next to a Klassy package without conflicts and keeps its own settings in `~/.config/plasmyr/`. The clip effect works with any decoration; this is just the one we ship.
 - **Plasmyr Settings** (`plasmyr`, in [settings/](settings/)): one Kirigami app for all of it. It turns the parts on and off and shows every option of the script, the decoration and the style, read from their KConfigXT descriptions, with search, reset to default, and changes applied to the running KWin at once. It also lists Plasmyr's shortcuts. Per-application decoration exceptions and presets still open Klassy's own editor. It is translated into English, Turkish, German, French, Spanish, Brazilian Portuguese, Russian, Simplified Chinese and Japanese, setting names and explanations included, and its language can be chosen on the Overview page. After adding or changing texts, `settings/po/update-pot.py <built plasmyr>` rebuilds the template and merges it into every language.
 

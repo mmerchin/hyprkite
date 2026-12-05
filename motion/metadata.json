@@ -1,0 +1,26 @@
+{
+    "KPackageStructure": "KWin/Effect",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Mustafa Erçin",
+                "Email": "mmerchin@gmail.com"
+            },
+            {
+                "Name": "Peter Fajdiga",
+                "Email": "peter.fajdiga@gmail.com"
+            }
+        ],
+        "Category": "Window Management",
+        "Description": "Slides windows to the places Plasmyr gives them, also while another window is dragged",
+        "Description[tr]": "Pencereleri Plasmyr'ın verdiği yerlere kaydırır, başka bir pencere sürüklenirken de",
+        "EnabledByDefault": true,
+        "Id": "plasmyrmotion",
+        "License": "GPL-3.0-only",
+        "Name": "Plasmyr Motion",
+        "Name[tr]": "Plasmyr Hareket",
+        "Website": "https://github.com/mmerchin/hyprkite"
+    },
+    "X-KDE-Ordering": 60,
+    "X-Plasma-API": "javascript"
+}

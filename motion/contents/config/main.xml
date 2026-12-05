@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+                          http://www.kde.org/standards/kcfg/1.0/kcfg.xsd" >
+    <kcfgfile name=""/>
+    <group name="">
+        <entry name="Duration" type="UInt">
+            <label>Window motion duration</label>
+            <tooltip>How long a window takes to slide and resize into its new place, in milliseconds. 0 turns the animation off.</tooltip>
+            <default>250</default>
+            <min>0</min>
+            <max>1000</max>
+        </entry>
+        <entry name="ExcludedWindowClasses" type="String">
+            <label>Windows without motion</label>
+            <tooltip>Comma-separated window classes that move without animation.</tooltip>
+            <default>krunner,yakuake</default>
+        </entry>
+    </group>
+</kcfg>
