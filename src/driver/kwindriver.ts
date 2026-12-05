@@ -388,20 +388,13 @@ class KWinDriver implements IDriverContext {
   private _revealIfGeometryApplied(window: WindowClass): void {
     if (!window.window.isRevealPending) return;
     const caption = window.window.windowCaption;
-    if (window.window.isGeometryApplied()) {
+    if (window.window.isGeometryApplied()) this._revealWhenSettled(window);
+    else
       LOG?.send(
         LogModules.newWindowAdded,
-        "newWindowRevealed",
-        `window: caption:${caption}`,
+        "newWindowRevealPending",
+        `window: caption:${caption} waiting for the client commit`,
       );
-      window.window.reveal();
-      return;
-    }
-    LOG?.send(
-      LogModules.newWindowAdded,
-      "newWindowRevealPending",
-      `window: caption:${caption} waiting for the client commit`,
-    );
     this.setTimeout(() => {
       LOG?.send(
         LogModules.newWindowAdded,
@@ -410,6 +403,54 @@ class KWinDriver implements IDriverContext {
       );
       window.window.reveal();
     }, KWinDriver.NEW_WINDOW_REVEAL_TIMEOUT_MS);
+  }
+  /**
+   * A hidden new window changed its frame or buffer: wait for it to settle if
+   * it reached its place, otherwise keep waiting.
+   *
+   * Not any change reveals it: a client such as Dolphin first shifts its
+   * frame by a few pixels at the size it was last closed with, and showing it
+   * then is exactly what hiding is for. The tolerance covers a client-snapped
+   * size, which shifts the gravity-based result by a few pixels.
+   */
+  private _onHiddenWindowChanged(window: WindowClass): void {
+    const driverWindow = window.window;
+    if (!driverWindow.isRevealPending) return;
+    if (driverWindow.isGeometryApplied(KWinDriver.NEW_WINDOW_REVEAL_TOLERANCE)) {
+      this._revealWhenSettled(window);
+    } else {
+      /* A window that left its place again must not be shown by a wait
+       * that started before. */
+      driverWindow.revealToken = (driverWindow.revealToken ?? 0) + 1;
+    }
+  }
+  /**
+   * Show a hidden new window once its geometry has stayed put for a moment.
+   *
+   * Some clients resize themselves right after taking the requested size:
+   * Zen goes back to the size it was last closed with, and Plasmyr resizes it
+   * again. Showing it at the first applied geometry shows that tug of war,
+   * with the page laid out for the old size. Every further change of the
+   * window restarts the wait; the reveal timeout still caps it.
+   */
+  private _revealWhenSettled(window: WindowClass): void {
+    const driverWindow = window.window;
+    const token = (driverWindow.revealToken ?? 0) + 1;
+    driverWindow.revealToken = token;
+    this.setTimeout(() => {
+      if (driverWindow.revealToken !== token || !driverWindow.isRevealPending)
+        return;
+      if (
+        !driverWindow.isGeometryApplied(KWinDriver.NEW_WINDOW_REVEAL_TOLERANCE)
+      )
+        return;
+      LOG?.send(
+        LogModules.newWindowAdded,
+        "newWindowRevealed",
+        `window: caption:${driverWindow.windowCaption}`,
+      );
+      driverWindow.reveal();
+    }, KWinDriver.NEW_WINDOW_SETTLE_MS);
   }
   private manageDock(client: KwinWindow, arrange: boolean = true): void {
     const placementArea = () =>
@@ -601,10 +642,8 @@ class KWinDriver implements IDriverContext {
       Math.max(
         1,
         Math.round(
-          Math.min(
-            Math.abs(sourceRect.width),
-            Math.abs(sourceRect.height),
-          ) * 0.004,
+          Math.min(Math.abs(sourceRect.width), Math.abs(sourceRect.height)) *
+            0.004,
         ),
       );
     const withinGap = (gap: number): boolean =>
@@ -1645,8 +1684,7 @@ class KWinDriver implements IDriverContext {
       const action = shortcut.action;
       const registerAction = shortcut.registerAction;
       const isRegisterAction = (a: PlasmyrAction | null) =>
-        a === PlasmyrAction.AlterRegister ||
-        a === PlasmyrAction.ToggleRegister;
+        a === PlasmyrAction.AlterRegister || a === PlasmyrAction.ToggleRegister;
       if (isRegisterAction(action) || isRegisterAction(registerAction)) {
         if (action !== registerAction) {
           warning(
@@ -1792,8 +1830,7 @@ class KWinDriver implements IDriverContext {
         this.control.onWindowFocused(this, window);
         /* KWin may activate a freshly added window after the windowAdded
          * handler ran; the new-window move still has to happen. */
-        if (this._isFreshWindow(client))
-          this.requestPointerOnNewWindow(window);
+        if (this._isFreshWindow(client)) this.requestPointerOnNewWindow(window);
       }
     });
 
@@ -1872,6 +1909,7 @@ class KWinDriver implements IDriverContext {
    * the client acknowledging the configure; see _revealIfGeometryApplied(). */
   private static readonly NEW_WINDOW_REVEAL_TIMEOUT_MS = 1000;
   private static readonly NEW_WINDOW_REVEAL_TOLERANCE = 16;
+  private static readonly NEW_WINDOW_SETTLE_MS = 150;
   private static readonly NEW_WINDOW_LANDING_TIMEOUT_MS = 3000;
   /* Delay between the settled layout and the move. The move goes through DBus
    * and runs after the layout pass has returned either way; the delay only
@@ -2141,15 +2179,11 @@ class KWinDriver implements IDriverContext {
        * pixels at the size it was last closed with, and showing it then is
        * exactly what hiding is for. The tolerance covers a client-snapped
        * size, which shifts the gravity-based result by a few pixels. */
-      if (!window.window.isRevealPending) return;
-      if (!window.window.isGeometryApplied(KWinDriver.NEW_WINDOW_REVEAL_TOLERANCE))
-        return;
-      LOG?.send(
-        LogModules.newWindowAdded,
-        "newWindowRevealed",
-        `window: caption:${client.caption} internalID:${client.internalId}`,
-      );
-      window.window.reveal();
+      this._onHiddenWindowChanged(window);
+    });
+    this._connect(client.bufferGeometryChanged, () => {
+      if (!client || client.deleted) return;
+      this._onHiddenWindowChanged(window);
     });
     this._connect(client.frameGeometryChanged, () => {
       if (!client || client.deleted) return;

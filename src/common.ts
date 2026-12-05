@@ -220,6 +220,8 @@ interface IDriverWindow {
   readonly isRevealPending: boolean;
   reveal(): void;
   isGeometryApplied(tolerance?: number): boolean;
+  /* Bumped by every change of a hidden new window; see KWinDriver. */
+  revealToken?: number;
   isAlive(): boolean;
   /** Whether a tiled window larger than its tile can be clipped to it. */
   readonly canClip?: boolean;

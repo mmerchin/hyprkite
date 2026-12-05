@@ -167,6 +167,7 @@ class DriverWindow implements IDriverWindow {
   /* The geometry last requested from KWin. Null before the first request, and
    * empty while KWin owns the size, so the next request counts as a resize. */
   private lastRequestedGeometry: Rect | null;
+  public revealToken: number = 0;
   /* The clip last sent to the effect, so unchanged clips are not resent. */
   private lastClip: string;
   private stackedBelow: KwinWindow[];
