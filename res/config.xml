@@ -744,7 +744,7 @@
 
     <entry name="hideNewWindowsUntilTiled" type="Bool">
         <label>Hide new windows until Plasmyr has placed them</label>
-        <default>false</default>
+        <default>true</default>
     </entry>
 
     <entry name="dragPreview" type="Bool">

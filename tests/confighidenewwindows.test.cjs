@@ -27,7 +27,7 @@ test(`${KEY} is wired through xml, ui, ConfigVariables and kwinconfig`, () => {
     xml,
     new RegExp(
       `<entry name="${KEY}" type="Bool">\\s*` +
-        `<label>[^<]+</label>\\s*<default>false</default>\\s*</entry>`,
+        `<label>[^<]+</label>\\s*<default>true</default>\\s*</entry>`,
     ),
     KEY,
   );
@@ -46,7 +46,7 @@ test(`${KEY} is wired through xml, ui, ConfigVariables and kwinconfig`, () => {
   assert.match(common, new RegExp(`\\b${KEY}: boolean;`));
   assert.match(
     kwinconfig,
-    new RegExp(`readConfig\\(\\s*"${KEY}",\\s*false,?\\s*\\)`),
+    new RegExp(`readConfig\\(\\s*"${KEY}",\\s*true,?\\s*\\)`),
     'config entry must be read with the same default as config.xml',
   );
 });

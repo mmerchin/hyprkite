@@ -786,7 +786,7 @@ class KWinConfig implements IConfig {
     this.keepTilingOnDrag = readConfig("keepTilingOnDrag", true);
     this.hideNewWindowsUntilTiled = readConfig(
       "hideNewWindowsUntilTiled",
-      false,
+      true,
     );
     this.dragPreview = readConfig("dragPreview", true);
     this.preventMinimize = readConfig("preventMinimize", false);

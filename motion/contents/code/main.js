@@ -106,8 +106,11 @@ class MotionEffect {
             window.fullScreen ||
             !(window.normalWindow || window.dialog || window.modal) ||
             (userMoveResize && !maximizing) ||
-            // Windows are often placed right after they are created.
-            (age >= 0 && age < 10) ||
+            // A new window is placed right after it is created, often hidden
+            // by Plasmyr until it gets there: animating that would show the
+            // size it was last closed with.
+            (age >= 0 && age < 300) ||
+            window.opacity < 0.01 ||
             this.isExcluded(window)
         ) {
             this.stop(window);
