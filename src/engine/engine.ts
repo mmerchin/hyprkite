@@ -1618,18 +1618,11 @@ class TilingEngine {
   }
 
   /**
-   * Make the window fill its surface inside the screen gaps, or put it back.
+   * Make the window fill the whole working area, without the screen gaps, or
+   * put it back.
    */
   public toggleFill(window: WindowClass) {
-    const gaps = this.getGaps(window.surface);
-    window.toggleFill(
-      window.surface.workingArea.gap(
-        gaps.left,
-        gaps.right,
-        gaps.top,
-        gaps.bottom,
-      ),
-    );
+    window.toggleFill(window.surface.workingArea);
   }
 
   /**

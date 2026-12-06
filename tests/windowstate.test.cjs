@@ -164,6 +164,35 @@ test("a fill is forgotten once the window is tiled some other way", () => {
   assert.equal(driver.floatGeometry, area);
 });
 
+test("a filled window drops its border and gets it back on undo", () => {
+  const { WindowClass, WindowState, Rect } = setup();
+  const driver = fakeWindow(Rect);
+  const window = new WindowClass(driver);
+  const area = new Rect(10, 10, 1580, 880);
+
+  window.state = WindowState.Tiled;
+  assert.equal(window.isFilled, false);
+  window.toggleFill(area);
+  assert.equal(window.isFilled, true);
+
+  window.toggleFill(area);
+  assert.equal(window.isFilled, false);
+});
+
+test("a fill floated again by hand keeps its border", () => {
+  const { WindowClass, WindowState, Rect } = setup();
+  const driver = fakeWindow(Rect);
+  const window = new WindowClass(driver);
+  const area = new Rect(10, 10, 1580, 880);
+
+  window.state = WindowState.Tiled;
+  window.toggleFill(area);
+  window.state = WindowState.Tiled;
+  window.state = WindowState.Floating;
+
+  assert.equal(window.isFilled, false);
+});
+
 test("a natively maximized window is not filled", () => {
   const { WindowClass, WindowState, Rect } = setup();
   const driver = fakeWindow(Rect);

@@ -119,6 +119,9 @@ class WindowClass implements IWindowClass {
     /* cannot transit to the current state */
     if (state === value) return;
 
+    /* A fill ends once the window leaves the floating state some other way. */
+    if (value !== WindowState.Floating) this.fillRestore = null;
+
     if (
       (state === WindowState.Unmanaged || this.isTileable || this.isDocked) &&
       WindowClass.isFloatingState(value)
@@ -175,7 +178,8 @@ class WindowClass implements IWindowClass {
    *
    * A tiled or docked window is tiled or docked again on undo, a floating one
    * goes back to where it was. A fill is forgotten once the window leaves the
-   * floating state some other way. Returns whether anything changed.
+   * floating state some other way. A filled window has no border, like a
+   * fullscreen one. Returns whether anything changed.
    */
   public toggleFill(area: Rect): boolean {
     const fill = this.fillRestore;
@@ -199,6 +203,9 @@ class WindowClass implements IWindowClass {
     this.floatGeometry = area;
     this.shouldCommitFloat = true;
     return true;
+  }
+  public get isFilled(): boolean {
+    return this.fillRestore !== null && this.state === WindowState.Floating;
   }
   public get surface(): ISurface {
     return this.window.surface;
@@ -330,7 +337,7 @@ class WindowClass implements IWindowClass {
         this.window.commit(
           ctx,
           this.floatGeometry,
-          false,
+          this.isFilled,
           CONFIG.floatedWindowsLayer,
         );
         this.shouldCommitFloat = false;
