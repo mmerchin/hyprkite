@@ -23,6 +23,7 @@ interface Workspace {
   currentDesktop: VirtualDesktop;
   activeWindow: KwinWindow;
   currentActivity: string;
+  showingDesktop: boolean;
   // signals
   windowAdded: QSignal; // (window: IWindow)
   windowRemoved: QSignal; // (window: IWindow

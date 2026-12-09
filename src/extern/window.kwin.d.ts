@@ -26,6 +26,7 @@ interface KwinWindow {
   readonly dialog: boolean;
   readonly splash: boolean;
   readonly utility: boolean;
+  readonly wantsInput: boolean;
   readonly dropdownMenu: boolean;
   readonly popupMenu: boolean;
   readonly tooltip: boolean;

@@ -1868,7 +1868,11 @@ class KWinDriver implements IDriverContext {
     });
 
     this._connect(this.workspace.windowActivated, (client: KwinWindow) => {
-      if (!client || client.deleted) return;
+      if (!client) {
+        this._restoreLostFocus();
+        return;
+      }
+      if (client.deleted) return;
       LOG?.send(
         LogModules.windowActivated,
         "eventFired",
@@ -2131,6 +2135,43 @@ class KWinDriver implements IDriverContext {
       }
     }, 0);
   }
+  /* With "next focus prefers the window under the mouse", KWin hands the focus
+   * of a window that closed, hid or was minimized to the topmost surface under
+   * the pointer. A shell layer (a full-screen panel or drawer layer) that takes
+   * no focus is often that surface, and the focus then goes nowhere. Whatever
+   * lost it, give it to the window under the pointer, or with none there to the
+   * topmost window of that screen. A shell surface holding the keyboard is an
+   * active window, so it never reaches this. */
+  private _restoreLostFocus(): void {
+    this.setTimeout(() => {
+      if (this.workspace.activeWindow || this.workspace.showingDesktop) return;
+      const pos = this.cursorPosition;
+      if (pos === null) return;
+      const output = this.workspace.screenAt(pos);
+      const desktop = this.workspace.currentDesktop;
+      const activity = this.workspace.currentActivity;
+      const candidates = this.workspace.stackingOrder
+        .filter(
+          (w) =>
+            w &&
+            !w.deleted &&
+            w.managed &&
+            !w.minimized &&
+            !w.hidden &&
+            w.wantsInput &&
+            (w.normalWindow || w.dialog || w.utility) &&
+            (w.onAllDesktops || w.desktops.indexOf(desktop) >= 0) &&
+            (w.activities.length === 0 || w.activities.indexOf(activity) >= 0) &&
+            w.output === output,
+        )
+        .reverse();
+      const target =
+        candidates.find((w) => toRect(w.frameGeometry).includesPoint(pos)) ??
+        candidates[0];
+      if (target) this.workspace.activeWindow = target;
+    }, 0);
+  }
+
   /* With focus following the mouse, a pointer motion while a new window still
    * sits at its placement position focuses the tile under the pointer then.
    * The pointer does not move when the new window lands beneath it, so KWin
