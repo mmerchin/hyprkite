@@ -202,3 +202,37 @@ test("a natively maximized window is not filled", () => {
 
   assert.equal(window.toggleFill(new Rect(0, 0, 10, 10)), false);
 });
+
+/* A driver window that records the stacking requests of a commit. */
+function stackingWindow(Rect) {
+  return Object.assign(fakeWindow(Rect), {
+    isCommittedEver: true,
+    stacked: [],
+    commit() {},
+    setClip() {},
+    stackBelow(windows) {
+      this.stacked.push(windows);
+    },
+  });
+}
+
+test("a window that goes full screen leaves the order that kept it below its neighbours", () => {
+  const { WindowClass, WindowState, Rect } = setup();
+  const driver = stackingWindow(Rect);
+  const window = new WindowClass(driver);
+  window.state = WindowState.Tiled;
+  driver.fullScreen = true;
+  assert.equal(window.state, WindowState.NativeFullscreen);
+  window.commit({});
+  /* The list comes from the engine's own context, so compare its shape. */
+  assert.deepEqual(driver.stacked.map((list) => list.length), [0]);
+});
+
+test("a tiled commit leaves the stacking to the clipped restack", () => {
+  const { WindowClass, WindowState, Rect } = setup();
+  const driver = stackingWindow(Rect);
+  const window = new WindowClass(driver);
+  window.state = WindowState.Tiled;
+  window.commit({});
+  assert.equal(driver.stacked.length, 0);
+});

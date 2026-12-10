@@ -323,6 +323,10 @@ class WindowClass implements IWindowClass {
     this.window.setClip?.(
       state === WindowState.Tiled ? this.geometry : null,
     );
+    /* Only a window cut to its tile is kept below the neighbours it overlaps
+     * (TilingEngine#restackClipped). Out of the tiling, full screen say, that
+     * order would keep it below the windows it now covers. */
+    if (state !== WindowState.Tiled) this.window.stackBelow?.([]);
     switch (state) {
       case WindowState.NativeMaximized:
         this.window.commit(ctx, undefined, undefined, undefined);
