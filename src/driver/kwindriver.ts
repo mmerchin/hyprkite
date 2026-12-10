@@ -187,6 +187,8 @@ class KWinDriver implements IDriverContext {
   private _freshWindows: Map<string, number>;
   /* New windows still waiting for their tiled geometry, by add time. */
   private _landingWindows: Map<string, number>;
+  /* The window that held the focus last. See _restoreLostFocus. */
+  private _lastActiveClient: KwinWindow | null;
   /* Set while a window list change (a window was added or removed) retiles the
    * surface. Those size changes are the new or closed window's doing, so none
    * of them is a resize; the dedicated option decides whether to move. */
@@ -227,6 +229,7 @@ class KWinDriver implements IDriverContext {
     this._pointerRequest = null;
     this._freshWindows = new Map();
     this._landingWindows = new Map();
+    this._lastActiveClient = null;
     this._arrangingWindowListChange = false;
     this._pointerCenterPending = false;
     this._layoutPassActive = false;
@@ -290,6 +293,7 @@ class KWinDriver implements IDriverContext {
     this.windowMap.clear();
     this._freshWindows.clear();
     this._landingWindows.clear();
+    this._lastActiveClient = null;
     this._arrangingWindowListChange = false;
     this.hideDragPreview();
     this._shortcutSequences.clear();
@@ -1873,6 +1877,7 @@ class KWinDriver implements IDriverContext {
         return;
       }
       if (client.deleted) return;
+      this._lastActiveClient = client;
       LOG?.send(
         LogModules.windowActivated,
         "eventFired",
@@ -2141,7 +2146,11 @@ class KWinDriver implements IDriverContext {
    * no focus is often that surface, and the focus then goes nowhere. Whatever
    * lost it, give it to the window under the pointer, or with none there to the
    * topmost window of that screen. A shell surface holding the keyboard is an
-   * active window, so it never reaches this. */
+   * active window, so it never reaches this.
+   *
+   * Only a focus that went away with its window counts. When the window is
+   * still there, the user left it: focus follows the mouse onto the desktop or
+   * a shell bar, or a click there. That focus stays where they put it. */
   private _restoreLostFocus(): void {
     this.setTimeout(() => {
       if (this.workspace.activeWindow || this.workspace.showingDesktop) return;
@@ -2150,6 +2159,17 @@ class KWinDriver implements IDriverContext {
       const output = this.workspace.screenAt(pos);
       const desktop = this.workspace.currentDesktop;
       const activity = this.workspace.currentActivity;
+      const previous = this._lastActiveClient;
+      if (
+        previous &&
+        !previous.deleted &&
+        !previous.minimized &&
+        !previous.hidden &&
+        (previous.onAllDesktops || previous.desktops.indexOf(desktop) >= 0) &&
+        (previous.activities.length === 0 ||
+          previous.activities.indexOf(activity) >= 0)
+      )
+        return;
       const candidates = this.workspace.stackingOrder
         .filter(
           (w) =>
