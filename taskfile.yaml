@@ -37,7 +37,10 @@ tasks:
     desc: Build and install the package, then refresh its icons
     deps: [kwin-pkg-file]
     cmds:
-      - "kpackagetool6 -t KWin/Script -s {{.PROJECT_NAME}} && kpackagetool6 -t KWin/Script -u {{.PACKAGE}} || kpackagetool6 -t KWin/Script -i {{.PACKAGE}}"
+      # From the package directory, not the .kwinscript: shared-mime-info can
+      # take the zip for another type (application/x-fig-design), and
+      # kpackagetool6 then refuses to open it.
+      - "kpackagetool6 -t KWin/Script -s {{.PROJECT_NAME}} && kpackagetool6 -t KWin/Script -u {{.KWINPKG_DIR}} || kpackagetool6 -t KWin/Script -i {{.KWINPKG_DIR}}"
       - python3 tools/install-icons.py
 
   reload:

@@ -18,10 +18,12 @@ clean:
 	@rm -rvf $(KWINPKG_DIR)
 	@rm -vf $(NODE_FILES)
 
+# From the package directory, not the .kwinscript: shared-mime-info can take
+# the zip for another type, and kpackagetool6 then refuses to open it.
 install: package
 	kpackagetool6 -t KWin/Script -s $(PROJECT_NAME) \
-		&& kpackagetool6 -t KWin/Script -u $(KWINPKG_FILE) \
-		|| kpackagetool6 -t KWin/Script -i $(KWINPKG_FILE)
+		&& kpackagetool6 -t KWin/Script -u $(KWINPKG_DIR) \
+		|| kpackagetool6 -t KWin/Script -i $(KWINPKG_DIR)
 	python3 tools/install-icons.py
 
 # Reinstall and load a complete fresh-path bundle; no KWin restart/logout needed.
