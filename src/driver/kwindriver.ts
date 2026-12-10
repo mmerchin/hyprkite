@@ -2140,6 +2140,30 @@ class KWinDriver implements IDriverContext {
       }
     }, 0);
   }
+  /* With focus following the mouse, KWin focuses a window only when the
+   * pointer enters it. A filled window shrinking back to its tile leaves the
+   * pointer over another tile without an enter, so the focus stays on the
+   * shrunk window. Give it to the tile under the pointer once the layout has
+   * settled. The engine's geometry is used, since KWin may not have applied
+   * the new frame yet. */
+  public focusTileUnderPointer(): void {
+    if (this._kwinOptions === null || this._kwinOptions.focusPolicy === 0)
+      return;
+    /* The pointer follows focus instead; nothing to pick under it. */
+    if (CONFIG.movePointerOnFocus) return;
+    this.setTimeout(() => {
+      const pos = this.cursorPosition;
+      if (pos === null) return;
+      for (const srf of this.currentSurfaces) {
+        const target = this.engine.windows
+          .getVisibleTiles(srf)
+          .find((tile) => tile.geometry.includesPoint(pos));
+        if (target === undefined) continue;
+        if (this.currentWindow !== target) this.currentWindow = target;
+        return;
+      }
+    }, 0);
+  }
   /* With "next focus prefers the window under the mouse", KWin hands the focus
    * of a window that closed, hid or was minimized to the topmost surface under
    * the pointer. A shell layer (a full-screen panel or drawer layer) that takes

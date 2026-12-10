@@ -111,3 +111,38 @@ test('a focus left on another desktop goes to a window of this one', () => {
   env.flush();
   assert.equal(driver.workspace.activeWindow, here);
 });
+
+/* A filled window shrinking back to its tile leaves the pointer over another
+ * tile; with focus following the mouse that tile takes the focus. */
+function fillSetup(focusPolicy) {
+  const { driver, env } = setup();
+  const rect = (x, width) => ({
+    includesPoint: (p) => p.x >= x && p.x < x + width && p.y >= 0 && p.y < 1400,
+  });
+  const left = { geometry: rect(0, 1200) };
+  const right = { geometry: rect(1200, 1200) };
+  driver._kwinOptions = { focusPolicy };
+  Object.defineProperty(driver, 'currentSurfaces', { value: ['srf'] });
+  Object.defineProperty(driver, 'cursorPosition', { value: { x: 1900, y: 700 } });
+  driver.engine = { windows: { getVisibleTiles: () => [left, right] } };
+  let current = left;
+  Object.defineProperty(driver, 'currentWindow', {
+    get: () => current,
+    set: (w) => (current = w),
+  });
+  return { driver, env, left, right, current: () => current };
+}
+
+test('an unfilled window hands the focus to the tile under the pointer', () => {
+  const { driver, env, right, current } = fillSetup(1);
+  driver.focusTileUnderPointer();
+  env.flush();
+  assert.equal(current(), right);
+});
+
+test('click to focus keeps the focus on the unfilled window', () => {
+  const { driver, env, left, current } = fillSetup(0);
+  driver.focusTileUnderPointer();
+  env.flush();
+  assert.equal(current(), left);
+});

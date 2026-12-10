@@ -344,6 +344,9 @@ interface IDriverContext {
   /* Focus moved as part of a Plasmyr action; the move happens once the
    * layout settles. */
   requestPointerOnFocus(target: PointerTarget): void;
+  /* A filled window went back to its tile under a pointer that did not move;
+   * focus the tile now under the pointer when focus follows the mouse. */
+  focusTileUnderPointer(): void;
   setTimeout(func: () => void, timeout: number): void;
   showNotification(text: string): void;
   showLayoutOSD(): void;

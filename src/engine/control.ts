@@ -531,7 +531,10 @@ class TilingController {
         this.engine.floatAll(ctx, ctx.currentSurface);
         break;
       case PlasmyrAction.ToggleFill:
-        if (window) this.engine.toggleFill(window);
+        if (window) {
+          this.engine.toggleFill(window);
+          if (window.isTiled) ctx.focusTileUnderPointer();
+        }
         break;
 
       case PlasmyrAction.NextLayout:
