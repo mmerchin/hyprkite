@@ -146,3 +146,78 @@ test('click to focus keeps the focus on the unfilled window', () => {
   env.flush();
   assert.equal(current(), left);
 });
+
+/* After a close, KWin's pick is replaced by the tile under the pointer. */
+function closeSetup() {
+  const env = { timers: [], now: 100000 };
+  const context = vm.createContext({
+    CONFIG: {},
+    LOG: undefined,
+    DriverWindow: { generateID: (w) => String(w.internalId) },
+    getTime: () => env.now,
+  });
+  const driver = vm.runInContext(`${transpile('src/_types.ts', 'src/extern/enums.ts', 'src/util/rect.ts', 'src/util/kwinutil.ts', 'src/driver/kwindriver.ts')}\n(() => {
+    const driver = Object.create(KWinDriver.prototype);
+    driver._landingWindows = new Map();
+    return driver;
+  })()`, context);
+  const rect = (x) => ({
+    includesPoint: (p) => p.x >= x && p.x < x + 1200 && p.y >= 0 && p.y < 1400,
+  });
+  const under = { internalId: 1, geometry: rect(1200), isTiled: true };
+  const picked = {
+    internalId: 2,
+    geometry: rect(0),
+    isTiled: true,
+    frameGeometry: { x: 0, y: 0, width: 1200, height: 1400 },
+  };
+  driver._kwinOptions = { nextFocusPrefersMouse: true };
+  driver.workspace = { activeWindow: picked };
+  driver.windowMap = { get: (c) => (c === picked ? picked : null) };
+  Object.defineProperty(driver, 'currentSurfaces', { value: ['srf'] });
+  Object.defineProperty(driver, 'cursorPosition', { value: { x: 1900, y: 700 } });
+  driver.engine = { windows: { getVisibleTiles: () => [picked, under] } };
+  let current = picked;
+  Object.defineProperty(driver, 'currentWindow', {
+    get: () => current,
+    set: (w) => (current = w),
+  });
+  driver.setTimeout = (func) => env.timers.push(func);
+  env.flush = () => {
+    for (const func of env.timers.splice(0)) func();
+  };
+  return { driver, env, under, picked, current: () => current };
+}
+
+test('a close focuses the tile under the pointer over KWin\'s pick', () => {
+  const { driver, env, under, current } = closeSetup();
+  driver._focusWindowUnderPointerAfterClose();
+  env.flush();
+  assert.equal(current(), under);
+});
+
+test('a window that is still landing keeps the focus after a close', () => {
+  const { driver, env, picked, current } = closeSetup();
+  driver._landingWindows.set('2', env.now - 500);
+  driver._focusWindowUnderPointerAfterClose();
+  env.flush();
+  assert.equal(current(), picked);
+});
+
+test('a landing entry that never cleared stops protecting the window', () => {
+  const { driver, env, under, current } = closeSetup();
+  driver._landingWindows.set('2', env.now - 60000);
+  driver._focusWindowUnderPointerAfterClose();
+  env.flush();
+  assert.equal(current(), under);
+  assert.equal(driver._landingWindows.has('2'), false);
+});
+
+test('a tile is judged by its committed geometry, not its stale frame', () => {
+  const { driver, env, picked, under, current } = closeSetup();
+  /* KWin still reports the old frame, which covered the pointer. */
+  picked.frameGeometry = { x: 0, y: 0, width: 2400, height: 1400 };
+  driver._focusWindowUnderPointerAfterClose();
+  env.flush();
+  assert.equal(current(), under);
+});

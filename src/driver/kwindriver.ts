@@ -2126,10 +2126,21 @@ class KWinDriver implements IDriverContext {
       const pos = this.cursorPosition;
       if (pos === null) return;
       const active = this.workspace.activeWindow;
-      if (active && toRect(active.frameGeometry).includesPoint(pos)) return;
-      /* A window that has just opened keeps the focus KWin gave it. */
-      if (active && this._landingWindows.has(DriverWindow.generateID(active)))
-        return;
+      if (active && this._windowCoversPoint(active, pos)) return;
+      /* A window that has just opened keeps the focus KWin gave it. Only
+       * while it is still landing: a window that was placed right where it
+       * tiles never reports a landing, and its entry would otherwise protect
+       * it for good, so a later close would leave the focus on it wherever it
+       * is. */
+      if (active) {
+        const id = DriverWindow.generateID(active);
+        const addedAt = this._landingWindows.get(id);
+        if (addedAt !== undefined) {
+          if (getTime() - addedAt <= KWinDriver.NEW_WINDOW_LANDING_TIMEOUT_MS)
+            return;
+          this._landingWindows.delete(id);
+        }
+      }
       for (const srf of this.currentSurfaces) {
         const target = this.engine.windows
           .getVisibleTiles(srf)
@@ -2140,6 +2151,21 @@ class KWinDriver implements IDriverContext {
       }
     }, 0);
   }
+  /* Whether a window covers a point. A tile is judged by the geometry the
+   * layout committed: right after a retile KWin still reports the old frame
+   * of a window whose client has not acknowledged its new size yet. */
+  private _windowCoversPoint(client: KwinWindow, pos: QPoint): boolean {
+    let window: WindowClass | null = null;
+    try {
+      window = this.windowMap.get(client);
+    } catch (_) {
+      window = null;
+    }
+    if (window !== null && window.isTiled)
+      return window.geometry.includesPoint(pos);
+    return toRect(client.frameGeometry).includesPoint(pos);
+  }
+
   /* With focus following the mouse, KWin focuses a window only when the
    * pointer enters it. A filled window shrinking back to its tile leaves the
    * pointer over another tile without an enter, so the focus stays on the
@@ -2210,7 +2236,7 @@ class KWinDriver implements IDriverContext {
         )
         .reverse();
       const target =
-        candidates.find((w) => toRect(w.frameGeometry).includesPoint(pos)) ??
+        candidates.find((w) => this._windowCoversPoint(w, pos)) ??
         candidates[0];
       if (target) this.workspace.activeWindow = target;
     }, 0);
