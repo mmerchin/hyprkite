@@ -41,7 +41,9 @@ msgid "Done"
 msgstr "Готово"
 
 msgid "%1. Tick the applications this applies to; changes are saved at once."
-msgstr "%1. Отметьте приложения, к которым это относится; изменения сохраняются сразу."
+msgstr ""
+"%1. Отметьте приложения, к которым это относится; изменения сохраняются "
+"сразу."
 
 msgid "Search open applications"
 msgstr "Поиск среди открытых приложений"
@@ -319,6 +321,15 @@ msgstr ""
 
 msgid "Based on Krohnkite and Klassy"
 msgstr "Основано на Krohnkite и Klassy"
+
+msgid "Plasmyr is set up in the Plasmyr Settings app."
+msgstr "Plasmyr настраивается в приложении «Настройки Plasmyr»."
+
+msgid "Plasmyr Settings could not be started."
+msgstr "Не удалось запустить «Настройки Plasmyr»."
+
+msgid "Open Plasmyr Settings"
+msgstr "Открыть «Настройки Plasmyr»"
 
 msgid "Enable Tile layout"
 msgstr "Включить схему «Плитка»"

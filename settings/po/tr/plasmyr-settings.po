@@ -36,7 +36,9 @@ msgid "Done"
 msgstr "Tamam"
 
 msgid "%1. Tick the applications this applies to; changes are saved at once."
-msgstr "%1. Bunun geçerli olacağı uygulamaları işaretleyin; değişiklikler hemen kaydedilir."
+msgstr ""
+"%1. Bunun geçerli olacağı uygulamaları işaretleyin; değişiklikler hemen "
+"kaydedilir."
 
 msgid "Search open applications"
 msgstr "Açık uygulamalarda ara"
@@ -310,6 +312,15 @@ msgstr "Döşeme, pencere dekorasyonu, uygulama stili ve kısayollar tek yerde"
 
 msgid "Based on Krohnkite and Klassy"
 msgstr "Krohnkite ve Klassy temelinde"
+
+msgid "Plasmyr is set up in the Plasmyr Settings app."
+msgstr "Plasmyr, Plasmyr Ayarları uygulamasından yapılandırılır."
+
+msgid "Plasmyr Settings could not be started."
+msgstr "Plasmyr Ayarları başlatılamadı."
+
+msgid "Open Plasmyr Settings"
+msgstr "Plasmyr Ayarlarını Aç"
 
 msgid "Enable Tile layout"
 msgstr "Döşeme düzenini etkinleştir"

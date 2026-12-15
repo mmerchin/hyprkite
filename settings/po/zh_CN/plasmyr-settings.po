@@ -304,6 +304,15 @@ msgstr "平铺、窗口装饰、应用程序风格和快捷键集于一处"
 msgid "Based on Krohnkite and Klassy"
 msgstr "基于 Krohnkite 和 Klassy"
 
+msgid "Plasmyr is set up in the Plasmyr Settings app."
+msgstr "Plasmyr 在“Plasmyr 设置”应用中进行配置。"
+
+msgid "Plasmyr Settings could not be started."
+msgstr "无法启动“Plasmyr 设置”。"
+
+msgid "Open Plasmyr Settings"
+msgstr "打开 Plasmyr 设置"
+
 msgid "Enable Tile layout"
 msgstr "启用平铺布局"
 

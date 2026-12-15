@@ -43,6 +43,12 @@ target_link_libraries(plasmyr PRIVATE
 )
 
 install(TARGETS plasmyr ${KDE_INSTALL_TARGETS_DEFAULT_ARGS})
+
+# The Configure button of the KWin Scripts page; metadata.json points to it.
+find_package(KF6 ${KF_MIN_VERSION} REQUIRED COMPONENTS KCMUtils)
+kcoreaddons_add_plugin(kcm_plasmyr SOURCES kcm/plasmyrkcm.cpp INSTALL_NAMESPACE "kwin/effects/configs")
+target_compile_definitions(kcm_plasmyr PRIVATE PLASMYR_BINARY="${KDE_INSTALL_FULL_BINDIR}/plasmyr" TRANSLATION_DOMAIN="plasmyr-settings")
+target_link_libraries(kcm_plasmyr PRIVATE Qt6::Widgets KF6::KCMUtils KF6::I18n KF6::CoreAddons)
 install(FILES org.plasmyr.settings.desktop DESTINATION ${KDE_INSTALL_APPDIR})
 install(FILES ../res/appicon/plasmyr.svg DESTINATION ${KDE_INSTALL_ICONDIR}/hicolor/scalable/apps)
 ki18n_install(po)

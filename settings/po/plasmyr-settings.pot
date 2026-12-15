@@ -278,6 +278,15 @@ msgstr ""
 msgid "Based on Krohnkite and Klassy"
 msgstr ""
 
+msgid "Plasmyr is set up in the Plasmyr Settings app."
+msgstr ""
+
+msgid "Plasmyr Settings could not be started."
+msgstr ""
+
+msgid "Open Plasmyr Settings"
+msgstr ""
+
 msgid "Enable Tile layout"
 msgstr ""
 

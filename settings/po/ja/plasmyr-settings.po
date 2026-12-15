@@ -40,7 +40,9 @@ msgid "Done"
 msgstr "完了"
 
 msgid "%1. Tick the applications this applies to; changes are saved at once."
-msgstr "%1。適用するアプリケーションにチェックを入れてください。変更はすぐに保存されます。"
+msgstr ""
+"%1。適用するアプリケーションにチェックを入れてください。変更はすぐに保存され"
+"ます。"
 
 msgid "Search open applications"
 msgstr "開いているアプリケーションを検索"
@@ -55,7 +57,8 @@ msgid "No application matches the search"
 msgstr "検索に一致するアプリケーションはありません"
 
 msgid "Open the application, then refresh. A class can also be typed by hand."
-msgstr "アプリケーションを開いてから更新してください。クラスは手入力もできます。"
+msgstr ""
+"アプリケーションを開いてから更新してください。クラスは手入力もできます。"
 
 msgid "Reset to default"
 msgstr "既定値にリセット"
@@ -315,6 +318,15 @@ msgstr ""
 
 msgid "Based on Krohnkite and Klassy"
 msgstr "Krohnkite と Klassy をベースにしています"
+
+msgid "Plasmyr is set up in the Plasmyr Settings app."
+msgstr "Plasmyr は「Plasmyr 設定」アプリで設定します。"
+
+msgid "Plasmyr Settings could not be started."
+msgstr "「Plasmyr 設定」を起動できませんでした。"
+
+msgid "Open Plasmyr Settings"
+msgstr "Plasmyr 設定を開く"
 
 msgid "Enable Tile layout"
 msgstr "タイルレイアウトを有効にする"

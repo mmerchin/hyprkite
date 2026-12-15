@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Rebuild settings/po/plasmyr-settings.pot and merge it into every language.
 
-The template holds the app's own i18n() strings from qml/ and main.cpp and
+The template holds the app's own i18n() strings from qml/ and main.cpp, kcm/ and
 every text the pages take from the installed schemas (labels, explanations,
 choices, shortcut names), which `plasmyr --dump-strings` prints.
 
@@ -40,7 +40,7 @@ def main():
     if len(sys.argv) != 2:
         sys.exit(__doc__)
     texts = []
-    for path in sorted(glob.glob(os.path.join(SETTINGS, "qml", "*.qml"))) + [os.path.join(SETTINGS, "main.cpp")]:
+    for path in sorted(glob.glob(os.path.join(SETTINGS, "qml", "*.qml"))) + [os.path.join(SETTINGS, "main.cpp"), os.path.join(SETTINGS, "kcm", "plasmyrkcm.cpp")]:
         texts += I18N.findall(open(path, encoding="utf-8").read())
     texts += DESKTOP
     dump = subprocess.run([sys.argv[1], "--dump-strings"], capture_output=True, text=True, check=True,

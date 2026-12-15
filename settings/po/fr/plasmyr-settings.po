@@ -40,7 +40,9 @@ msgid "Done"
 msgstr "Terminé"
 
 msgid "%1. Tick the applications this applies to; changes are saved at once."
-msgstr "%1. Cochez les applications concernées ; les modifications sont enregistrées immédiatement."
+msgstr ""
+"%1. Cochez les applications concernées ; les modifications sont enregistrées "
+"immédiatement."
 
 msgid "Search open applications"
 msgstr "Rechercher dans les applications ouvertes"
@@ -55,7 +57,9 @@ msgid "No application matches the search"
 msgstr "Aucune application ne correspond à la recherche"
 
 msgid "Open the application, then refresh. A class can also be typed by hand."
-msgstr "Ouvrez l'application, puis actualisez. Une classe peut aussi être saisie à la main."
+msgstr ""
+"Ouvrez l'application, puis actualisez. Une classe peut aussi être saisie à "
+"la main."
 
 msgid "Reset to default"
 msgstr "Rétablir la valeur par défaut"
@@ -318,6 +322,15 @@ msgstr ""
 
 msgid "Based on Krohnkite and Klassy"
 msgstr "Basé sur Krohnkite et Klassy"
+
+msgid "Plasmyr is set up in the Plasmyr Settings app."
+msgstr "Plasmyr se configure dans l'application Paramètres de Plasmyr."
+
+msgid "Plasmyr Settings could not be started."
+msgstr "Impossible de lancer Paramètres de Plasmyr."
+
+msgid "Open Plasmyr Settings"
+msgstr "Ouvrir Paramètres de Plasmyr"
 
 msgid "Enable Tile layout"
 msgstr "Activer la disposition Mosaïque"
