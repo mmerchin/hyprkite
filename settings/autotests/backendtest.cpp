@@ -101,6 +101,25 @@ private Q_SLOTS:
         config->sync();
         QCOMPARE(Backend().value(QStringLiteral("testrc"), QStringLiteral("Main"), entry(QStringLiteral("Shape"))).toInt(), 1);
     }
+
+    void windowsAreGroupedByApplication()
+    {
+        const QVariantList apps = Backend::windowsFromReport(QStringLiteral(
+            R"([{"resourceClass":"zen","resourceName":"zen","caption":"GitHub","desktopFile":""},
+                {"resourceClass":"org.kde.dolphin","resourceName":"dolphin","caption":"Home","desktopFile":""},
+                {"resourceClass":"Zen","resourceName":"zen","caption":"Mail","desktopFile":""},
+                {"resourceClass":"","resourceName":"x","caption":"nameless","desktopFile":""}])"));
+        QCOMPARE(apps.size(), 2);
+        const QVariantMap dolphin = apps.at(0).toMap();
+        QCOMPARE(dolphin.value(QStringLiteral("resourceClass")).toString(), QStringLiteral("org.kde.dolphin"));
+        QCOMPARE(dolphin.value(QStringLiteral("name")).toString(), QStringLiteral("org.kde.dolphin"));
+        QCOMPARE(dolphin.value(QStringLiteral("count")).toInt(), 1);
+        const QVariantMap zen = apps.at(1).toMap();
+        QCOMPARE(zen.value(QStringLiteral("caption")).toString(), QStringLiteral("GitHub"));
+        QCOMPARE(zen.value(QStringLiteral("count")).toInt(), 2);
+        QVERIFY(!zen.value(QStringLiteral("iconName")).toString().isEmpty());
+        QVERIFY(Backend::windowsFromReport(QStringLiteral("not json")).isEmpty());
+    }
 };
 
 QTEST_GUILESS_MAIN(BackendTest)

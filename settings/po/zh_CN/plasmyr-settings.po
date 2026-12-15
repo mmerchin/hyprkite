@@ -8,6 +8,54 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+msgid "%1 — window class %2"
+msgstr "%1 — 窗口类 %2"
+
+msgid "Window class %1 (not open right now)"
+msgstr "窗口类 %1（当前未打开）"
+
+msgid "No applications yet"
+msgstr "尚无应用程序"
+
+msgid "Choose from Open Windows…"
+msgstr "从打开的窗口中选择…"
+
+msgid "Type a Class…"
+msgstr "输入类名…"
+
+msgid "Window class, e.g. org.kde.dolphin"
+msgstr "窗口类，例如 org.kde.dolphin"
+
+msgid "Add"
+msgstr "添加"
+
+msgid "Choose Applications"
+msgstr "选择应用程序"
+
+msgid "Refresh"
+msgstr "刷新"
+
+msgid "Done"
+msgstr "完成"
+
+msgid "%1. Tick the applications this applies to; changes are saved at once."
+msgstr "%1。勾选适用的应用程序；更改会立即保存。"
+
+msgid "Search open applications"
+msgstr "搜索已打开的应用程序"
+
+msgid "%1 · %2 windows"
+msgstr "%1 · %2 个窗口"
+
+msgid "No open windows found"
+msgstr "未找到打开的窗口"
+
+msgid "No application matches the search"
+msgstr "没有与搜索匹配的应用程序"
+
+msgid "Open the application, then refresh. A class can also be typed by hand."
+msgstr "打开该应用程序后刷新。也可以手动输入类名。"
+
 msgid "Reset to default"
 msgstr "重置为默认值"
 
@@ -216,9 +264,6 @@ msgstr "搜索 %1 快捷键"
 
 msgid "Edit Shortcuts…"
 msgstr "编辑快捷键…"
-
-msgid "Refresh"
-msgstr "刷新"
 
 msgid "No Plasmyr shortcuts yet"
 msgstr "尚无 Plasmyr 快捷键"
@@ -558,8 +603,8 @@ msgstr "窗口打开时将鼠标指针移到该窗口中心，窗口关闭时移
 msgid "The position every new window in the screen window array"
 msgstr "每个新窗口在屏幕窗口列表中的位置"
 
-msgid "Ignore windows with certain classes(comma-separated list)"
-msgstr "忽略特定类的窗口（逗号分隔列表）"
+msgid "Never tile windows of these applications"
+msgstr "从不平铺这些应用程序的窗口"
 
 msgid "Class rules also match the resource name (instance or executable name)"
 msgstr "类规则同时匹配资源名（实例名或可执行文件名）"
@@ -587,8 +632,8 @@ msgstr "不在某些虚拟桌面上应用平铺（逗号分隔的虚拟桌面名
 msgid "Don't tile any windows by default"
 msgstr "默认不平铺任何窗口"
 
-msgid "Tile windows with certain classes(comma-separated list)"
-msgstr "平铺特定类的窗口（逗号分隔列表）"
+msgid "Tile windows of these applications"
+msgstr "平铺这些应用程序的窗口"
 
 msgid "Assigning number of layout to screen(output) by default"
 msgstr "默认为屏幕（输出）分配布局编号"
@@ -2072,3 +2117,9 @@ msgstr "增加宽度"
 
 msgid "Toggle Dock"
 msgstr "切换停靠"
+
+#~ msgid "Ignore windows with certain classes(comma-separated list)"
+#~ msgstr "忽略特定类的窗口（逗号分隔列表）"
+
+#~ msgid "Tile windows with certain classes(comma-separated list)"
+#~ msgstr "平铺特定类的窗口（逗号分隔列表）"

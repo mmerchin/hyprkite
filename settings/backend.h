@@ -23,6 +23,7 @@
 class Backend : public QObject
 {
     Q_OBJECT
+    Q_CLASSINFO("D-Bus Interface", "org.plasmyr.settings.Backend")
     QML_ELEMENT
     QML_SINGLETON
 
@@ -50,6 +51,16 @@ public:
 
     Q_INVOKABLE void applyNow();
 
+    /* Asks KWin for the windows open right now; the answer arrives as
+     * windowsListed(). */
+    Q_INVOKABLE void listWindows();
+
+    /* The report of the KWin script started by listWindows() as one entry
+     * per application: name (from its desktop file, else the class),
+     * resourceClass, resourceName, caption (of its first window), iconName,
+     * count. Sorted by name. */
+    static QVariantList windowsFromReport(const QString &json);
+
     /* Starts the app again, for a new language to take effect. */
     Q_INVOKABLE void restart() const;
 
@@ -57,11 +68,20 @@ public:
      * translation template (plasmyr --dump-strings). */
     static QStringList translatableStrings(const QStringList &schemaPaths);
 
+public Q_SLOTS:
+    /* Called over D-Bus by the KWin script that listWindows() loads. */
+    Q_SCRIPTABLE void reportWindows(const QString &json);
+
 Q_SIGNALS:
     void changed();
+    void windowsListed(const QVariantList &windows);
 
 private:
     void touched(const QString &file, const QString &group);
+    void finishWindowList();
+
+    QTimer m_windowListTimer;
+    bool m_windowListExported = false;
 
     QTimer m_applyTimer;
     QSet<QString> m_dirty;

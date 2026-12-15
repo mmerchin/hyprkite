@@ -9,6 +9,54 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "%1 — window class %2"
+msgstr "%1 — clase de ventana %2"
+
+msgid "Window class %1 (not open right now)"
+msgstr "Clase de ventana %1 (no está abierta ahora)"
+
+msgid "No applications yet"
+msgstr "Aún no hay aplicaciones"
+
+msgid "Choose from Open Windows…"
+msgstr "Elegir entre las ventanas abiertas…"
+
+msgid "Type a Class…"
+msgstr "Escribir una clase…"
+
+msgid "Window class, e.g. org.kde.dolphin"
+msgstr "Clase de ventana, p. ej. org.kde.dolphin"
+
+msgid "Add"
+msgstr "Añadir"
+
+msgid "Choose Applications"
+msgstr "Elegir aplicaciones"
+
+msgid "Refresh"
+msgstr "Actualizar"
+
+msgid "Done"
+msgstr "Hecho"
+
+msgid "%1. Tick the applications this applies to; changes are saved at once."
+msgstr "%1. Marque las aplicaciones a las que se aplica; los cambios se guardan al instante."
+
+msgid "Search open applications"
+msgstr "Buscar aplicaciones abiertas"
+
+msgid "%1 · %2 windows"
+msgstr "%1 · %2 ventanas"
+
+msgid "No open windows found"
+msgstr "No se encontraron ventanas abiertas"
+
+msgid "No application matches the search"
+msgstr "Ninguna aplicación coincide con la búsqueda"
+
+msgid "Open the application, then refresh. A class can also be typed by hand."
+msgstr "Abra la aplicación y actualice. También se puede escribir una clase a mano."
+
 msgid "Reset to default"
 msgstr "Restablecer valor predeterminado"
 
@@ -227,9 +275,6 @@ msgstr "Buscar en los atajos de %1"
 
 msgid "Edit Shortcuts…"
 msgstr "Editar atajos…"
-
-msgid "Refresh"
-msgstr "Actualizar"
 
 msgid "No Plasmyr shortcuts yet"
 msgstr "Todavía no hay atajos de Plasmyr"
@@ -632,8 +677,8 @@ msgstr ""
 msgid "The position every new window in the screen window array"
 msgstr "Posición de cada nueva ventana en la lista de ventanas de la pantalla"
 
-msgid "Ignore windows with certain classes(comma-separated list)"
-msgstr "Ignorar ventanas con ciertas clases (lista separada por comas)"
+msgid "Never tile windows of these applications"
+msgstr "No organizar nunca en mosaico las ventanas de estas aplicaciones"
 
 msgid "Class rules also match the resource name (instance or executable name)"
 msgstr ""
@@ -670,10 +715,8 @@ msgstr ""
 msgid "Don't tile any windows by default"
 msgstr "No organizar ninguna ventana en mosaico de forma predeterminada"
 
-msgid "Tile windows with certain classes(comma-separated list)"
-msgstr ""
-"Organizar en mosaico las ventanas con ciertas clases (lista separada por "
-"comas)"
+msgid "Tile windows of these applications"
+msgstr "Organizar en mosaico las ventanas de estas aplicaciones"
 
 msgid "Assigning number of layout to screen(output) by default"
 msgstr ""
@@ -2216,3 +2259,11 @@ msgstr "Aumentar anchura"
 
 msgid "Toggle Dock"
 msgstr "Alternar dock"
+
+#~ msgid "Ignore windows with certain classes(comma-separated list)"
+#~ msgstr "Ignorar ventanas con ciertas clases (lista separada por comas)"
+
+#~ msgid "Tile windows with certain classes(comma-separated list)"
+#~ msgstr ""
+#~ "Organizar en mosaico las ventanas con ciertas clases (lista separada por "
+#~ "comas)"

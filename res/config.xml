@@ -467,7 +467,7 @@
       <!-- ***************************** -->
 
         <entry name="ignoreClass" type="String">
-	    <label>Ignore windows with certain classes(comma-separated list)</label>
+	    <label>Never tile windows of these applications</label>
         <default></default>
     </entry>
 
@@ -507,7 +507,7 @@
     </entry>
 
     <entry name="tilingClass" type="String">
-	    <label>Tile windows with certain classes(comma-separated list)</label>
+	    <label>Tile windows of these applications</label>
         <default></default>
     </entry>
 

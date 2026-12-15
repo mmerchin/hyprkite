@@ -5,6 +5,54 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "%1 — window class %2"
+msgstr "%1 — pencere sınıfı %2"
+
+msgid "Window class %1 (not open right now)"
+msgstr "Pencere sınıfı %1 (şu an açık değil)"
+
+msgid "No applications yet"
+msgstr "Henüz uygulama yok"
+
+msgid "Choose from Open Windows…"
+msgstr "Açık Pencerelerden Seç…"
+
+msgid "Type a Class…"
+msgstr "Sınıf Yaz…"
+
+msgid "Window class, e.g. org.kde.dolphin"
+msgstr "Pencere sınıfı, ör. org.kde.dolphin"
+
+msgid "Add"
+msgstr "Ekle"
+
+msgid "Choose Applications"
+msgstr "Uygulamaları Seç"
+
+msgid "Refresh"
+msgstr "Yenile"
+
+msgid "Done"
+msgstr "Tamam"
+
+msgid "%1. Tick the applications this applies to; changes are saved at once."
+msgstr "%1. Bunun geçerli olacağı uygulamaları işaretleyin; değişiklikler hemen kaydedilir."
+
+msgid "Search open applications"
+msgstr "Açık uygulamalarda ara"
+
+msgid "%1 · %2 windows"
+msgstr "%1 · %2 pencere"
+
+msgid "No open windows found"
+msgstr "Açık pencere bulunamadı"
+
+msgid "No application matches the search"
+msgstr "Aramayla eşleşen uygulama yok"
+
+msgid "Open the application, then refresh. A class can also be typed by hand."
+msgstr "Uygulamayı açıp yenileyin. Sınıf elle de yazılabilir."
+
 msgid "Reset to default"
 msgstr "Varsayılana döndür"
 
@@ -220,9 +268,6 @@ msgstr "%1 kısayolda ara"
 
 msgid "Edit Shortcuts…"
 msgstr "Kısayolları Düzenle…"
-
-msgid "Refresh"
-msgstr "Yenile"
 
 msgid "No Plasmyr shortcuts yet"
 msgstr "Henüz Plasmyr kısayolu yok"
@@ -597,8 +642,8 @@ msgstr ""
 msgid "The position every new window in the screen window array"
 msgstr "Her yeni pencerenin ekrandaki pencere dizisindeki konumu"
 
-msgid "Ignore windows with certain classes(comma-separated list)"
-msgstr "Belirli sınıflara sahip pencereleri yoksay (virgülle ayrılmış liste)"
+msgid "Never tile windows of these applications"
+msgstr "Bu uygulamaların pencerelerini asla döşeme"
 
 msgid "Class rules also match the resource name (instance or executable name)"
 msgstr ""
@@ -635,8 +680,8 @@ msgstr ""
 msgid "Don't tile any windows by default"
 msgstr "Varsayılan olarak hiçbir pencereyi döşeme"
 
-msgid "Tile windows with certain classes(comma-separated list)"
-msgstr "Belirli sınıflara sahip pencereleri döşe (virgülle ayrılmış liste)"
+msgid "Tile windows of these applications"
+msgstr "Bu uygulamaların pencerelerini döşe"
 
 msgid "Assigning number of layout to screen(output) by default"
 msgstr "Ekrana (çıkışa) varsayılan olarak düzen numarası atama"
@@ -2153,3 +2198,10 @@ msgstr "Genişliği Artır"
 
 msgid "Toggle Dock"
 msgstr "Dock'u Aç/Kapat"
+
+#~ msgid "Ignore windows with certain classes(comma-separated list)"
+#~ msgstr ""
+#~ "Belirli sınıflara sahip pencereleri yoksay (virgülle ayrılmış liste)"
+
+#~ msgid "Tile windows with certain classes(comma-separated list)"
+#~ msgstr "Belirli sınıflara sahip pencereleri döşe (virgülle ayrılmış liste)"

@@ -5,6 +5,54 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+msgid "%1 — window class %2"
+msgstr ""
+
+msgid "Window class %1 (not open right now)"
+msgstr ""
+
+msgid "No applications yet"
+msgstr ""
+
+msgid "Choose from Open Windows…"
+msgstr ""
+
+msgid "Type a Class…"
+msgstr ""
+
+msgid "Window class, e.g. org.kde.dolphin"
+msgstr ""
+
+msgid "Add"
+msgstr ""
+
+msgid "Choose Applications"
+msgstr ""
+
+msgid "Refresh"
+msgstr ""
+
+msgid "Done"
+msgstr ""
+
+msgid "%1. Tick the applications this applies to; changes are saved at once."
+msgstr ""
+
+msgid "Search open applications"
+msgstr ""
+
+msgid "%1 · %2 windows"
+msgstr ""
+
+msgid "No open windows found"
+msgstr ""
+
+msgid "No application matches the search"
+msgstr ""
+
+msgid "Open the application, then refresh. A class can also be typed by hand."
+msgstr ""
+
 msgid "Reset to default"
 msgstr ""
 
@@ -198,9 +246,6 @@ msgid "Search %1 shortcuts"
 msgstr ""
 
 msgid "Edit Shortcuts…"
-msgstr ""
-
-msgid "Refresh"
 msgstr ""
 
 msgid "No Plasmyr shortcuts yet"
@@ -509,7 +554,7 @@ msgstr ""
 msgid "The position every new window in the screen window array"
 msgstr ""
 
-msgid "Ignore windows with certain classes(comma-separated list)"
+msgid "Never tile windows of these applications"
 msgstr ""
 
 msgid "Class rules also match the resource name (instance or executable name)"
@@ -533,7 +578,7 @@ msgstr ""
 msgid "Don't tile any windows by default"
 msgstr ""
 
-msgid "Tile windows with certain classes(comma-separated list)"
+msgid "Tile windows of these applications"
 msgstr ""
 
 msgid "Assigning number of layout to screen(output) by default"

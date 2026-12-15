@@ -30,6 +30,8 @@ RowLayout {
     property var current: section ? undefined : Backend.value(file, group, entry)
     property bool changedFromDefault: !section && !Backend.isDefault(file, group, entry.key)
     readonly property string type: entry.type
+    // Comma-separated lists of window classes, edited with a picker.
+    readonly property var classListKeys: ["ignoreClass", "tilingClass"]
 
     function save(value) {
         Backend.setValue(file, group, entry, value);
@@ -70,7 +72,7 @@ RowLayout {
             case "double": return doubleEditor;
             case "enum": return enumEditor;
             case "color": return colorEditor;
-            default: return textEditor;
+            default: return row.classListKeys.includes(row.entry.key) ? classListEditor : textEditor;
             }
         }
     }
@@ -169,6 +171,15 @@ RowLayout {
                 options: ColorDialog.ShowAlphaChannel
                 onAccepted: row.save(selectedColor)
             }
+        }
+    }
+
+    Component {
+        id: classListEditor
+        ClassListEditor {
+            value: row.current
+            title: row.entry.label
+            onEdited: value => row.save(value)
         }
     }
 

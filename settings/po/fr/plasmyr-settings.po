@@ -9,6 +9,54 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
+msgid "%1 — window class %2"
+msgstr "%1 — classe de fenêtre %2"
+
+msgid "Window class %1 (not open right now)"
+msgstr "Classe de fenêtre %1 (pas ouverte actuellement)"
+
+msgid "No applications yet"
+msgstr "Aucune application pour l'instant"
+
+msgid "Choose from Open Windows…"
+msgstr "Choisir parmi les fenêtres ouvertes…"
+
+msgid "Type a Class…"
+msgstr "Saisir une classe…"
+
+msgid "Window class, e.g. org.kde.dolphin"
+msgstr "Classe de fenêtre, p. ex. org.kde.dolphin"
+
+msgid "Add"
+msgstr "Ajouter"
+
+msgid "Choose Applications"
+msgstr "Choisir des applications"
+
+msgid "Refresh"
+msgstr "Actualiser"
+
+msgid "Done"
+msgstr "Terminé"
+
+msgid "%1. Tick the applications this applies to; changes are saved at once."
+msgstr "%1. Cochez les applications concernées ; les modifications sont enregistrées immédiatement."
+
+msgid "Search open applications"
+msgstr "Rechercher dans les applications ouvertes"
+
+msgid "%1 · %2 windows"
+msgstr "%1 · %2 fenêtres"
+
+msgid "No open windows found"
+msgstr "Aucune fenêtre ouverte trouvée"
+
+msgid "No application matches the search"
+msgstr "Aucune application ne correspond à la recherche"
+
+msgid "Open the application, then refresh. A class can also be typed by hand."
+msgstr "Ouvrez l'application, puis actualisez. Une classe peut aussi être saisie à la main."
+
 msgid "Reset to default"
 msgstr "Rétablir la valeur par défaut"
 
@@ -226,9 +274,6 @@ msgstr "Rechercher dans les raccourcis de %1"
 
 msgid "Edit Shortcuts…"
 msgstr "Modifier les raccourcis…"
-
-msgid "Refresh"
-msgstr "Actualiser"
 
 msgid "No Plasmyr shortcuts yet"
 msgstr "Aucun raccourci Plasmyr pour l'instant"
@@ -642,9 +687,8 @@ msgid "The position every new window in the screen window array"
 msgstr ""
 "Position de chaque nouvelle fenêtre dans la liste des fenêtres de l'écran"
 
-msgid "Ignore windows with certain classes(comma-separated list)"
-msgstr ""
-"Ignorer les fenêtres ayant certaines classes (liste séparée par des virgules)"
+msgid "Never tile windows of these applications"
+msgstr "Ne jamais mettre en mosaïque les fenêtres de ces applications"
 
 msgid "Class rules also match the resource name (instance or executable name)"
 msgstr ""
@@ -684,9 +728,8 @@ msgstr ""
 msgid "Don't tile any windows by default"
 msgstr "Ne paver aucune fenêtre par défaut"
 
-msgid "Tile windows with certain classes(comma-separated list)"
-msgstr ""
-"Paver les fenêtres ayant certaines classes (liste séparée par des virgules)"
+msgid "Tile windows of these applications"
+msgstr "Mettre en mosaïque les fenêtres de ces applications"
 
 msgid "Assigning number of layout to screen(output) by default"
 msgstr "Attribuer par défaut un numéro de disposition à un écran (sortie)"
@@ -2222,3 +2265,13 @@ msgstr "Augmenter la largeur"
 
 msgid "Toggle Dock"
 msgstr "Basculer le dock"
+
+#~ msgid "Ignore windows with certain classes(comma-separated list)"
+#~ msgstr ""
+#~ "Ignorer les fenêtres ayant certaines classes (liste séparée par des "
+#~ "virgules)"
+
+#~ msgid "Tile windows with certain classes(comma-separated list)"
+#~ msgstr ""
+#~ "Paver les fenêtres ayant certaines classes (liste séparée par des "
+#~ "virgules)"

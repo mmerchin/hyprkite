@@ -9,6 +9,54 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "%1 — window class %2"
+msgstr "%1 — Fensterklasse %2"
+
+msgid "Window class %1 (not open right now)"
+msgstr "Fensterklasse %1 (gerade nicht geöffnet)"
+
+msgid "No applications yet"
+msgstr "Noch keine Anwendungen"
+
+msgid "Choose from Open Windows…"
+msgstr "Aus geöffneten Fenstern wählen …"
+
+msgid "Type a Class…"
+msgstr "Klasse eingeben …"
+
+msgid "Window class, e.g. org.kde.dolphin"
+msgstr "Fensterklasse, z. B. org.kde.dolphin"
+
+msgid "Add"
+msgstr "Hinzufügen"
+
+msgid "Choose Applications"
+msgstr "Anwendungen auswählen"
+
+msgid "Refresh"
+msgstr "Aktualisieren"
+
+msgid "Done"
+msgstr "Fertig"
+
+msgid "%1. Tick the applications this applies to; changes are saved at once."
+msgstr "%1. Wählen Sie die Anwendungen aus, für die dies gilt; Änderungen werden sofort gespeichert."
+
+msgid "Search open applications"
+msgstr "Geöffnete Anwendungen durchsuchen"
+
+msgid "%1 · %2 windows"
+msgstr "%1 · %2 Fenster"
+
+msgid "No open windows found"
+msgstr "Keine geöffneten Fenster gefunden"
+
+msgid "No application matches the search"
+msgstr "Keine Anwendung passt zur Suche"
+
+msgid "Open the application, then refresh. A class can also be typed by hand."
+msgstr "Öffnen Sie die Anwendung und aktualisieren Sie. Eine Klasse kann auch von Hand eingegeben werden."
+
 msgid "Reset to default"
 msgstr "Auf Standard zurücksetzen"
 
@@ -225,9 +273,6 @@ msgstr "%1-Kurzbefehle durchsuchen"
 
 msgid "Edit Shortcuts…"
 msgstr "Kurzbefehle bearbeiten …"
-
-msgid "Refresh"
-msgstr "Aktualisieren"
 
 msgid "No Plasmyr shortcuts yet"
 msgstr "Noch keine Plasmyr-Kurzbefehle"
@@ -624,8 +669,8 @@ msgstr ""
 msgid "The position every new window in the screen window array"
 msgstr "Position jedes neuen Fensters in der Fensterliste des Bildschirms"
 
-msgid "Ignore windows with certain classes(comma-separated list)"
-msgstr "Fenster mit bestimmten Klassen ignorieren (kommagetrennte Liste)"
+msgid "Never tile windows of these applications"
+msgstr "Fenster dieser Anwendungen nie kacheln"
 
 msgid "Class rules also match the resource name (instance or executable name)"
 msgstr ""
@@ -663,8 +708,8 @@ msgstr ""
 msgid "Don't tile any windows by default"
 msgstr "Standardmäßig keine Fenster kacheln"
 
-msgid "Tile windows with certain classes(comma-separated list)"
-msgstr "Fenster mit bestimmten Klassen kacheln (kommagetrennte Liste)"
+msgid "Tile windows of these applications"
+msgstr "Fenster dieser Anwendungen kacheln"
 
 msgid "Assigning number of layout to screen(output) by default"
 msgstr ""
@@ -2195,3 +2240,9 @@ msgstr "Breite vergrößern"
 
 msgid "Toggle Dock"
 msgstr "Andocken umschalten"
+
+#~ msgid "Ignore windows with certain classes(comma-separated list)"
+#~ msgstr "Fenster mit bestimmten Klassen ignorieren (kommagetrennte Liste)"
+
+#~ msgid "Tile windows with certain classes(comma-separated list)"
+#~ msgstr "Fenster mit bestimmten Klassen kacheln (kommagetrennte Liste)"

@@ -10,6 +10,54 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
+msgid "%1 — window class %2"
+msgstr "%1 — класс окна %2"
+
+msgid "Window class %1 (not open right now)"
+msgstr "Класс окна %1 (сейчас не открыт)"
+
+msgid "No applications yet"
+msgstr "Приложений пока нет"
+
+msgid "Choose from Open Windows…"
+msgstr "Выбрать из открытых окон…"
+
+msgid "Type a Class…"
+msgstr "Ввести класс…"
+
+msgid "Window class, e.g. org.kde.dolphin"
+msgstr "Класс окна, например org.kde.dolphin"
+
+msgid "Add"
+msgstr "Добавить"
+
+msgid "Choose Applications"
+msgstr "Выбор приложений"
+
+msgid "Refresh"
+msgstr "Обновить"
+
+msgid "Done"
+msgstr "Готово"
+
+msgid "%1. Tick the applications this applies to; changes are saved at once."
+msgstr "%1. Отметьте приложения, к которым это относится; изменения сохраняются сразу."
+
+msgid "Search open applications"
+msgstr "Поиск среди открытых приложений"
+
+msgid "%1 · %2 windows"
+msgstr "%1 · окон: %2"
+
+msgid "No open windows found"
+msgstr "Открытые окна не найдены"
+
+msgid "No application matches the search"
+msgstr "Нет приложений, подходящих под запрос"
+
+msgid "Open the application, then refresh. A class can also be typed by hand."
+msgstr "Откройте приложение и обновите список. Класс можно ввести и вручную."
+
 msgid "Reset to default"
 msgstr "Сбросить по умолчанию"
 
@@ -227,9 +275,6 @@ msgstr "Поиск комбинаций клавиш: %1"
 
 msgid "Edit Shortcuts…"
 msgstr "Изменить комбинации клавиш…"
-
-msgid "Refresh"
-msgstr "Обновить"
 
 msgid "No Plasmyr shortcuts yet"
 msgstr "Комбинаций клавиш Plasmyr пока нет"
@@ -617,8 +662,8 @@ msgstr ""
 msgid "The position every new window in the screen window array"
 msgstr "Позиция каждого нового окна в списке окон экрана"
 
-msgid "Ignore windows with certain classes(comma-separated list)"
-msgstr "Игнорировать окна с указанными классами (список через запятую)"
+msgid "Never tile windows of these applications"
+msgstr "Никогда не размещать мозаикой окна этих приложений"
 
 msgid "Class rules also match the resource name (instance or executable name)"
 msgstr ""
@@ -655,8 +700,8 @@ msgstr ""
 msgid "Don't tile any windows by default"
 msgstr "По умолчанию не размещать окна мозаикой"
 
-msgid "Tile windows with certain classes(comma-separated list)"
-msgstr "Размещать мозаикой окна с указанными классами (список через запятую)"
+msgid "Tile windows of these applications"
+msgstr "Размещать мозаикой окна этих приложений"
 
 msgid "Assigning number of layout to screen(output) by default"
 msgstr "Назначение номера схемы экрану (выходу) по умолчанию"
@@ -2177,3 +2222,10 @@ msgstr "Увеличить ширину"
 
 msgid "Toggle Dock"
 msgstr "Переключить док"
+
+#~ msgid "Ignore windows with certain classes(comma-separated list)"
+#~ msgstr "Игнорировать окна с указанными классами (список через запятую)"
+
+#~ msgid "Tile windows with certain classes(comma-separated list)"
+#~ msgstr ""
+#~ "Размещать мозаикой окна с указанными классами (список через запятую)"

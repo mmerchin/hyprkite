@@ -9,6 +9,54 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
+msgid "%1 — window class %2"
+msgstr "%1 — ウィンドウクラス %2"
+
+msgid "Window class %1 (not open right now)"
+msgstr "ウィンドウクラス %1（現在開いていません）"
+
+msgid "No applications yet"
+msgstr "まだアプリケーションがありません"
+
+msgid "Choose from Open Windows…"
+msgstr "開いているウィンドウから選択…"
+
+msgid "Type a Class…"
+msgstr "クラスを入力…"
+
+msgid "Window class, e.g. org.kde.dolphin"
+msgstr "ウィンドウクラス（例: org.kde.dolphin）"
+
+msgid "Add"
+msgstr "追加"
+
+msgid "Choose Applications"
+msgstr "アプリケーションを選択"
+
+msgid "Refresh"
+msgstr "更新"
+
+msgid "Done"
+msgstr "完了"
+
+msgid "%1. Tick the applications this applies to; changes are saved at once."
+msgstr "%1。適用するアプリケーションにチェックを入れてください。変更はすぐに保存されます。"
+
+msgid "Search open applications"
+msgstr "開いているアプリケーションを検索"
+
+msgid "%1 · %2 windows"
+msgstr "%1 · ウィンドウ %2 個"
+
+msgid "No open windows found"
+msgstr "開いているウィンドウが見つかりません"
+
+msgid "No application matches the search"
+msgstr "検索に一致するアプリケーションはありません"
+
+msgid "Open the application, then refresh. A class can also be typed by hand."
+msgstr "アプリケーションを開いてから更新してください。クラスは手入力もできます。"
+
 msgid "Reset to default"
 msgstr "既定値にリセット"
 
@@ -223,9 +271,6 @@ msgstr "%1 のショートカットを検索"
 
 msgid "Edit Shortcuts…"
 msgstr "ショートカットを編集…"
-
-msgid "Refresh"
-msgstr "更新"
 
 msgid "No Plasmyr shortcuts yet"
 msgstr "Plasmyr のショートカットはまだありません"
@@ -596,8 +641,8 @@ msgstr ""
 msgid "The position every new window in the screen window array"
 msgstr "画面のウィンドウ配列における新しいウィンドウの位置"
 
-msgid "Ignore windows with certain classes(comma-separated list)"
-msgstr "特定のクラスのウィンドウを無視する (カンマ区切りのリスト)"
+msgid "Never tile windows of these applications"
+msgstr "これらのアプリケーションのウィンドウをタイル表示しない"
 
 msgid "Class rules also match the resource name (instance or executable name)"
 msgstr ""
@@ -632,8 +677,8 @@ msgstr ""
 msgid "Don't tile any windows by default"
 msgstr "既定ではどのウィンドウもタイル表示しない"
 
-msgid "Tile windows with certain classes(comma-separated list)"
-msgstr "特定のクラスのウィンドウをタイル表示する (カンマ区切りのリスト)"
+msgid "Tile windows of these applications"
+msgstr "これらのアプリケーションのウィンドウをタイル表示する"
 
 msgid "Assigning number of layout to screen(output) by default"
 msgstr "既定で画面 (出力) に割り当てるレイアウトの番号"
@@ -2143,3 +2188,9 @@ msgstr "幅を拡大"
 
 msgid "Toggle Dock"
 msgstr "ドックを切り替え"
+
+#~ msgid "Ignore windows with certain classes(comma-separated list)"
+#~ msgstr "特定のクラスのウィンドウを無視する (カンマ区切りのリスト)"
+
+#~ msgid "Tile windows with certain classes(comma-separated list)"
+#~ msgstr "特定のクラスのウィンドウをタイル表示する (カンマ区切りのリスト)"

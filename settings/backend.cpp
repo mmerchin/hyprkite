@@ -8,6 +8,7 @@
 
 #include <KConfig>
 #include <KConfigGroup>
+#include <KDesktopFile>
 #include <KLocalizedString>
 #include <KSharedConfig>
 
@@ -15,6 +16,11 @@
 #include <QCoreApplication>
 #include <QDBusConnection>
 #include <QDBusMessage>
+#include <QDir>
+#include <QIcon>
+#include <QJsonArray>
+#include <QJsonDocument>
+#include <QJsonObject>
 #include <QDomDocument>
 #include <QFile>
 #include <QProcess>
@@ -26,6 +32,8 @@ namespace
 const QString kwinrc = QStringLiteral("kwinrc");
 const QString scriptGroup = QStringLiteral("Script-plasmyr");
 const QString decorationFile = QStringLiteral("plasmyr/plasmyrrc");
+const QString windowListScript = QStringLiteral("plasmyr-settings-windowlist");
+const QString windowListPath = QStringLiteral("/PlasmyrSettings");
 
 // While set, translated() collects the strings it is asked for instead of
 // translating them; Backend::translatableStrings() uses this.
@@ -153,6 +161,13 @@ Backend::Backend(QObject *parent)
     m_applyTimer.setSingleShot(true);
     m_applyTimer.setInterval(400);
     connect(&m_applyTimer, &QTimer::timeout, this, &Backend::applyNow);
+    // An answer that never comes still ends the request.
+    m_windowListTimer.setSingleShot(true);
+    m_windowListTimer.setInterval(3000);
+    connect(&m_windowListTimer, &QTimer::timeout, this, [this]() {
+        finishWindowList();
+        Q_EMIT windowsListed({});
+    });
 }
 
 QVariantList Backend::schema(const QString &dataPath, const QStringList &skipGroups) const
@@ -420,4 +435,113 @@ void Backend::restart() const
 {
     QProcess::startDetached(QCoreApplication::applicationFilePath(), QCoreApplication::arguments().mid(1));
     QCoreApplication::quit();
+}
+
+void Backend::listWindows()
+{
+    QDBusConnection bus = QDBusConnection::sessionBus();
+    if (!m_windowListExported) {
+        m_windowListExported = bus.registerObject(windowListPath, this, QDBusConnection::ExportScriptableSlots);
+    }
+    /* KWin answers only to scripts, so a short one reports the windows back
+     * to this process by its unique bus name. */
+    const QString dir = QStandardPaths::writableLocation(QStandardPaths::CacheLocation);
+    QDir().mkpath(dir);
+    const QString path = dir + QLatin1String("/windowlist.js");
+    QFile file(path);
+    if (!file.open(QIODevice::WriteOnly | QIODevice::Truncate)) {
+        Q_EMIT windowsListed({});
+        return;
+    }
+    const QString script = QStringLiteral(
+                               "const out = [];\n"
+                               "for (const w of workspace.windowList()) {\n"
+                               "  if (!w.normalWindow || w.skipTaskbar || !w.resourceClass) continue;\n"
+                               "  out.push({resourceClass: String(w.resourceClass), resourceName: String(w.resourceName),\n"
+                               "            caption: String(w.caption), desktopFile: String(w.desktopFileName || \"\")});\n"
+                               "}\n"
+                               "callDBus(\"%1\", \"%2\", \"org.plasmyr.settings.Backend\", \"reportWindows\", JSON.stringify(out));\n")
+                               .arg(bus.baseService(), windowListPath);
+    file.write(script.toUtf8());
+    file.close();
+
+    auto call = [&bus](const QString &method, const QVariantList &args) {
+        QDBusMessage message = QDBusMessage::createMethodCall(QStringLiteral("org.kde.KWin"), QStringLiteral("/Scripting"), QStringLiteral("org.kde.kwin.Scripting"), method);
+        message.setArguments(args);
+        return bus.call(message, QDBus::Block, 2000);
+    };
+    call(QStringLiteral("unloadScript"), {windowListScript});
+    call(QStringLiteral("loadScript"), {path, windowListScript});
+    call(QStringLiteral("start"), {});
+    m_windowListTimer.start();
+}
+
+void Backend::reportWindows(const QString &json)
+{
+    if (!m_windowListTimer.isActive()) {
+        return;
+    }
+    finishWindowList();
+    Q_EMIT windowsListed(windowsFromReport(json));
+}
+
+void Backend::finishWindowList()
+{
+    m_windowListTimer.stop();
+    QDBusMessage message = QDBusMessage::createMethodCall(QStringLiteral("org.kde.KWin"), QStringLiteral("/Scripting"), QStringLiteral("org.kde.kwin.Scripting"), QStringLiteral("unloadScript"));
+    message.setArguments({windowListScript});
+    QDBusConnection::sessionBus().send(message);
+}
+
+QVariantList Backend::windowsFromReport(const QString &json)
+{
+    QList<QVariantMap> apps;
+    QHash<QString, int> index;
+    for (const QJsonValue &value : QJsonDocument::fromJson(json.toUtf8()).array()) {
+        const QJsonObject window = value.toObject();
+        const QString resourceClass = window.value(QLatin1String("resourceClass")).toString();
+        if (resourceClass.isEmpty()) {
+            continue;
+        }
+        const QString key = resourceClass.toLower();
+        if (index.contains(key)) {
+            QVariantMap &app = apps[index.value(key)];
+            app[QStringLiteral("count")] = app.value(QStringLiteral("count")).toInt() + 1;
+            continue;
+        }
+        // The icon of the application's desktop file, else one named after
+        // its class, as task managers do.
+        const QString desktopFile = window.value(QLatin1String("desktopFile")).toString();
+        QString iconName;
+        QString name;
+        if (!desktopFile.isEmpty()) {
+            const QString path = QStandardPaths::locate(QStandardPaths::ApplicationsLocation, desktopFile + QLatin1String(".desktop"));
+            if (!path.isEmpty()) {
+                const KDesktopFile entry(path);
+                iconName = entry.readIcon();
+                name = entry.readName();
+            }
+        }
+        if (name.isEmpty()) {
+            name = resourceClass;
+        }
+        if (iconName.isEmpty()) {
+            iconName = QIcon::hasThemeIcon(key) ? key : QStringLiteral("application-x-executable");
+        }
+        index.insert(key, apps.size());
+        apps.append({{QStringLiteral("name"), name},
+                     {QStringLiteral("resourceClass"), resourceClass},
+                     {QStringLiteral("resourceName"), window.value(QLatin1String("resourceName")).toString()},
+                     {QStringLiteral("caption"), window.value(QLatin1String("caption")).toString()},
+                     {QStringLiteral("iconName"), iconName},
+                     {QStringLiteral("count"), 1}});
+    }
+    std::sort(apps.begin(), apps.end(), [](const QVariantMap &a, const QVariantMap &b) {
+        return QString::localeAwareCompare(a.value(QStringLiteral("name")).toString(), b.value(QStringLiteral("name")).toString()) < 0;
+    });
+    QVariantList out;
+    for (const QVariantMap &app : apps) {
+        out.append(app);
+    }
+    return out;
 }

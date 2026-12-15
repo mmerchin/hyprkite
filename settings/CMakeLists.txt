@@ -29,6 +29,7 @@ qt_add_qml_module(plasmyr
         qml/Main.qml
         qml/SchemaPage.qml
         qml/EntryRow.qml
+        qml/ClassListEditor.qml
         qml/OverviewPage.qml
         qml/ShortcutsPage.qml
         qml/SupportPage.qml

@@ -9,6 +9,54 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
+msgid "%1 — window class %2"
+msgstr "%1 — classe de janela %2"
+
+msgid "Window class %1 (not open right now)"
+msgstr "Classe de janela %1 (não está aberta agora)"
+
+msgid "No applications yet"
+msgstr "Nenhum aplicativo ainda"
+
+msgid "Choose from Open Windows…"
+msgstr "Escolher entre as janelas abertas…"
+
+msgid "Type a Class…"
+msgstr "Digitar uma classe…"
+
+msgid "Window class, e.g. org.kde.dolphin"
+msgstr "Classe de janela, ex.: org.kde.dolphin"
+
+msgid "Add"
+msgstr "Adicionar"
+
+msgid "Choose Applications"
+msgstr "Escolher aplicativos"
+
+msgid "Refresh"
+msgstr "Atualizar"
+
+msgid "Done"
+msgstr "Concluído"
+
+msgid "%1. Tick the applications this applies to; changes are saved at once."
+msgstr "%1. Marque os aplicativos aos quais isto se aplica; as alterações são salvas na hora."
+
+msgid "Search open applications"
+msgstr "Pesquisar aplicativos abertos"
+
+msgid "%1 · %2 windows"
+msgstr "%1 · %2 janelas"
+
+msgid "No open windows found"
+msgstr "Nenhuma janela aberta encontrada"
+
+msgid "No application matches the search"
+msgstr "Nenhum aplicativo corresponde à pesquisa"
+
+msgid "Open the application, then refresh. A class can also be typed by hand."
+msgstr "Abra o aplicativo e atualize. Uma classe também pode ser digitada à mão."
+
 msgid "Reset to default"
 msgstr "Restaurar o padrão"
 
@@ -224,9 +272,6 @@ msgstr "Pesquisar atalhos de %1"
 
 msgid "Edit Shortcuts…"
 msgstr "Editar atalhos…"
-
-msgid "Refresh"
-msgstr "Atualizar"
 
 msgid "No Plasmyr shortcuts yet"
 msgstr "Ainda não há atalhos do Plasmyr"
@@ -613,8 +658,8 @@ msgstr ""
 msgid "The position every new window in the screen window array"
 msgstr "A posição de cada nova janela na lista de janelas da tela"
 
-msgid "Ignore windows with certain classes(comma-separated list)"
-msgstr "Ignorar janelas com determinadas classes (lista separada por vírgulas)"
+msgid "Never tile windows of these applications"
+msgstr "Nunca organizar em mosaico as janelas destes aplicativos"
 
 msgid "Class rules also match the resource name (instance or executable name)"
 msgstr ""
@@ -651,10 +696,8 @@ msgstr ""
 msgid "Don't tile any windows by default"
 msgstr "Não organizar nenhuma janela lado a lado por padrão"
 
-msgid "Tile windows with certain classes(comma-separated list)"
-msgstr ""
-"Organizar lado a lado as janelas com determinadas classes (lista separada "
-"por vírgulas)"
+msgid "Tile windows of these applications"
+msgstr "Organizar em mosaico as janelas destes aplicativos"
 
 msgid "Assigning number of layout to screen(output) by default"
 msgstr "Atribuir número de layout à tela (saída) por padrão"
@@ -2187,3 +2230,12 @@ msgstr "Aumentar largura"
 
 msgid "Toggle Dock"
 msgstr "Alternar dock"
+
+#~ msgid "Ignore windows with certain classes(comma-separated list)"
+#~ msgstr ""
+#~ "Ignorar janelas com determinadas classes (lista separada por vírgulas)"
+
+#~ msgid "Tile windows with certain classes(comma-separated list)"
+#~ msgstr ""
+#~ "Organizar lado a lado as janelas com determinadas classes (lista separada "
+#~ "por vírgulas)"
