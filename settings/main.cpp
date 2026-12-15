@@ -1,5 +1,5 @@
 /*
-    SPDX-FileCopyrightText: 2026 Mustafa Erçin <mmerchin@gmail.com>
+    SPDX-FileCopyrightText: 2026 MerchiN Studios <merchinstudios@gmail.com>
 
     SPDX-License-Identifier: MIT
 */
@@ -44,7 +44,7 @@ int main(int argc, char **argv)
                      i18n("Based on Krohnkite and Klassy"),
                      {},
                      QStringLiteral("https://github.com/mmerchin/hyprkite"));
-    about.addAuthor(QStringLiteral("Mustafa Erçin"), {}, QStringLiteral("mmerchin@gmail.com"));
+    about.addAuthor(QStringLiteral("MerchiN Studios"), {}, QStringLiteral("merchinstudios@gmail.com"));
     about.setDesktopFileName(QStringLiteral("org.plasmyr.settings"));
     KAboutData::setApplicationData(about);
     app.setWindowIcon(QIcon::fromTheme(QStringLiteral("plasmyr")));

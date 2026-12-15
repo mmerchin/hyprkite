@@ -1,5 +1,5 @@
 /*
-    SPDX-FileCopyrightText: 2026 Mustafa Erçin <mmerchin@gmail.com>
+    SPDX-FileCopyrightText: 2026 MerchiN Studios <merchinstudios@gmail.com>
 
     SPDX-License-Identifier: MIT
 */

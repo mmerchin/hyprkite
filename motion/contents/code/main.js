@@ -1,6 +1,6 @@
 /*
     SPDX-FileCopyrightText: 2021 Peter Fajdiga <peter.fajdiga@gmail.com>
-    SPDX-FileCopyrightText: 2026 Mustafa Erçin <mmerchin@gmail.com>
+    SPDX-FileCopyrightText: 2026 MerchiN Studios <merchinstudios@gmail.com>
 
     SPDX-License-Identifier: GPL-3.0-only
 */
